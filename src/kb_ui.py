@@ -3,6 +3,7 @@
 사용: python src/kb_ui.py [--port 8765]   그 뒤 브라우저에서 http://127.0.0.1:8765
 
 - 답의 [3], [W1]을 누르면 그 근거가 보입니다. 표 근거는 원문(파싱 결과)의 그 표를 그대로 보여 줍니다.
+- 답 아래에 질의 결과를 그래프로 그립니다(kb_graph.py). 선이나 노드를 눌러도 같은 근거가 보입니다.
 - 이 컴퓨터에서만 열리도록 127.0.0.1에만 엽니다. 질문과 답은 eval/runs/kb_ui.jsonl에 한 줄씩 남깁니다.
 """
 import argparse
@@ -13,6 +14,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
 import kb_ask
+import kb_graph
 import tables
 from wiki import PARSED, RUNS, page_body
 
@@ -34,17 +36,22 @@ def answer(question: str) -> dict:
     out = kb_ask.ask(KB, question)
     body = out["answer"].split("\n\nSources\n")[0]
     sources = out["citations"].pop("sources", {})
+    given = out["rows"][:kb_ask.MAX_ROWS]
+    # 그래프에는 답이 인용하지 않은 행도 나오므로, 모든 행의 근거를 함께 보냅니다(인용한 것은 답의 근거 그대로)
+    every = {str(n): kb_ask.source_of(r) for n, r in enumerate(given, 1)}
+    every.update(sources)
     # 원문 표에서 칠할 행을 찾을 단서: 결과 행은 수치, 관계 행은 논문에 쓰인 이름
     hints = {}
-    for i in sources:
+    for i in every:
         if i.isdigit() and int(i) <= len(out["rows"]):
             row = out["rows"][int(i) - 1]
             evidence = row.get("evidence")
             evidence = " ".join(evidence) if isinstance(evidence, list) else str(evidence or "")
             hints[i] = {"values": [f"{row[m]:g}" for m in kb_ask.METRICS if row.get(m) is not None],
                         "written": re.findall(r"written as ([^)]+)\)", evidence), "setting": row.get("setting", "")}
-    result = {"question": question, "answer": body, "sources": sources, "hints": hints,
-              "refs": {i: refs_of(s) for i, s in sources.items()},
+    result = {"question": question, "answer": body, "sources": sources, "every": every, "hints": hints,
+              "refs": {i: refs_of(s) for i, s in every.items()},
+              "graph": kb_graph.svg(kb_graph.answer_graph(KB, out["plan"], given, sources)),
               "wiki": {i: s.rsplit(" ", 1)[-1] for i, s in sources.items() if i.startswith("W")},
               "citations": out["citations"], "plan": out["plan"], "notes": out["notes"],
               "seconds": round(time.time() - began, 1)}
@@ -128,12 +135,31 @@ PAGE = r"""<!DOCTYPE html>
  tr.hit td { background: #fde68a; }
  .meta { font-size: 12px; color: #777; margin-top: 10px; white-space: pre-wrap; }
  #wiki { white-space: pre-wrap; font-size: 12px; }
+ .kbgraph { width: 100%; height: auto; font-size: 12px; }
+ .kbgraph .cap { fill: #666; font-weight: 600; }
+ .kbgraph text { fill: #222; }
+ .kbgraph .pid { fill: #888; font-size: 10px; }
+ .kbgraph .elabel { fill: #555; font-size: 10px; paint-order: stroke; stroke: #fff; stroke-width: 3px; }
+ .kbgraph .line { fill: none; stroke: #c9cdd3; stroke-width: 1; }
+ .kbgraph .cited .line { stroke: #0b57d0; stroke-width: 2; }
+ .kbgraph .cited .elabel { fill: #0b57d0; font-weight: 600; }
+ .kbgraph .hit { fill: none; stroke: transparent; stroke-width: 10; }
+ .kbgraph .edge, .kbgraph .node[data-id] { cursor: pointer; }
+ .kbgraph .edge.on .line { stroke: #d97706; stroke-width: 3; }
+ .kbgraph circle { fill: #fff; stroke: #555; stroke-width: 1.5; }
+ .kbgraph .asked circle { fill: #d97706; stroke: #92400e; }
+ .kbgraph .group circle { fill: #e5e7eb; }
+ .kbgraph .node.on text { font-weight: 700; }
+ .legend { font-size: 12px; color: #777; margin: 2px 0 6px; }
 </style></head><body>
 <header><b>Video retrieval 지식 베이스</b>
  <form id="f"><input id="q" placeholder="예: Which papers compare against Frozen in Time?" autofocus>
  <button>질문</button></form></header>
 <main>
  <section><h2>답</h2><div id="answer">질문을 입력하세요. 답에 1~2개의 모델 호출이 들어 10~40초 걸립니다.</div>
+  <h2 style="margin-top:14px">근거 그래프</h2>
+  <div class="legend">파란 선: 답이 인용한 행, 회색 선: 질의에서 나왔지만 답에 쓰지 않은 행, 주황 노드: 질문의 방법. 선이나 노드를 누르면 원문이 보입니다.</div>
+  <div id="graph"></div>
   <h2 style="margin-top:14px">근거</h2><div id="sources"></div><div class="meta" id="meta"></div></section>
  <section><h2>원문 확인</h2><div id="detail">답의 [번호]나 근거를 누르면 원문의 표나 위키 페이지가 여기에 보입니다.</div></section>
 </main>
@@ -146,6 +172,7 @@ document.getElementById("f").onsubmit = async e => {
   if (!q) return;
   document.getElementById("answer").textContent = "찾는 중...";
   document.getElementById("sources").innerHTML = "";
+  document.getElementById("graph").innerHTML = "";
   document.getElementById("meta").textContent = "";
   const r = await fetch("/ask", {method: "POST", body: JSON.stringify({question: q})});
   data = await r.json();
@@ -156,6 +183,8 @@ document.getElementById("f").onsubmit = async e => {
   document.getElementById("sources").innerHTML = Object.entries(data.sources).map(([i, s]) =>
     `<div class="src" data-id="${i}"><b>[${i}]</b> ${esc(s).replace(/\(warning: (.*)\)$/, '<span class="warn">(경고: $1)</span>')}</div>`).join("")
     || "(근거 없음)";
+  // 그래프는 서버가 escape해서 만든 SVG입니다
+  document.getElementById("graph").innerHTML = data.graph || "(이 질의에는 그릴 행이 없습니다)";
   const c = data.citations;
   document.getElementById("meta").textContent =
     `${data.seconds}초 | 질의: ${data.plan.tool} ${data.plan.method || ""} ${data.plan.dataset || ""} | ` +
@@ -179,7 +208,7 @@ async function show(id) {
   document.querySelectorAll(".on").forEach(x => x.classList.remove("on"));
   document.querySelectorAll(`[data-id="${id}"]`).forEach(x => x.classList.add("on"));
   const box = document.getElementById("detail");
-  const source = data.sources[id] || "(답에 없는 id)";
+  const source = data.sources[id] || (data.every[id] ? data.every[id] + " (답이 인용하지 않은 행)" : "(답에 없는 id)");
   let html = `<div><b>[${esc(id)}]</b> ${esc(source)}</div>`;
   if (data.wiki[id]) {
     const w = await (await fetch(`/wiki?paper=${data.wiki[id]}`)).json();
