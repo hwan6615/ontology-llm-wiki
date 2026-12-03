@@ -1,0 +1,314 @@
+{
+ "proposed_method": {
+  "name": "VLAB",
+  "aliases": [
+   "VLAB: Video Language pre-training by feature Adapting and Blending"
+  ]
+ },
+ "records": [
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_G",
+    "dataset": "MSRVTT",
+    "task": "video_question_answering",
+    "split": "open-ended_VQA",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "accuracy": "49.6"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_G",
+    "dataset": "MSVD",
+    "task": "video_question_answering",
+    "split": "open-ended_VQA",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "accuracy": "61.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_G",
+    "dataset": "TGIF",
+    "task": "video_question_answering",
+    "split": "open-ended_VQA",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "accuracy": "79.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_L",
+    "dataset": "MSRVTT",
+    "task": "video_question_answering",
+    "split": "open-ended_VQA",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "accuracy": "49.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_L",
+    "dataset": "MSVD",
+    "task": "video_question_answering",
+    "split": "open-ended_VQA",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "accuracy": "59.2"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_L",
+    "dataset": "TGIF",
+    "task": "video_question_answering",
+    "split": "open-ended_VQA",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "accuracy": "78.2"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_G",
+    "dataset": "MSRVTT",
+    "task": "video_captioning",
+    "split": "test",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "B@4": "54.6",
+    "M": "33.4",
+    "R": "68.3",
+    "C": "87.9"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_G",
+    "dataset": "MSVD",
+    "task": "video_captioning",
+    "split": "test",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "B@4": "74.9",
+    "M": "79.3",
+    "R": "51.2",
+    "C": "87.9"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_G",
+    "dataset": "MSRVTT",
+    "task": "text_video_retrieval",
+    "split": "test",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "R1": "55.1",
+    "R5": "78.8",
+    "R10": "87.6",
+    "SUM": "231.1"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_G",
+    "dataset": "MSVD",
+    "task": "text_video_retrieval",
+    "split": "test",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "R1": "57.5",
+    "R5": "83.6",
+    "R10": "89.9",
+    "SUM": "231.1"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_G",
+    "dataset": "DIDEMO",
+    "task": "text_video_retrieval",
+    "split": "test",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "R1": "56.8",
+    "R5": "81.6",
+    "R10": "88.7",
+    "SUM": "227.1"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_L",
+    "dataset": "MSRVTT",
+    "task": "video_captioning",
+    "split": "test",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "B@4": "54.3",
+    "M": "32.7",
+    "R": "67.9",
+    "C": "86.9"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_L",
+    "dataset": "MSVD",
+    "task": "video_captioning",
+    "split": "test",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "B@4": "72.5",
+    "M": "78.7",
+    "R": "50.3",
+    "C": "86.9"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_L",
+    "dataset": "MSRVTT",
+    "task": "text_video_retrieval",
+    "split": "test",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "R1": "54.9",
+    "R5": "78.6",
+    "R10": "87.0",
+    "SUM": "220.5"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_L",
+    "dataset": "MSVD",
+    "task": "text_video_retrieval",
+    "split": "test",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "R1": "55.4",
+    "R5": "82.5",
+    "R10": "89.2",
+    "SUM": "227.1"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "method": "VLAB_L",
+    "dataset": "DIDEMO",
+    "task": "text_video_retrieval",
+    "split": "test",
+    "training_data": "CC4M+CC12M+Webvid10M",
+    "R1": "55.1",
+    "R5": "81.9",
+    "R10": "87.6",
+    "SUM": "224.6"
+   },
+   "evidence": "Table 3"
+  }
+ ],
+ "raw": [
+  {
+   "kind": "result",
+   "fields": "method=VLAB_G; dataset=MSRVTT; task=video_question_answering; split=open-ended_VQA; training_data=CC4M+CC12M+Webvid10M; metric=accuracy=49.6",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_G; dataset=MSVD; task=video_question_answering; split=open-ended_VQA; training_data=CC4M+CC12M+Webvid10M; metric=accuracy=61.0",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_G; dataset=TGIF; task=video_question_answering; split=open-ended_VQA; training_data=CC4M+CC12M+Webvid10M; metric=accuracy=79.0",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_L; dataset=MSRVTT; task=video_question_answering; split=open-ended_VQA; training_data=CC4M+CC12M+Webvid10M; metric=accuracy=49.0",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_L; dataset=MSVD; task=video_question_answering; split=open-ended_VQA; training_data=CC4M+CC12M+Webvid10M; metric=accuracy=59.2",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_L; dataset=TGIF; task=video_question_answering; split=open-ended_VQA; training_data=CC4M+CC12M+Webvid10M; metric=accuracy=78.2",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_G; dataset=MSRVTT; task=video_captioning; split=test; training_data=CC4M+CC12M+Webvid10M; metric=B@4=54.6; metric=M=33.4; metric=R=68.3; metric=C=87.9",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_G; dataset=MSVD; task=video_captioning; split=test; training_data=CC4M+CC12M+Webvid10M; metric=B@4=74.9; metric=M=79.3; metric=R=51.2; metric=C=87.9",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_G; dataset=MSRVTT; task=text_video_retrieval; split=test; training_data=CC4M+CC12M+Webvid10M; metric=R1=55.1; metric=R5=78.8; metric=R10=87.6; metric=SUM=231.1",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_G; dataset=MSVD; task=text_video_retrieval; split=test; training_data=CC4M+CC12M+Webvid10M; metric=R1=57.5; metric=R5=83.6; metric=R10=89.9; metric=SUM=231.1",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_G; dataset=DIDEMO; task=text_video_retrieval; split=test; training_data=CC4M+CC12M+Webvid10M; metric=R1=56.8; metric=R5=81.6; metric=R10=88.7; metric=SUM=227.1",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_L; dataset=MSRVTT; task=video_captioning; split=test; training_data=CC4M+CC12M+Webvid10M; metric=B@4=54.3; metric=M=32.7; metric=R=67.9; metric=C=86.9",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_L; dataset=MSVD; task=video_captioning; split=test; training_data=CC4M+CC12M+Webvid10M; metric=B@4=72.5; metric=M=78.7; metric=R=50.3; metric=C=86.9",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_L; dataset=MSRVTT; task=text_video_retrieval; split=test; training_data=CC4M+CC12M+Webvid10M; metric=R1=54.9; metric=R5=78.6; metric=R10=87.0; metric=SUM=220.5",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_L; dataset=MSVD; task=text_video_retrieval; split=test; training_data=CC4M+CC12M+Webvid10M; metric=R1=55.4; metric=R5=82.5; metric=R10=89.2; metric=SUM=227.1",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "method=VLAB_L; dataset=DIDEMO; task=text_video_retrieval; split=test; training_data=CC4M+CC12M+Webvid10M; metric=R1=55.1; metric=R5=81.9; metric=R10=87.6; metric=SUM=224.6",
+   "evidence": "Table 3"
+  }
+ ]
+}

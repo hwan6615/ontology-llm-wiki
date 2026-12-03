@@ -1,0 +1,186 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_220104850 a pwa:Paper ;
+    rdfs:label "Bridging Video-text Retrieval with Multiple Choice Questions" ;
+    pwa:proposes "Multiple Choice Questions (MCQ)" ;
+    pwa:reports pwa:r220104850_0,
+        pwa:r220104850_1,
+        pwa:r220104850_10,
+        pwa:r220104850_11,
+        pwa:r220104850_12,
+        pwa:r220104850_13,
+        pwa:r220104850_14,
+        pwa:r220104850_15,
+        pwa:r220104850_16,
+        pwa:r220104850_17,
+        pwa:r220104850_18,
+        pwa:r220104850_19,
+        pwa:r220104850_2,
+        pwa:r220104850_3,
+        pwa:r220104850_4,
+        pwa:r220104850_5,
+        pwa:r220104850_6,
+        pwa:r220104850_7,
+        pwa:r220104850_8,
+        pwa:r220104850_9 .
+
+pwa:r220104850_0 a pwa:Record,
+        pwa:k_methodproposal ;
+    pwa:evidence "Abstract" ;
+    pwa:p_method "Multiple Choice Questions (MCQ)" ;
+    pwa:p_module "BridgeFormer" ;
+    pwa:p_structure "dual-encoder with BridgeFormer removed for downstream retrieval" .
+
+pwa:r220104850_1 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@1=26.0" ;
+    pwa:p_setting "zero-shot" .
+
+pwa:r220104850_10 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3 (Video Num=50K)" ;
+    pwa:p_dataset "HowTo100M" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@50=15.9" ;
+    pwa:p_setting "zero-shot" .
+
+pwa:r220104850_11 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3 (Video Num=0.1M)" ;
+    pwa:p_dataset "HowTo100M" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@50=11.5" ;
+    pwa:p_setting "zero-shot" .
+
+pwa:r220104850_12 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3 (Video Num=0.5M)" ;
+    pwa:p_dataset "HowTo100M" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@50=5.0" ;
+    pwa:p_setting "zero-shot" .
+
+pwa:r220104850_13 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3 (Video Num=1M)" ;
+    pwa:p_dataset "HowTo100M" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@50=3.4" ;
+    pwa:p_setting "zero-shot" .
+
+pwa:r220104850_14 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "HMDB51" ;
+    pwa:p_direction "video-to-text" ;
+    pwa:p_metric "top-1=37.7" ;
+    pwa:p_setting "zero-shot" .
+
+pwa:r220104850_15 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "UCF101" ;
+    pwa:p_direction "video-to-text" ;
+    pwa:p_metric "top-1=53.1" ;
+    pwa:p_setting "zero-shot" .
+
+pwa:r220104850_16 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "HMDB51" ;
+    pwa:p_direction "video-to-text" ;
+    pwa:p_metric "top-1=65.8" ;
+    pwa:p_setting "linear" .
+
+pwa:r220104850_17 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "UCF101" ;
+    pwa:p_direction "video-to-text" ;
+    pwa:p_metric "top-1=89.1" ;
+    pwa:p_setting "linear" .
+
+pwa:r220104850_18 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "HMDB51" ;
+    pwa:p_direction "video-to-text" ;
+    pwa:p_metric "top-1=69.8" ;
+    pwa:p_setting "fully-fine-tune" .
+
+pwa:r220104850_19 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "UCF101" ;
+    pwa:p_direction "video-to-text" ;
+    pwa:p_metric "top-1=92.3" ;
+    pwa:p_setting "fully-fine-tune" .
+
+pwa:r220104850_2 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@1=37.6" ;
+    pwa:p_setting "fine-tune" .
+
+pwa:r220104850_3 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2 (a)" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@1=12.2" ;
+    pwa:p_setting "zero-shot" .
+
+pwa:r220104850_4 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2 (a)" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@1=17.9" ;
+    pwa:p_setting "fine-tune" .
+
+pwa:r220104850_5 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2 (c)" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@1=37.0" ;
+    pwa:p_setting "zero-shot" .
+
+pwa:r220104850_6 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@1=44.9" ;
+    pwa:p_setting "fine-tune" .
+
+pwa:r220104850_7 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@1=43.6" ;
+    pwa:p_setting "zero-shot" .
+
+pwa:r220104850_8 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@1=52.0" ;
+    pwa:p_setting "fine-tune" .
+
+pwa:r220104850_9 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3 (Video Num=10K)" ;
+    pwa:p_dataset "HowTo100M" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_metric "R@50=31.6" ;
+    pwa:p_setting "zero-shot" .
+

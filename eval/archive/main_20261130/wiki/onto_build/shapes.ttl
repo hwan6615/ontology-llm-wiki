@@ -1,0 +1,72 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:RecordShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:message "\"R@1\" must be a plain number" ;
+            sh:path pwa:p_r1 ;
+            sh:severity sh:Violation ],
+        [ sh:datatype xsd:decimal ;
+            sh:message "\"MedR\" must be a plain number" ;
+            sh:path pwa:p_medr ;
+            sh:severity sh:Violation ],
+        [ sh:message "evidence is missing" ;
+            sh:minCount 1 ;
+            sh:path pwa:evidence ;
+            sh:severity sh:Violation ],
+        [ sh:datatype xsd:decimal ;
+            sh:message "\"R@10\" must be a plain number" ;
+            sh:path pwa:p_r10 ;
+            sh:severity sh:Violation ],
+        [ sh:datatype xsd:decimal ;
+            sh:message "\"R@5\" must be a plain number" ;
+            sh:path pwa:p_r5 ;
+            sh:severity sh:Violation ] ;
+    sh:targetClass pwa:Record .
+
+pwa:shape_datasetresult a sh:NodeShape ;
+    sh:property [ sh:message "\"dataset\" is missing" ;
+            sh:minCount 1 ;
+            sh:path pwa:p_dataset ;
+            sh:severity sh:Warning ],
+        [ sh:message "\"retrieval_direction\" is missing" ;
+            sh:minCount 1 ;
+            sh:path pwa:p_retrievaldirection ;
+            sh:severity sh:Warning ] ;
+    sh:targetClass pwa:k_datasetresult .
+
+pwa:shape_result a sh:NodeShape ;
+    sh:property [ sh:message "\"training_data\" is missing" ;
+            sh:minCount 1 ;
+            sh:path pwa:p_trainingdata ;
+            sh:severity sh:Warning ],
+        [ sh:message "\"metric\" is missing" ;
+            sh:minCount 1 ;
+            sh:path pwa:p_metric ;
+            sh:severity sh:Warning ],
+        [ sh:message "\"dataset\" is missing" ;
+            sh:minCount 1 ;
+            sh:path pwa:p_dataset ;
+            sh:severity sh:Warning ],
+        [ sh:message "\"retrieval_direction\" is missing" ;
+            sh:minCount 1 ;
+            sh:path pwa:p_retrievaldirection ;
+            sh:severity sh:Warning ] ;
+    sh:targetClass pwa:k_result .
+
+pwa:shape_resultrecord a sh:NodeShape ;
+    sh:property [ sh:message "\"validation_split\" is missing" ;
+            sh:minCount 1 ;
+            sh:path pwa:p_validationsplit ;
+            sh:severity sh:Warning ],
+        [ sh:message "\"retrieval_direction\" is missing" ;
+            sh:minCount 1 ;
+            sh:path pwa:p_retrievaldirection ;
+            sh:severity sh:Warning ],
+        [ sh:message "\"dataset\" is missing" ;
+            sh:minCount 1 ;
+            sh:path pwa:p_dataset ;
+            sh:severity sh:Warning ] ;
+    sh:targetClass pwa:k_resultrecord .
+

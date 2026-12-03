@@ -1,0 +1,278 @@
+{
+ "proposed_method": {
+  "name": "Hierarchical Banzhaf Interaction",
+  "aliases": [
+   "HBI"
+  ]
+ },
+ "entities": [
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [
+    "Microsoft Research Video to Text"
+   ],
+   "facts": [
+    {
+     "text": "The method achieves an R@1 of 48.6 on the 1K-A testing split for Text-to-Video retrieval.",
+     "evidence": "Table 2 (a)"
+    },
+    {
+     "text": "The method achieves an R@1 of 46.8 on the 1K-A testing split for Video-to-Text retrieval.",
+     "evidence": "Table 2 (b)"
+    },
+    {
+     "text": "The method achieves a Top1 Acc of 46.2 on the MSRVTT-QA dataset for Video Question Answering.",
+     "evidence": "Table 3"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet Captions",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves an R@1 of 42.2 on the 5K 'val1' split for Text-to-Video retrieval.",
+     "evidence": "Table 2 (a)"
+    },
+    {
+     "text": "The method achieves an R@1 of 42.4 on the 5K 'val1' split for Video-to-Text retrieval.",
+     "evidence": "Table 2 (b)"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [
+    "Dialogue for Dense Video Description"
+   ],
+   "facts": [
+    {
+     "text": "The method achieves an R@1 of 46.9 using the protocol in [37] for Text-to-Video retrieval.",
+     "evidence": "Table 2 (a)"
+    },
+    {
+     "text": "The method achieves an R@1 of 46.2 using the protocol in [37] for Video-to-Text retrieval.",
+     "evidence": "Table 2 (b)"
+    }
+   ]
+  },
+  {
+   "name": "MSRVTT-QA",
+   "type": "dataset",
+   "aliases": [
+    "MSR-VTT Question Answering"
+   ],
+   "facts": [
+    {
+     "text": "The method achieves a Top1 Acc of 46.2 on the MSRVTT-QA dataset.",
+     "evidence": "Table 3"
+    }
+   ]
+  },
+  {
+   "name": "Banzhaf Interaction",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The index satisfies Symmetry, Dummy, Additivity, and Recursivity axioms.",
+     "evidence": "[Section 3.4], [Theorem 1]"
+    },
+    {
+     "text": "Exact calculation is NP-hard, so a pre-trained tiny model estimates the interaction.",
+     "evidence": "[Section 4.1]"
+    }
+   ]
+  },
+  {
+   "name": "CNN+SA",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "This structure combines convolutional layers and self-attention to estimate interaction.",
+     "evidence": "[Section 4.2], [Table 4], [Appendix C.2]"
+    },
+    {
+     "text": "It was found beneficial for predicting fine-grained relationships by capturing both local and global interaction.",
+     "evidence": "[Section 4.2], [Table 4], [Appendix C.2]"
+    }
+   ]
+  },
+  {
+   "name": "DPC-KNN",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method employs a token merge module based on DPC-KNN clustering.",
+     "evidence": "[Summary]"
+    }
+   ]
+  },
+  {
+   "name": "Cross-modal contrastive loss",
+   "type": "method",
+   "aliases": [
+    "Contrastive loss"
+   ],
+   "facts": [
+    {
+     "text": "The total loss combines cross-modal contrastive loss ($\\mathcal{L}_C$).",
+     "evidence": "[Summary]"
+    }
+   ]
+  },
+  {
+   "name": "Self-distillation",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method includes a self-distillation mechanism to improve generalization.",
+     "evidence": "[Summary]"
+    },
+    {
+     "text": "The strategy distills entity-level similarity to action-level and event-level similarities because the entity level converges first during training.",
+     "evidence": "[Section 3.3], [Appendix C.3]"
+    }
+   ]
+  },
+  {
+   "name": "DPC-KNN",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method clusters original tokens using DPC-KNN.",
+     "evidence": "[Summary]"
+    }
+   ]
+  },
+  {
+   "name": "Self-attention",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The CNN+SA structure combines convolutional layers and self-attention.",
+     "evidence": "[Section 4.2], [Table 4], [Appendix C.2]"
+    }
+   ]
+  },
+  {
+   "name": "Convolutional layer",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The CNN+SA structure combines convolutional layers and self-attention.",
+     "evidence": "[Section 4.2], [Table 4], [Appendix C.2]"
+    }
+   ]
+  },
+  {
+   "name": "Entity-level",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves interactions at the entity-level (frames and words).",
+     "evidence": "[Summary]"
+    },
+    {
+     "text": "The entity level converges first during training.",
+     "evidence": "[Section 3.3], [Appendix C.3]"
+    }
+   ]
+  },
+  {
+   "name": "Action-level",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves interactions at the action-level (clips and phrases).",
+     "evidence": "[Summary]"
+    }
+   ]
+  },
+  {
+   "name": "Event-level",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves interactions at the event-level (segments and paragraphs).",
+     "evidence": "[Summary]"
+    }
+   ]
+  },
+  {
+   "name": "Deep supervision loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The total loss includes deep supervision losses across levels.",
+     "evidence": "[Summary]"
+    }
+   ]
+  },
+  {
+   "name": "Banzhaf Interaction loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The total loss combines Banzhaf Interaction loss ($\\mathcal{L}_I$).",
+     "evidence": "[Summary]"
+    }
+   ]
+  },
+  {
+   "name": "Three semantic levels",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method stacks token merge modules to achieve interactions at three semantic levels.",
+     "evidence": "[Summary]"
+    },
+    {
+     "text": "Three semantic levels (entity, action, event) were used in practice as a trade-off between performance and computation cost.",
+     "evidence": "[Section 3.2], [Appendix C.5]"
+    }
+   ]
+  },
+  {
+   "name": "Tiny model",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "A pre-trained tiny model estimates the interaction.",
+     "evidence": "[Section 4.1]"
+    },
+    {
+     "text": "The tiny estimator reduces iteration time compared to sampling-based methods.",
+     "evidence": "[Section 4.1], [Table 7], [Appendix C.1]"
+    }
+   ]
+  },
+  {
+   "name": "Sampling-based methods",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The tiny estimator reduces iteration time compared to sampling-based methods.",
+     "evidence": "[Section 4.1], [Table 7], [Appendix C.1]"
+    }
+   ]
+  }
+ ]
+}

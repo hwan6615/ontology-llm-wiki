@@ -1,0 +1,1241 @@
+{
+ "papers": {
+  "A Straightforward Framework For Video Retrieval Using CLIP": "papers/2102.12443.md",
+  "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization": "papers/2203.07086.md",
+  "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval": "papers/2212.00986.md"
+ },
+ "listing": [
+  "- papers/2102.12443.md | A Straightforward Framework For Video Retrieval Using CLIP | proposes: CLIP | other names: CLIP",
+  "- papers/2203.07086.md | MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization | proposes: MDMMT-2 | other names: Multidomain Multimodal Transformer for Video Retrieval",
+  "- papers/2212.00986.md | Masked Contrastive Pre-Training for Efficient Video-Text Retrieval | proposes: Masked Contrastive Pre-Training | other names: MAC"
+ ],
+ "schema": {
+  "kinds": {
+   "methodproposal": {
+    "name": "method_proposal",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2203.07086",
+     "2212.00986"
+    ],
+    "promoted": true
+   },
+   "result": {
+    "name": "result",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2203.07086"
+    ],
+    "promoted": true
+   },
+   "datasetresult": {
+    "name": "dataset_result",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "methodcomponent": {
+    "name": "method_component",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "experimentresult": {
+    "name": "experiment_result",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "resourceefficiency": {
+    "name": "resource_efficiency",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   }
+  },
+  "fields": {
+   "method": {
+    "name": "method",
+    "aliases": [],
+    "papers": [
+     "2102.12443"
+    ],
+    "promoted": false
+   },
+   "description": {
+    "name": "description",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2203.07086",
+     "2212.00986"
+    ],
+    "promoted": true
+   },
+   "aggregationfunction": {
+    "name": "aggregation_function",
+    "aliases": [],
+    "papers": [
+     "2102.12443"
+    ],
+    "promoted": false
+   },
+   "dataset": {
+    "name": "dataset",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2203.07086",
+     "2212.00986"
+    ],
+    "promoted": true
+   },
+   "split": {
+    "name": "split",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2203.07086",
+     "2212.00986"
+    ],
+    "promoted": true
+   },
+   "direction": {
+    "name": "direction",
+    "aliases": [],
+    "papers": [
+     "2102.12443"
+    ],
+    "promoted": false
+   },
+   "trainingdata": {
+    "name": "training_data",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2203.07086"
+    ],
+    "promoted": true
+   },
+   "r1": {
+    "name": "R@1",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2212.00986"
+    ],
+    "promoted": true
+   },
+   "r5": {
+    "name": "R@5",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2212.00986"
+    ],
+    "promoted": true
+   },
+   "r10": {
+    "name": "R@10",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2212.00986"
+    ],
+    "promoted": true
+   },
+   "mdr": {
+    "name": "MdR",
+    "aliases": [],
+    "papers": [
+     "2102.12443"
+    ],
+    "promoted": false
+   },
+   "name": {
+    "name": "name",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "architectureparts": {
+    "name": "architecture_parts",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "trainingprocedure": {
+    "name": "training_procedure",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "modalities": {
+    "name": "modalities",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "trainingsplit": {
+    "name": "training_split",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "retrievaldirection": {
+    "name": "retrieval_direction",
+    "aliases": [],
+    "papers": [
+     "2203.07086",
+     "2212.00986"
+    ],
+    "promoted": true
+   },
+   "backbonetext": {
+    "name": "backbone_text",
+    "aliases": [
+     "video_encoder_architecture"
+    ],
+    "papers": [
+     "2203.07086",
+     "2212.00986"
+    ],
+    "promoted": true
+   },
+   "experts": {
+    "name": "experts",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "aggregatorlayers": {
+    "name": "aggregator_layers",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "aggregatorheads": {
+    "name": "aggregator_heads",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "trainingstages": {
+    "name": "training_stages",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "visualextraction": {
+    "name": "visual_extraction",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "metricr1": {
+    "name": "metric_R@1",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "metricr5": {
+    "name": "metric_R@5",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "metricr10": {
+    "name": "metric_R@10",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "metricmnr": {
+    "name": "metric_MnR",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "metricmdr": {
+    "name": "metric_MdR",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "frameworkname": {
+    "name": "framework_name",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "shortname": {
+    "name": "short_name",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "goal": {
+    "name": "goal",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "mechanism": {
+    "name": "mechanism",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "paradigm": {
+    "name": "paradigm",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "efficiencygain": {
+    "name": "efficiency_gain",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "speedgain": {
+    "name": "speed_gain",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "performance": {
+    "name": "performance",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "pretrainingdataset": {
+    "name": "pre_training_dataset",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "pretrainingpairs": {
+    "name": "pre_training_pairs",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "pretrainingframes": {
+    "name": "pre_training_frames",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "maskingratiovideo": {
+    "name": "masking_ratio_video",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "maskingratiotext": {
+    "name": "masking_ratio_text",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "componentname": {
+    "name": "component_name",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "videomaskingratio": {
+    "name": "video_masking_ratio",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "textmaskingratio": {
+    "name": "text_masking_ratio",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "videostrategy": {
+    "name": "video_strategy",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "textstrategy": {
+    "name": "text_strategy",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "textencoderarchitecture": {
+    "name": "text_encoder_architecture",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "featurespacedimension": {
+    "name": "feature_space_dimension",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "objective": {
+    "name": "objective",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "temperaturehyperparameter": {
+    "name": "temperature_hyperparameter",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "experimenttype": {
+    "name": "experiment_type",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "taskvtc": {
+    "name": "task_VTC",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "taskvtcmvm": {
+    "name": "task_VTC+MVM",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "taskvtcmlm": {
+    "name": "task_VTC+MLM",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "taskvtclm": {
+    "name": "task_VTC+LM",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "strategywomasking": {
+    "name": "strategy_w/o_masking",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "strategytubemasking": {
+    "name": "strategy_tube_masking",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "strategyrandommasking": {
+    "name": "strategy_random_masking",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "videomaskedtextunmasked": {
+    "name": "video_masked_text_unmasked",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "videounmaskedtextmasked": {
+    "name": "video_unmasked_text_masked",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "bothmodalitiesmasked": {
+    "name": "both_modalities_masked",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "flopsreduction": {
+    "name": "FLOPs_reduction",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "pretrainingspeedup": {
+    "name": "pre_training_speedup",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "pretrainingtime": {
+    "name": "pre_training_time",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   },
+   "pretrainingdatasize": {
+    "name": "pre_training_data_size",
+    "aliases": [],
+    "papers": [
+     "2212.00986"
+    ],
+    "promoted": false
+   }
+  }
+ },
+ "records": {
+  "2102.12443": [
+   {
+    "kind": "method_proposal",
+    "fields": {
+     "method": "CLIP",
+     "description": "A framework for video retrieval using CLIP without parameter finetuning (Zero-Shot)",
+     "aggregation_function": "average of frame-level features"
+    },
+    "evidence": "Abstract"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "1k-A",
+     "direction": "text-to-video",
+     "training_data": "WIT",
+     "R@1": "31.2",
+     "R@5": "53.7",
+     "R@10": "64.2",
+     "MdR": "4"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "1k-A",
+     "direction": "video-to-text",
+     "training_data": "WIT",
+     "R@1": "27.2",
+     "R@5": "51.7",
+     "R@10": "62.6",
+     "MdR": "5"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "Full",
+     "direction": "text-to-video",
+     "training_data": "WIT",
+     "R@1": "21.4",
+     "R@5": "41.1",
+     "R@10": "50.4",
+     "MdR": "10"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "Full",
+     "direction": "video-to-text",
+     "training_data": "WIT",
+     "R@1": "40.3",
+     "R@5": "69.7",
+     "R@10": "79.2",
+     "MdR": "2"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSVD",
+     "split": "test",
+     "direction": "text-to-video",
+     "training_data": "WIT",
+     "R@1": "37",
+     "R@5": "64.1",
+     "R@10": "73.8",
+     "MdR": "3"
+    },
+    "evidence": "Table 3"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSVD",
+     "split": "test",
+     "direction": "video-to-text",
+     "training_data": "WIT",
+     "R@1": "59.9",
+     "R@5": "85.2",
+     "R@10": "90.7",
+     "MdR": "1"
+    },
+    "evidence": "Table 3"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "LSMDC",
+     "split": "test",
+     "direction": "text-to-video",
+     "training_data": "WIT",
+     "R@1": "11.3",
+     "R@5": "22.7",
+     "R@10": "29.2",
+     "MdR": "56.5"
+    },
+    "evidence": "Table 4"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "LSMDC",
+     "split": "test",
+     "direction": "video-to-text",
+     "training_data": "WIT",
+     "R@1": "6.8",
+     "R@5": "16.4",
+     "R@10": "22.1",
+     "MdR": "73"
+    },
+    "evidence": "Table 4"
+   }
+  ],
+  "2203.07086": [
+   {
+    "kind": "method_proposal",
+    "fields": {
+     "name": "MDMMT-2",
+     "description": "Multidomain Multimodal Transformer for Video Retrieval",
+     "architecture_parts": "pre-trained experts, aggregator, text encoder, text embedding projection",
+     "training_procedure": "three-stage (S0, S1, S2)",
+     "modalities": "fused RGB, motion, and audio"
+    },
+    "evidence": "Abstract"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT-1k-A",
+     "split": "full(7k) and 1k-A(9k)",
+     "training_split": "original testing protocol (without dual softmax on inference)",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "visual_extraction": "center crop (except MSR-VTT where mean is also reported)",
+     "metric_R@1": "46.5±0.8",
+     "metric_R@5": "74.3±0.6",
+     "metric_R@10": "83.3±0.2",
+     "metric_MnR": "14.1±0.1",
+     "metric_MdR": "2.0±0.0"
+    },
+    "evidence": "Table 11"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT-1k-A",
+     "split": "full(7k) and 1k-A(9k)",
+     "training_split": "original testing protocol (without dual softmax on inference)",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "visual_extraction": "mean",
+     "metric_R@1": "48.5±0.3",
+     "metric_R@5": "75.4±0.3",
+     "metric_R@10": "83.9±0.5",
+     "metric_MnR": "13.8±0.3",
+     "metric_MdR": "2.0±0.0"
+    },
+    "evidence": "Table 11"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "full clean",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "visual_extraction": "center crop",
+     "metric_R@1": "33.4±0.1",
+     "metric_R@5": "60.1±0.1",
+     "metric_R@10": "70.5±0.1",
+     "metric_MnR": "39.2±0.2",
+     "metric_MdR": "3.0±0.0"
+    },
+    "evidence": "Table 12"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "full clean",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "visual_extraction": "mean",
+     "metric_R@1": "33.7±0.1",
+     "metric_R@5": "60.5±0.0",
+     "metric_R@10": "70.8±0.1",
+     "metric_MnR": "37.8±0.3",
+     "metric_MdR": "3.0±0.0"
+    },
+    "evidence": "Table 12"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "full clean",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "visual_extraction": "center crop (trained and tested)",
+     "metric_R@1": "33.3",
+     "metric_R@5": "59.8",
+     "metric_R@10": "70.2",
+     "metric_MnR": "38.7",
+     "metric_MdR": "3.0"
+    },
+    "evidence": "Table 12"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "LSMDC",
+     "split": "test",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "metric_R@1": "26.9±0.6",
+     "metric_R@5": "46.7±0.5",
+     "metric_R@10": "55.9±0.4",
+     "metric_MnR": "48.0±0.5",
+     "metric_MdR": "6.7±0.5"
+    },
+    "evidence": "Table 13"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSVD",
+     "split": "test",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "metric_R@1": "56.8±0.2",
+     "metric_R@5": "83.1±0.2",
+     "metric_R@10": "89.2±0.1",
+     "metric_MnR": "8.8±0.0",
+     "metric_MdR": "1.0±0.0"
+    },
+    "evidence": "Table 14"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "YouCook2",
+     "split": "test",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "metric_R@1": "32.0±0.7",
+     "metric_R@5": "64.0±0.3",
+     "metric_R@10": "74.8±0.2",
+     "metric_MnR": "12.7±0.3",
+     "metric_MdR": "3.0±0.0"
+    },
+    "evidence": "Table 15"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "TGIF",
+     "split": "test",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "metric_R@1": "25.5±0.1",
+     "metric_R@5": "46.1±0.0",
+     "metric_R@10": "55.7±0.1",
+     "metric_MnR": "94.1±0.3",
+     "metric_MdR": "7.0±0.0"
+    },
+    "evidence": "Table 16"
+   }
+  ],
+  "2212.00986": [
+   {
+    "kind": "method_proposal",
+    "fields": {
+     "framework_name": "Masked Contrastive Video-language Pretraining",
+     "short_name": "MAC",
+     "goal": "reduce video representation's spatial and temporal redundancy",
+     "mechanism": "mask sampling mechanism",
+     "paradigm": "masked-then-alignment",
+     "efficiency_gain": "60% FLOPs reduction",
+     "speed_gain": "3x acceleration",
+     "performance": "SOTA on MSR-VTT, DiDeMo, ActivityNet"
+    },
+    "evidence": "Abstract"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "9K training / 1k testing",
+     "retrieval_direction": "text-to-video",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@1": "38.9"
+    },
+    "evidence": "Table 1"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "9K training / 1k testing",
+     "retrieval_direction": "text-to-video",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@5": "63.1"
+    },
+    "evidence": "Table 1"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "9K training / 1k testing",
+     "retrieval_direction": "text-to-video",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@10": "73.9"
+    },
+    "evidence": "Table 1"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "DiDeMo",
+     "split": "all captions concatenated for paragraph-to-video retrieval",
+     "retrieval_direction": "text-to-video",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4 (or 8 for comparison)",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@1": "36.7"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "DiDeMo",
+     "split": "all captions concatenated for paragraph-to-video retrieval",
+     "retrieval_direction": "text-to-video",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4 (or 8 for comparison)",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@5": "64.5"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "DiDeMo",
+     "split": "all captions concatenated for paragraph-to-video retrieval",
+     "retrieval_direction": "text-to-video",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4 (or 8 for comparison)",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@10": "75.3"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "ActivityNet",
+     "split": "all captions concatenated for paragraph-to-video retrieval",
+     "retrieval_direction": "text-to-video",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4 (or 8 for comparison)",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@1": "30.6"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "ActivityNet",
+     "split": "all captions concatenated for paragraph-to-video retrieval",
+     "retrieval_direction": "text-to-video",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4 (or 8 for comparison)",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@5": "60.5"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "ActivityNet",
+     "split": "all captions concatenated for paragraph-to-video retrieval",
+     "retrieval_direction": "text-to-video",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4 (or 8 for comparison)",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@10": "74.7"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "MSVD",
+     "split": "1200 training / 100 validation / 670 testing",
+     "retrieval_direction": "text-to-video",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4 (or 8 for comparison)",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@1": "36.9"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "MSVD",
+     "split": "1200 training / 100 validation / 670 testing",
+     "retrieval_direction": "text-to-video",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4 (or 8 for comparison)",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@5": "65.1"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "MSVD",
+     "split": "1200 training / 100 validation / 670 testing",
+     "retrieval_direction": "text-to-video",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4 (or 8 for comparison)",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@10": "75.7"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "Flickr30k",
+     "split": "29k training / 1k validation / 1k testing",
+     "retrieval_direction": "text-to-image",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4 (image treated as single frame)",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@1": "38.9"
+    },
+    "evidence": "Table 3"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "Flickr30k",
+     "split": "29k training / 1k validation / 1k testing",
+     "retrieval_direction": "text-to-image",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4 (image treated as single frame)",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@5": "63.1"
+    },
+    "evidence": "Table 3"
+   },
+   {
+    "kind": "dataset_result",
+    "fields": {
+     "dataset": "Flickr30k",
+     "split": "29k training / 1k validation / 1k testing",
+     "retrieval_direction": "text-to-image",
+     "pre_training_dataset": "CC3M, WebVid-2M",
+     "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+     "pre_training_frames": "4 (image treated as single frame)",
+     "masking_ratio_video": "60%",
+     "masking_ratio_text": "15%",
+     "R@10": "73.9"
+    },
+    "evidence": "Table 3"
+   },
+   {
+    "kind": "method_component",
+    "fields": {
+     "component_name": "Dual Masking Mechanism",
+     "description": "spatio-temporal sparse sampling for video and text masking",
+     "video_masking_ratio": "60%",
+     "text_masking_ratio": "15%",
+     "video_strategy": "random masking",
+     "text_strategy": "whole word replacement with [MASK]"
+    },
+    "evidence": "Section 3.1"
+   },
+   {
+    "kind": "method_component",
+    "fields": {
+     "component_name": "Dual-stream Encoder",
+     "description": "independent video encoder and text encoder",
+     "backbone_text": "transformer-based with divided space-time self-attention",
+     "text_encoder_architecture": "DistilBERT",
+     "feature_space_dimension": "256"
+    },
+    "evidence": "Section 3.2"
+   },
+   {
+    "kind": "method_component",
+    "fields": {
+     "component_name": "Contrastive Objective",
+     "description": "infoNCE loss on [CLS] embeddings",
+     "objective": "pull paired video-text together and push unpaired apart",
+     "temperature_hyperparameter": "tau"
+    },
+    "evidence": "Section 3.3"
+   },
+   {
+    "kind": "experiment_result",
+    "fields": {
+     "experiment_type": "pretext_task_comparison",
+     "task_VTC": "R@1=36.4",
+     "task_VTC+MVM": "R@1=34.4",
+     "task_VTC+MLM": "R@1=32.1",
+     "task_VTC+LM": "R@1=27.2"
+    },
+    "evidence": "Table 5"
+   },
+   {
+    "kind": "experiment_result",
+    "fields": {
+     "experiment_type": "masking_strategy_comparison",
+     "strategy_w/o_masking": "R@1=34.0",
+     "strategy_tube_masking": "R@1=35.7",
+     "strategy_random_masking": "R@1=36.4"
+    },
+    "evidence": "Table 6"
+   },
+   {
+    "kind": "experiment_result",
+    "fields": {
+     "experiment_type": "masking_ratio_modality_comparison",
+     "video_masked_text_unmasked": "R@1=35.8",
+     "video_unmasked_text_masked": "R@1=35.6",
+     "both_modalities_masked": "R@1=36.4"
+    },
+    "evidence": "Table 7"
+   },
+   {
+    "kind": "resource_efficiency",
+    "fields": {
+     "FLOPs_reduction": "60%",
+     "pre_training_speedup": "3x",
+     "pre_training_time": "15 hours on 32 Tesla V100 GPUs",
+     "pre_training_data_size": "5.5M image-text pairs + 2.5M video-text pairs"
+    },
+    "evidence": "Section 5.1"
+   }
+  ]
+ }
+}

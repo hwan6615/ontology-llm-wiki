@@ -1,0 +1,288 @@
+{
+ "proposed_method": {
+  "name": "Prototype-based Aleatoric Uncertainty Quantification",
+  "aliases": [
+   "PAU"
+  ]
+ },
+ "entities": [
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [
+    "Microsoft Research Video to Text"
+   ],
+   "facts": [
+    {
+     "text": "Used for text-to-video retrieval with 9,000 training videos and 1,000 selected testing pairs.",
+     "evidence": "Table 1 (MSR-VTT section)"
+    },
+    {
+     "text": "Achieves an R@1 of 48.5 for text-to-video retrieval using CLIP ViT-B/32 backbone.",
+     "evidence": "Table 1 (MSR-VTT section)"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [
+    "Dialogue for Dense Video Description"
+   ],
+   "facts": [
+    {
+     "text": "Training set consists of 10,611 videos with concatenated captions.",
+     "evidence": "Table 3 (DiDeMo section)"
+    },
+    {
+     "text": "Testing follows the standard split configuration.",
+     "evidence": "Table 3 (DiDeMo section)"
+    }
+   ]
+  },
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Serves as the backbone for all experiments in this paper.",
+     "evidence": "Table 1, Table 2, Table 3, Table 4"
+    },
+    {
+     "text": "The specific variant used is ViT-B/32.",
+     "evidence": "Table 1, Table 2, Table 3, Table 4"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/32",
+   "type": "model",
+   "aliases": [
+    "Mean"
+   ],
+   "facts": [
+    {
+     "text": "Used as the backbone architecture for the PAU framework across all datasets.",
+     "evidence": "Table 1, Table 2, Table 3, Table 4"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "Training set includes 1,200 videos.",
+     "evidence": "Table 2 (MSVD section)"
+    },
+    {
+     "text": "Testing set consists of 670 videos.",
+     "evidence": "Table 2 (MSVD section)"
+    }
+   ]
+  },
+  {
+   "name": "Dempster-Shafer Theory",
+   "type": "method",
+   "aliases": [
+    "DST"
+   ],
+   "facts": [
+    {
+     "text": "Utilized to quantify aleatoric uncertainty based on evidence derived from cosine similarities.",
+     "evidence": "Summary section; Proposed method section (Uncertainty Modeling)"
+    },
+    {
+     "text": "Variations of cosine similarities between instances and prototypes are used as belief masses in DST.",
+     "evidence": "Proposed method section (Uncertainty Modeling)"
+    }
+   ]
+  },
+  {
+   "name": "Subjective Logic",
+   "type": "method",
+   "aliases": [
+    "SL"
+   ],
+   "facts": [
+    {
+     "text": "Associates belief masses with Dirichlet Distribution parameters ($\\alpha_k$).",
+     "evidence": "Proposed method section (Uncertainty Modeling)"
+    },
+    {
+     "text": "Used alongside Dempster-Shafer Theory to quantify aleatoric uncertainty.",
+     "evidence": "Summary section; Proposed method section"
+    }
+   ]
+  },
+  {
+   "name": "Cosine similarity",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Variations of cosine similarities between instances and prototypes are used as belief masses.",
+     "evidence": "Proposed method section (Uncertainty Modeling)"
+    },
+    {
+     "text": "Evidence is generated from similarity scores using an exponential function.",
+     "evidence": "Notes section (Evidence Generation Function)"
+    }
+   ]
+  },
+  {
+   "name": "Dirichlet Distribution",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Subjective Logic associates belief masses with its parameters ($\\alpha_k$).",
+     "evidence": "Proposed method section (Uncertainty Modeling)"
+    }
+   ]
+  },
+  {
+   "name": "Mean-Squared Error loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as an objective function to force prototypes to learn rich semantic knowledge.",
+     "evidence": "Proposed method section (Uncertainty Learning)"
+    },
+    {
+     "text": "Ensures consistency between calculated uncertainty and mean similarities of instances within a batch.",
+     "evidence": "Proposed method section (Uncertainty Learning)"
+    }
+   ]
+  },
+  {
+   "name": "Xavier initialization",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for initializing all prototypes.",
+     "evidence": "Notes section (Initialization Method)"
+    },
+    {
+     "text": "Achieves the best R@1 performance compared to Kaiming or Orthogonal initialization.",
+     "evidence": "Notes section (Initialization Method)"
+    }
+   ]
+  },
+  {
+   "name": "ReLU",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Compared against the exponential function for generating evidence from similarity scores.",
+     "evidence": "Notes section (Evidence Generation Function)"
+    }
+   ]
+  },
+  {
+   "name": "Softplus",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Compared against the exponential function for generating evidence from similarity scores.",
+     "evidence": "Notes section (Evidence Generation Function)"
+    }
+   ]
+  },
+  {
+   "name": "Kaiming initialization",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Compared against Xavier initialization for prototype initialization.",
+     "evidence": "Notes section (Initialization Method)"
+    }
+   ]
+  },
+  {
+   "name": "Orthogonal initialization",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Compared against Xavier initialization for prototype initialization.",
+     "evidence": "Notes section (Initialization Method)"
+    }
+   ]
+  },
+  {
+   "name": "MS-COCO",
+   "type": "dataset",
+   "aliases": [
+    "MSCoCo"
+   ],
+   "facts": [
+    {
+     "text": "Training set includes 113,287 images.",
+     "evidence": "Table 4 (MS-COCO section)"
+    },
+    {
+     "text": "Testing is performed on MS-COCO 1K and MS-COCO 5K splits.",
+     "evidence": "Table 4 (MS-COCO section)"
+    }
+   ]
+  },
+  {
+   "name": "GELU",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Implied as part of the CLIP ViT-B/32 backbone architecture used in experiments.",
+     "evidence": "Table 1, Table 2, Table 3, Table 4 (Backbone column)"
+    }
+   ]
+  },
+  {
+   "name": "CLIP-B/32",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the backbone for all reported results in this paper.",
+     "evidence": "Table 1, Table 2, Table 3, Table 4"
+    }
+   ]
+  },
+  {
+   "name": "Dirichlet Distribution parameters",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Subjective Logic associates belief masses with these parameters ($\\alpha_k$).",
+     "evidence": "Proposed method section (Uncertainty Modeling)"
+    }
+   ]
+  },
+  {
+   "name": "Aleatoric uncertainty",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Defined as the sum of belief masses ($u = \\sum b_k$).",
+     "evidence": "Proposed method section (Uncertainty Modeling)"
+    },
+    {
+     "text": "Corresponds to $1 - \\psi$, where $\\psi$ is the overall uncertainty mass.",
+     "evidence": "Proposed method section (Uncertainty Modeling)"
+    }
+   ]
+  }
+ ]
+}

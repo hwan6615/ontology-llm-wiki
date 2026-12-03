@@ -1,0 +1,96 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_230209473 a pwa:Paper ;
+    rdfs:label "Video-Text Retrieval by Supervised Sparse Multi-Grained Learning" ;
+    pwa:proposes "S3MA" ;
+    pwa:reports pwa:r230209473_0,
+        pwa:r230209473_1,
+        pwa:r230209473_2,
+        pwa:r230209473_3 .
+
+pwa:r230209473_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_alpha 0.02 ;
+    pwa:p_anchor "text_instruction" ;
+    pwa:p_beta 0.01 ;
+    pwa:p_clustering "yes" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_initialization "embedding" ;
+    pwa:p_lossalignsim "yes" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 13.5 ;
+    pwa:p_model "ViT-B/32" ;
+    pwa:p_r1 49.1 ;
+    pwa:p_r10 82.8 ;
+    pwa:p_r5 73.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_sparsespacesize 1024.0 ;
+    pwa:p_split "train-9k/test-1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230209473_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_alpha 0.02 ;
+    pwa:p_anchor "text_instruction" ;
+    pwa:p_beta 0.01 ;
+    pwa:p_clustering "yes" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_initialization "embedding" ;
+    pwa:p_lossalignsim "yes" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 9.3 ;
+    pwa:p_model "ViT-B/32" ;
+    pwa:p_r1 46.9 ;
+    pwa:p_r10 82.1 ;
+    pwa:p_r5 73.8 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_sparsespacesize 1024.0 ;
+    pwa:p_split "train-9k/test-1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230209473_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_alpha 0.02 ;
+    pwa:p_anchor "text_instruction" ;
+    pwa:p_beta 0.01 ;
+    pwa:p_clustering "yes" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_initialization "embedding" ;
+    pwa:p_lossalignsim "yes" ;
+    pwa:p_mnr 9.3 ;
+    pwa:p_model "ViT-B/32" ;
+    pwa:p_r1 47.3 ;
+    pwa:p_r10 85.7 ;
+    pwa:p_r5 78.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_sparsespacesize 1024.0 ;
+    pwa:p_split "train/val/test" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230209473_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_alpha 0.02 ;
+    pwa:p_anchor "text_instruction" ;
+    pwa:p_beta 0.01 ;
+    pwa:p_clustering "yes" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_initialization "embedding" ;
+    pwa:p_lossalignsim "yes" ;
+    pwa:p_mnr 6.3 ;
+    pwa:p_model "ViT-B/32" ;
+    pwa:p_r1 45.0 ;
+    pwa:p_r10 85.7 ;
+    pwa:p_r5 75.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_sparsespacesize 1024.0 ;
+    pwa:p_split "val1" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"training_data\" is missing" .
+

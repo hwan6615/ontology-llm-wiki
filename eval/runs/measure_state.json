@@ -1,0 +1,50 @@
+{
+ "config": {
+  "code": "c0874c3365465982",
+  "questions": "b5e07b27ab6c1832",
+  "papers": "a5d899b3862c9b86",
+  "parsed": "5e390cc7133d1f70",
+  "models": {
+   "bge-m3:latest": "790764642607",
+   "qwen3.5:9b": "56671c2ab938"
+  }
+ },
+ "started": [
+  "rag_build",
+  "rag_after",
+  "rag_build_nofilter",
+  "rag_after_nofilter",
+  "rag_build_plainnames",
+  "rag_after_plainnames",
+  "wiki_ingest_build",
+  "wiki_build",
+  "wiki_ingest_after",
+  "wiki_after",
+  "onto_ingest_build",
+  "onto_build",
+  "onto_build_strict",
+  "onto_ingest_after",
+  "onto_after",
+  "onto_after_strict"
+ ],
+ "done": [
+  "rag_build",
+  "rag_after",
+  "rag_build_nofilter",
+  "rag_after_nofilter",
+  "rag_build_plainnames",
+  "rag_after_plainnames",
+  "wiki_ingest_build",
+  "wiki_build",
+  "wiki_ingest_after",
+  "wiki_after",
+  "onto_ingest_build",
+  "onto_build",
+  "onto_build_strict",
+  "onto_ingest_after",
+  "onto_after",
+  "onto_after_strict"
+ ],
+ "failed": [],
+ "skipped": []
+}

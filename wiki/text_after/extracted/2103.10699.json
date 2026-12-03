@@ -1,0 +1,268 @@
+{
+ "proposed_method": {
+  "name": "MDMMT",
+  "aliases": [
+   "Multidomain Multimodal Transformer"
+  ]
+ },
+ "entities": [
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained on MSR-VTT as part of a combined dataset to improve generalization.",
+     "evidence": "Summary"
+    },
+    {
+     "text": "Results are reported for the full, 1k-A, and 1k-B splits of MSR-VTT.",
+     "evidence": "MSRVTT Dataset (Table 7)"
+    },
+    {
+     "text": "A 'clean' split (Mc) is defined by removing overlapping videos from the training part of MSR-VTT.",
+     "evidence": "Notes"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained on LSMDC as part of a combined dataset.",
+     "evidence": "Summary"
+    },
+    {
+     "text": "Results are reported for the public test split of LSMDC.",
+     "evidence": "LSMDC Dataset (Table 8)"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained on ActivityNet as part of a combined dataset.",
+     "evidence": "Summary"
+    },
+    {
+     "text": "Results are reported for the val1+val2 splits of ActivityNet using a single random segment sampled from each video.",
+     "evidence": "ActivityNet Dataset (Table 4)"
+    },
+    {
+     "text": "Significant overlap exists between the test and train parts of ActivityNet, requiring cleaning.",
+     "evidence": "Notes"
+    }
+   ]
+  },
+  {
+   "name": "TwitterVines",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained on TwitterVines as part of a combined dataset.",
+     "evidence": "Summary"
+    }
+   ]
+  },
+  {
+   "name": "YouCook2",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained on YouCook2 as part of a combined dataset.",
+     "evidence": "Summary"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained on MSVD as part of a combined dataset.",
+     "evidence": "Summary"
+    }
+   ]
+  },
+  {
+   "name": "TGIF",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained on TGIF as part of a combined dataset.",
+     "evidence": "Summary"
+    }
+   ]
+  },
+  {
+   "name": "Something-something V2",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained on Something-something V2 as part of a combined dataset.",
+     "evidence": "Summary"
+    }
+   ]
+  },
+  {
+   "name": "Max-Margin",
+   "type": "method",
+   "aliases": [
+    "MM"
+   ],
+   "facts": [
+    {
+     "text": "The model is trained with bi-directional max-margin ranking loss.",
+     "evidence": "Architecture and Components (Loss Function)"
+    },
+    {
+     "text": "The training uses a margin of 0.05 for the bi-directional max-margin ranking loss.",
+     "evidence": "Notes"
+    }
+   ]
+  },
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model uses CLIP ViT-B/32 for RGB input.",
+     "evidence": "Architecture and Components"
+    },
+    {
+     "text": "CLIP is used as a pretrained model for text encoding where the output [CLS] token is used.",
+     "evidence": "Text Encoding"
+    },
+    {
+     "text": "Results are reported for CLIP on MSR-VTT, LSMDC, and ActivityNet datasets.",
+     "evidence": "MSRVTT Dataset (Table 7), LSMDC Dataset (Table 8), ActivityNet Dataset (Table 4)"
+    }
+   ]
+  },
+  {
+   "name": "irCSN152",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The final best configuration uses irCSN152 pretrained on IG65M for motion.",
+     "evidence": "Architecture and Components"
+    },
+    {
+     "text": "irCSN152 is identified as a strong motion expert when pretrained on IG65M.",
+     "evidence": "Notes"
+    }
+   ]
+  },
+  {
+   "name": "vggish",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model uses vggish as the audio encoder.",
+     "evidence": "Architecture and Components"
+    }
+   ]
+  },
+  {
+   "name": "BERT",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model uses a pretrained BERT model for text encoding.",
+     "evidence": "Text Encoding"
+    }
+   ]
+  },
+  {
+   "name": "IG65M",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "irCSN152 is pretrained on IG65M for the motion modality.",
+     "evidence": "Architecture and Components"
+    }
+   ]
+  },
+  {
+   "name": "HowTo100M",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The best models are pretrained on the HowTo100M dataset.",
+     "evidence": "Notes"
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "R@1 is reported for MSR-VTT, LSMDC, and ActivityNet datasets.",
+     "evidence": "MSRVTT Dataset (Table 7), LSMDC Dataset (Table 8), ActivityNet Dataset (Table 4)"
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "R@5 is reported for MSR-VTT, LSMDC, and ActivityNet datasets.",
+     "evidence": "MSRVTT Dataset (Table 7), LSMDC Dataset (Table 8), ActivityNet Dataset (Table 4)"
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "R@10 is reported for MSR-VTT, LSMDC, and ActivityNet datasets.",
+     "evidence": "MSRVTT Dataset (Table 7), LSMDC Dataset (Table 8), ActivityNet Dataset (Table 4)"
+    }
+   ]
+  },
+  {
+   "name": "MnR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "MnR is reported for MSR-VTT, LSMDC, and ActivityNet datasets.",
+     "evidence": "MSRVTT Dataset (Table 7), LSMDC Dataset (Table 8), ActivityNet Dataset (Table 4)"
+    }
+   ]
+  },
+  {
+   "name": "MdR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "MdR is reported for MSR-VTT, LSMDC, and ActivityNet datasets.",
+     "evidence": "MSRVTT Dataset (Table 7), LSMDC Dataset (Table 8), ActivityNet Dataset (Table 4)"
+    }
+   ]
+  }
+ ]
+}

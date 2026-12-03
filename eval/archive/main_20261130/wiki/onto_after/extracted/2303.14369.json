@@ -1,0 +1,95 @@
+{
+ "proposed_method": {
+  "name": "Hierarchical Banzhaf Interaction",
+  "aliases": [
+   "HBI"
+  ]
+ },
+ "records": [
+  {
+   "kind": "method_proposal",
+   "fields": {
+    "method": "Hierarchical Banzhaf Interaction",
+    "other_names": "HBI"
+   },
+   "evidence": "Abstract"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSRVTT",
+    "split": "1K-A testing split",
+    "direction": "text-to-video retrieval",
+    "setting": "HBI (Ours)",
+    "metric": "R@1=48.6"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSRVTT",
+    "split": "1K-A testing split",
+    "direction": "text-to-video retrieval",
+    "setting": "HBI (Ours)",
+    "metric": "R@1=46.8"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "ActivityNet Captions",
+    "split": "5K val1 split",
+    "direction": "text-to-video retrieval",
+    "setting": "HBI (Ours)",
+    "metric": "R@1=42.2"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "ActivityNet Captions",
+    "split": "5K val1 split",
+    "direction": "text-to-video retrieval",
+    "setting": "HBI (Ours)",
+    "metric": "R@1=42.4"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "standard protocol",
+    "direction": "text-to-video retrieval",
+    "setting": "HBI (Ours)",
+    "metric": "R@1=46.9"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "standard protocol",
+    "direction": "text-to-video retrieval",
+    "setting": "HBI (Ours)",
+    "metric": "R@1=46.2"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSRVTT-QA",
+    "split": "standard protocol",
+    "direction": "video-question answering",
+    "setting": "HBI (Ours)",
+    "metric": "Accuracy=46.2"
+   },
+   "evidence": "Table 3"
+  }
+ ]
+}

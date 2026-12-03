@@ -1,0 +1,163 @@
+{
+ "chosen_questions": [
+  "m01",
+  "m04",
+  "m07",
+  "m10",
+  "m13",
+  "m16",
+  "m19",
+  "m22",
+  "m25",
+  "m28"
+ ],
+ "judged": 99,
+ "items": 105,
+ "code_judged": 11,
+ "code_check": {
+  "sampled": 4,
+  "human_judged": 4,
+  "agree": 4,
+  "disagree": []
+ },
+ "meta_excluded": 15,
+ "conditions": {
+  "kb": {
+   "items": 66,
+   "correct": 44,
+   "wrong": 15,
+   "unsure": 7,
+   "precision": 0.746,
+   "recall": 0.8,
+   "questions_without_items": 0,
+   "meta_excluded": 3,
+   "answer_seconds": 162.0,
+   "failed_answers": 0
+  },
+  "rag": {
+   "items": 32,
+   "correct": 18,
+   "wrong": 10,
+   "unsure": 4,
+   "precision": 0.643,
+   "recall": 0.327,
+   "questions_without_items": 1,
+   "meta_excluded": 12,
+   "answer_seconds": 151.9,
+   "failed_answers": 1
+  }
+ },
+ "by_type": {
+  "comparison": {
+   "kb": {
+    "items": 36,
+    "wrong": 9,
+    "correct": 21,
+    "unsure": 6,
+    "precision": 0.7,
+    "recall": 0.808,
+    "questions_without_items": 0
+   },
+   "rag": {
+    "items": 10,
+    "correct": 5,
+    "unsure": 4,
+    "wrong": 1,
+    "precision": 0.833,
+    "recall": 0.192,
+    "questions_without_items": 0
+   }
+  },
+  "explanation": {
+   "kb": {
+    "items": 11,
+    "wrong": 3,
+    "correct": 7,
+    "unsure": 1,
+    "precision": 0.7,
+    "recall": 0.636,
+    "questions_without_items": 0
+   },
+   "rag": {
+    "items": 9,
+    "wrong": 3,
+    "correct": 6,
+    "precision": 0.667,
+    "recall": 0.545,
+    "questions_without_items": 0
+   }
+  },
+  "relation": {
+   "kb": {
+    "items": 19,
+    "correct": 16,
+    "wrong": 3,
+    "precision": 0.842,
+    "recall": 0.889,
+    "questions_without_items": 0
+   },
+   "rag": {
+    "items": 13,
+    "correct": 7,
+    "wrong": 6,
+    "precision": 0.538,
+    "recall": 0.389,
+    "questions_without_items": 1
+   }
+  }
+ },
+ "questions": {
+  "m01": {
+   "items": 9,
+   "judged": 9,
+   "judge_seconds": 270.6
+  },
+  "m04": {
+   "items": 14,
+   "judged": 11,
+   "judge_seconds": 114.2
+  },
+  "m07": {
+   "items": 8,
+   "judged": 5,
+   "judge_seconds": 22.3
+  },
+  "m10": {
+   "items": 2,
+   "judged": 2,
+   "judge_seconds": 11.3
+  },
+  "m13": {
+   "items": 19,
+   "judged": 19,
+   "judge_seconds": 282.8
+  },
+  "m16": {
+   "items": 6,
+   "judged": 6,
+   "judge_seconds": 92.4
+  },
+  "m19": {
+   "items": 6,
+   "judged": 6,
+   "judge_seconds": 99.2
+  },
+  "m22": {
+   "items": 23,
+   "judged": 23,
+   "judge_seconds": 338.9
+  },
+  "m25": {
+   "items": 9,
+   "judged": 9,
+   "judge_seconds": 140.1
+  },
+  "m28": {
+   "items": 9,
+   "judged": 9,
+   "judge_seconds": 92.3
+  }
+ },
+ "judge_seconds_total": 1464.1,
+ "judge_seconds_per_item": 14.8
+}

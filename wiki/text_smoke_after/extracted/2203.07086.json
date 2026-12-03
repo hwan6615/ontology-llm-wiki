@@ -1,0 +1,249 @@
+{
+ "proposed_method": {
+  "name": "MDMMT-2",
+  "aliases": [
+   "Multidomain Multimodal Transformer"
+  ]
+ },
+ "entities": [
+  {
+   "name": "CLIP",
+   "type": "Model",
+   "aliases": [
+    "Contrastive Language-Image Pretraining",
+    "WIT-trained CLIP"
+   ],
+   "facts": [
+    {
+     "text": "Used as the visual backbone for processing RGB modality frames.",
+     "evidence": "Section 4.1, Table 3"
+    },
+    {
+     "text": "Used as the text backbone for producing text embeddings.",
+     "evidence": "Section 4.1, Table 3"
+    }
+   ]
+  },
+  {
+   "name": "irCSN152-IG65M",
+   "type": "Model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the motion modality expert to process multiple consecutive frames.",
+     "evidence": "Section 4.1, Table 3"
+    }
+   ]
+  },
+  {
+   "name": "Slow-Fast",
+   "type": "Model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the audio modality expert, trained on VGG-Sound.",
+     "evidence": "Section 4.1, Table 3"
+    }
+   ]
+  },
+  {
+   "name": "VGG-Sound",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the training dataset for the Slow-Fast audio model.",
+     "evidence": "Section 4.1, Table 3"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Evaluated using a 'full clean' split which removes videos with duplicates in the test part.",
+     "evidence": "Section 3.3, Table 12"
+    },
+    {
+     "text": "Achieved R@1 of 46.5±0.8 on the full(7k) split with text-to-video retrieval direction.",
+     "evidence": "Table 11"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Achieved R@1 of 26.9±0.6 with text-to-video retrieval direction.",
+     "evidence": "Table 13"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Achieved R@1 of 56.8±0.2 with text-to-video retrieval direction.",
+     "evidence": "Table 14"
+    }
+   ]
+  },
+  {
+   "name": "YouCook2",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Achieved R@1 of 32.0±0.7 with text-to-video retrieval direction.",
+     "evidence": "Table 15"
+    }
+   ]
+  },
+  {
+   "name": "TGIF",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Achieved R@1 of 25.5±0.1 with text-to-video retrieval direction.",
+     "evidence": "Table 16"
+    }
+   ]
+  },
+  {
+   "name": "HT100M",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as a noisy dataset for Stage S0 training with a frozen text backbone.",
+     "evidence": "Section 3.2"
+    }
+   ]
+  },
+  {
+   "name": "10V+3I",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Represents the combination of text-video datasets (10V) and text-image datasets (3I) used for Stages S1 and S2.",
+     "evidence": "Section 3.2"
+    },
+    {
+     "text": "Used as the training data for all reported results in Tables 11-16.",
+     "evidence": "Table headers (Tables 11-16)"
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "Metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Reported value of 46.5±0.8 for MDMMT-2 full on MSR-VTT-1k-A.",
+     "evidence": "Table 11"
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "Metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Reported value of 74.3±0.6 for MDMMT-2 full on MSR-VTT-1k-A.",
+     "evidence": "Table 11"
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "Metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Reported value of 83.3±0.2 for MDMMT-2 full on MSR-VTT-1k-A.",
+     "evidence": "Table 11"
+    }
+   ]
+  },
+  {
+   "name": "MnR",
+   "type": "Metric",
+   "aliases": [
+    "Mean Rank"
+   ],
+   "facts": [
+    {
+     "text": "Reported value of 14.1±0.1 for MDMMT-2 full on MSR-VTT-1k-A.",
+     "evidence": "Table 11"
+    }
+   ]
+  },
+  {
+   "name": "MdR",
+   "type": "Metric",
+   "aliases": [
+    "Median Rank"
+   ],
+   "facts": [
+    {
+     "text": "Reported value of 2.0±0.0 for MDMMT-2 full on MSR-VTT-1k-A.",
+     "evidence": "Table 11"
+    }
+   ]
+  },
+  {
+   "name": "Gated Embedding Units",
+   "type": "Method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used in the text embedding projection to map text embeddings to distinct spaces for each modality.",
+     "evidence": "Section 3.1"
+    }
+   ]
+  },
+  {
+   "name": "Double positional encoding",
+   "type": "Method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Adds two biases to each embedding for the timestamp of the beginning and end of the video segment.",
+     "evidence": "Section 3.1"
+    }
+   ]
+  },
+  {
+   "name": "Mean technique",
+   "type": "Method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for processing non-square inputs by averaging embeddings from three crops (left/bottom, center, right/top).",
+     "evidence": "Section 3.1"
+    }
+   ]
+  },
+  {
+   "name": "Bi-directional max-margin ranking loss",
+   "type": "Method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for training with a margin m=0.05 and batch size B=256.",
+     "evidence": "Section 3.4, Equation (1)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_230100184 a pwa:Paper ;
+    rdfs:label "Cap4Video: What Can Auxiliary Captions Do for Text-Video Retrieval?" ;
+    pwa:proposes "Cap4Video" ;
+    pwa:reports pwa:r230100184_0,
+        pwa:r230100184_1,
+        pwa:r230100184_10,
+        pwa:r230100184_11,
+        pwa:r230100184_12,
+        pwa:r230100184_13,
+        pwa:r230100184_14,
+        pwa:r230100184_15,
+        pwa:r230100184_16,
+        pwa:r230100184_2,
+        pwa:r230100184_3,
+        pwa:r230100184_4,
+        pwa:r230100184_5,
+        pwa:r230100184_6,
+        pwa:r230100184_7,
+        pwa:r230100184_8,
+        pwa:r230100184_9 .
+
+pwa:r230100184_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "global" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 12.4 ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 51.4 ;
+    pwa:p_r10 83.9 ;
+    pwa:p_r5 75.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230100184_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "fine-grained" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 12.0 ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 49.3 ;
+    pwa:p_r10 83.8 ;
+    pwa:p_r5 74.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230100184_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "global" ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 45.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230100184_11 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A.2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "global" ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 42.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230100184_12 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A.2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "global" ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 43.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230100184_13 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A.2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "global" ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 42.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230100184_14 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A.3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "global" ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 45.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230100184_15 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A.3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "global" ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 35.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230100184_16 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A.3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "global" ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 45.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230100184_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "global" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 8.7 ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 47.1 ;
+    pwa:p_r10 84.3 ;
+    pwa:p_r5 73.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230100184_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "fine-grained" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.5 ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 45.6 ;
+    pwa:p_r10 82.9 ;
+    pwa:p_r5 73.0 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230100184_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "global" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 12.4 ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 51.4 ;
+    pwa:p_r10 83.9 ;
+    pwa:p_r5 75.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/16" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230100184_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "fine-grained" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 8.0 ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 49.0 ;
+    pwa:p_r10 85.0 ;
+    pwa:p_r5 75.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/16" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230100184_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 8.3 ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 51.8 ;
+    pwa:p_r10 88.3 ;
+    pwa:p_r5 80.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_videobackbone "ViT-B/16" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230100184_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 2.7 ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 66.6 ;
+    pwa:p_r10 97.0 ;
+    pwa:p_r5 93.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_videobackbone "ViT-B/16" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230100184_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 10.5 ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 52.0 ;
+    pwa:p_r10 87.5 ;
+    pwa:p_r5 79.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230100184_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_matching "global" ;
+    pwa:p_postprocessing "none" ;
+    pwa:p_r1 45.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test 1K-A" ;
+    pwa:p_videobackbone "ViT-B/32" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+

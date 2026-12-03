@@ -1,0 +1,288 @@
+{
+ "proposed_method": {
+  "name": "X-CLIP",
+  "aliases": []
+ },
+ "entities": [
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper uses the 'Training-9K' split consisting of 9,000 videos and 180,000 captions for training.",
+     "evidence": "[[Section 4.1]]"
+    },
+    {
+     "text": "X-CLIP (ViT-B/32) achieves an R@1 of 46.1 on the Text-to-Video retrieval direction using this split.",
+     "evidence": "[[Table 1]]"
+    },
+    {
+     "text": "The optimal temperature parameter ($\\tau$) for Softmax was found to be 0.01, achieving specific R@1 scores on this dataset.",
+     "evidence": "[[Table 9]]"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "The evaluation uses 100 videos for validation and 670 for testing.",
+     "evidence": "[[Table 2]]"
+    },
+    {
+     "text": "X-CLIP (ViT-B/32) achieves an R@1 of 47.1 on the Text-to-Video retrieval direction.",
+     "evidence": "[[Table 2]]"
+    },
+    {
+     "text": "The model is initialized with public CLIP checkpoints for both text and frame encoders.",
+     "evidence": "[[Section 4.2.1]]"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The training set consists of 109,673 videos.",
+     "evidence": "[[Section 4.1]]"
+    },
+    {
+     "text": "Evaluation is performed on a test split of 1,000 videos.",
+     "evidence": "[[Table 3]]"
+    },
+    {
+     "text": "X-CLIP (ViT-B/16) achieves an R@1 of 26.1 on the Text-to-Video retrieval direction.",
+     "evidence": "[[Table 3]]"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Retrieval is performed with all captions concatenated for the retrieval task.",
+     "evidence": "[[Table 4]]"
+    },
+    {
+     "text": "X-CLIP (ViT-B/16) achieves an R@1 of 47.8 on the Text-to-Video retrieval direction.",
+     "evidence": "[[Table 4]]"
+    },
+    {
+     "text": "The model uses symmetric InfoNCE loss over a batch of video-text pairs for optimization.",
+     "evidence": "[[Section 5]]"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet",
+   "type": "dataset",
+   "aliases": [
+    "ActivityNet Captions"
+   ],
+   "facts": [
+    {
+     "text": "Retrieval is performed with all captions concatenated for the retrieval task.",
+     "evidence": "[[Table 5]]"
+    },
+    {
+     "text": "X-CLIP (ViT-B/16) achieves an R@1 of 46.2 on the Text-to-Video retrieval direction.",
+     "evidence": "[[Table 5]]"
+    },
+    {
+     "text": "The full X-CLIP model includes four contrastive modules: Sentence-Video, Sentence-Frame, Word-Video, and Word-Frame.",
+     "evidence": "[[Ablation Study]]"
+    }
+   ]
+  },
+  {
+   "name": "ViT",
+   "type": "model",
+   "aliases": [
+    "Vision Transformer"
+   ],
+   "facts": [
+    {
+     "text": "The visual encoder is a Vision Transformer (ViT) frame encoder initialized with CLIP checkpoints.",
+     "evidence": "[[Section 3]]"
+    },
+    {
+     "text": "Two variants are used: ViT-B/32 and ViT-B/16, both achieving state-of-the-art performance.",
+     "evidence": "[[Table 1], [Table 2]]"
+    },
+    {
+     "text": "The model generates fine-grained frame-level features and coarse-grained video-level features (averaged frame features).",
+     "evidence": "[[Section 3]]"
+    }
+   ]
+  },
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The text encoder and frame encoder are initialized with public CLIP checkpoints.",
+     "evidence": "[[Section 4.2.1]]"
+    },
+    {
+     "text": "X-CLIP addresses limitations of previous methods by introducing cross-grained contrast, unlike standard CLIP which focuses on coarse or fine-grained contrasts.",
+     "evidence": "[[Summary]]"
+    },
+    {
+     "text": "The model outperforms all variants of CLIP4Clip on the five evaluated datasets.",
+     "evidence": "[[Abstract], [Table 1]]"
+    }
+   ]
+  },
+  {
+   "name": "InfoNCE",
+   "type": "method",
+   "aliases": [
+    "Noise-Contrastive Estimation"
+   ],
+   "facts": [
+    {
+     "text": "The objective function uses symmetric InfoNCE loss over a batch of video-text pairs.",
+     "evidence": "[[Section 5]]"
+    },
+    {
+     "text": "This loss is used to optimize the retrieval model alongside the multi-grained contrastive learning strategy.",
+     "evidence": "[[Section 3]]"
+    },
+    {
+     "text": "The method helps filter out unnecessary information by calculating correlations between coarse and fine-grained features.",
+     "evidence": "[[Summary]]"
+    }
+   ]
+  },
+  {
+   "name": "Adam",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The Adam optimizer is used for training the model.",
+     "evidence": "[[Section 4.2.1]]"
+    },
+    {
+     "text": "A cosine schedule learning rate strategy is employed in conjunction with the Adam optimizer.",
+     "evidence": "[[Section 4.2.1]]"
+    },
+    {
+     "text": "Experiments are conducted on 4 NVIDIA Tesla V100 32GB GPUs using PyTorch.",
+     "evidence": "[[Section 4.2.1]]"
+    }
+   ]
+  },
+  {
+   "name": "Softmax",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The optimal temperature parameter ($\\tau$) for the Softmax in the AOSM module was found to be 0.01.",
+     "evidence": "[[Table 9]]"
+    },
+    {
+     "text": "Softmax is used within the Attention Over Similarity Matrix (AOSM) module.",
+     "evidence": "[[Section 3]]"
+    },
+    {
+     "text": "The temperature parameter affects the R@1 scores on MSR-VTT, with 0.01 achieving 46.1 for Text-to-Video.",
+     "evidence": "[[Table 9]]"
+    }
+   ]
+  },
+  {
+   "name": "Attention Over Similarity Matrix",
+   "type": "method",
+   "aliases": [
+    "AOSM"
+   ],
+   "facts": [
+    {
+     "text": "X-CLIP proposes an Attention Over Similarity Matrix (AOSM) module to aggregate multi-grained similarity scores effectively.",
+     "evidence": "[[Summary]]"
+    },
+    {
+     "text": "Instead of using Mean-Max strategies, AOSM applies an attention mechanism over similarity vectors and matrices.",
+     "evidence": "[[Section 3]]"
+    },
+    {
+     "text": "This module dynamically weights fine-grained features based on their relevance to the query before aggregation.",
+     "evidence": "[[Section 3]]"
+    }
+   ]
+  },
+  {
+   "name": "Cross-attention",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model calculates similarity scores for cross-grained contrasts such as Video-Word and Sentence-Frame.",
+     "evidence": "[[Section 3]]"
+    },
+    {
+     "text": "These cross-grained contrasts involve calculating correlations between coarse-grained and fine-grained features.",
+     "evidence": "[[Summary]]"
+    },
+    {
+     "text": "The final similarity score is the average of the four contrastive similarity scores including these cross-grained types.",
+     "evidence": "[[Section 3]]"
+    }
+   ]
+  },
+  {
+   "name": "Mean pooling",
+   "type": "method",
+   "aliases": [
+    "Dual Softmax Loss"
+   ],
+   "facts": [
+    {
+     "text": "X-CLIP does not use Mean-Max strategies, implying a distinction from simple mean pooling approaches.",
+     "evidence": "[[Section 3]]"
+    },
+    {
+     "text": "Coarse-grained video-level features are generated by averaging frame features.",
+     "evidence": "[[Section 3]]"
+    },
+    {
+     "text": "The final similarity score is the average of the four contrastive similarity scores.",
+     "evidence": "[[Section 3]]"
+    }
+   ]
+  },
+  {
+   "name": "KL Divergence",
+   "type": "method",
+   "aliases": [
+    "Kullback-Leibler Divergence"
+   ],
+   "facts": [
+    {
+     "text": "The paper mentions using symmetric InfoNCE loss, which is related to KL divergence in contrastive learning contexts.",
+     "evidence": "[[Section 5]]"
+    },
+    {
+     "text": "While not explicitly used as a standalone metric in the tables, the concept of divergence is central to the InfoNCE objective.",
+     "evidence": "[[Section 5]]"
+    },
+    {
+     "text": "The model optimizes retrieval by minimizing the loss function which involves probability distributions over batches.",
+     "evidence": "[[Section 5]]"
+    }
+   ]
+  }
+ ]
+}

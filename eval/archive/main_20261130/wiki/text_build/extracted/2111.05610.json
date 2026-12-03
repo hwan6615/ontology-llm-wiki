@@ -1,0 +1,226 @@
+{
+ "proposed_method": {
+  "name": "CLIP2TV",
+  "aliases": [
+   "CLIP2TV w/o DS"
+  ]
+ },
+ "entities": [
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The experiments are conducted on the MSR-VTT dataset, which consists of 10,000 videos with 20 captions each.",
+     "evidence": "Notes - Dataset"
+    },
+    {
+     "text": "The paper reports results on the standard full split (6513 training, 497 validating, 2990 testing) and the 1K-A split (9000 training, 1000 testing).",
+     "evidence": "Notes - Dataset"
+    },
+    {
+     "text": "Results are reported for both Text-to-Video and Video-to-Text retrieval directions on MSR-VTT splits.",
+     "evidence": "Table 1; Table 2"
+    }
+   ]
+  },
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The framework uses a CLIP model as the multi-modal encoder and follows the CLIP4Clip basic structure.",
+     "evidence": "Proposed method - How it works - Framework"
+    },
+    {
+     "text": "The basic video and text encoders are initialized with CLIP(ViT-B-16).",
+     "evidence": "Notes - Implementation Details"
+    },
+    {
+     "text": "Frame position embedding is initialized from CLIP's text encoder.",
+     "evidence": "Notes - Implementation Details"
+    }
+   ]
+  },
+  {
+   "name": "BERT",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The text encoder uses a BERT-like transformer from CLIP.",
+     "evidence": "Proposed method - How it works - Framework"
+    }
+   ]
+  },
+  {
+   "name": "ViT",
+   "type": "model",
+   "aliases": [
+    "Vision Transformer"
+   ],
+   "facts": [
+    {
+     "text": "The basic video and text encoders are initialized with CLIP(ViT-B-16).",
+     "evidence": "Notes - Implementation Details"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/32",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The basic video and text encoders are initialized with CLIP(ViT-B-16).",
+     "evidence": "Notes - Implementation Details"
+    }
+   ]
+  },
+  {
+   "name": "Adam",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Training uses Adam optimizer for 10 epochs with a batch size of 192.",
+     "evidence": "Notes - Implementation Details"
+    }
+   ]
+  },
+  {
+   "name": "Mean pooling",
+   "type": "method",
+   "aliases": [
+    "Dual Softmax Loss"
+   ],
+   "facts": [
+    {
+     "text": "The video encoder projects embeddings into a multi-modal subspace using mean-pooling.",
+     "evidence": "Proposed method - How it works - Framework"
+    }
+   ]
+  },
+  {
+   "name": "Cosine similarity",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Contrastive learning aligns video and caption representations using cosine similarity and cross-entropy loss within a batch.",
+     "evidence": "Proposed method - How it works - Framework"
+    }
+   ]
+  },
+  {
+   "name": "Cross-entropy loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Contrastive learning aligns video and caption representations using cosine similarity and cross-entropy loss within a batch.",
+     "evidence": "Proposed method - How it works - Framework"
+    }
+   ]
+  },
+  {
+   "name": "InfoNCE",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "A matching head composed of LN-FC-ReLU-FC calculates the matching score using an InfoNCE loss.",
+     "evidence": "Proposed method - How it works - Multi-Modal Fusion"
+    }
+   ]
+  },
+  {
+   "name": "Self-attention",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "A multi-modal encoder consisting of self-attention layers takes video frame embeddings and caption token embeddings as input.",
+     "evidence": "Proposed method - How it works - Multi-Modal Fusion"
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CLIP2TV w/o DS achieves an R@1 of 48.3 on MSR-VTT 1k split for Text-to-Video.",
+     "evidence": "Table 1"
+    },
+    {
+     "text": "CLIP2TV achieves an R@1 of 52.9 on MSR-VTT full split for Text-to-Video.",
+     "evidence": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CLIP2TV w/o DS achieves an R@5 of 74.6 on MSR-VTT 1k split for Text-to-Video.",
+     "evidence": "Table 1"
+    },
+    {
+     "text": "CLIP2TV achieves an R@5 of 78.5 on MSR-VTT full split for Text-to-Video.",
+     "evidence": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CLIP2TV w/o DS achieves an R@10 of 82.8 on MSR-VTT 1k split for Text-to-Video.",
+     "evidence": "Table 1"
+    },
+    {
+     "text": "CLIP2TV achieves an R@10 of 68.9 on MSR-VTT full split for Text-to-Video.",
+     "evidence": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "MdR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CLIP2TV w/o DS achieves an MdR of 2.0 on MSR-VTT 1k split for Text-to-Video.",
+     "evidence": "Table 1"
+    },
+    {
+     "text": "CLIP2TV achieves an MdR of 1.0 on MSR-VTT full split for Text-to-Video.",
+     "evidence": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "MnR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CLIP2TV w/o DS achieves an MnR of 14.9 on MSR-VTT 1k split for Text-to-Video.",
+     "evidence": "Table 1"
+    },
+    {
+     "text": "CLIP2TV achieves an MnR of 12.8 on MSR-VTT full split for Text-to-Video.",
+     "evidence": "Table 2"
+    }
+   ]
+  }
+ ]
+}

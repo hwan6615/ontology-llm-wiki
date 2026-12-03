@@ -1,0 +1,300 @@
+{
+ "proposed_method": {
+  "name": "Querybank Normalisation",
+  "aliases": [
+   "QB-Norm"
+  ]
+ },
+ "entities": [
+  {
+   "name": "Dynamic Inverted Softmax",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "It is a novel normalisation method within the QB-Norm framework designed to be robust against suboptimal querybank selection.",
+     "evidence": "Section 3.2"
+    },
+    {
+     "text": "It activates an inverted softmax operation only for nearest neighbour retrievals identified as potential hubs, falling back to unnormalised similarity otherwise.",
+     "evidence": "Section 3.2"
+    },
+    {
+     "text": "The method uses an inverse temperature beta of 20 for most datasets, except CLIP2Video where it is 1.99^-1, and LSMDC in Appendix E where it is 1.26^-1.",
+     "evidence": "Notes"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for Text-Video Retrieval experiments with a 1k-A split, showing R@1 of 33.3±0.7 for TT-CE+ (+QB-Norm).",
+     "evidence": "Table 4"
+    },
+    {
+     "text": "Used for Video-Text Retrieval on the full split, showing R@1 of 17.3±0.0 for TT-CE+ (+QB-Norm).",
+     "evidence": "Table 21"
+    },
+    {
+     "text": "Shows a reduction in hubness skewness from 0.939 to 0.509 when using QB-Norm.",
+     "evidence": "Table 3"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "Used for Text-Video Retrieval, showing R@1 of 26.6±0.9 for TT-CE+ (+QB-Norm).",
+     "evidence": "Table 5"
+    },
+    {
+     "text": "The training set used is the standard MSVD training set.",
+     "evidence": "Table 5"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for Text-Video Retrieval, showing R@1 of 24.2±0.7 for TT-CE+ (+QB-Norm).",
+     "evidence": "Table 6"
+    },
+    {
+     "text": "Shows a reduction in hubness skewness from 1.21 to 0.39 when using QB-Norm.",
+     "evidence": "Table 3"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for Text-Video Retrieval, showing R@1 of 17.8±0.4 for TT-CE+ (+QB-Norm).",
+     "evidence": "Table 7"
+    },
+    {
+     "text": "Shows a reduction in hubness skewness from 0.715 to 0.321 when using QB-Norm.",
+     "evidence": "Table 3"
+    }
+   ]
+  },
+  {
+   "name": "VATEX",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for Text-Video Retrieval, showing R@1 of 15.1±1.6 for TT-CE+ (+QB-Norm).",
+     "evidence": "Table 8"
+    },
+    {
+     "text": "The training set used is the standard VATEX training set.",
+     "evidence": "Table 8"
+    }
+   ]
+  },
+  {
+   "name": "QuerYD",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for Text-Video Retrieval, showing R@1 of 14.9±0.6 for TT-CE+ (+QB-Norm).",
+     "evidence": "Table 9"
+    },
+    {
+     "text": "The training set used is the standard QuerYD training set.",
+     "evidence": "Table 9"
+    }
+   ]
+  },
+  {
+   "name": "MSCoCo",
+   "type": "dataset",
+   "aliases": [
+    "COCO"
+   ],
+   "facts": [
+    {
+     "text": "Used for Text-Image Retrieval on the 5k split, showing R@1 of 64.8 for RDML (+QB-Norm).",
+     "evidence": "Table 10"
+    },
+    {
+     "text": "Shows a reduction in hubness skewness from 0.56 to 0.16 when using QB-Norm.",
+     "evidence": "Table 3"
+    }
+   ]
+  },
+  {
+   "name": "CUB",
+   "type": "dataset",
+   "aliases": [
+    "CUB-200-2011"
+   ],
+   "facts": [
+    {
+     "text": "Used for Image-to-Image Retrieval, showing R@1 of 78.1 for RDML (+QB-Norm).",
+     "evidence": "Table 11"
+    },
+    {
+     "text": "The test split used is the standard CUB-200-2011.",
+     "evidence": "Table 11"
+    }
+   ]
+  },
+  {
+   "name": "Stanford Online Products",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for Image-to-Image Retrieval, showing R@1 of 64.8 for RDML (+QB-Norm).",
+     "evidence": "Table 12"
+    },
+    {
+     "text": "The test split used is the standard Stanford Online Products.",
+     "evidence": "Table 12"
+    }
+   ]
+  },
+  {
+   "name": "AudioCaps",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for Text-Audio Retrieval, showing R@1 of 23.9±0.2 for AR (+QB-Norm).",
+     "evidence": "Table 13"
+    },
+    {
+     "text": "The training set used is the standard AudioCaps training set.",
+     "evidence": "Table 13"
+    }
+   ]
+  },
+  {
+   "name": "Cross-Domain Similarity Local Scaling",
+   "type": "method",
+   "aliases": [
+    "CSLS"
+   ],
+   "facts": [
+    {
+     "text": "Discussed as a related method for similarity normalisation within the QB-Norm framework.",
+     "evidence": "Section 3.1"
+    },
+    {
+     "text": "The paper notes that DIS is more robust than existing approaches like CSLS, particularly when the querybank does not perfectly cover the gallery space.",
+     "evidence": "Summary"
+    }
+   ]
+  },
+  {
+   "name": "Inverted Softmax",
+   "type": "method",
+   "aliases": [
+    "IS"
+   ],
+   "facts": [
+    {
+     "text": "Discussed as a related method for similarity normalisation within the QB-Norm framework.",
+     "evidence": "Section 3.1"
+    },
+    {
+     "text": "The paper notes that DIS is more robust than existing approaches like Inverted Softmax, particularly when the querybank does not perfectly cover the gallery space.",
+     "evidence": "Summary"
+    }
+   ]
+  },
+  {
+   "name": "Globally-Corrected",
+   "type": "method",
+   "aliases": [
+    "GC"
+   ],
+   "facts": [
+    {
+     "text": "Discussed as a related method for similarity normalisation within the QB-Norm framework.",
+     "evidence": "Section 3.1"
+    },
+    {
+     "text": "The paper notes that DIS is more robust than existing approaches like Globally-Corrected, particularly when the querybank does not perfectly cover the gallery space.",
+     "evidence": "Summary"
+    }
+   ]
+  },
+  {
+   "name": "TT-CE+",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the base model for Text-Video Retrieval experiments, achieving R@1 of 33.3±0.7 on MSR-VTT 1k-A with QB-Norm.",
+     "evidence": "Table 4"
+    },
+    {
+     "text": "The training data used is the training set from TT-CE+.",
+     "evidence": "Table 4"
+    }
+   ]
+  },
+  {
+   "name": "RDML",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the base model for Text-Image and Image-to-Image Retrieval experiments, achieving R@1 of 64.8 on MSCoCo 5k with QB-Norm.",
+     "evidence": "Table 10"
+    },
+    {
+     "text": "The training data used is the training set from RDML.",
+     "evidence": "Table 10"
+    }
+   ]
+  },
+  {
+   "name": "AR",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the base model for Text-Audio Retrieval experiments, achieving R@1 of 23.9±0.2 on AudioCaps with QB-Norm.",
+     "evidence": "Table 13"
+    },
+    {
+     "text": "The training data used is the standard AudioCaps training set.",
+     "evidence": "Table 13"
+    }
+   ]
+  },
+  {
+   "name": "AR-CE",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as a baseline model for Text-Audio Retrieval on AudioCaps, achieving R@1 of 23.1±0.6.",
+     "evidence": "Table 13"
+    },
+    {
+     "text": "The training data used is the standard AudioCaps training set.",
+     "evidence": "Table 13"
+    }
+   ]
+  }
+ ]
+}

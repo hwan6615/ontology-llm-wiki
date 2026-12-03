@@ -1,0 +1,120 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_210212443 a pwa:Paper ;
+    rdfs:label "A Straightforward Framework For Video Retrieval Using CLIP" ;
+    pwa:proposes "CLIP" ;
+    pwa:reports pwa:r210212443_0,
+        pwa:r210212443_1,
+        pwa:r210212443_2,
+        pwa:r210212443_3,
+        pwa:r210212443_4,
+        pwa:r210212443_5,
+        pwa:r210212443_6,
+        pwa:r210212443_7,
+        pwa:r210212443_8 .
+
+pwa:r210212443_0 a pwa:Record,
+        pwa:k_methodproposal ;
+    pwa:evidence "Abstract" ;
+    pwa:p_aggregationfunction "average of frame-level features" ;
+    pwa:p_description "A framework for video retrieval using CLIP without parameter finetuning (Zero-Shot)" ;
+    pwa:p_method "CLIP" .
+
+pwa:r210212443_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_mdr 4.0 ;
+    pwa:p_r1 31.2 ;
+    pwa:p_r10 64.2 ;
+    pwa:p_r5 53.7 ;
+    pwa:p_split "1k-A" ;
+    pwa:p_trainingdata "WIT" .
+
+pwa:r210212443_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_direction "video-to-text" ;
+    pwa:p_mdr 5.0 ;
+    pwa:p_r1 27.2 ;
+    pwa:p_r10 62.6 ;
+    pwa:p_r5 51.7 ;
+    pwa:p_split "1k-A" ;
+    pwa:p_trainingdata "WIT" .
+
+pwa:r210212443_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_mdr 10.0 ;
+    pwa:p_r1 21.4 ;
+    pwa:p_r10 50.4 ;
+    pwa:p_r5 41.1 ;
+    pwa:p_split "Full" ;
+    pwa:p_trainingdata "WIT" .
+
+pwa:r210212443_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_direction "video-to-text" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 40.3 ;
+    pwa:p_r10 79.2 ;
+    pwa:p_r5 69.7 ;
+    pwa:p_split "Full" ;
+    pwa:p_trainingdata "WIT" .
+
+pwa:r210212443_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_mdr 3.0 ;
+    pwa:p_r1 37.0 ;
+    pwa:p_r10 73.8 ;
+    pwa:p_r5 64.1 ;
+    pwa:p_split "test" ;
+    pwa:p_trainingdata "WIT" .
+
+pwa:r210212443_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_direction "video-to-text" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_r1 59.9 ;
+    pwa:p_r10 90.7 ;
+    pwa:p_r5 85.2 ;
+    pwa:p_split "test" ;
+    pwa:p_trainingdata "WIT" .
+
+pwa:r210212443_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_direction "text-to-video" ;
+    pwa:p_mdr 56.5 ;
+    pwa:p_r1 11.3 ;
+    pwa:p_r10 29.2 ;
+    pwa:p_r5 22.7 ;
+    pwa:p_split "test" ;
+    pwa:p_trainingdata "WIT" .
+
+pwa:r210212443_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_direction "video-to-text" ;
+    pwa:p_mdr 73.0 ;
+    pwa:p_r1 6.8 ;
+    pwa:p_r10 22.1 ;
+    pwa:p_r5 16.4 ;
+    pwa:p_split "test" ;
+    pwa:p_trainingdata "WIT" .
+

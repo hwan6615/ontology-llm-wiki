@@ -1,0 +1,90 @@
+{
+ "proposed_method": {
+  "name": "CLIP2TV",
+  "aliases": []
+ },
+ "records": [
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1K-A",
+    "direction": "text-to-video",
+    "setting": "CLIP2TV w/o DS",
+    "R@1": "48.3",
+    "R@5": "74.6",
+    "R@10": "82.8",
+    "MdR": "2.0",
+    "MnR": "14.9"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1K-A",
+    "direction": "text-to-video",
+    "setting": "CLIP2TV",
+    "R@1": "52.9",
+    "R@5": "78.5",
+    "R@10": "86.5",
+    "MdR": "1.0",
+    "MnR": "12.8"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "full",
+    "direction": "text-to-video",
+    "setting": "CLIP2TV w/o DS",
+    "R@1": "32.1",
+    "R@5": "58.1",
+    "R@10": "68.2",
+    "MdR": "4.0",
+    "MnR": "43.9"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "full",
+    "direction": "text-to-video",
+    "setting": "CLIP2TV",
+    "R@1": "33.1",
+    "R@5": "58.9",
+    "R@10": "68.9",
+    "MdR": "3.0",
+    "MnR": "44.7"
+   },
+   "evidence": "Table 2"
+  }
+ ],
+ "raw": [
+  {
+   "kind": "result_record",
+   "fields": "dataset=MSR-VTT; split=1K-A; direction=text-to-video; setting=CLIP2TV w/o DS; metric=R@1=48.3; metric=R@5=74.6; metric=R@10=82.8; metric=MdR=2.0; metric=MnR=14.9",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": "dataset=MSR-VTT; split=1K-A; direction=text-to-video; setting=CLIP2TV; metric=R@1=52.9; metric=R@5=78.5; metric=R@10=86.5; metric=MdR=1.0; metric=MnR=12.8",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": "dataset=MSR-VTT; split=full; direction=text-to-video; setting=CLIP2TV w/o DS; metric=R@1=32.1; metric=R@5=58.1; metric=R@10=68.2; metric=MdR=4.0; metric=MnR=43.9",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result_record",
+   "fields": "dataset=MSR-VTT; split=full; direction=text-to-video; setting=CLIP2TV; metric=R@1=33.1; metric=R@5=58.9; metric=R@10=68.9; metric=MdR=3.0; metric=MnR=44.7",
+   "evidence": "Table 2"
+  }
+ ]
+}

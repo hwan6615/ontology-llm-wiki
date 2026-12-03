@@ -1,0 +1,268 @@
+{
+ "proposed_method": {
+  "name": "CLIP2Video",
+  "aliases": []
+ },
+ "entities": [
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method utilizes the pretrained CLIP model as initialization for text and spatial transformers.",
+     "evidence": "Section: Proposed method"
+    },
+    {
+     "text": "The model initializes text and spatial transformers (ViT) with CLIP (ViT-B/32).",
+     "evidence": "Section: Notes - Implementation Details"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/32",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model initializes text and spatial transformers (ViT) with CLIP (ViT-B/32).",
+     "evidence": "Section: Notes - Implementation Details"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper evaluates CLIP2Video on the MSR-VTT dataset.",
+     "evidence": "Section: Results - MSR-VTT"
+    },
+    {
+     "text": "For MSR-VTT, two protocols are used: 1k-A (1,000 video-text pairs for test) and Full (standard split with 2,990 videos for test).",
+     "evidence": "Section: Notes - Datasets"
+    },
+    {
+     "text": "CLIP2Video achieves an R@1 of 45.6 on the MSR-VTT 1k-A split in the Text to Video direction.",
+     "evidence": "Table: MSR-VTT"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper evaluates CLIP2Video on the MSVD dataset.",
+     "evidence": "Section: Results - MSVD"
+    },
+    {
+     "text": "For MSVD, the test split includes multiple captions per video.",
+     "evidence": "Section: Notes - Datasets"
+    },
+    {
+     "text": "CLIP2Video achieves an R@1 of 47.0 on the MSVD test split in the Text to Video direction.",
+     "evidence": "Table: MSVD"
+    }
+   ]
+  },
+  {
+   "name": "VATEX",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper evaluates CLIP2Video on the VATEX dataset.",
+     "evidence": "Section: Results - VATEX"
+    },
+    {
+     "text": "For VATEX, since test annotations are inaccessible, the validation protocol from HGR is used which includes 1,500 videos for validation and 1,500 for test.",
+     "evidence": "Section: Notes - Datasets"
+    },
+    {
+     "text": "CLIP2Video achieves an R@1 of 57.3 on the VATEX validation protocol in the Text to Video direction.",
+     "evidence": "Table: VATEX"
+    }
+   ]
+  },
+  {
+   "name": "ViT",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The architecture processes video frames encoded by a Vision Transformer (ViT).",
+     "evidence": "Section: Proposed method"
+    },
+    {
+     "text": "The model initializes text and spatial transformers (ViT) with CLIP (ViT-B/32).",
+     "evidence": "Section: Notes - Implementation Details"
+    }
+   ]
+  },
+  {
+   "name": "Temporal Difference Block",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method introduces a Temporal Difference Block to capture motion at fine temporal frames.",
+     "evidence": "Section: Summary"
+    },
+    {
+     "text": "This block processes video frames encoded by a Vision Transformer (ViT) and calculates the difference between adjacent frame embeddings.",
+     "evidence": "Section: Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Temporal Alignment Block",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method introduces a Temporal Alignment Block to re-align video clip tokens with phrase tokens.",
+     "evidence": "Section: Summary"
+    },
+    {
+     "text": "This block aligns video sequence tokens and text sequence tokens into a shared space to enhance multi-modal correlation.",
+     "evidence": "Section: Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports Recall at rank 1 (R@1) as an evaluation metric.",
+     "evidence": "Tables: MSR-VTT, MSVD, VATEX"
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports Recall at rank 5 (R@5) as an evaluation metric.",
+     "evidence": "Tables: MSR-VTT, MSVD, VATEX"
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports Recall at rank 10 (R@10) as an evaluation metric.",
+     "evidence": "Tables: MSR-VTT, MSVD, VATEX"
+    }
+   ]
+  },
+  {
+   "name": "MdR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports median rank (MdR) as an evaluation metric.",
+     "evidence": "Tables: MSR-VTT, MSVD, VATEX"
+    }
+   ]
+  },
+  {
+   "name": "MnR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports mean rank (MnR) as an evaluation metric.",
+     "evidence": "Tables: MSR-VTT, MSVD, VATEX"
+    }
+   ]
+  },
+  {
+   "name": "Contrastive Language-Image Pretraining",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper presents CLIP2Video, a network designed to transfer image-language pre-training models (CLIP) to video-text retrieval.",
+     "evidence": "Section: Summary"
+    }
+   ]
+  },
+  {
+   "name": "Vision Transformer",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The architecture consists of two key components where the Temporal Difference Block processes video frames encoded by a Vision Transformer (ViT).",
+     "evidence": "Section: Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Transformer Encoder",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The Temporal Difference Block uses a 1-layer transformer with a sigmoid transformation.",
+     "evidence": "Section: Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Cosine similarity",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method calculates confidence between modal features and shared centers using dot-product (related to cosine similarity in embedding spaces).",
+     "evidence": "Section: Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Mean pooling",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The Temporal Alignment Block learns shared centers to aggregate token embeddings of different modalities (implied aggregation/pooling strategy).",
+     "evidence": "Section: Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Cross-entropy loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The overall loss function is a symmetric cross-entropy loss ($\\mathcal{L}_{o}$) combining text-to-video and video-to-text objectives.",
+     "evidence": "Section: Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "HGR",
+   "type": "entity",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "For VATEX, the validation protocol from HGR is used since test annotations are inaccessible.",
+     "evidence": "Section: Notes - Datasets"
+    }
+   ]
+  }
+ ]
+}

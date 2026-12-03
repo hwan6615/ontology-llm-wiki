@@ -1,0 +1,550 @@
+{
+ "proposed_method": {
+  "name": "Lightweight Attentional Feature Fusion",
+  "aliases": [
+   "LAFF"
+  ]
+ },
+ "records": [
+  {
+   "kind": "method_definition",
+   "fields": {
+    "name": "Lightweight Attentional Feature Fusion",
+    "aliases": "LAFF",
+    "description": "A lightweight feature fusion block capable of performing fusion at both early and late stages",
+    "evidence": "Section 1 Introduction"
+   },
+   "evidence": "Section 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "MV-test3k",
+    "retrieval_direction": "text-to-video",
+    "training_data": "6,513 videos for training, 497 videos for validation and the remaining 2,990 images for test",
+    "video_features": "all",
+    "text_features": "bow, w2v, gru",
+    "fusion_block": "LAFF",
+    "loss": "Combined",
+    "h": "8",
+    "R@1": "16.0",
+    "R@5": "39.5",
+    "R@10": "51.4",
+    "Med_r": "10",
+    "mAP": "0.276",
+    "evidence": "Table 4"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "MV-test3k",
+    "retrieval_direction": "text-to-video",
+    "training_data": "6,513 videos for training, 497 videos for validation and the remaining 2,990 images for test",
+    "video_features": "all",
+    "text_features": "bow, w2v, gru, clip",
+    "fusion_block": "LAFF",
+    "loss": "Combined",
+    "h": "8",
+    "R@1": "23.7",
+    "R@5": "49.1",
+    "R@10": "60.6",
+    "Med_r": "6",
+    "mAP": "0.358",
+    "evidence": "Table 4"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "MV-test3k",
+    "retrieval_direction": "text-to-video",
+    "training_data": "6,513 videos for training, 497 videos for validation and the remaining 2,990 images for test",
+    "video_features": "all",
+    "text_features": "bow, w2v, gru, clip, bert",
+    "fusion_block": "LAFF",
+    "loss": "Combined",
+    "h": "8",
+    "R@1": "23.8",
+    "R@5": "49.0",
+    "R@10": "60.3",
+    "Med_r": "6",
+    "mAP": "0.358",
+    "evidence": "Table 4"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "MV-test1k",
+    "retrieval_direction": "text-to-video",
+    "training_data": "9k videos for training and 1k for test",
+    "video_features": "all",
+    "text_features": "all",
+    "fusion_block": "LAFF",
+    "loss": "Combined",
+    "h": "8",
+    "R@1": "42.2",
+    "R@5": "70.7",
+    "R@10": "81.2",
+    "evidence": "Table 7"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "official",
+    "retrieval_direction": "text-to-video",
+    "training_data": "official data split",
+    "video_features": "all",
+    "text_features": "all",
+    "fusion_block": "LAFF",
+    "loss": "Combined",
+    "h": "8",
+    "R@1": "45.8",
+    "R@5": "71.5",
+    "R@10": "82.0",
+    "evidence": "Table 7"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "TGIF",
+    "split": "official",
+    "retrieval_direction": "text-to-video",
+    "training_data": "official data split",
+    "video_features": "all",
+    "text_features": "all",
+    "fusion_block": "LAFF",
+    "loss": "Combined",
+    "h": "8",
+    "R@1": "45.4",
+    "R@5": "75.5",
+    "R@10": "84.1",
+    "evidence": "Table 7"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "VATEX",
+    "split": "HGR",
+    "retrieval_direction": "text-to-video",
+    "training_data": "data split as used in HGR",
+    "video_features": "all",
+    "text_features": "all",
+    "fusion_block": "LAFF",
+    "loss": "Combined",
+    "h": "8",
+    "R@1": "58.3",
+    "R@5": "91.7",
+    "R@10": "96.3",
+    "evidence": "Table 7"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "TRECVID AVS",
+    "split": "TV16/TV17/TV18/TV19/TV20",
+    "retrieval_direction": "text-to-video",
+    "training_data": "IACC.3 for TV16-18, V3C1 for TV19-20",
+    "video_features": "all",
+    "text_features": "all",
+    "fusion_block": "LAFF",
+    "loss": "Combined",
+    "h": "8",
+    "infAP_TV16": "0.211",
+    "infAP_TV17": "0.285",
+    "infAP_TV18": "0.137",
+    "infAP_TV19": "0.192",
+    "infAP_TV20": "0.265",
+    "evidence": "Table 8"
+   },
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "TRECVID AVS",
+    "split": "TV16/TV17/TV18/TV19/TV20",
+    "retrieval_direction": "text-to-video",
+    "training_data": "IACC.3 for TV16-18, V3C1 for TV19-20 (joint set MSR-VTT, TGIF and VATEX for TV20)",
+    "video_features": "all",
+    "text_features": "all",
+    "fusion_block": "LAFF-ml",
+    "loss": "Combined",
+    "h": "8",
+    "infAP_TV16": "0.222",
+    "infAP_TV17": "0.290",
+    "infAP_TV18": "0.147",
+    "infAP_TV19": "0.181",
+    "infAP_TV20": "0.245",
+    "evidence": "Table 8"
+   },
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": {
+    "method": "MHSA",
+    "comparison_context": "feature_fusion_block",
+    "dataset": "MSR-VTT (MV-test3k)",
+    "text_features": "bow, w2v, gru, clip, bert",
+    "R@1": "17.9",
+    "R@5": "41.6",
+    "R@10": "53.3",
+    "Med_r": "9",
+    "mAP": "0.294",
+    "evidence": "Table 4"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": {
+    "method": "Attention-free",
+    "comparison_context": "feature_fusion_block",
+    "dataset": "MSR-VTT (MV-test3k)",
+    "text_features": "bow, w2v, gru, clip, bert",
+    "R@1": "20.9",
+    "R@5": "45.3",
+    "R@10": "56.9",
+    "Med_r": "7",
+    "mAP": "0.326",
+    "evidence": "Table 4"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": {
+    "method": "Baseline (vector concatenation)",
+    "comparison_context": "feature_fusion_block",
+    "dataset": "MSR-VTT (MV-test3k)",
+    "text_features": "bow, w2v, gru, clip, bert",
+    "R@1": "14.5",
+    "R@5": "35.0",
+    "R@10": "46.1",
+    "Med_r": "13",
+    "mAP": "0.247",
+    "evidence": "Table 4"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": {
+    "method": "CLIP-FT",
+    "comparison_context": "text-to-video_retrieval",
+    "dataset": "MSR-VTT (MV-test3k)",
+    "R@1": "27.7",
+    "R@5": "53.0",
+    "R@10": "64.2",
+    "evidence": "Table 7"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": {
+    "method": "CLIP2Video",
+    "comparison_context": "text-to-video_retrieval",
+    "dataset": "MSVD",
+    "R@1": "44.5",
+    "R@5": "71.3",
+    "R@10": "80.6",
+    "evidence": "Table 7"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": {
+    "method": "CLIP2Video",
+    "comparison_context": "text-to-video_retrieval",
+    "dataset": "TGIF",
+    "R@1": "44.7",
+    "R@5": "74.8",
+    "R@10": "83.7",
+    "evidence": "Table 7"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": {
+    "method": "CLIP2Video",
+    "comparison_context": "text-to-video_retrieval",
+    "dataset": "VATEX",
+    "R@1": "54.8",
+    "R@5": "89.1",
+    "R@10": "95.1",
+    "evidence": "Table 7"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": {
+    "method": "JE",
+    "comparison_context": "text-to-video_retrieval",
+    "dataset": "MSR-VTT (MV-test3k)",
+    "video_features": "all",
+    "text_features": "all",
+    "fusion_weights": "uniform",
+    "R@1": "21.2",
+    "R@5": "46.5",
+    "R@10": "58.4",
+    "evidence": "Table 7"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": {
+    "method": "W2VV++",
+    "comparison_context": "text-to-video_retrieval",
+    "dataset": "MSR-VTT (MV-test3k)",
+    "video_features": "all",
+    "text_features": "all",
+    "fusion_block": "vector_concatenation",
+    "R@1": "23.0",
+    "R@5": "49.0",
+    "R@10": "60.7",
+    "evidence": "Table 7"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": {
+    "method": "SEA",
+    "comparison_context": "text-to-video_retrieval",
+    "dataset": "MSR-VTT (MV-test3k)",
+    "video_features": "all",
+    "text_features": "all",
+    "fusion_block": "Average",
+    "R@1": "19.9",
+    "R@5": "44.3",
+    "R@10": "56.5",
+    "evidence": "Table 7"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": {
+    "method": "MMT",
+    "comparison_context": "text-to-video_retrieval",
+    "dataset": "MSR-VTT (MV-test3k)",
+    "video_features": "all",
+    "text_features": "all",
+    "fusion_block": "Multimodal Transformer + MoE",
+    "R@1": "24.9",
+    "R@5": "50.5",
+    "R@10": "62.0",
+    "evidence": "Table 7"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "feature_selection",
+   "fields": {
+    "method": "LAFF",
+    "dataset": "MSR-VTT (MV-test3k)",
+    "top_text_features": "clip, bow, gru",
+    "top_video_features": "clip, x3d, ircsn",
+    "reduced_model_mAP": "0.353",
+    "full_model_mAP": "0.358",
+    "performance_loss": "1.4%",
+    "evidence": "Section 4.2 Ablation Study"
+   },
+   "evidence": "Section 4.2"
+  },
+  {
+   "kind": "hyperparameter_analysis",
+   "fields": {
+    "method": "LAFF",
+    "dataset": "MSR-VTT (MV-test3k)",
+    "parameter": "h (number of common spaces)",
+    "h_values": "{1, 2, 4, 8, 16}",
+    "best_h": "8",
+    "mAP_at_h1": "0.352",
+    "mAP_at_h8": "0.358",
+    "evidence": "Table 6"
+   },
+   "evidence": "Table 6"
+  },
+  {
+   "kind": "loss_function_comparison",
+   "fields": {
+    "method": "LAFF",
+    "dataset": "MSR-VTT (MV-test3k)",
+    "text_features": "bow, w2v, gru, clip",
+    "loss_type": "Single",
+    "mAP": "0.324",
+    "loss_type (2)": "Combined",
+    "mAP (2)": "0.358",
+    "relative_improvement": "10.5%",
+    "evidence": "Table 5"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "implementation_details",
+   "fields": {
+    "framework": "PyTorch (1.7.1)",
+    "optimizer": "RMSProp",
+    "mini_batch_size": "128",
+    "learning_rate_initial": "1e-4",
+    "learning_rate_decay_factor": "0.99",
+    "early_stop_patience": "10",
+    "dropout_rate": "0.2",
+    "gpu": "Nvidia GEFORCE GTX 2080Ti",
+    "evidence": "Section 4.1 Common Setups"
+   },
+   "evidence": "Section 4.1"
+  }
+ ],
+ "raw": [
+  {
+   "kind": "method_definition",
+   "fields": "name=Lightweight Attentional Feature Fusion; aliases=LAFF; description=A lightweight feature fusion block capable of performing fusion at both early and late stages; evidence=Section 1 Introduction",
+   "evidence": "Section 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=MSR-VTT; split=MV-test3k; retrieval_direction=text-to-video; training_data=6,513 videos for training, 497 videos for validation and the remaining 2,990 images for test; video_features=all; text_features=bow, w2v, gru; fusion_block=LAFF; loss=Combined; h=8; R@1=16.0; R@5=39.5; R@10=51.4; Med_r=10; mAP=0.276; evidence=Table 4",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=MSR-VTT; split=MV-test3k; retrieval_direction=text-to-video; training_data=6,513 videos for training, 497 videos for validation and the remaining 2,990 images for test; video_features=all; text_features=bow, w2v, gru, clip; fusion_block=LAFF; loss=Combined; h=8; R@1=23.7; R@5=49.1; R@10=60.6; Med_r=6; mAP=0.358; evidence=Table 4",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=MSR-VTT; split=MV-test3k; retrieval_direction=text-to-video; training_data=6,513 videos for training, 497 videos for validation and the remaining 2,990 images for test; video_features=all; text_features=bow, w2v, gru, clip, bert; fusion_block=LAFF; loss=Combined; h=8; R@1=23.8; R@5=49.0; R@10=60.3; Med_r=6; mAP=0.358; evidence=Table 4",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=MSR-VTT; split=MV-test1k; retrieval_direction=text-to-video; training_data=9k videos for training and 1k for test; video_features=all; text_features=all; fusion_block=LAFF; loss=Combined; h=8; R@1=42.2; R@5=70.7; R@10=81.2; evidence=Table 7",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=MSVD; split=official; retrieval_direction=text-to-video; training_data=official data split; video_features=all; text_features=all; fusion_block=LAFF; loss=Combined; h=8; R@1=45.8; R@5=71.5; R@10=82.0; evidence=Table 7",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=TGIF; split=official; retrieval_direction=text-to-video; training_data=official data split; video_features=all; text_features=all; fusion_block=LAFF; loss=Combined; h=8; R@1=45.4; R@5=75.5; R@10=84.1; evidence=Table 7",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=VATEX; split=HGR; retrieval_direction=text-to-video; training_data=data split as used in HGR; video_features=all; text_features=all; fusion_block=LAFF; loss=Combined; h=8; R@1=58.3; R@5=91.7; R@10=96.3; evidence=Table 7",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=TRECVID AVS; split=TV16/TV17/TV18/TV19/TV20; retrieval_direction=text-to-video; training_data=IACC.3 for TV16-18, V3C1 for TV19-20; video_features=all; text_features=all; fusion_block=LAFF; loss=Combined; h=8; infAP_TV16=0.211; infAP_TV17=0.285; infAP_TV18=0.137; infAP_TV19=0.192; infAP_TV20=0.265; evidence=Table 8",
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=TRECVID AVS; split=TV16/TV17/TV18/TV19/TV20; retrieval_direction=text-to-video; training_data=IACC.3 for TV16-18, V3C1 for TV19-20 (joint set MSR-VTT, TGIF and VATEX for TV20); video_features=all; text_features=all; fusion_block=LAFF-ml; loss=Combined; h=8; infAP_TV16=0.222; infAP_TV17=0.290; infAP_TV18=0.147; infAP_TV19=0.181; infAP_TV20=0.245; evidence=Table 8",
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": "method=MHSA; comparison_context=feature_fusion_block; dataset=MSR-VTT (MV-test3k); text_features=bow, w2v, gru, clip, bert; R@1=17.9; R@5=41.6; R@10=53.3; Med_r=9; mAP=0.294; evidence=Table 4",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": "method=Attention-free; comparison_context=feature_fusion_block; dataset=MSR-VTT (MV-test3k); text_features=bow, w2v, gru, clip, bert; R@1=20.9; R@5=45.3; R@10=56.9; Med_r=7; mAP=0.326; evidence=Table 4",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": "method=Baseline (vector concatenation); comparison_context=feature_fusion_block; dataset=MSR-VTT (MV-test3k); text_features=bow, w2v, gru, clip, bert; R@1=14.5; R@5=35.0; R@10=46.1; Med_r=13; mAP=0.247; evidence=Table 4",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": "method=CLIP-FT; comparison_context=text-to-video_retrieval; dataset=MSR-VTT (MV-test3k); R@1=27.7; R@5=53.0; R@10=64.2; evidence=Table 7",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": "method=CLIP2Video; comparison_context=text-to-video_retrieval; dataset=MSVD; R@1=44.5; R@5=71.3; R@10=80.6; evidence=Table 7",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": "method=CLIP2Video; comparison_context=text-to-video_retrieval; dataset=TGIF; R@1=44.7; R@5=74.8; R@10=83.7; evidence=Table 7",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": "method=CLIP2Video; comparison_context=text-to-video_retrieval; dataset=VATEX; R@1=54.8; R@5=89.1; R@10=95.1; evidence=Table 7",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": "method=JE; comparison_context=text-to-video_retrieval; dataset=MSR-VTT (MV-test3k); video_features=all; text_features=all; fusion_weights=uniform; R@1=21.2; R@5=46.5; R@10=58.4; evidence=Table 7",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": "method=W2VV++; comparison_context=text-to-video_retrieval; dataset=MSR-VTT (MV-test3k); video_features=all; text_features=all; fusion_block=vector_concatenation; R@1=23.0; R@5=49.0; R@10=60.7; evidence=Table 7",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": "method=SEA; comparison_context=text-to-video_retrieval; dataset=MSR-VTT (MV-test3k); video_features=all; text_features=all; fusion_block=Average; R@1=19.9; R@5=44.3; R@10=56.5; evidence=Table 7",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "method_comparison",
+   "fields": "method=MMT; comparison_context=text-to-video_retrieval; dataset=MSR-VTT (MV-test3k); video_features=all; text_features=all; fusion_block=Multimodal Transformer + MoE; R@1=24.9; R@5=50.5; R@10=62.0; evidence=Table 7",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "feature_selection",
+   "fields": "method=LAFF; dataset=MSR-VTT (MV-test3k); top_text_features=clip, bow, gru; top_video_features=clip, x3d, ircsn; reduced_model_mAP=0.353; full_model_mAP=0.358; performance_loss=1.4%; evidence=Section 4.2 Ablation Study",
+   "evidence": "Section 4.2"
+  },
+  {
+   "kind": "hyperparameter_analysis",
+   "fields": "method=LAFF; dataset=MSR-VTT (MV-test3k); parameter=h (number of common spaces); h_values={1, 2, 4, 8, 16}; best_h=8; mAP_at_h1=0.352; mAP_at_h8=0.358; evidence=Table 6",
+   "evidence": "Table 6"
+  },
+  {
+   "kind": "loss_function_comparison",
+   "fields": "method=LAFF; dataset=MSR-VTT (MV-test3k); text_features=bow, w2v, gru, clip; loss_type=Single; mAP=0.324; loss_type=Combined; mAP=0.358; relative_improvement=10.5%; evidence=Table 5",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "implementation_details",
+   "fields": "framework=PyTorch (1.7.1); optimizer=RMSProp; mini_batch_size=128; learning_rate_initial=1e-4; learning_rate_decay_factor=0.99; early_stop_patience=10; dropout_rate=0.2; gpu=Nvidia GEFORCE GTX 2080Ti; evidence=Section 4.1 Common Setups",
+   "evidence": "Section 4.1"
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_211201832 a pwa:Paper ;
+    rdfs:label "Lightweight Attentional Feature Fusion: A New Baseline for Text-to-Video Retrieval" ;
+    pwa:proposes "Lightweight Attentional Feature Fusion" ;
+    pwa:reports pwa:r211201832_0,
+        pwa:r211201832_1,
+        pwa:r211201832_10,
+        pwa:r211201832_11,
+        pwa:r211201832_12,
+        pwa:r211201832_13,
+        pwa:r211201832_14,
+        pwa:r211201832_15,
+        pwa:r211201832_16,
+        pwa:r211201832_17,
+        pwa:r211201832_18,
+        pwa:r211201832_19,
+        pwa:r211201832_2,
+        pwa:r211201832_20,
+        pwa:r211201832_21,
+        pwa:r211201832_22,
+        pwa:r211201832_23,
+        pwa:r211201832_24,
+        pwa:r211201832_3,
+        pwa:r211201832_4,
+        pwa:r211201832_5,
+        pwa:r211201832_6,
+        pwa:r211201832_7,
+        pwa:r211201832_8,
+        pwa:r211201832_9 .
+
+pwa:r211201832_0 a pwa:Record,
+        pwa:k_methoddefinition ;
+    pwa:evidence "Section 1" ;
+    pwa:p_aliases "LAFF" ;
+    pwa:p_description "A lightweight feature fusion block capable of performing fusion at both early and late stages" ;
+    pwa:p_evidence "Section 1 Introduction" ;
+    pwa:p_name "Lightweight Attentional Feature Fusion" .
+
+pwa:r211201832_1 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_evidence "Table 4" ;
+    pwa:p_fusionblock "LAFF" ;
+    pwa:p_h 8.0 ;
+    pwa:p_loss "Combined" ;
+    pwa:p_map 0.276 ;
+    pwa:p_medr 10.0 ;
+    pwa:p_r1 16.0 ;
+    pwa:p_r10 51.4 ;
+    pwa:p_r5 39.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_textfeatures "bow, w2v, gru" ;
+    pwa:p_trainingdata "6,513 videos for training, 497 videos for validation and the remaining 2,990 images for test" ;
+    pwa:p_validationsplit "MV-test3k" ;
+    pwa:p_videofeatures "all" .
+
+pwa:r211201832_10 a pwa:Record,
+        pwa:k_methodcomparison ;
+    pwa:evidence "Table 4" ;
+    pwa:p_comparisoncontext "feature_fusion_block" ;
+    pwa:p_dataset "MSR-VTT (MV-test3k)" ;
+    pwa:p_evidence "Table 4" ;
+    pwa:p_map 0.294 ;
+    pwa:p_medr 9.0 ;
+    pwa:p_method "MHSA" ;
+    pwa:p_r1 17.9 ;
+    pwa:p_r10 53.3 ;
+    pwa:p_r5 41.6 ;
+    pwa:p_textfeatures "bow, w2v, gru, clip, bert" .
+
+pwa:r211201832_11 a pwa:Record,
+        pwa:k_methodcomparison ;
+    pwa:evidence "Table 4" ;
+    pwa:p_comparisoncontext "feature_fusion_block" ;
+    pwa:p_dataset "MSR-VTT (MV-test3k)" ;
+    pwa:p_evidence "Table 4" ;
+    pwa:p_map 0.326 ;
+    pwa:p_medr 7.0 ;
+    pwa:p_method "Attention-free" ;
+    pwa:p_r1 20.9 ;
+    pwa:p_r10 56.9 ;
+    pwa:p_r5 45.3 ;
+    pwa:p_textfeatures "bow, w2v, gru, clip, bert" .
+
+pwa:r211201832_12 a pwa:Record,
+        pwa:k_methodcomparison ;
+    pwa:evidence "Table 4" ;
+    pwa:p_comparisoncontext "feature_fusion_block" ;
+    pwa:p_dataset "MSR-VTT (MV-test3k)" ;
+    pwa:p_evidence "Table 4" ;
+    pwa:p_map 0.247 ;
+    pwa:p_medr 13.0 ;
+    pwa:p_method "Baseline (vector concatenation)" ;
+    pwa:p_r1 14.5 ;
+    pwa:p_r10 46.1 ;
+    pwa:p_r5 35.0 ;
+    pwa:p_textfeatures "bow, w2v, gru, clip, bert" .
+
+pwa:r211201832_13 a pwa:Record,
+        pwa:k_methodcomparison ;
+    pwa:evidence "Table 7" ;
+    pwa:p_comparisoncontext "text-to-video_retrieval" ;
+    pwa:p_dataset "MSR-VTT (MV-test3k)" ;
+    pwa:p_evidence "Table 7" ;
+    pwa:p_method "CLIP-FT" ;
+    pwa:p_r1 27.7 ;
+    pwa:p_r10 64.2 ;
+    pwa:p_r5 53.0 .
+
+pwa:r211201832_14 a pwa:Record,
+        pwa:k_methodcomparison ;
+    pwa:evidence "Table 7" ;
+    pwa:p_comparisoncontext "text-to-video_retrieval" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_evidence "Table 7" ;
+    pwa:p_method "CLIP2Video" ;
+    pwa:p_r1 44.5 ;
+    pwa:p_r10 80.6 ;
+    pwa:p_r5 71.3 .
+
+pwa:r211201832_15 a pwa:Record,
+        pwa:k_methodcomparison ;
+    pwa:evidence "Table 7" ;
+    pwa:p_comparisoncontext "text-to-video_retrieval" ;
+    pwa:p_dataset "TGIF" ;
+    pwa:p_evidence "Table 7" ;
+    pwa:p_method "CLIP2Video" ;
+    pwa:p_r1 44.7 ;
+    pwa:p_r10 83.7 ;
+    pwa:p_r5 74.8 .
+
+pwa:r211201832_16 a pwa:Record,
+        pwa:k_methodcomparison ;
+    pwa:evidence "Table 7" ;
+    pwa:p_comparisoncontext "text-to-video_retrieval" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_evidence "Table 7" ;
+    pwa:p_method "CLIP2Video" ;
+    pwa:p_r1 54.8 ;
+    pwa:p_r10 95.1 ;
+    pwa:p_r5 89.1 .
+
+pwa:r211201832_17 a pwa:Record,
+        pwa:k_methodcomparison ;
+    pwa:evidence "Table 7" ;
+    pwa:p_comparisoncontext "text-to-video_retrieval" ;
+    pwa:p_dataset "MSR-VTT (MV-test3k)" ;
+    pwa:p_evidence "Table 7" ;
+    pwa:p_fusionweights "uniform" ;
+    pwa:p_method "JE" ;
+    pwa:p_r1 21.2 ;
+    pwa:p_r10 58.4 ;
+    pwa:p_r5 46.5 ;
+    pwa:p_textfeatures "all" ;
+    pwa:p_videofeatures "all" .
+
+pwa:r211201832_18 a pwa:Record,
+        pwa:k_methodcomparison ;
+    pwa:evidence "Table 7" ;
+    pwa:p_comparisoncontext "text-to-video_retrieval" ;
+    pwa:p_dataset "MSR-VTT (MV-test3k)" ;
+    pwa:p_evidence "Table 7" ;
+    pwa:p_fusionblock "vector_concatenation" ;
+    pwa:p_method "W2VV++" ;
+    pwa:p_r1 23.0 ;
+    pwa:p_r10 60.7 ;
+    pwa:p_r5 49.0 ;
+    pwa:p_textfeatures "all" ;
+    pwa:p_videofeatures "all" .
+
+pwa:r211201832_19 a pwa:Record,
+        pwa:k_methodcomparison ;
+    pwa:evidence "Table 7" ;
+    pwa:p_comparisoncontext "text-to-video_retrieval" ;
+    pwa:p_dataset "MSR-VTT (MV-test3k)" ;
+    pwa:p_evidence "Table 7" ;
+    pwa:p_fusionblock "Average" ;
+    pwa:p_method "SEA" ;
+    pwa:p_r1 19.9 ;
+    pwa:p_r10 56.5 ;
+    pwa:p_r5 44.3 ;
+    pwa:p_textfeatures "all" ;
+    pwa:p_videofeatures "all" .
+
+pwa:r211201832_2 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_evidence "Table 4" ;
+    pwa:p_fusionblock "LAFF" ;
+    pwa:p_h 8.0 ;
+    pwa:p_loss "Combined" ;
+    pwa:p_map 0.358 ;
+    pwa:p_medr 6.0 ;
+    pwa:p_r1 23.7 ;
+    pwa:p_r10 60.6 ;
+    pwa:p_r5 49.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_textfeatures "bow, w2v, gru, clip" ;
+    pwa:p_trainingdata "6,513 videos for training, 497 videos for validation and the remaining 2,990 images for test" ;
+    pwa:p_validationsplit "MV-test3k" ;
+    pwa:p_videofeatures "all" .
+
+pwa:r211201832_20 a pwa:Record,
+        pwa:k_methodcomparison ;
+    pwa:evidence "Table 7" ;
+    pwa:p_comparisoncontext "text-to-video_retrieval" ;
+    pwa:p_dataset "MSR-VTT (MV-test3k)" ;
+    pwa:p_evidence "Table 7" ;
+    pwa:p_fusionblock "Multimodal Transformer + MoE" ;
+    pwa:p_method "MMT" ;
+    pwa:p_r1 24.9 ;
+    pwa:p_r10 62.0 ;
+    pwa:p_r5 50.5 ;
+    pwa:p_textfeatures "all" ;
+    pwa:p_videofeatures "all" .
+
+pwa:r211201832_21 a pwa:Record,
+        pwa:k_featureselection ;
+    pwa:evidence "Section 4.2" ;
+    pwa:p_dataset "MSR-VTT (MV-test3k)" ;
+    pwa:p_evidence "Section 4.2 Ablation Study" ;
+    pwa:p_fullmodelmap 0.358 ;
+    pwa:p_method "LAFF" ;
+    pwa:p_performanceloss 1.4 ;
+    pwa:p_reducedmodelmap 0.353 ;
+    pwa:p_toptextfeatures "clip, bow, gru" ;
+    pwa:p_topvideofeatures "clip, x3d, ircsn" .
+
+pwa:r211201832_22 a pwa:Record,
+        pwa:k_hyperparameteranalysis ;
+    pwa:evidence "Table 6" ;
+    pwa:p_besth 8.0 ;
+    pwa:p_dataset "MSR-VTT (MV-test3k)" ;
+    pwa:p_evidence "Table 6" ;
+    pwa:p_hvalues "{1, 2, 4, 8, 16}" ;
+    pwa:p_mapath1 0.352 ;
+    pwa:p_mapath8 0.358 ;
+    pwa:p_method "LAFF" ;
+    pwa:p_parameter "h (number of common spaces)" .
+
+pwa:r211201832_23 a pwa:Record,
+        pwa:k_lossfunctioncomparison ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSR-VTT (MV-test3k)" ;
+    pwa:p_evidence "Table 5" ;
+    pwa:p_losstype "Single" ;
+    pwa:p_map 0.324 ;
+    pwa:p_method "LAFF" ;
+    pwa:p_relativeimprovement 10.5 ;
+    pwa:p_textfeatures "bow, w2v, gru, clip" .
+
+pwa:r211201832_24 a pwa:Record,
+        pwa:k_implementationdetails ;
+    pwa:evidence "Section 4.1" ;
+    pwa:p_dropoutrate 0.2 ;
+    pwa:p_earlystoppatience 10.0 ;
+    pwa:p_evidence "Section 4.1 Common Setups" ;
+    pwa:p_framework "PyTorch (1.7.1)" ;
+    pwa:p_gpu "Nvidia GEFORCE GTX 2080Ti" ;
+    pwa:p_learningratedecayfactor 0.99 ;
+    pwa:p_learningrateinitial "1e-4" ;
+    pwa:p_minibatchsize 128.0 ;
+    pwa:p_optimizer "RMSProp" .
+
+pwa:r211201832_3 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_evidence "Table 4" ;
+    pwa:p_fusionblock "LAFF" ;
+    pwa:p_h 8.0 ;
+    pwa:p_loss "Combined" ;
+    pwa:p_map 0.358 ;
+    pwa:p_medr 6.0 ;
+    pwa:p_r1 23.8 ;
+    pwa:p_r10 60.3 ;
+    pwa:p_r5 49.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_textfeatures "bow, w2v, gru, clip, bert" ;
+    pwa:p_trainingdata "6,513 videos for training, 497 videos for validation and the remaining 2,990 images for test" ;
+    pwa:p_validationsplit "MV-test3k" ;
+    pwa:p_videofeatures "all" .
+
+pwa:r211201832_4 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_evidence "Table 7" ;
+    pwa:p_fusionblock "LAFF" ;
+    pwa:p_h 8.0 ;
+    pwa:p_loss "Combined" ;
+    pwa:p_r1 42.2 ;
+    pwa:p_r10 81.2 ;
+    pwa:p_r5 70.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_textfeatures "all" ;
+    pwa:p_trainingdata "9k videos for training and 1k for test" ;
+    pwa:p_validationsplit "MV-test1k" ;
+    pwa:p_videofeatures "all" .
+
+pwa:r211201832_5 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_evidence "Table 7" ;
+    pwa:p_fusionblock "LAFF" ;
+    pwa:p_h 8.0 ;
+    pwa:p_loss "Combined" ;
+    pwa:p_r1 45.8 ;
+    pwa:p_r10 82.0 ;
+    pwa:p_r5 71.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_textfeatures "all" ;
+    pwa:p_trainingdata "official data split" ;
+    pwa:p_validationsplit "official" ;
+    pwa:p_videofeatures "all" .
+
+pwa:r211201832_6 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "TGIF" ;
+    pwa:p_evidence "Table 7" ;
+    pwa:p_fusionblock "LAFF" ;
+    pwa:p_h 8.0 ;
+    pwa:p_loss "Combined" ;
+    pwa:p_r1 45.4 ;
+    pwa:p_r10 84.1 ;
+    pwa:p_r5 75.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_textfeatures "all" ;
+    pwa:p_trainingdata "official data split" ;
+    pwa:p_validationsplit "official" ;
+    pwa:p_videofeatures "all" .
+
+pwa:r211201832_7 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_evidence "Table 7" ;
+    pwa:p_fusionblock "LAFF" ;
+    pwa:p_h 8.0 ;
+    pwa:p_loss "Combined" ;
+    pwa:p_r1 58.3 ;
+    pwa:p_r10 96.3 ;
+    pwa:p_r5 91.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_textfeatures "all" ;
+    pwa:p_trainingdata "data split as used in HGR" ;
+    pwa:p_validationsplit "HGR" ;
+    pwa:p_videofeatures "all" .
+
+pwa:r211201832_8 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "TRECVID AVS" ;
+    pwa:p_evidence "Table 8" ;
+    pwa:p_fusionblock "LAFF" ;
+    pwa:p_h 8.0 ;
+    pwa:p_infaptv16 0.211 ;
+    pwa:p_infaptv17 0.285 ;
+    pwa:p_infaptv18 0.137 ;
+    pwa:p_infaptv19 0.192 ;
+    pwa:p_infaptv20 0.265 ;
+    pwa:p_loss "Combined" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_textfeatures "all" ;
+    pwa:p_trainingdata "IACC.3 for TV16-18, V3C1 for TV19-20" ;
+    pwa:p_validationsplit "TV16/TV17/TV18/TV19/TV20" ;
+    pwa:p_videofeatures "all" .
+
+pwa:r211201832_9 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "TRECVID AVS" ;
+    pwa:p_evidence "Table 8" ;
+    pwa:p_fusionblock "LAFF-ml" ;
+    pwa:p_h 8.0 ;
+    pwa:p_infaptv16 0.222 ;
+    pwa:p_infaptv17 0.290 ;
+    pwa:p_infaptv18 0.147 ;
+    pwa:p_infaptv19 0.181 ;
+    pwa:p_infaptv20 0.245 ;
+    pwa:p_loss "Combined" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_textfeatures "all" ;
+    pwa:p_trainingdata "IACC.3 for TV16-18, V3C1 for TV19-20 (joint set MSR-VTT, TGIF and VATEX for TV20)" ;
+    pwa:p_validationsplit "TV16/TV17/TV18/TV19/TV20" ;
+    pwa:p_videofeatures "all" .
+

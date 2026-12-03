@@ -1,0 +1,272 @@
+{
+ "proposed_method": {
+  "name": "UCoFiA",
+  "aliases": [
+   "Unified Coarse-to-Fine Alignment"
+  ]
+ },
+ "entities": [
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model uses CLIP encoders to extract features for both text and video inputs.",
+     "evidence": "Section: Proposed method -> Text and Video Encoders"
+    },
+    {
+     "text": "The visual encoder is initialized with CLIP pre-trained weights using the ViT-B/32 architecture.",
+     "evidence": "Section: Notes -> Encoder Initialization"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/32",
+   "type": "model",
+   "aliases": [
+    "Mean"
+   ],
+   "facts": [
+    {
+     "text": "The visual encoder leverages CLIP pre-trained weights specifically from the ViT-B/32 model.",
+     "evidence": "Section: Notes -> Encoder Initialization"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [
+    "Microsoft Research Video to Text"
+   ],
+   "facts": [
+    {
+     "text": "The model is trained on 9,000 videos from the MSR-VTT dataset.",
+     "evidence": "Section: Notes -> Training Data"
+    },
+    {
+     "text": "Results are reported on the 1kA test set of MSR-VTT for text-to-video retrieval.",
+     "evidence": "Table: Text-to-video Retrieval (MSR-VTT row)"
+    },
+    {
+     "text": "For MSR-VTT, 12 frames are sampled per video during processing.",
+     "evidence": "Section: Notes -> Frame Sampling"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained on 10,000 videos from the ActivityNet dataset.",
+     "evidence": "Section: Notes -> Training Data"
+    },
+    {
+     "text": "Results are reported on the val1 split of ActivityNet for paragraph-to-video retrieval.",
+     "evidence": "Table: Text-to-video Retrieval (ActivityNet row)"
+    },
+    {
+     "text": "For ActivityNet, 64 frames are sampled per video during processing.",
+     "evidence": "Section: Notes -> Frame Sampling"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [
+    "Dialogue for Dense Video Description"
+   ],
+   "facts": [
+    {
+     "text": "The model is trained on 8,395 videos from the DiDeMo dataset.",
+     "evidence": "Section: Notes -> Training Data"
+    },
+    {
+     "text": "Results are reported on the Test set of DiDeMo for paragraph-to-video retrieval.",
+     "evidence": "Table: Text-to-video Retrieval (DiDeMo row)"
+    },
+    {
+     "text": "For DiDeMo, 64 frames are sampled per video during processing.",
+     "evidence": "Section: Notes -> Frame Sampling"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "The model is trained on 1,200 videos from the MSVD dataset.",
+     "evidence": "Section: Notes -> Training Data"
+    },
+    {
+     "text": "Results are reported on the Test set of MSVD for text-to-video retrieval.",
+     "evidence": "Table: Text-to-video Retrieval (MSVD row)"
+    },
+    {
+     "text": "For MSVD, 12 frames are sampled per video during processing.",
+     "evidence": "Section: Notes -> Frame Sampling"
+    }
+   ]
+  },
+  {
+   "name": "VATEX",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained on 25,991 videos from the VATEX dataset.",
+     "evidence": "Section: Notes -> Training Data"
+    },
+    {
+     "text": "Results are reported on the Evaluation set of VATEX for text-to-video retrieval.",
+     "evidence": "Table: Text-to-video Retrieval (VATEX row)"
+    },
+    {
+     "text": "For VATEX, 12 frames are sampled per video during processing.",
+     "evidence": "Section: Notes -> Frame Sampling"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/16",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "A variant of the model using ViT-16 achieves an R@1 score of 49.8% on MSR-VTT.",
+     "evidence": "Table: Backbone Variants (MSR-VTT row)"
+    },
+    {
+     "text": "The same ViT-16 variant achieves an R@5 score of 74.6% on MSR-VTT.",
+     "evidence": "Table: Backbone Variants (MSR-VTT row)"
+    }
+   ]
+  },
+  {
+   "name": "ViT-L/14",
+   "type": "model",
+   "aliases": [],
+   "facts": []
+  },
+  {
+   "name": "ResNet-152",
+   "type": "model",
+   "aliases": [],
+   "facts": []
+  },
+  {
+   "name": "ResNeXt-101",
+   "type": "model",
+   "aliases": [],
+   "facts": []
+  },
+  {
+   "name": "DistilBERT",
+   "type": "model",
+   "aliases": [],
+   "facts": []
+  },
+  {
+   "name": "GPT-2",
+   "type": "model",
+   "aliases": [],
+   "facts": []
+  },
+  {
+   "name": "OFA-Caption",
+   "type": "model",
+   "aliases": [],
+   "facts": []
+  },
+  {
+   "name": "EVA-CLIP-g",
+   "type": "model",
+   "aliases": [],
+   "facts": []
+  },
+  {
+   "name": "Tiny model",
+   "type": "model",
+   "aliases": [],
+   "facts": []
+  },
+  {
+   "name": "Sinkhorn-Knopp algorithm",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method applies the Sinkhorn-Knopp algorithm to normalize similarity scores across different levels before summation.",
+     "evidence": "Section: Summary"
+    },
+    {
+     "text": "It is used in the Multi-granularity Unification Module to balance marginal similarities.",
+     "evidence": "Section: Proposed method -> Multi-granularity Unification Module"
+    },
+    {
+     "text": "The algorithm is applied during inference using the training query set to approximate test set distribution for computing video bias.",
+     "evidence": "Section: Notes -> Normalization Condition"
+    }
+   ]
+  },
+  {
+   "name": "Cosine similarity",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Cosine similarity is used to compute cross-modal similarity for video-sentence alignment.",
+     "evidence": "Section: Proposed method -> Coarse-to-fine Alignment Module"
+    },
+    {
+     "text": "Cosine similarity is used to compute cross-modal similarity for frame-sentence alignment.",
+     "evidence": "Section: Proposed method -> Coarse-to-fine Alignment Module"
+    },
+    {
+     "text": "Cosine similarity is used to compute similarities between selected patch features and word features.",
+     "evidence": "Section: Proposed method -> Coarse-to-fine Alignment Module"
+    }
+   ]
+  },
+  {
+   "name": "MLP",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "An MLP-based module is used to select top-K salient patches per frame for patch-word alignment.",
+     "evidence": "Section: Proposed method -> Coarse-to-fine Alignment Module"
+    }
+   ]
+  },
+  {
+   "name": "Interactive Similarity Aggregation",
+   "type": "method",
+   "aliases": [
+    "ISA"
+   ],
+   "facts": [
+    {
+     "text": "The method employs an Interactive Similarity Aggregation (ISA) module to handle irrelevant visual clues.",
+     "evidence": "Section: Summary"
+    },
+    {
+     "text": "For frame-sentence alignment, a standard ISA module is used.",
+     "evidence": "Section: Proposed method -> Interactive Similarity Aggregation (ISA) Module"
+    },
+    {
+     "text": "For patch-word alignment, a bidirectional ISA (Bi-ISA) module aggregates in both directions.",
+     "evidence": "Section: Proposed method -> Interactive Similarity Aggregation (ISA) Module"
+    }
+   ]
+  }
+ ]
+}

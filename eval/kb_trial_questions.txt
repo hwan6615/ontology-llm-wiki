@@ -1,0 +1,13 @@
+Which methods are higher than CLIP4Clip on MSR-VTT?
+Which papers compare against CLIP4Clip?
+Which methods build on CLIP4Clip?
+What does X-Pool build on?
+What is the best R@1 on DiDeMo?
+What are the results of CLIP2Video on MSVD?
+Which papers compare against Frozen in Time?
+How does X-Pool aggregate frame features?
+What is the best video-to-text R@1 on MSR-VTT?
+Which methods compare against Support-set Bottleneck?
+Which methods does Frozen in Time compare against?
+What baselines does CLIP2Video use?
+Who uses MMT as a baseline?

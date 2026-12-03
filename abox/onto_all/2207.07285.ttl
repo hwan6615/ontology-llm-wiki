@@ -1,0 +1,7 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_220707285 a pwa:Paper ;
+    rdfs:label "X-CLIP: End-to-End Multi-grained Contrastive Learning for Video-Text Retrieval" ;
+    pwa:proposes "X-CLIP" .
+

@@ -1,0 +1,166 @@
+{
+ "proposed_method": {
+  "name": "CLIP-ViP",
+  "aliases": []
+ },
+ "records": [
+  {
+   "kind": "result_record",
+   "fields": {
+    "model": "CLIP-ViT-B/32",
+    "post-pretrain_data": "HD-VILAsub+cap",
+    "loss_variant": "L_V<->S,C + L_F<->C",
+    "dataset": "MSR-VTT",
+    "split": "1K-A",
+    "retrieval_direction": "text-to-video",
+    "metric_R@1": "49.6",
+    "metric_R@5": "74.5",
+    "metric_R@10": "84.8",
+    "metric_Mean": "69.6"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "model": "CLIP-ViT-B/32",
+    "post-pretrain_data": "HD-VILAsub+cap",
+    "loss_variant": "L_V<->S,C + L_F<->C",
+    "dataset": "DiDeMo",
+    "split": "paragraph-to-video",
+    "retrieval_direction": "text-to-video",
+    "metric_R@1": "48.2",
+    "metric_R@5": "76.7",
+    "metric_R@10": "84.4",
+    "metric_Mean": "69.8"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "model": "CLIP-ViT-B/32",
+    "post-pretrain_data": "HD-VILAsub+cap",
+    "loss_variant": "L_V<->S,C + L_F<->C",
+    "dataset": "ActivityNet Captions",
+    "split": "val1",
+    "retrieval_direction": "text-to-video",
+    "metric_R@1": "51.1",
+    "metric_R@5": "78.4",
+    "metric_R@10": "88.3",
+    "metric_Mean": "1.0"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "model": "CLIP-ViT-B/32",
+    "post-pretrain_data": "HD-VILAsub+cap",
+    "loss_variant": "L_V<->S,C + L_F<->C",
+    "dataset": "LSMDC",
+    "split": "test",
+    "retrieval_direction": "text-to-video",
+    "metric_R@1": "25.6",
+    "metric_R@5": "45.3",
+    "metric_R@10": "54.4",
+    "metric_Mean": "8.0"
+   },
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "model": "CLIP-ViT-B/32",
+    "post-pretrain_data": "HD-VILAsub+cap",
+    "loss_variant": "L_V<->S,C + L_F<->C",
+    "dataset": "HMDB51",
+    "split": "test",
+    "retrieval_direction": "text-to-video (zero-shot)",
+    "metric_accuracy": "44.8"
+   },
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "model": "CLIP-ViT-B/32",
+    "post-pretrain_data": "HD-VILAsub+cap",
+    "loss_variant": "L_V<->S,C + L_F<->C",
+    "dataset": "SomethingSomethingV2",
+    "split": "test",
+    "retrieval_direction": "text-to-video (zero-shot)",
+    "metric_accuracy": "33.0"
+   },
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "model": "CLIP-ViT-B/32",
+    "post-pretrain_data": "HD-VILAsub+cap",
+    "loss_variant": "L_V<->S,C + L_F<->C",
+    "dataset": "MSR-VTT MC",
+    "split": "test",
+    "retrieval_direction": "text-to-video (zero-shot)",
+    "metric_accuracy": "90.3"
+   },
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "model": "CLIP-ViT-B/32",
+    "post-pretrain_data": "HD-VILAsub+cap",
+    "loss_variant": "L_V<->S,C + L_F<->C",
+    "dataset": "LSMDC MC",
+    "split": "test",
+    "retrieval_direction": "text-to-video (zero-shot)",
+    "metric_accuracy": "67.6"
+   },
+   "evidence": "Table 9"
+  }
+ ],
+ "raw": [
+  {
+   "kind": "result_record",
+   "fields": "model=CLIP-ViT-B/32; post-pretrain_data=HD-VILAsub+cap; loss_variant=L_V<->S,C + L_F<->C; dataset=MSR-VTT; split=1K-A; retrieval_direction=text-to-video; metric_R@1=49.6; metric_R@5=74.5; metric_R@10=84.8; metric_Mean=69.6",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result_record",
+   "fields": "model=CLIP-ViT-B/32; post-pretrain_data=HD-VILAsub+cap; loss_variant=L_V<->S,C + L_F<->C; dataset=DiDeMo; split=paragraph-to-video; retrieval_direction=text-to-video; metric_R@1=48.2; metric_R@5=76.7; metric_R@10=84.4; metric_Mean=69.8",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result_record",
+   "fields": "model=CLIP-ViT-B/32; post-pretrain_data=HD-VILAsub+cap; loss_variant=L_V<->S,C + L_F<->C; dataset=ActivityNet Captions; split=val1; retrieval_direction=text-to-video; metric_R@1=51.1; metric_R@5=78.4; metric_R@10=88.3; metric_Mean=1.0",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "result_record",
+   "fields": "model=CLIP-ViT-B/32; post-pretrain_data=HD-VILAsub+cap; loss_variant=L_V<->S,C + L_F<->C; dataset=LSMDC; split=test; retrieval_direction=text-to-video; metric_R@1=25.6; metric_R@5=45.3; metric_R@10=54.4; metric_Mean=8.0",
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "result_record",
+   "fields": "model=CLIP-ViT-B/32; post-pretrain_data=HD-VILAsub+cap; loss_variant=L_V<->S,C + L_F<->C; dataset=HMDB51; split=test; retrieval_direction=text-to-video (zero-shot); metric_accuracy=44.8",
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": "model=CLIP-ViT-B/32; post-pretrain_data=HD-VILAsub+cap; loss_variant=L_V<->S,C + L_F<->C; dataset=SomethingSomethingV2; split=test; retrieval_direction=text-to-video (zero-shot); metric_accuracy=33.0",
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": "model=CLIP-ViT-B/32; post-pretrain_data=HD-VILAsub+cap; loss_variant=L_V<->S,C + L_F<->C; dataset=MSR-VTT MC; split=test; retrieval_direction=text-to-video (zero-shot); metric_accuracy=90.3",
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": "model=CLIP-ViT-B/32; post-pretrain_data=HD-VILAsub+cap; loss_variant=L_V<->S,C + L_F<->C; dataset=LSMDC MC; split=test; retrieval_direction=text-to-video (zero-shot); metric_accuracy=67.6",
+   "evidence": "Table 9"
+  }
+ ]
+}

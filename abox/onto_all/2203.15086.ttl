@@ -1,0 +1,7 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_220315086 a pwa:Paper ;
+    rdfs:label "X-Pool: Cross-Modal Language-Video Attention for Text-Video Retrieval" ;
+    pwa:proposes "X-Pool" .
+

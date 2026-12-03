@@ -1,0 +1,184 @@
+{
+ "proposed_method": {
+  "name": "Frozen in Time",
+  "aliases": [
+   "end-to-end model",
+   "dual encoder architecture"
+  ]
+ },
+ "entities": [
+  {
+   "name": "WebVid-2M",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The dataset consists of 2.5 million video-text pairs scraped from the web.",
+     "evidence": "Notes section: 'WebVid-2M Dataset' paragraph"
+    },
+    {
+     "text": "It contains manually generated captions and is noted to be an order of magnitude smaller than HowTo100M in terms of paired clip-captions.",
+     "evidence": "Notes section: 'WebVid-2M Dataset' paragraph"
+    },
+    {
+     "text": "The dataset has an average duration of 18 seconds per clip.",
+     "evidence": "Notes section: 'Dataset Statistics' paragraph"
+    }
+   ]
+  },
+  {
+   "name": "CC3M",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is pretrained on Google Conceptual Captions (CC3M) for images.",
+     "evidence": "Notes section: 'Pretraining Sources' paragraph"
+    },
+    {
+     "text": "It is used as training data alongside WebVid-2M for the text-to-video retrieval task.",
+     "evidence": "Results tables (MSR-VTT, MSVD, DiDeMo, LSMDC, Flickr30K, ActivityNet Captions)"
+    }
+   ]
+  },
+  {
+   "name": "COCO",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Adding COCO Captions further boosts performance on retrieval benchmarks.",
+     "evidence": "Notes section: 'Pretraining Sources' paragraph"
+    },
+    {
+     "text": "The model is trained using CC3M, WebVid-2M, and COCO for specific variants achieving higher R@1 scores.",
+     "evidence": "Results tables (MSR-VTT, Flickr30K)"
+    }
+   ]
+  },
+  {
+   "name": "ViT",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The visual encoder utilizes a transformer-based architecture inspired by ViT.",
+     "evidence": "Summary section: 'Proposed method' -> 'Architecture'"
+    }
+   ]
+  },
+  {
+   "name": "Timesformer",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The visual encoder is inspired by Timesformer but employs modified divided space-time attention blocks.",
+     "evidence": "Summary section: 'Proposed method' -> 'Architecture'"
+    },
+    {
+     "text": "In the proposed model, the residual connection is applied between the block input and the spatial attention output, unlike the original Timesformer.",
+     "evidence": "Summary section: 'Proposed method' -> 'Architecture'"
+    }
+   ]
+  },
+  {
+   "name": "InfoNCE",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model minimizes the sum of video-to-text and text-to-video contrastive losses in an InfoNCE-style manner.",
+     "evidence": "Summary section: 'Proposed method' -> 'Loss Function'"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model achieves an R@1 of 31.0 on the 1K-A test split using CC3M and WebVid-2M.",
+     "evidence": "MSR-VTT Results table"
+    },
+    {
+     "text": "Finetuning the 4-frame model for 50 epochs on MSR-VTT takes 10 hours on 2 Quadro RTX 6000 GPUs.",
+     "evidence": "Notes section: 'Training Efficiency'"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model achieves an R@1 of 33.7 on the Standard Split using CC3M and WebVid-2M.",
+     "evidence": "MSVD Results table"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model achieves an R@1 of 31.0 without GT proposals and 34.6 with GT proposals on the Standard Split.",
+     "evidence": "DiDeMo Results table"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model achieves an R@1 of 15.0 on the Standard Split using CC3M and WebVid-2M.",
+     "evidence": "LSMDC Results table"
+    }
+   ]
+  },
+  {
+   "name": "Flickr30K",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model achieves an R@1 of 54.2 on the Standard Split for text-to-image retrieval.",
+     "evidence": "Flickr30K Results table"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet Captions",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model achieves an R@1 of 28.8 on the val1k test split.",
+     "evidence": "ActivityNet Captions Results table"
+    }
+   ]
+  },
+  {
+   "name": "Google Conceptual Captions",
+   "type": "dataset",
+   "aliases": [
+    "CC3M"
+   ],
+   "facts": [
+    {
+     "text": "The model is pretrained on Google Conceptual Captions (CC3M) for images.",
+     "evidence": "Notes section: 'Pretraining Sources' paragraph"
+    },
+    {
+     "text": "It serves as the primary image-text training data alongside WebVid-2M.",
+     "evidence": "Summary section and Results tables"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_230314369 a pwa:Paper ;
+    rdfs:label "Video-Text as Game Players: Hierarchical Banzhaf Interaction for Cross-Modal Representation Learning" ;
+    pwa:proposes "Hierarchical Banzhaf Interaction" ;
+    pwa:reports pwa:r230314369_0,
+        pwa:r230314369_1,
+        pwa:r230314369_2,
+        pwa:r230314369_3,
+        pwa:r230314369_4,
+        pwa:r230314369_5,
+        pwa:r230314369_6,
+        pwa:r230314369_7 .
+
+pwa:r230314369_0 a pwa:Record,
+        pwa:k_methodproposal ;
+    pwa:evidence "Abstract" ;
+    pwa:p_method "Hierarchical Banzhaf Interaction" ;
+    pwa:p_othernames "HBI" .
+
+pwa:r230314369_1 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_direction "text-to-video retrieval" ;
+    pwa:p_metric "R@1=48.6" ;
+    pwa:p_setting "HBI (Ours)" ;
+    pwa:p_split "1K-A testing split" .
+
+pwa:r230314369_2 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_direction "text-to-video retrieval" ;
+    pwa:p_metric "R@1=46.8" ;
+    pwa:p_setting "HBI (Ours)" ;
+    pwa:p_split "1K-A testing split" .
+
+pwa:r230314369_3 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet Captions" ;
+    pwa:p_direction "text-to-video retrieval" ;
+    pwa:p_metric "R@1=42.2" ;
+    pwa:p_setting "HBI (Ours)" ;
+    pwa:p_split "5K val1 split" .
+
+pwa:r230314369_4 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet Captions" ;
+    pwa:p_direction "text-to-video retrieval" ;
+    pwa:p_metric "R@1=42.4" ;
+    pwa:p_setting "HBI (Ours)" ;
+    pwa:p_split "5K val1 split" .
+
+pwa:r230314369_5 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_direction "text-to-video retrieval" ;
+    pwa:p_metric "R@1=46.9" ;
+    pwa:p_setting "HBI (Ours)" ;
+    pwa:p_split "standard protocol" .
+
+pwa:r230314369_6 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_direction "text-to-video retrieval" ;
+    pwa:p_metric "R@1=46.2" ;
+    pwa:p_setting "HBI (Ours)" ;
+    pwa:p_split "standard protocol" .
+
+pwa:r230314369_7 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSRVTT-QA" ;
+    pwa:p_direction "video-question answering" ;
+    pwa:p_metric "Accuracy=46.2" ;
+    pwa:p_setting "HBI (Ours)" ;
+    pwa:p_split "standard protocol" .
+

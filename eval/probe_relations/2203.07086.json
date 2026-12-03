@@ -1,0 +1,195 @@
+{
+ "report": {
+  "paper": "2203.07086",
+  "output_tokens": 3749,
+  "builds_on": {
+   "raw": 2,
+   "name_in_source": 2,
+   "evidence_copied": 2
+  },
+  "compared_with": {
+   "raw": 29,
+   "name_in_source": 29,
+   "evidence_copied": null
+  },
+  "components": {
+   "raw": 3,
+   "name_in_source": 3,
+   "evidence_copied": 3
+  },
+  "datasets": {
+   "raw": 5,
+   "name_in_source": 5,
+   "evidence_copied": 5
+  }
+ },
+ "data": {
+  "proposed_method": {
+   "name": "MDMMT-2"
+  },
+  "builds_on": [
+   {
+    "name": "MDMMT",
+    "evidence": "Our model follows the idea of MDMMT [14, 11]."
+   },
+   {
+    "name": "CLIP",
+    "evidence": "Later works [15, 6, 13, 29, 11] use CLIP model as initialization for both text and vision encoders."
+   }
+  ],
+  "compared_with": [
+   {
+    "name": "JSFusion",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "E2E",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "HT",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "CE",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "CLIP",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "MMT",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "AVLnet",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "SSB",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "CLIP agg",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "MDMMT",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "CLIP4Clip",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "CLIP2Video",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "LAFF",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "CAMoE",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "QB-Norm+CLIP2Video",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "CLIP2TV",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "VSE",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "VSE++",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "Multi Cues",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "W2VV",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "Dual Enc.",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "CT-SAN",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "MEE",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "MEE-COCO",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "Text-Video Embedding",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "COOT",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "UniVL",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "W2VV++",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   },
+   {
+    "name": "SEA",
+    "table": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14. To fuse modalities we use aggregator with 9 layers and 8 heads."
+   }
+  ],
+  "components": [
+   {
+    "name": "CLIP ViT-L/14",
+    "evidence": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14."
+   },
+   {
+    "name": "irCSN152-IG65M",
+    "evidence": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14."
+   },
+   {
+    "name": "Slow-Fast",
+    "evidence": "Our best solution uses three modalities: CLIP ViT-L/14 (RGB modality), irCSN152-IG65M (motion modality), Slow-Fast trained on VGG-Sound (audio modality). Text backbone is used from CLIP ViT-L/14."
+   }
+  ],
+  "datasets": [
+   {
+    "name": "MSR-VTT",
+    "evidence": "In this work we present a new State-of-The-Art on the text-to-video retrieval task on MSR-VTT, LSMDC, MSVD, YouCook2 and TGIF obtained by a single model."
+   },
+   {
+    "name": "LSMDC",
+    "evidence": "In this work we present a new State-of-The-Art on the text-to-video retrieval task on MSR-VTT, LSMDC, MSVD, YouCook2 and TGIF obtained by a single model."
+   },
+   {
+    "name": "MSVD",
+    "evidence": "In this work we present a new State-of-The-Art on the text-to-video retrieval task on MSR-VTT, LSMDC, MSVD, YouCook2 and TGIF obtained by a single model."
+   },
+   {
+    "name": "YouCook2",
+    "evidence": "In this work we present a new State-of-The-Art on the text-to-video retrieval task on MSR-VTT, LSMDC, MSVD, YouCook2 and TGIF obtained by a single model."
+   },
+   {
+    "name": "TGIF",
+    "evidence": "In this work we present a new State-of-The-Art on the text-to-video retrieval task on MSR-VTT, LSMDC, MSVD, YouCook2 and TGIF obtained by a single model."
+   }
+  ]
+ }
+}

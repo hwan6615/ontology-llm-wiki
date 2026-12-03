@@ -1,0 +1,152 @@
+{
+ "proposed_method": {
+  "name": "MDMMT",
+  "aliases": [
+   "Multidomain Multimodal Transformer"
+  ]
+ },
+ "records": [
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSRVTT",
+    "split": "full clean",
+    "training_data": "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)",
+    "retrieval_direction": "text-to-video",
+    "R@1": "23.1±0.1",
+    "R@5": "49.8±0.1",
+    "R@10": "61.8±0.1",
+    "MnR": "52.8±0.2",
+    "MdR": "6.0±0.0"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSRVTT",
+    "split": "1k-A",
+    "training_data": "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)",
+    "retrieval_direction": "text-to-video",
+    "R@1": "38.9±0.6",
+    "R@5": "69.0±0.1",
+    "R@10": "79.7±0.6",
+    "MnR": "16.5±0.4",
+    "MdR": "2.0±0.0"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSRVTT",
+    "split": "1k-B",
+    "training_data": "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)",
+    "retrieval_direction": "text-to-video",
+    "R@1": "37.4±1.5",
+    "R@5": "68.8±0.4",
+    "R@10": "79.4±0.4",
+    "MnR": "21.3±0.4",
+    "MdR": "2.0±0.0"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "test (single random segment)",
+    "training_data": "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)",
+    "retrieval_direction": "text-to-video",
+    "R@1": "20.1±0.5",
+    "R@5": "45.1±0.5",
+    "R@10": "58.0±0.6",
+    "MnR": "70.8±0.1",
+    "MdR": "7.0±0.0"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "split": "test (public test)",
+    "training_data": "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)",
+    "retrieval_direction": "text-to-video",
+    "R@1": "18.8±0.7",
+    "R@5": "38.5±0.4",
+    "R@10": "47.9±0.7",
+    "MnR": "58.0±1.1",
+    "MdR": "12.3±0.5"
+   },
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSRVTT",
+    "split": "full clean",
+    "training_data": "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)",
+    "retrieval_direction": "text-to-video",
+    "R@1": "23.1±0.1",
+    "R@5": "49.8±0.1",
+    "R@10": "61.8±0.1",
+    "MnR": "52.8±0.2",
+    "MdR": "6.0±0.0"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSRVTT",
+    "split": "full clean",
+    "training_data": "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)",
+    "retrieval_direction": "text-to-video",
+    "R@1": "23.1±0.1",
+    "R@5": "49.8±0.1",
+    "R@10": "61.8±0.1",
+    "MnR": "52.8±0.2",
+    "MdR": "6.0±0.0"
+   },
+   "evidence": "Table 7"
+  }
+ ],
+ "raw": [
+  {
+   "kind": "result",
+   "fields": "dataset=MSRVTT; split=full clean; training_data=McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF); retrieval_direction=text-to-video; metric=R@1=23.1±0.1; metric=R@5=49.8±0.1; metric=R@10=61.8±0.1; metric=MnR=52.8±0.2; metric=MdR=6.0±0.0",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSRVTT; split=1k-A; training_data=McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF); retrieval_direction=text-to-video; metric=R@1=38.9±0.6; metric=R@5=69.0±0.1; metric=R@10=79.7±0.6; metric=MnR=16.5±0.4; metric=MdR=2.0±0.0",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSRVTT; split=1k-B; training_data=McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF); retrieval_direction=text-to-video; metric=R@1=37.4±1.5; metric=R@5=68.8±0.4; metric=R@10=79.4±0.4; metric=MnR=21.3±0.4; metric=MdR=2.0±0.0",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; split=test (single random segment); training_data=McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF); retrieval_direction=text-to-video; metric=R@1=20.1±0.5; metric=R@5=45.1±0.5; metric=R@10=58.0±0.6; metric=MnR=70.8±0.1; metric=MdR=7.0±0.0",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; split=test (public test); training_data=McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF); retrieval_direction=text-to-video; metric=R@1=18.8±0.7; metric=R@5=38.5±0.4; metric=R@10=47.9±0.7; metric=MnR=58.0±1.1; metric=MdR=12.3±0.5",
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSRVTT; split=full clean; training_data=McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF); retrieval_direction=text-to-video; metric=R@1=23.1±0.1; metric=R@5=49.8±0.1; metric=R@10=61.8±0.1; metric=MnR=52.8±0.2; metric=MdR=6.0±0.0",
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSRVTT; split=full clean; training_data=McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF); retrieval_direction=text-to-video; metric=R@1=23.1±0.1; metric=R@5=49.8±0.1; metric=R@10=61.8±0.1; metric=MnR=52.8±0.2; metric=MdR=6.0±0.0",
+   "evidence": "Table 7"
+  }
+ ]
+}

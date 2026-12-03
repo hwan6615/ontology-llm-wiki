@@ -1,0 +1,64 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_211105610 a pwa:Paper ;
+    rdfs:label "CLIP2TV: Align, Match and Distill for Video-Text Retrieval" ;
+    pwa:proposes "CLIP2TV" ;
+    pwa:reports pwa:r211105610_0,
+        pwa:r211105610_1,
+        pwa:r211105610_2,
+        pwa:r211105610_3 .
+
+pwa:r211105610_0 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.9 ;
+    pwa:p_r1 48.3 ;
+    pwa:p_r10 82.8 ;
+    pwa:p_r5 74.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "CLIP2TV w/o DS" ;
+    pwa:p_split "1K-A" .
+
+pwa:r211105610_1 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 12.8 ;
+    pwa:p_r1 52.9 ;
+    pwa:p_r10 86.5 ;
+    pwa:p_r5 78.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "CLIP2TV" ;
+    pwa:p_split "1K-A" .
+
+pwa:r211105610_2 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 4.0 ;
+    pwa:p_mnr 43.9 ;
+    pwa:p_r1 32.1 ;
+    pwa:p_r10 68.2 ;
+    pwa:p_r5 58.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "CLIP2TV w/o DS" ;
+    pwa:p_split "full" .
+
+pwa:r211105610_3 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 3.0 ;
+    pwa:p_mnr 44.7 ;
+    pwa:p_r1 33.1 ;
+    pwa:p_r10 68.9 ;
+    pwa:p_r5 58.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "CLIP2TV" ;
+    pwa:p_split "full" .
+

@@ -1,0 +1,264 @@
+{
+ "proposed_method": {
+  "name": "S3MA",
+  "aliases": [
+   "Supervised Shared Sparse Multi-grained Alignment framework"
+  ]
+ },
+ "entities": [
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [
+    "Microsoft Research Video to Text"
+   ],
+   "facts": [
+    {
+     "text": "The paper evaluates S3MA on the MSR-VTT dataset.",
+     "evidence": "Summary section: 'demonstrating superior performance on three video-text retrieval benchmarks' (implies MSR-VTT based on Results table header); Notes section: 'For MSR-VTT, the training-9k / test 1k-A splits are used.'"
+    },
+    {
+     "text": "The evaluation uses the training-9k / test 1k-A split for Text-to-Video and Video-to-Text retrieval.",
+     "evidence": "Results table (MSR-VTT section): 'Test Split' column lists 'training-9k / test 1k-A'."
+    },
+    {
+     "text": "S3MA achieves an R@1 of 49.8 on MSR-VTT Text-to-Video retrieval using ViT-B/16.",
+     "evidence": "Results table (MSR-VTT section): Row 'S3MA (ViT-B/16) w. Emb | training-9k / test 1k-A | Text-to-Video Retrieval' shows R@1↑ = 49.8."
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "The paper evaluates S3MA on the MSVD dataset.",
+     "evidence": "Summary section: 'demonstrating superior performance on three video-text retrieval benchmarks' (implies MSVD based on Results table header); Notes section: 'For MSVD, the split is 1200/100/670 for train/validation/test.'"
+    },
+    {
+     "text": "The evaluation uses a train / val / test split.",
+     "evidence": "Results table (MSVD section): 'Test Split' column lists 'train / val / test'."
+    },
+    {
+     "text": "S3MA achieves an R@1 of 47.3 on MSVD Text-to-Video retrieval using ViT-B/32.",
+     "evidence": "Results table (MSVD section): Row 'S3MA (ViT-B/32) w. Emb | train / val / test | Text-to-Video Retrieval' shows R@1↑ = 47.3."
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper evaluates S3MA on the ActivityNet dataset.",
+     "evidence": "Summary section: 'demonstrating superior performance on three video-text retrieval benchmarks' (implies ActivityNet based on Results table header); Notes section: 'For ActivityNet, the val1 split is used after concatenating all captions as a paragraph.'"
+    },
+    {
+     "text": "The evaluation uses the val1 split.",
+     "evidence": "Results table (ActivityNet section): 'Test Split' column lists 'val1'."
+    },
+    {
+     "text": "S3MA achieves an R@1 of 45.0 on ActivityNet Text-to-Video retrieval using ViT-B/32.",
+     "evidence": "Results table (ActivityNet section): Row 'S3MA (ViT-B/32) w. Emb | val1 | Text-to-Video Retrieval' shows R@1↑ = 45.0."
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/32",
+   "type": "model",
+   "aliases": [
+    "Mean"
+   ],
+   "facts": [
+    {
+     "text": "The paper uses ViT-B/32 as a base model for S3MA.",
+     "evidence": "Notes section: 'Experiments were conducted using ViT-B/32 and ViT-B/16 base models.'"
+    },
+    {
+     "text": "S3MA with ViT-B/32 achieves an R@1 of 49.1 on MSR-VTT Text-to-Video retrieval.",
+     "evidence": "Results table (MSR-VTT section): Row 'S3MA (ViT-B/32) w. Emb | training-9k / test 1k-A | Text-to-Video Retrieval' shows R@1↑ = 49.1."
+    },
+    {
+     "text": "The model is initialized with public CLIP checkpoints.",
+     "evidence": "Notes section: 'The models use a standard vision transformer (ViT) with 12 layers initialized with public CLIP checkpoints.'"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/16",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper uses ViT-B/16 as a base model for S3MA.",
+     "evidence": "Notes section: 'Experiments were conducted using ViT-B/32 and ViT-B/16 base models.'"
+    },
+    {
+     "text": "S3MA with ViT-B/16 achieves an R@1 of 49.8 on MSR-VTT Text-to-Video retrieval.",
+     "evidence": "Results table (MSR-VTT section): Row 'S3MA (ViT-B/16) w. Emb | training-9k / test 1k-A | Text-to-Video Retrieval' shows R@1↑ = 49.8."
+    },
+    {
+     "text": "ViT-B/16 generally improves performance over ViT-B/32.",
+     "evidence": "Notes section: 'ViT-B/16 generally improves performance over ViT-B/32.'"
+    }
+   ]
+  },
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The text encoder for S3MA is from CLIP.",
+     "evidence": "Notes section: 'The text encoder is also from CLIP.'"
+    },
+    {
+     "text": "The vision transformer models are initialized with public CLIP checkpoints.",
+     "evidence": "Notes section: 'The models use a standard vision transformer (ViT) with 12 layers initialized with public CLIP checkpoints.'"
+    }
+   ]
+  },
+  {
+   "name": "InfoNCE",
+   "type": "method",
+   "aliases": [
+    "Noise-Contrastive Estimation"
+   ],
+   "facts": [
+    {
+     "text": "The objective function includes a symmetric InfoNCE contrastive loss.",
+     "evidence": "Proposed method section: 'Loss Functions: The objective consists of three losses: a symmetric InfoNCE contrastive loss...'"
+    },
+    {
+     "text": "The loss is part of the overall objective combined with alignment and sparse similarity losses.",
+     "evidence": "Notes section: 'Loss Components: The overall objective is a linear combination of contrastive loss ($\\ell_{sim}$), alignment loss ($\\ell_{align}$), and sparse similarity loss ($\\ell_{sparse}$).'"
+    }
+   ]
+  },
+  {
+   "name": "Cosine similarity",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Cosine similarity is used to calculate similarities between video/frame representations and cluster concepts.",
+     "evidence": "Notes section: 'Similarity Calculation: Cosine similarity is used to calculate similarities between video/frame representations and cluster concepts.'"
+    },
+    {
+     "text": "The sparse space is updated using cosine similarities of video/frame and text.",
+     "evidence": "Proposed method section: 'Loss Functions: ... and a sparse similarity loss minimizing the difference between cosine similarities of video/frame and text.'"
+    },
+    {
+     "text": "MLPs were tested but found to decrease performance compared to cosine similarity.",
+     "evidence": "Notes section: 'Similarity Calculation: ... MLPs were tested but found to decrease performance compared to cosine similarity.'"
+    }
+   ]
+  },
+  {
+   "name": "KL Divergence",
+   "type": "method",
+   "aliases": [
+    "Kullback-Leibler Divergence"
+   ],
+   "facts": []
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [
+    "Recall at 1",
+    "Recall@1"
+   ],
+   "facts": [
+    {
+     "text": "The paper reports R@1 as a performance metric for retrieval.",
+     "evidence": "Results tables (MSR-VTT, MSVD, ActivityNet): Columns labeled 'R@1↑'."
+    },
+    {
+     "text": "S3MA achieves an R@1 of 49.8 on MSR-VTT Text-to-Video retrieval.",
+     "evidence": "Results table (MSR-VTT section): Row 'S3MA (ViT-B/16) w. Emb | training-9k / test 1k-A | Text-to-Video Retrieval' shows R@1↑ = 49.8."
+    },
+    {
+     "text": "The metric is used to evaluate both Text-to-Video and Video-to-Text retrieval directions.",
+     "evidence": "Results tables (MSR-VTT section): Rows for both 'Text-to-Video Retrieval' and 'Video-to-Text Retrieval' include R@1 values."
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports R@5 as a performance metric for retrieval.",
+     "evidence": "Results tables (MSR-VTT, MSVD, ActivityNet): Columns labeled 'R@5↑'."
+    },
+    {
+     "text": "S3MA achieves an R@5 of 75.1 on MSR-VTT Text-to-Video retrieval using ViT-B/16.",
+     "evidence": "Results table (MSR-VTT section): Row 'S3MA (ViT-B/16) w. Emb | training-9k / test 1k-A | Text-to-Video Retrieval' shows R@5↑ = 75.1."
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports R@10 as a performance metric for retrieval.",
+     "evidence": "Results tables (MSR-VTT, MSVD, ActivityNet): Columns labeled 'R@10↑'."
+    },
+    {
+     "text": "S3MA achieves an R@10 of 83.9 on MSR-VTT Text-to-Video retrieval using ViT-B/16.",
+     "evidence": "Results table (MSR-VTT section): Row 'S3MA (ViT-B/16) w. Emb | training-9k / test 1k-A | Text-to-Video Retrieval' shows R@10↑ = 83.9."
+    }
+   ]
+  },
+  {
+   "name": "MdR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports MdR as a performance metric for retrieval.",
+     "evidence": "Results table (MSR-VTT section): Column labeled 'MdR↓'."
+    },
+    {
+     "text": "S3MA achieves an MdR of 2.0 on MSR-VTT Text-to-Video retrieval using ViT-B/32.",
+     "evidence": "Results table (MSR-VTT section): Row 'S3MA (ViT-B/32) w. Emb | training-9k / test 1k-A | Text-to-Video Retrieval' shows MdR↓ = 2.0."
+    }
+   ]
+  },
+  {
+   "name": "MnR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports MnR as a performance metric for retrieval.",
+     "evidence": "Results tables (MSR-VTT, MSVD, ActivityNet): Columns labeled 'MnR↓'."
+    },
+    {
+     "text": "S3MA achieves an MnR of 12.2 on MSR-VTT Text-to-Video retrieval using ViT-B/16.",
+     "evidence": "Results table (MSR-VTT section): Row 'S3MA (ViT-B/16) w. Emb | training-9k / test 1k-A | Text-to-Video Retrieval' shows MnR↓ = 12.2."
+    }
+   ]
+  },
+  {
+   "name": "CLIP-B/32",
+   "type": "model",
+   "aliases": [],
+   "facts": []
+  },
+  {
+   "name": "CLIP-B/16",
+   "type": "model",
+   "aliases": [],
+   "facts": []
+  }
+ ]
+}

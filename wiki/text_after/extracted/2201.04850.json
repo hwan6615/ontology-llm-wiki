@@ -1,0 +1,226 @@
+{
+ "proposed_method": {
+  "name": "Multiple Choice Questions (MCQ) with BridgeFormer",
+  "aliases": [
+   "MCQ"
+  ]
+ },
+ "entities": [
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves an R@1 of 26.0 on the MSR-VTT (1K videos) test split in a zero-shot setting.",
+     "evidence": "Table 1"
+    },
+    {
+     "text": "Fine-tuning on MSR-VTT improves performance to an R@1 of 37.6.",
+     "evidence": "Table 1 (Text-to-Video Retrieval on MSR-VTT (Fine-tune))"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "The method achieves an R@1 of 12.2 on the MSVD (670 videos) test split in a zero-shot setting.",
+     "evidence": "Table 2(a)"
+    },
+    {
+     "text": "Fine-tuning on MSVD improves performance to an R@1 of 17.9.",
+     "evidence": "Table 2(a) (Text-to-Video Retrieval on MSVD (Fine-tune))"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves an R@1 of 1.4 on the LSMDC (1,000 videos) test split in a zero-shot setting.",
+     "evidence": "Table 2(b)"
+    },
+    {
+     "text": "Fine-tuning on LSMDC improves performance to an R@1 of 12.9.",
+     "evidence": "Table 2(b) (Text-to-Video Retrieval on LSMDC (Fine-tune))"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves an R@1 of 16.6 on the DiDeMo (1,000 videos) test split in a zero-shot setting.",
+     "evidence": "Table 2(c)"
+    },
+    {
+     "text": "Fine-tuning on DiDeMo improves performance to an R@1 of 21.1.",
+     "evidence": "Table 2(c) (Text-to-Video Retrieval on DiDeMo (Fine-tune))"
+    }
+   ]
+  },
+  {
+   "name": "HowTo100M",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves an R@50 of 3.4 on the HowTo100M (1M videos) test split in a zero-shot setting.",
+     "evidence": "Table 3"
+    },
+    {
+     "text": "The method is used as a zero-shot benchmark but not for pre-training due to computation cost.",
+     "evidence": "Notes"
+    }
+   ]
+  },
+  {
+   "name": "CC3M",
+   "type": "dataset",
+   "aliases": [
+    "Google Conceptual Captions"
+   ],
+   "facts": [
+    {
+     "text": "The model is jointly pre-trained on CC3M with 3.3M image-text pairs.",
+     "evidence": "Notes"
+    },
+    {
+     "text": "CC3M is used as part of the training data for all reported results.",
+     "evidence": "Multiple tables (e.g., Table 1)"
+    }
+   ]
+  },
+  {
+   "name": "WebVid-2M",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is jointly pre-trained on WebVid-2M with 2.5M video-text pairs.",
+     "evidence": "Notes"
+    },
+    {
+     "text": "WebVid-2M is used as part of the training data for all reported results.",
+     "evidence": "Multiple tables (e.g., Table 1)"
+    }
+   ]
+  },
+  {
+   "name": "HMDB51",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves a Top-1 accuracy of 37.7 on HMDB51 in a zero-shot action recognition setting.",
+     "evidence": "Table 4"
+    }
+   ]
+  },
+  {
+   "name": "UCF101",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves a Top-1 accuracy of 53.1 on UCF101 in a zero-shot action recognition setting.",
+     "evidence": "Table 4"
+    }
+   ]
+  },
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method can be initialized with CLIP weights, achieving an R@1 of 33.2 on MSR-VTT.",
+     "evidence": "Table 6"
+    },
+    {
+     "text": "CLIP initialization is used as a variant to improve zero-shot performance.",
+     "evidence": "Multiple tables (e.g., Table 6)"
+    }
+   ]
+  },
+  {
+   "name": "ViT",
+   "type": "model",
+   "aliases": [
+    "Vision Transformer"
+   ],
+   "facts": [
+    {
+     "text": "VideoFormer is initialized with ViT weights trained on ImageNet-21k.",
+     "evidence": "Notes"
+    },
+    {
+     "text": "VideoFormer has 12 blocks with patch size P=16 and sequence dimension D=768.",
+     "evidence": "Notes"
+    }
+   ]
+  },
+  {
+   "name": "DistilBERT",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "TextFormer uses DistilBERT architecture.",
+     "evidence": "Notes"
+    }
+   ]
+  },
+  {
+   "name": "ImageNet-21k",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "ViT weights are trained on ImageNet-21k before initializing VideoFormer.",
+     "evidence": "Notes"
+    }
+   ]
+  },
+  {
+   "name": "Noise-Contrastive Estimation",
+   "type": "method",
+   "aliases": [
+    "InfoNCE"
+   ],
+   "facts": [
+    {
+     "text": "The model is trained using a contrastive objective (Noise-Contrastive Estimation).",
+     "evidence": "Proposed method section"
+    },
+    {
+     "text": "This objective maximizes similarity between the generated answer representation and the correct erased phrase.",
+     "evidence": "Proposed method section"
+    }
+   ]
+  },
+  {
+   "name": "Dual Softmax Loss",
+   "type": "method",
+   "aliases": [
+    "Mean pooling"
+   ],
+   "facts": []
+  },
+  {
+   "name": "Cross-entropy loss",
+   "type": "method",
+   "aliases": [],
+   "facts": []
+  }
+ ]
+}

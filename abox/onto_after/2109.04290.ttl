@@ -1,0 +1,202 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_210904290 a pwa:Paper ;
+    rdfs:label "Improving Video-Text Retrieval by Multi-Stream Corpus Alignment and Dual Softmax Loss" ;
+    pwa:proposes "CAMoE" ;
+    pwa:reports pwa:r210904290_0,
+        pwa:r210904290_1,
+        pwa:r210904290_10,
+        pwa:r210904290_11,
+        pwa:r210904290_12,
+        pwa:r210904290_13,
+        pwa:r210904290_2,
+        pwa:r210904290_3,
+        pwa:r210904290_4,
+        pwa:r210904290_5,
+        pwa:r210904290_6,
+        pwa:r210904290_7,
+        pwa:r210904290_8,
+        pwa:r210904290_9 .
+
+pwa:r210904290_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 13.3 ;
+    pwa:p_model "CAMoE" ;
+    pwa:p_r1 44.6 ;
+    pwa:p_r10 81.8 ;
+    pwa:p_r5 72.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210904290_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 11.9 ;
+    pwa:p_model "CAMoE+DSL" ;
+    pwa:p_r1 47.3 ;
+    pwa:p_r10 84.5 ;
+    pwa:p_r5 74.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210904290_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_model "CAMoE+DSL" ;
+    pwa:p_r1 43.8 ;
+    pwa:p_r5 71.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r210904290_11 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_model "CAMoE+DSL" ;
+    pwa:p_r1 45.5 ;
+    pwa:p_r5 71.2 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r210904290_12 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "Activitynet" ;
+    pwa:p_model "CAMoE+DSL" ;
+    pwa:p_r1 51.0 ;
+    pwa:p_r5 77.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r210904290_13 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "Activitynet" ;
+    pwa:p_model "CAMoE+DSL" ;
+    pwa:p_r1 49.9 ;
+    pwa:p_r5 77.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r210904290_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.0 ;
+    pwa:p_model "CAMoE" ;
+    pwa:p_r1 45.1 ;
+    pwa:p_r10 83.1 ;
+    pwa:p_r5 72.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "1K-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210904290_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 9.9 ;
+    pwa:p_model "CAMoE+DSL" ;
+    pwa:p_r1 49.1 ;
+    pwa:p_r10 84.3 ;
+    pwa:p_r5 74.3 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "1K-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210904290_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mnr 9.8 ;
+    pwa:p_model "CAMoE" ;
+    pwa:p_r1 46.9 ;
+    pwa:p_r10 85.5 ;
+    pwa:p_r5 76.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r210904290_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mnr 9.4 ;
+    pwa:p_model "CAMoE+DSL" ;
+    pwa:p_r1 49.8 ;
+    pwa:p_r10 87.0 ;
+    pwa:p_r5 79.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r210904290_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_mnr 56.5 ;
+    pwa:p_model "CAMoE" ;
+    pwa:p_r1 22.5 ;
+    pwa:p_r10 50.9 ;
+    pwa:p_r5 42.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r210904290_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_mnr 54.4 ;
+    pwa:p_model "CAMoE+DSL" ;
+    pwa:p_r1 25.9 ;
+    pwa:p_r10 53.7 ;
+    pwa:p_r5 46.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r210904290_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "MSR-VTT full" ;
+    pwa:p_model "CAMoE+DSL" ;
+    pwa:p_r1 48.8 ;
+    pwa:p_r5 75.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r210904290_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "MSR-VTT full" ;
+    pwa:p_model "CAMoE+DSL" ;
+    pwa:p_r1 50.3 ;
+    pwa:p_r5 74.6 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+

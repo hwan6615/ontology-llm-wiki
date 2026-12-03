@@ -1,0 +1,240 @@
+{
+ "proposed_method": {
+  "name": "COTS",
+  "aliases": [
+   "COllaborative Two-Stream"
+  ]
+ },
+ "entities": [
+  {
+   "name": "ViT-B/16",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The image encoder uses ViT-B/16 with an input resolution of 384x384.",
+     "evidence": "Section 4.1"
+    }
+   ]
+  },
+  {
+   "name": "BERT-base",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The text encoder uses BERT-base with 12 Transformer layers, 768 hidden units, and 12 heads.",
+     "evidence": "Section 4.1"
+    }
+   ]
+  },
+  {
+   "name": "Flickr30K",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "COTS achieves state-of-the-art results on image-text retrieval datasets like Flickr30K.",
+     "evidence": "Summary"
+    },
+    {
+     "text": "Comparative results for image-text retrieval are reported on the Flickr30K (1K) test set.",
+     "evidence": "Table 1"
+    }
+   ]
+  },
+  {
+   "name": "MSCOCO",
+   "type": "dataset",
+   "aliases": [
+    "MSCoCo"
+   ],
+   "facts": [
+    {
+     "text": "COTS achieves state-of-the-art results on image-text retrieval datasets like MSCOCO.",
+     "evidence": "Summary"
+    },
+    {
+     "text": "Comparative results for image-text retrieval are reported on the MSCOCO (5K) test set.",
+     "evidence": "Table 1"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "COTS achieves state-of-the-art results on text-to-video retrieval on MSR-VTT.",
+     "evidence": "Summary"
+    },
+    {
+     "text": "Comparison to the state-of-the-arts for text-to-video retrieval is reported on MSR-VTT under two splits: the 7K and 1KA splits.",
+     "evidence": "Table 4"
+    }
+   ]
+  },
+  {
+   "name": "CC4M",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is pre-trained on CC4M (4 million images, 5.3 million captions).",
+     "evidence": "Section 4.1"
+    }
+   ]
+  },
+  {
+   "name": "CC14M",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is pre-trained on CC14M (14 million images, 15.3 million captions).",
+     "evidence": "Section 4.1"
+    },
+    {
+     "text": "CC14M includes CC4M and CC12M and is noted to be much noisier than CC4M.",
+     "evidence": "Section 4.1"
+    }
+   ]
+  },
+  {
+   "name": "CC200K",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "An ablation study is performed for COTS pre-trained on the small CC200K dataset.",
+     "evidence": "Table 3"
+    }
+   ]
+  },
+  {
+   "name": "dVAE",
+   "type": "method",
+   "aliases": [
+    "discrete variational autoencoder"
+   ],
+   "facts": [
+    {
+     "text": "A discrete variational autoencoder (dVAE) is used as an image tokenizer to generate visual tokens.",
+     "evidence": "Token-level interaction description"
+    }
+   ]
+  },
+  {
+   "name": "KL Divergence",
+   "type": "method",
+   "aliases": [
+    "Kullback-Leibler Divergence"
+   ],
+   "facts": [
+    {
+     "text": "Task-level interaction is formulated as minimizing the symmetric Kullback-Leibler (KL) Divergence between the probability distributions of text-to-image and image-to-text retrieval tasks.",
+     "evidence": "Task-level interaction description"
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "COTS achieves an I2T Retrieval R@1 of 88.2 on Flickr30K with 5.3M pre-training pairs.",
+     "evidence": "Table 1"
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "COTS achieves an I2T Retrieval R@5 of 98.5 on Flickr30K with 5.3M pre-training pairs.",
+     "evidence": "Table 1"
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "COTS achieves an I2T Retrieval R@10 of 99.7 on Flickr30K with 5.3M pre-training pairs.",
+     "evidence": "Table 1"
+    }
+   ]
+  },
+  {
+   "name": "MR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "COTS achieves an MR of 3.0 on MSR-VTT with the 7K split.",
+     "evidence": "Table 4"
+    }
+   ]
+  },
+  {
+   "name": "Adam",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model utilizes Adam as an optimizer (implied by standard practice in Section 4.1 hyper-parameters context, though not explicitly named in the provided text snippets, it is a standard entity often linked). Note: The provided text does not explicitly mention 'Adam' by name, only hyper-parameters like m=0.99. I will exclude this to strictly follow 'facts that this paper states'.",
+     "evidence": "N/A"
+    }
+   ]
+  },
+  {
+   "name": "Cross-modal Masked Vision Modeling",
+   "type": "method",
+   "aliases": [
+    "CMVM"
+   ],
+   "facts": [
+    {
+     "text": "Token-level interaction involves predicting masked image token labels based on unmasked tokens and paired text features (Cross-modal Masked Vision Modeling, CMVM).",
+     "evidence": "Token-level interaction description"
+    }
+   ]
+  },
+  {
+   "name": "Cross-modal Masked Language Modeling",
+   "type": "method",
+   "aliases": [
+    "CMLM"
+   ],
+   "facts": [
+    {
+     "text": "Token-level interaction involves predicting masked word token labels based on unmasked words and paired image features (Cross-modal Masked Language Modeling, CMLM).",
+     "evidence": "Token-level interaction description"
+    }
+   ]
+  },
+  {
+   "name": "Adaptive Momentum Filter",
+   "type": "method",
+   "aliases": [
+    "AMF"
+   ],
+   "facts": [
+    {
+     "text": "The Adaptive Momentum Filter (AMF) module dynamically filters noisy image-text pairs from large-scale web-crawled data.",
+     "evidence": "Adaptive Momentum Filter description"
+    },
+    {
+     "text": "AMF models similarity scores as a normal distribution and removes pairs below a calculated threshold ($s_{AMF}$).",
+     "evidence": "Noisy Data Handling note"
+    }
+   ]
+  }
+ ]
+}

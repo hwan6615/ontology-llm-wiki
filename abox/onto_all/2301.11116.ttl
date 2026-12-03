@@ -1,0 +1,55 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_230111116 a pwa:Paper ;
+    rdfs:label "Revisiting Temporal Modeling for CLIP-based Image-to-Video Knowledge Transferring" ;
+    pwa:proposes "Spatial-Temporal Auxiliary Network" ;
+    pwa:reports pwa:r230111116_0,
+        pwa:r230111116_1,
+        pwa:r230111116_2,
+        pwa:r230111116_3 .
+
+pwa:r230111116_0 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_backbone "CLIP-B/32" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=46.9" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "Test-1k-A" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" .
+
+pwa:r230111116_1 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_backbone "CLIP-B/32" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=49.0" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "Test-1k-A" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" .
+
+pwa:r230111116_2 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_backbone "CLIP-B/32" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=54.1" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "Test-1k-A" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" .
+
+pwa:r230111116_3 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_backbone "CLIP-B/32" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=46.6" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "Test-1k-A" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "3d-convolution" .
+

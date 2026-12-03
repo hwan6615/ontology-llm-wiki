@@ -1,0 +1,316 @@
+{
+ "proposed_method": {
+  "name": "Dual-Modal Attention-Enhanced Text-Video Retrieval with Triplet Partial Margin Contrastive Learning",
+  "aliases": [
+   "DMAE",
+   "NegNCE",
+   "TPM-CL"
+  ]
+ },
+ "records": [
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT-1kA",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/32",
+    "setting": "Ourswti",
+    "R@1": "46.9",
+    "R@5": "74.6",
+    "R@10": "84.2",
+    "MdR": "2.0",
+    "MeanR": "12.8",
+    "rsum": "205.7"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT-1kA",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/32",
+    "setting": "Oursti",
+    "R@1": "46.6",
+    "R@5": "75.0",
+    "R@10": "84.1",
+    "MdR": "2.0",
+    "MeanR": "13.3",
+    "rsum": "205.7"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT-1kA",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/16",
+    "setting": "Ourswti",
+    "R@1": "49.9",
+    "R@5": "75.8",
+    "R@10": "85.5",
+    "MdR": "2.0",
+    "MeanR": "12.5",
+    "rsum": "211.2"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT-1kA",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/16",
+    "setting": "Oursti",
+    "R@1": "49.3",
+    "R@5": "77.0",
+    "R@10": "85.9",
+    "MdR": "2.0",
+    "MeanR": "12.7",
+    "rsum": "212.2"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT-1kA",
+    "retrieval_direction": "video-to-text",
+    "backbone": "ViT-B/32",
+    "setting": "Ourswti",
+    "R@1": "46.2",
+    "R@5": "73.7",
+    "R@10": "84.2",
+    "MdR": "2.0",
+    "MeanR": "8.8",
+    "rsum": "204.1"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT-1kA",
+    "retrieval_direction": "video-to-text",
+    "backbone": "ViT-B/32",
+    "setting": "Oursti",
+    "R@1": "46.0",
+    "R@5": "74.7",
+    "R@10": "83.0",
+    "MdR": "2.0",
+    "MeanR": "9.5",
+    "rsum": "203.7"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT-1kA",
+    "retrieval_direction": "video-to-text",
+    "backbone": "ViT-B/16",
+    "setting": "Ourswti",
+    "R@1": "49.6",
+    "R@5": "76.3",
+    "R@10": "85.0",
+    "MdR": "2.0",
+    "MeanR": "8.5",
+    "rsum": "210.9"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT-1kA",
+    "retrieval_direction": "video-to-text",
+    "backbone": "ViT-B/16",
+    "setting": "Oursti",
+    "R@1": "47.9",
+    "R@5": "76.0",
+    "R@10": "85.1",
+    "MdR": "2.0",
+    "MeanR": "9.1",
+    "rsum": "209.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSVD",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/32",
+    "setting": "Ourswti",
+    "R@1": "46.9",
+    "R@5": "76.8",
+    "R@10": "85.6",
+    "MdR": "2.0",
+    "MeanR": "9.7",
+    "rsum": "209.3"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSVD",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/32",
+    "setting": "Oursti",
+    "R@1": "46.1",
+    "R@5": "76.4",
+    "R@10": "85.0",
+    "MdR": "2.0",
+    "MeanR": "10.1",
+    "rsum": "207.5"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDeMo",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/32",
+    "setting": "Ourswti",
+    "R@1": "46.7",
+    "R@5": "75.6",
+    "R@10": "84.0",
+    "MdR": "2.0",
+    "MeanR": "11.7",
+    "rsum": "206.3"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDeMo",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/32",
+    "setting": "Oursti",
+    "R@1": "45.2",
+    "R@5": "74.1",
+    "R@10": "84.3",
+    "MdR": "2.0",
+    "MeanR": "12.7",
+    "rsum": "203.6"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "ActivityNet",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/32",
+    "setting": "Ourswti",
+    "R@1": "44.9",
+    "R@5": "76.1",
+    "R@10": "86.5",
+    "MdR": "2.0",
+    "MeanR": "6.6",
+    "rsum": "207.5"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "ActivityNet",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/32",
+    "setting": "Oursti",
+    "R@1": "44.8",
+    "R@5": "74.4",
+    "R@10": "85.1",
+    "MdR": "2.0",
+    "MeanR": "7.4",
+    "rsum": "204.3"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT-1kA",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/32",
+    "setting": "Ours with DSL",
+    "R@1": "51.7",
+    "R@5": "77.6",
+    "R@10": "86.2",
+    "MdR": "1.0",
+    "MeanR": "11.4",
+    "rsum": "215.5"
+   },
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT-1kA",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/16",
+    "setting": "Ours with DSL",
+    "R@1": "55.5",
+    "R@5": "79.4",
+    "R@10": "87.1",
+    "MdR": "1.0",
+    "MeanR": "10.0",
+    "rsum": "222.0"
+   },
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSVD",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/32",
+    "setting": "Ours with DSL",
+    "R@1": "48.7",
+    "R@5": "78.4",
+    "R@10": "86.3",
+    "MdR": "2.0",
+    "MeanR": "9.8",
+    "rsum": "213.4"
+   },
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDeMo",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/32",
+    "setting": "Ours with DSL",
+    "R@1": "52.7",
+    "R@5": "79.3",
+    "R@10": "86.6",
+    "MdR": "1.0",
+    "MeanR": "10.5",
+    "rsum": "218.6"
+   },
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "ActivityNet",
+    "retrieval_direction": "text-to-video",
+    "backbone": "ViT-B/32",
+    "setting": "Ours with DSL",
+    "R@1": "53.4",
+    "R@5": "80.7",
+    "R@10": "89.2",
+    "MdR": "1.0",
+    "MeanR": "5.3",
+    "rsum": "223.3"
+   },
+   "evidence": "Table 9"
+  }
+ ]
+}

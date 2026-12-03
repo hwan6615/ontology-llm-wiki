@@ -1,0 +1,286 @@
+{
+ "proposed_method": {
+  "name": "Cap4Video",
+  "aliases": []
+ },
+ "entities": [
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The system uses a zero-shot video captioner based on frozen CLIP to generate multiple captions for each video.",
+     "evidence": "Section 2.3 (Caption Generation)"
+    },
+    {
+     "text": "The visual encoder used in Cap4Video is CLIP ViT-B/32 or ViT-B/16.",
+     "evidence": "Notes - Implementation Details"
+    }
+   ]
+  },
+  {
+   "name": "GPT-2",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The system uses a zero-shot video captioner based on frozen GPT-2 to generate multiple captions for each video.",
+     "evidence": "Section 2.3 (Caption Generation)"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/32",
+   "type": "model",
+   "aliases": [
+    "Mean"
+   ],
+   "facts": [
+    {
+     "text": "Cap4Video achieves R@1 of 51.4% on MSR-VTT using ViT-B/32 as the backbone.",
+     "evidence": "Table 2 (MSR-VTT)"
+    },
+    {
+     "text": "Cap4Video achieves R@1 of 52.0% on DiDeMo using ViT-B/32 as the backbone.",
+     "evidence": "Table 1 (DiDeMo)"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/16",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Cap4Video achieves R@1 of 66.6% on VATEX using ViT-B/16 as the backbone.",
+     "evidence": "Table 4 (VATEX)"
+    },
+    {
+     "text": "Cap4Video achieves R@1 of 51.8% on MSVD using ViT-B/16 as the backbone.",
+     "evidence": "Table 3 (MSVD)"
+    }
+   ]
+  },
+  {
+   "name": "Adam",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model uses an Adam optimizer for training.",
+     "evidence": "Notes - Implementation Details"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [
+    "Microsoft Research Video to Text"
+   ],
+   "facts": [
+    {
+     "text": "Cap4Video is evaluated on the 1K-A (Test) split of MSR-VTT.",
+     "evidence": "Table 2 (MSR-VTT)"
+    },
+    {
+     "text": "Training includes the Training-9K set of MSR-VTT.",
+     "evidence": "Notes - Training Data"
+    }
+   ]
+  },
+  {
+   "name": "VATEX",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Cap4Video is evaluated on the Test split of VATEX containing 1,500 videos.",
+     "evidence": "Table 4 (VATEX)"
+    },
+    {
+     "text": "Training includes approximately 26K videos of VATEX.",
+     "evidence": "Notes - Training Data"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "Cap4Video is evaluated on the Test split of MSVD containing 670 videos.",
+     "evidence": "Table 3 (MSVD)"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [
+    "Dialogue for Dense Video Description"
+   ],
+   "facts": [
+    {
+     "text": "Cap4Video is evaluated on the Test split of DiDeMo (1K-A equivalent).",
+     "evidence": "Table 1 (DiDeMo)"
+    },
+    {
+     "text": "Training includes specific splits of DiDeMo as described in Section 3.1.",
+     "evidence": "Notes - Training Data"
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [
+    "Recall at 1"
+   ],
+   "facts": [
+    {
+     "text": "Cap4Video achieves an R@1 of 51.4% on MSR-VTT Text-to-Video retrieval.",
+     "evidence": "Table 2 (MSR-VTT)"
+    },
+    {
+     "text": "Cap4Video achieves an R@1 of 66.6% on VATEX Text-to-Video retrieval.",
+     "evidence": "Table 4 (VATEX)"
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Cap4Video achieves an R@5 of 75.7% on MSR-VTT Text-to-Video retrieval.",
+     "evidence": "Table 2 (MSR-VTT)"
+    },
+    {
+     "text": "Cap4Video achieves an R@5 of 93.1% on VATEX Text-to-Video retrieval.",
+     "evidence": "Table 4 (VATEX)"
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Cap4Video achieves an R@10 of 83.9% on MSR-VTT Text-to-Video retrieval.",
+     "evidence": "Table 2 (MSR-VTT)"
+    },
+    {
+     "text": "Cap4Video achieves an R@10 of 97.0% on VATEX Text-to-Video retrieval.",
+     "evidence": "Table 4 (VATEX)"
+    }
+   ]
+  },
+  {
+   "name": "MdR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Cap4Video achieves an MdR of 1.0 on MSR-VTT Text-to-Video retrieval.",
+     "evidence": "Table 2 (MSR-VTT)"
+    },
+    {
+     "text": "Cap4Video achieves an MdR of 1.0 on VATEX Text-to-Video retrieval.",
+     "evidence": "Table 4 (VATEX)"
+    }
+   ]
+  },
+  {
+   "name": "MnR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Cap4Video achieves an MnR of 12.4 on MSR-VTT Text-to-Video retrieval.",
+     "evidence": "Table 2 (MSR-VTT)"
+    },
+    {
+     "text": "Cap4Video achieves an MnR of 2.7 on VATEX Video-to-Text retrieval.",
+     "evidence": "Table 4 (VATEX)"
+    }
+   ]
+  },
+  {
+   "name": "Cross-attention",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Cross Transformer is one of the four strategies used for intermediate feature interaction between video frame embeddings and global caption embeddings.",
+     "evidence": "Section 2.3 (Intermediate Feature Interaction)"
+    }
+   ]
+  },
+  {
+   "name": "Co-attention Transformer",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Co-attention Transformer is one of the four strategies used for intermediate feature interaction between video frame embeddings and global caption embeddings.",
+     "evidence": "Section 2.3 (Intermediate Feature Interaction)"
+    }
+   ]
+  },
+  {
+   "name": "MLP",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "MLP is one of the four strategies used for intermediate feature interaction between video frame embeddings and global caption embeddings.",
+     "evidence": "Section 2.3 (Intermediate Feature Interaction)"
+    }
+   ]
+  },
+  {
+   "name": "Sum",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Sum is one of the four strategies used for intermediate feature interaction between video frame embeddings and global caption embeddings.",
+     "evidence": "Section 2.3 (Intermediate Feature Interaction)"
+    }
+   ]
+  },
+  {
+   "name": "Cosine similarity",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The output score fusion mechanism calculates cosine similarity between the aggregated caption embedding and the query embedding.",
+     "evidence": "Section 2.3 (Output Score Fusion)"
+    }
+   ]
+  },
+  {
+   "name": "Zero-shot video captioning",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The framework leverages auxiliary captions generated by zero-shot video captioning models.",
+     "evidence": "Summary"
+    },
+    {
+     "text": "The zero-shot video captioner generates up to 30 captions per video using frame sampling at 3 FPS and iterative generation.",
+     "evidence": "Notes - Caption Generation"
+    }
+   ]
+  }
+ ]
+}

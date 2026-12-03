@@ -1,0 +1,7 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_210408860 a pwa:Paper ;
+    rdfs:label "CLIP4Clip: An Empirical Study of CLIP for End to End Video Clip Retrieval" ;
+    pwa:proposes "CLIP4Clip" .
+

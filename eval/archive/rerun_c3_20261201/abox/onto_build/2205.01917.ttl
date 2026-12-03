@@ -1,0 +1,743 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_220501917 a pwa:Paper ;
+    rdfs:label "CoCa: Contrastive Captioners are Image-Text Foundation Models" ;
+    pwa:proposes "Contrastive Captioners" ;
+    pwa:reports pwa:r220501917_0,
+        pwa:r220501917_1,
+        pwa:r220501917_10,
+        pwa:r220501917_11,
+        pwa:r220501917_12,
+        pwa:r220501917_13,
+        pwa:r220501917_14,
+        pwa:r220501917_15,
+        pwa:r220501917_16,
+        pwa:r220501917_17,
+        pwa:r220501917_18,
+        pwa:r220501917_19,
+        pwa:r220501917_2,
+        pwa:r220501917_20,
+        pwa:r220501917_21,
+        pwa:r220501917_22,
+        pwa:r220501917_23,
+        pwa:r220501917_24,
+        pwa:r220501917_25,
+        pwa:r220501917_26,
+        pwa:r220501917_27,
+        pwa:r220501917_28,
+        pwa:r220501917_29,
+        pwa:r220501917_3,
+        pwa:r220501917_30,
+        pwa:r220501917_31,
+        pwa:r220501917_32,
+        pwa:r220501917_33,
+        pwa:r220501917_34,
+        pwa:r220501917_35,
+        pwa:r220501917_36,
+        pwa:r220501917_37,
+        pwa:r220501917_38,
+        pwa:r220501917_39,
+        pwa:r220501917_4,
+        pwa:r220501917_40,
+        pwa:r220501917_41,
+        pwa:r220501917_42,
+        pwa:r220501917_43,
+        pwa:r220501917_44,
+        pwa:r220501917_45,
+        pwa:r220501917_46,
+        pwa:r220501917_5,
+        pwa:r220501917_6,
+        pwa:r220501917_7,
+        pwa:r220501917_8,
+        pwa:r220501917_9 .
+
+pwa:r220501917_0 a pwa:Record,
+        pwa:k_methoddescription ;
+    pwa:evidence "Abstract" ;
+    pwa:p_aliases "CoCa" ;
+    pwa:p_architecture "modified encoder-decoder where the decoder is decoupled into unimodal and multimodal parts" ;
+    pwa:p_description "a minimalist design to pretrain an image-text encoder-decoder foundation model jointly with contrastive loss and captioning loss" ;
+    pwa:p_name "Contrastive Captioners" ;
+    pwa:p_objectives "contrastive loss between unimodal image and text embeddings plus captioning loss on multimodal decoder outputs" ;
+    pwa:p_trainingdata "web-scale alt-text data and annotated images (JFT-3B, ALIGN)" .
+
+pwa:r220501917_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ImageNet" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Image classification" ;
+    pwa:p_top1accuracy 90.6 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "Moments-in-Time" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Video action recognition" ;
+    pwa:p_top1accuracy 49.0 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_11 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "Flickr30K" ;
+    pwa:p_r1 89.8 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "1K test set" ;
+    pwa:p_task "Zero-shot image-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_12 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "Flickr30K" ;
+    pwa:p_r5 98.8 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "1K test set" ;
+    pwa:p_task "Zero-shot image-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_13 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "Flickr30K" ;
+    pwa:p_r10 99.8 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "1K test set" ;
+    pwa:p_task "Zero-shot image-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_14 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "Flickr30K" ;
+    pwa:p_r1 63.8 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "1K test set" ;
+    pwa:p_task "Zero-shot image-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_15 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "Flickr30K" ;
+    pwa:p_r5 84.7 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "1K test set" ;
+    pwa:p_task "Zero-shot image-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_16 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "Flickr30K" ;
+    pwa:p_r10 90.7 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "1K test set" ;
+    pwa:p_task "Zero-shot image-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_17 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSCOCO" ;
+    pwa:p_r1 63.8 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "5K test set" ;
+    pwa:p_task "Zero-shot image-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_18 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSCOCO" ;
+    pwa:p_r5 93.7 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "5K test set" ;
+    pwa:p_task "Zero-shot image-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_19 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSCOCO" ;
+    pwa:p_r10 96.8 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "5K test set" ;
+    pwa:p_task "Zero-shot image-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ImageNet" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Image classification" ;
+    pwa:p_top1accuracy 91.0 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_20 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSCOCO" ;
+    pwa:p_r1 47.5 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "5K test set" ;
+    pwa:p_task "Zero-shot image-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_21 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSCOCO" ;
+    pwa:p_r5 72.4 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "5K test set" ;
+    pwa:p_task "Zero-shot image-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_22 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSCOCO" ;
+    pwa:p_r10 80.9 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "5K test set" ;
+    pwa:p_task "Zero-shot image-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_23 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ImageNet" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Zero-shot image classification" ;
+    pwa:p_top1accuracy 86.3 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_24 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ImageNet-A" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Zero-shot image classification" ;
+    pwa:p_top1accuracy 90.2 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_25 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ImageNet-R" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Zero-shot image classification" ;
+    pwa:p_top1accuracy 96.5 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_26 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ImageNet-V2" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Zero-shot image classification" ;
+    pwa:p_top1accuracy 80.7 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_27 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ImageNet-Sketch" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Zero-shot image classification" ;
+    pwa:p_top1accuracy 77.6 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_28 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ObjectNet" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Zero-shot image classification" ;
+    pwa:p_top1accuracy 82.7 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_29 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSR-VTT Full" ;
+    pwa:p_r1 30.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test set (subset of publicly available videos)" ;
+    pwa:p_task "Zero-shot video-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "Kinetics-400" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Video action recognition" ;
+    pwa:p_top1accuracy 88.0 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_30 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSR-VTT Full" ;
+    pwa:p_r5 52.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test set (subset of publicly available videos)" ;
+    pwa:p_task "Zero-shot video-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_31 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSR-VTT Full" ;
+    pwa:p_r10 61.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test set (subset of publicly available videos)" ;
+    pwa:p_task "Zero-shot video-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_32 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSR-VTT Full" ;
+    pwa:p_r1 49.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test set (subset of publicly available videos)" ;
+    pwa:p_task "Zero-shot video-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_33 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSR-VTT Full" ;
+    pwa:p_r5 73.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test set (subset of publicly available videos)" ;
+    pwa:p_task "Zero-shot video-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_34 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSR-VTT Full" ;
+    pwa:p_r10 81.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test set (subset of publicly available videos)" ;
+    pwa:p_task "Zero-shot video-text retrieval" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_35 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_accuracy 82.3 ;
+    pwa:p_dataset "VQA v2" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "test-dev" ;
+    pwa:p_task "Multimodal understanding" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_36 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_accuracy 82.3 ;
+    pwa:p_dataset "SNLI-VE" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "test-std" ;
+    pwa:p_task "Multimodal understanding" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_37 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_accuracy 87.0 ;
+    pwa:p_dataset "NLVR2" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "dev" ;
+    pwa:p_task "Multimodal understanding" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_38 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_accuracy 87.1 ;
+    pwa:p_dataset "NLVR2" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "test-p" ;
+    pwa:p_task "Multimodal understanding" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_39 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_b4 40.9 ;
+    pwa:p_dataset "MSCOCO" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "Karpathy-test" ;
+    pwa:p_task "Image captioning" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "Kinetics-600" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Video action recognition" ;
+    pwa:p_top1accuracy 88.5 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_40 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "MSCOCO" ;
+    pwa:p_meteor 33.9 ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "Karpathy-test" ;
+    pwa:p_task "Image captioning" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_41 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_cider 143.6 ;
+    pwa:p_dataset "MSCOCO" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "Karpathy-test" ;
+    pwa:p_task "Image captioning" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_42 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "MSCOCO" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_spice 24.7 ;
+    pwa:p_split "Karpathy-test" ;
+    pwa:p_task "Image captioning" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_43 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_cider 122.4 ;
+    pwa:p_dataset "NoCaps" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "validation" ;
+    pwa:p_task "Image captioning" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_44 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "NoCaps" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_spice 15.5 ;
+    pwa:p_split "validation" ;
+    pwa:p_task "Image captioning" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_45 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_cider 120.6 ;
+    pwa:p_dataset "NoCaps" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Image captioning" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_46 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "NoCaps" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_spice 15.5 ;
+    pwa:p_split "test" ;
+    pwa:p_task "Image captioning" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "Kinetics-700" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Video action recognition" ;
+    pwa:p_top1accuracy 81.1 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "Moments-in-Time" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "frozen encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Video action recognition" ;
+    pwa:p_top1accuracy 47.4 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "Kinetics-400" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Video action recognition" ;
+    pwa:p_top1accuracy 88.9 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "Kinetics-600" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Video action recognition" ;
+    pwa:p_top1accuracy 89.4 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220501917_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "Kinetics-700" ;
+    pwa:p_retrievaldirection "N/A" ;
+    pwa:p_setting "finetuned encoder" ;
+    pwa:p_split "test" ;
+    pwa:p_task "Video action recognition" ;
+    pwa:p_top1accuracy 82.7 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+

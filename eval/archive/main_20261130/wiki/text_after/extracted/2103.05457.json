@@ -1,0 +1,273 @@
+{
+ "proposed_method": {
+  "name": "Partial Order Contrastive Loss",
+  "aliases": [
+   "PO loss",
+   "quadruplet-based partial order loss"
+  ]
+ },
+ "entities": [
+  {
+   "name": "Rudder",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "It is a multilingual video-text retrieval dataset containing instructional videos with audio narrations and textual captions in six Indian languages.",
+     "evidence": "Summary"
+    },
+    {
+     "text": "The dataset consists of 3272 videos with audio narrations in Marathi, Hindi, English, Tamil, Kannada, Malayalam, and Telugu.",
+     "evidence": "Notes - Dataset Composition"
+    },
+    {
+     "text": "Approximately 75% of videos share the same visual content but have aligned audio tracks across languages.",
+     "evidence": "Notes - Dataset Composition"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper evaluates the proposed method on this existing benchmark using 1 caption per video.",
+     "evidence": "Results - MSR-VTT Dataset (1 Caption per Video)"
+    },
+    {
+     "text": "It is used as a baseline comparison for Text-to-Video and Video-to-Text retrieval tasks.",
+     "evidence": "Results - MSR-VTT Dataset (1 Caption per Video)"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper evaluates the proposed method on this existing benchmark.",
+     "evidence": "Results - DiDeMo Dataset"
+    },
+    {
+     "text": "It is used as a baseline comparison for Text-to-Video and Video-to-Text retrieval tasks.",
+     "evidence": "Results - DiDeMo Dataset"
+    }
+   ]
+  },
+  {
+   "name": "Charades-STA",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper evaluates the proposed method on this existing benchmark.",
+     "evidence": "Results - Charades-STA Dataset"
+    },
+    {
+     "text": "It is used as a baseline comparison for Text-to-Video and Video-to-Text retrieval tasks.",
+     "evidence": "Results - Charades-STA Dataset"
+    }
+   ]
+  },
+  {
+   "name": "Optimal Transport",
+   "type": "method",
+   "aliases": [
+    "OT loss"
+   ],
+   "facts": [
+    {
+     "text": "The paper evaluates an Optimal Transport (OT) loss variant using the same augmented supervision as the proposed method.",
+     "evidence": "Proposed method"
+    },
+    {
+     "text": "It is compared against other baselines like Max-Margin, Triplet, and Distance-Weighted losses.",
+     "evidence": "Notes - Baseline Comparison"
+    }
+   ]
+  },
+  {
+   "name": "Max-Margin",
+   "type": "method",
+   "aliases": [
+    "MM"
+   ],
+   "facts": [
+    {
+     "text": "The proposed Partial Order loss is compared against Max-Margin (MM) as a baseline.",
+     "evidence": "Notes - Baseline Comparison"
+    },
+    {
+     "text": "Wilcoxon's signed-rank tests show statistical significance for PO over MM across experiments.",
+     "evidence": "Notes - Significance Testing"
+    }
+   ]
+  },
+  {
+   "name": "Triplet",
+   "type": "method",
+   "aliases": [
+    "triplet loss"
+   ],
+   "facts": [
+    {
+     "text": "The proposed method consistently outperforms standard triplet losses on Rudder and existing benchmarks.",
+     "evidence": "Summary"
+    },
+    {
+     "text": "It is listed as a baseline comparison against the proposed Partial Order loss.",
+     "evidence": "Notes - Baseline Comparison"
+    }
+   ]
+  },
+  {
+   "name": "Distance-Weighted",
+   "type": "method",
+   "aliases": [
+    "DW"
+   ],
+   "facts": [
+    {
+     "text": "The proposed method is compared against Distance-Weighted (DW) as a baseline.",
+     "evidence": "Notes - Baseline Comparison"
+    }
+   ]
+  },
+  {
+   "name": "Hard Negative",
+   "type": "method",
+   "aliases": [
+    "HN"
+   ],
+   "facts": [
+    {
+     "text": "The proposed method is compared against Hard Negative (HN) as a baseline.",
+     "evidence": "Notes - Baseline Comparison"
+    }
+   ]
+  },
+  {
+   "name": "S2VT",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The proposed method is compared against S2VT as a baseline.",
+     "evidence": "Notes - Baseline Comparison"
+    }
+   ]
+  },
+  {
+   "name": "FSE",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The proposed method is compared against FSE as a baseline.",
+     "evidence": "Notes - Baseline Comparison"
+    }
+   ]
+  },
+  {
+   "name": "Noun-Verb heuristic",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Partial pairs are sampled heuristically via a Noun-Verb heuristic to define the overlap zone.",
+     "evidence": "Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Wilcoxon's signed-rank test",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "This test shows statistical significance ($p < 0.0001$) for PO over MM across experiments.",
+     "evidence": "Notes - Significance Testing"
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "This metric is reported for Text-to-Video and Video-to-Text retrieval directions on the Rudder dataset.",
+     "evidence": "Results - Rudder Dataset (Human Annotated)"
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "This metric is reported for Text-to-Video and Video-to-Text retrieval directions on the Rudder dataset.",
+     "evidence": "Results - Rudder Dataset (Human Annotated)"
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "This metric is reported for Text-to-Video and Video-to-Text retrieval directions on the Rudder dataset.",
+     "evidence": "Results - Rudder Dataset (Human Annotated)"
+    }
+   ]
+  },
+  {
+   "name": "R@50",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "This metric is reported for Text-to-Video and Video-to-Text retrieval directions on the Rudder dataset.",
+     "evidence": "Results - Rudder Dataset (Human Annotated)"
+    }
+   ]
+  },
+  {
+   "name": "MdR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "This metric is reported for Text-to-Video and Video-to-Text retrieval directions on the Rudder dataset.",
+     "evidence": "Results - Rudder Dataset (Human Annotated)"
+    }
+   ]
+  },
+  {
+   "name": "MnR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "This metric is reported for Text-to-Video and Video-to-Text retrieval directions on the Rudder dataset.",
+     "evidence": "Results - Rudder Dataset (Human Annotated)"
+    }
+   ]
+  },
+  {
+   "name": "Marathi",
+   "type": "language",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "It is one of the six Indian languages included in the Rudder dataset.",
+     "evidence": "Summary"
+    }
+   ]
+  }
+ ]
+}

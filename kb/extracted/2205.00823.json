@@ -1,0 +1,460 @@
+{
+ "data": {
+  "proposed_method": {
+   "name": "CenterCLIP",
+   "aliases": []
+  },
+  "builds_on": [
+   {
+    "name": "CLIP",
+    "evidence": "Our method, coined as CenterCLIP, surpasses existing state-of-the-art by a large margin on typical text-video benchmarks, while reducing the training memory cost by 35% and accelerating the inference speed by 14% at the best case.",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CLIP4clip",
+    "evidence": "Following CLIP4clip (Luo et al., 2021), we transfer the knowledge of CLIP to the text-video retrieval task in this work.",
+    "cites": [],
+    "title": null
+   }
+  ],
+  "compared_with": [
+   {
+    "name": "CE (Liu et al., 2019)",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "TT-CE+ (Croitoru et al., 2021)",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "Frozen in Time (Bain et al., 2021)",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CLIP zero-shot",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CLIP4clip (meanP) (Luo et al., 2021)",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CLIP4clip (seqTransf)",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (spectral, B_{6}-4,49 )",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (spectral, B_{6}-3,49 )",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "baseline (CLIP4clip (meanP), ViT-B/16)",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+    "where": "Table 1",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "FSE (Zhang et al., 2018)",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CE (Liu et al., 2019)",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CMGSD (He et al., 2021)",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "MMT (Gabeur et al., 2020)",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "TT-CE+ (Croitoru et al., 2021)",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "T2VLAD (Wang et al., 2021b)",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "SSB (Patrick et al., 2020)",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CLIP zero-shot",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CLIP4clip (meanP) (Luo et al., 2021)",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CLIP4clip (seqTransf)",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-{15},49 )",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-{12},49 )",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (spectral, B_{6}-{20},49 )",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (spectral, B_{6}-{15},49 )",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-{15},160 , ViT-B/16)",
+    "where": "Table 2",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CLIP4clip (meanP) (Luo et al., 2021)",
+    "where": "Table 3",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CLIP4clip (seqTransf)",
+    "where": "Table 3",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "where": "Table 3",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+    "where": "Table 3",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+    "where": "Table 3",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (spectral, B_{6}-4,49 )",
+    "where": "Table 3",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (spectral, B_{6}-3,49 )",
+    "where": "Table 3",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "baseline (CLIP4clip (meanP), ViT-B/16)",
+    "where": "Table 3",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+    "where": "Table 3",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "ActBERT (Zhu and Yang, 2020)",
+    "where": "Table 3",
+    "cites": [],
+    "title": null
+   },
+   {
+    "name": "JSFusion (Yu et al., 2018)",
+    "where": "Table 3",
+    "cites": [],
+    "title": null
+   }
+  ],
+  "components": [
+   {
+    "name": "CLIP",
+    "evidence": "During training, our model is initialized from the pre-trained weight of CLIP."
+   }
+  ],
+  "results": []
+ },
+ "raw": {
+  "proposed_method": {
+   "name": "CenterCLIP",
+   "aliases": []
+  },
+  "builds_on": [
+   {
+    "name": "CLIP",
+    "evidence": "Our method, coined as CenterCLIP, surpasses existing state-of-the-art by a large margin on typical text-video benchmarks, while reducing the training memory cost by 35% and accelerating the inference speed by 14% at the best case."
+   },
+   {
+    "name": "CLIP4clip",
+    "evidence": "Following CLIP4clip (Luo et al., 2021), we transfer the knowledge of CLIP to the text-video retrieval task in this work."
+   }
+  ],
+  "compared_with": [
+   {
+    "name": "CE (Liu et al., 2019)",
+    "where": "Table 1"
+   },
+   {
+    "name": "TT-CE+ (Croitoru et al., 2021)",
+    "where": "Table 1"
+   },
+   {
+    "name": "Frozen in Time (Bain et al., 2021)",
+    "where": "Table 1"
+   },
+   {
+    "name": "CLIP zero-shot",
+    "where": "Table 1"
+   },
+   {
+    "name": "CLIP4clip (meanP) (Luo et al., 2021)",
+    "where": "Table 1"
+   },
+   {
+    "name": "CLIP4clip (seqTransf)",
+    "where": "Table 1"
+   },
+   {
+    "name": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "where": "Table 1"
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+    "where": "Table 1"
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+    "where": "Table 1"
+   },
+   {
+    "name": "CenterCLIP (spectral, B_{6}-4,49 )",
+    "where": "Table 1"
+   },
+   {
+    "name": "CenterCLIP (spectral, B_{6}-3,49 )",
+    "where": "Table 1"
+   },
+   {
+    "name": "baseline (CLIP4clip (meanP), ViT-B/16)",
+    "where": "Table 1"
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+    "where": "Table 1"
+   },
+   {
+    "name": "FSE (Zhang et al., 2018)",
+    "where": "Table 2"
+   },
+   {
+    "name": "CE (Liu et al., 2019)",
+    "where": "Table 2"
+   },
+   {
+    "name": "CMGSD (He et al., 2021)",
+    "where": "Table 2"
+   },
+   {
+    "name": "MMT (Gabeur et al., 2020)",
+    "where": "Table 2"
+   },
+   {
+    "name": "TT-CE+ (Croitoru et al., 2021)",
+    "where": "Table 2"
+   },
+   {
+    "name": "T2VLAD (Wang et al., 2021b)",
+    "where": "Table 2"
+   },
+   {
+    "name": "SSB (Patrick et al., 2020)",
+    "where": "Table 2"
+   },
+   {
+    "name": "CLIP zero-shot",
+    "where": "Table 2"
+   },
+   {
+    "name": "CLIP4clip (meanP) (Luo et al., 2021)",
+    "where": "Table 2"
+   },
+   {
+    "name": "CLIP4clip (seqTransf)",
+    "where": "Table 2"
+   },
+   {
+    "name": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "where": "Table 2"
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-{15},49 )",
+    "where": "Table 2"
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-{12},49 )",
+    "where": "Table 2"
+   },
+   {
+    "name": "CenterCLIP (spectral, B_{6}-{20},49 )",
+    "where": "Table 2"
+   },
+   {
+    "name": "CenterCLIP (spectral, B_{6}-{15},49 )",
+    "where": "Table 2"
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-{15},160 , ViT-B/16)",
+    "where": "Table 2"
+   },
+   {
+    "name": "CLIP4clip (meanP) (Luo et al., 2021)",
+    "where": "Table 3"
+   },
+   {
+    "name": "CLIP4clip (seqTransf)",
+    "where": "Table 3"
+   },
+   {
+    "name": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "where": "Table 3"
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+    "where": "Table 3"
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+    "where": "Table 3"
+   },
+   {
+    "name": "CenterCLIP (spectral, B_{6}-4,49 )",
+    "where": "Table 3"
+   },
+   {
+    "name": "CenterCLIP (spectral, B_{6}-3,49 )",
+    "where": "Table 3"
+   },
+   {
+    "name": "baseline (CLIP4clip (meanP), ViT-B/16)",
+    "where": "Table 3"
+   },
+   {
+    "name": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+    "where": "Table 3"
+   },
+   {
+    "name": "ActBERT (Zhu and Yang, 2020)",
+    "where": "Table 3"
+   },
+   {
+    "name": "JSFusion (Yu et al., 2018)",
+    "where": "Table 3"
+   }
+  ],
+  "components": [
+   {
+    "name": "CLIP",
+    "evidence": "During training, our model is initialized from the pre-trained weight of CLIP."
+   }
+  ],
+  "results": []
+ },
+ "blanked": [],
+ "bib_entries": 13,
+ "retries": 0,
+ "output_tokens": 1297
+}

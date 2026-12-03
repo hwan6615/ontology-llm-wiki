@@ -1,0 +1,396 @@
+{
+ "proposed_method": {
+  "name": "Masked Contrastive Pre-Training",
+  "aliases": [
+   "MAC"
+  ]
+ },
+ "entities": [
+  {
+   "name": "MSR-VTT",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports Text-to-Video Retrieval results on MSR-VTT using a 1k-A test split.",
+     "evidence": "Table 1 caption and row description."
+    },
+    {
+     "text": "MAC achieves an R@1 of 38.9, R@5 of 63.1, R@10 of 73.9, and MedR of 3.0 on MSR-VTT.",
+     "evidence": "Table 1, row 'Ours (MAC)'."
+    },
+    {
+     "text": "The method uses CC3M and WebVid2M as pre-training datasets for the MSR-VTT results.",
+     "evidence": "Table 1 column 'PT Dataset'."
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports results on MSVD with a 10s clip duration.",
+     "evidence": "Table 2 column header 'MSVD(10s)'."
+    },
+    {
+     "text": "MAC achieves an R@1 of 36.9, R@5 of 65.1, and R@10 of 75.7 on MSVD.",
+     "evidence": "Table 2, row 'Ours (MAC)', columns under MSVD(10s)."
+    },
+    {
+     "text": "The method uses CC3M and WebVid2M as pre-training datasets for the MSVD results.",
+     "evidence": "Table 2 column 'PT Config'."
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports results on ActivityNet with 180s clip duration.",
+     "evidence": "Table 2 column header 'ActivityNet(180s)'."
+    },
+    {
+     "text": "MAC achieves an R@1 of 30.6, R@5 of 60.5, and R@10 of 74.7 on ActivityNet.",
+     "evidence": "Table 2, row 'Ours (MAC)', columns under ActivityNet(180s)."
+    },
+    {
+     "text": "The retrieval task is Paragraph-to-Video using concatenated captions.",
+     "evidence": "Section 'Conditions' under Table 2."
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports results on DiDeMo with 28s clip duration.",
+     "evidence": "Table 2 column header 'DiDeMo(28s)'."
+    },
+    {
+     "text": "MAC achieves an R@1 of 36.7, R@5 of 64.5, and R@10 of 75.3 on DiDeMo.",
+     "evidence": "Table 2, row 'Ours (MAC)', columns under DiDeMo(28s)."
+    },
+    {
+     "text": "The retrieval task is Paragraph-to-Video using concatenated captions.",
+     "evidence": "Section 'Conditions' under Table 2."
+    }
+   ]
+  },
+  {
+   "name": "Flickr30k",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports Text-to-Image Retrieval results on Flickr30k.",
+     "evidence": "Section header 'Text-to-Image Retrieval on Flickr30k'."
+    },
+    {
+     "text": "MAC achieves an R@1 of 79.3, R@5 of 94.7, and R@10 of 97.2 on Flickr30k.",
+     "evidence": "Table 3, row 'Ours (MAC)'."
+    },
+    {
+     "text": "The method treats the image as a single-frame video for this task.",
+     "evidence": "Section 'Notes', bullet point 'Omnivorous Capability'."
+    }
+   ]
+  },
+  {
+   "name": "CC3M",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CC3M is used as a pre-training dataset for the MAC method.",
+     "evidence": "Table 1 column 'PT Dataset'."
+    },
+    {
+     "text": "CC3M is also listed in the pre-training configuration for ActivityNet and DiDeMo results.",
+     "evidence": "Table 2 column 'PT Config'."
+    },
+    {
+     "text": "CC3M is used as a pre-training dataset for Flickr30k results.",
+     "evidence": "Table 3 column 'PT Dataset'."
+    }
+   ]
+  },
+  {
+   "name": "WebVid2M",
+   "type": "Dataset",
+   "aliases": [
+    "WV2M"
+   ],
+   "facts": [
+    {
+     "text": "WebVid2M is used as a pre-training dataset for the MAC method.",
+     "evidence": "Table 1 column 'PT Dataset'."
+    },
+    {
+     "text": "WebVid2M is also listed in the pre-training configuration for ActivityNet and DiDeMo results.",
+     "evidence": "Table 2 column 'PT Config'."
+    },
+    {
+     "text": "WebVid2M (abbreviated as WV2M) is used as a pre-training dataset for Flickr30k results.",
+     "evidence": "Table 3 column 'PT Dataset'."
+    }
+   ]
+  },
+  {
+   "name": "DistilBERT",
+   "type": "Model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The text encoder in the MAC framework uses DistilBERT.",
+     "evidence": "Section 'Proposed method', bullet point 'Dual-stream Encoder'."
+    },
+    {
+     "text": "DistilBERT is trained on Wikipedia and Toronto Book Corpus.",
+     "evidence": "Section 'Notes', bullet point 'Architecture'."
+    },
+    {
+     "text": "The text encoder processes masked text tokens for contrastive alignment.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'."
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/16",
+   "type": "Model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The video encoder is initialized with ViT-B/16 pretrained on ImageNet-21k.",
+     "evidence": "Section 'Notes', bullet point 'Architecture'."
+    },
+    {
+     "text": "The video encoder uses a divided space-time self-attention architecture.",
+     "evidence": "Section 'Proposed method', bullet point 'Dual-stream Encoder'."
+    },
+    {
+     "text": "The video encoder processes visible regions after high-ratio masking.",
+     "evidence": "Section 'Proposed method', bullet point 'Video Masking'."
+    }
+   ]
+  },
+  {
+   "name": "InfoNCE",
+   "type": "Method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "A contrastive loss (InfoNCE) is applied to align paired masked views.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'."
+    },
+    {
+     "text": "The loss pulls paired masked video patches and text tokens together.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'."
+    },
+    {
+     "text": "The loss pushes unpaired samples apart in the shared feature space.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'."
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "Metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports R@1 scores for MSR-VTT, ActivityNet, DiDeMo, and MSVD.",
+     "evidence": "Table 1 and Table 2 columns."
+    },
+    {
+     "text": "MAC achieves an R@1 of 38.9 on MSR-VTT.",
+     "evidence": "Table 1, row 'Ours (MAC)', column 'R@1 ↑'."
+    },
+    {
+     "text": "MAC achieves an R@1 of 79.3 on Flickr30k.",
+     "evidence": "Table 3, row 'Ours (MAC)', column 'R@1 ↑'."
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "Metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports R@5 scores for MSR-VTT, ActivityNet, DiDeMo, and MSVD.",
+     "evidence": "Table 1 and Table 2 columns."
+    },
+    {
+     "text": "MAC achieves an R@5 of 63.1 on MSR-VTT.",
+     "evidence": "Table 1, row 'Ours (MAC)', column 'R@5 ↑'."
+    },
+    {
+     "text": "MAC achieves an R@5 of 94.7 on Flickr30k.",
+     "evidence": "Table 3, row 'Ours (MAC)', column 'R@5 ↑'."
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "Metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports R@10 scores for MSR-VTT, ActivityNet, DiDeMo, and MSVD.",
+     "evidence": "Table 1 and Table 2 columns."
+    },
+    {
+     "text": "MAC achieves an R@10 of 73.9 on MSR-VTT.",
+     "evidence": "Table 1, row 'Ours (MAC)', column 'R@10 ↑'."
+    },
+    {
+     "text": "MAC achieves an R@10 of 97.2 on Flickr30k.",
+     "evidence": "Table 3, row 'Ours (MAC)', column 'R@10 ↑'."
+    }
+   ]
+  },
+  {
+   "name": "MedR",
+   "type": "Metric",
+   "aliases": [
+    "MdR"
+   ],
+   "facts": [
+    {
+     "text": "The paper reports MedR (Median Rank) for MSR-VTT.",
+     "evidence": "Table 1 column 'MedR ↓'."
+    },
+    {
+     "text": "MAC achieves a MedR of 3.0 on MSR-VTT.",
+     "evidence": "Table 1, row 'Ours (MAC)', column 'MedR ↓'."
+    },
+    {
+     "text": "The metric is used to evaluate retrieval performance alongside R@k metrics.",
+     "evidence": "Presence in Table 1 and Table 2 headers."
+    }
+   ]
+  },
+  {
+   "name": "CC3M",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CC3M is used as a pre-training dataset for the MAC method.",
+     "evidence": "Table 1 column 'PT Dataset'."
+    },
+    {
+     "text": "CC3M is also listed in the pre-training configuration for ActivityNet and DiDeMo results.",
+     "evidence": "Table 2 column 'PT Config'."
+    },
+    {
+     "text": "CC3M is used as a pre-training dataset for Flickr30k results.",
+     "evidence": "Table 3 column 'PT Dataset'."
+    }
+   ]
+  },
+  {
+   "name": "WebVid2M",
+   "type": "Dataset",
+   "aliases": [
+    "WV2M"
+   ],
+   "facts": [
+    {
+     "text": "WebVid2M is used as a pre-training dataset for the MAC method.",
+     "evidence": "Table 1 column 'PT Dataset'."
+    },
+    {
+     "text": "WebVid2M is also listed in the pre-training configuration for ActivityNet and DiDeMo results.",
+     "evidence": "Table 2 column 'PT Config'."
+    },
+    {
+     "text": "WebVid2M (abbreviated as WV2M) is used as a pre-training dataset for Flickr30k results.",
+     "evidence": "Table 3 column 'PT Dataset'."
+    }
+   ]
+  },
+  {
+   "name": "DistilBERT",
+   "type": "Model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The text encoder in the MAC framework uses DistilBERT.",
+     "evidence": "Section 'Proposed method', bullet point 'Dual-stream Encoder'."
+    },
+    {
+     "text": "DistilBERT is trained on Wikipedia and Toronto Book Corpus.",
+     "evidence": "Section 'Notes', bullet point 'Architecture'."
+    },
+    {
+     "text": "The text encoder processes masked text tokens for contrastive alignment.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'."
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/16",
+   "type": "Model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The video encoder is initialized with ViT-B/16 pretrained on ImageNet-21k.",
+     "evidence": "Section 'Notes', bullet point 'Architecture'."
+    },
+    {
+     "text": "The video encoder uses a divided space-time self-attention architecture.",
+     "evidence": "Section 'Proposed method', bullet point 'Dual-stream Encoder'."
+    },
+    {
+     "text": "The video encoder processes visible regions after high-ratio masking.",
+     "evidence": "Section 'Proposed method', bullet point 'Video Masking'."
+    }
+   ]
+  },
+  {
+   "name": "InfoNCE",
+   "type": "Method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "A contrastive loss (InfoNCE) is applied to align paired masked views.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'."
+    },
+    {
+     "text": "The loss pulls paired masked video patches and text tokens together.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'."
+    },
+    {
+     "text": "The loss pushes unpaired samples apart in the shared feature space.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'."
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "Metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports R@1 scores for MSR-VTT, ActivityNet, DiDeMo, and MSVD.",
+     "evidence": "Table 1 and Table 2 columns."
+    },
+    {
+     "text": "MAC achieves an R@1 of 38.9 on MSR-VTT.",
+     "evidence": "Table 1, row 'Ours (MAC)', column 'R@1 ↑'."
+    },
+    {
+     "text": "MAC achieves an R@1 of 79.3 on Flickr30k.",
+     "evidence": "Table 3, row 'Ours (MAC)', column 'R@1 ↑'."
+    }
+   ]
+  }
+ ]
+}

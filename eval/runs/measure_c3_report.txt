@@ -1,0 +1,60 @@
+
+== onto_build  (questions 251, errors 0)
+build       aggregate         30   0.333  answered 1.000
+build       all              146   0.425  answered 0.822
+build       compare           30   0.600  answered 1.000
+build       lookup            86   0.395  answered 0.698
+build       name-aggregate    16   0.500  answered 1.000
+build       name-all         105   0.400  answered 0.762
+build       name-compare      21   0.524  answered 1.000
+build       name-lookup       68   0.338  answered 0.632
+
+== onto_build_strict  (questions 251, errors 0)
+build       aggregate         30   0.333  answered 0.967
+build       all              146   0.260  answered 0.616
+build       compare           30   0.367  answered 0.800
+build       lookup            86   0.198  answered 0.430
+build       name-aggregate    16   0.500  answered 0.938
+build       name-all         105   0.267  answered 0.562
+build       name-compare      21   0.333  answered 0.810
+build       name-lookup       68   0.191  answered 0.397
+
+== onto_after  (questions 470, errors 0)
+build       aggregate         30   0.333  answered 1.000
+build       all              146   0.425  answered 0.822
+build       compare           30   0.600  answered 1.000
+build       lookup            86   0.395  answered 0.698
+build       name-aggregate    16   0.562  answered 1.000
+build       name-all         105   0.381  answered 0.724
+build       name-compare      21   0.571  answered 1.000
+build       name-lookup       68   0.279  answered 0.574
+incremental aggregate         30   0.667  answered 1.000
+incremental all              120   0.525  answered 0.767
+incremental compare           30   0.700  answered 0.900
+incremental lookup            60   0.367  answered 0.583
+incremental name-aggregate    21   0.714  answered 1.000
+incremental name-all          99   0.515  answered 0.707
+incremental name-compare      24   0.708  answered 0.958
+incremental name-lookup       54   0.352  answered 0.481
+
+== onto_after_strict  (questions 470, errors 0)
+build       aggregate         30   0.333  answered 0.967
+build       all              146   0.260  answered 0.616
+build       compare           30   0.367  answered 0.800
+build       lookup            86   0.198  answered 0.430
+build       name-aggregate    16   0.562  answered 0.938
+build       name-all         105   0.248  answered 0.533
+build       name-compare      21   0.381  answered 0.857
+build       name-lookup       68   0.132  answered 0.338
+incremental aggregate         30   0.133  answered 0.867
+incremental all              120   0.167  answered 0.433
+incremental compare           30   0.233  answered 0.567
+incremental lookup            60   0.150  answered 0.150
+incremental name-aggregate    21   0.143  answered 0.952
+incremental name-all          99   0.162  answered 0.394
+incremental name-compare      24   0.250  answered 0.500
+incremental name-lookup       54   0.130  answered 0.130
+
+== broken after incremental (build questions right before, wrong after)
+onto_build -> onto_after: 4 / 104
+onto_build_strict -> onto_after_strict: 4 / 66

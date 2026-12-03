@@ -1,0 +1,18 @@
+# 논문 원문은 커밋하지 않음 (폴더 유지용 .gitkeep만 추적)
+raw/*
+!raw/.gitkeep
+
+# 비밀 값, 환경
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.claude/settings.local.json
+
+# 작업 메모 (로컬에만 둠)
+CLAUDE.md
+
+# 로컬 도구
+.obsidian/
+.DS_Store

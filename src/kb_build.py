@@ -1,0 +1,509 @@
+"""검색 시스템(얇은 버전)의 지식 베이스를 만듭니다: 논문별 추출 -> 이름 묶기 -> RDF 그래프.
+
+사용: python src/kb_build.py [--papers dev|all] [--resume]
+  dev  개발 3편, all  eval/papers.csv의 33편 (기본)
+
+논문마다 모델을 한 번 부릅니다. 위키 페이지는 이미 만든 wiki/text_all/을 씁니다.
+결과: kb/extracted/<arxiv>.json (모델 원본 포함), kb/kb.json, kb/graph.ttl
+"""
+import argparse
+import json
+import re
+import time
+
+from rdflib import Graph, Literal, Namespace, RDF, RDFS, XSD
+
+import lint
+import llm
+import names
+import tables
+from download_papers import ROOT, read_papers
+from wiki import NUM_PREDICT, PARSED, RUNS, is_generic, save
+
+KB = ROOT / "kb"
+KBN = Namespace("https://hwan6615.github.io/ontology-llm-wiki/kb#")
+TEXT = {"type": "string"}
+METRICS = ("R@1", "R@5", "R@10")
+
+
+def items(props, limit=40):
+    return {"type": "array", "maxItems": limit, "items": {
+        "type": "object", "properties": {p: TEXT for p in props}, "required": list(props)}}
+
+
+SCHEMA = {"type": "object", "properties": {
+    "proposed_method": {"type": "object", "properties": {
+        "name": TEXT, "aliases": {"type": "array", "items": TEXT, "maxItems": 5}}, "required": ["name", "aliases"]},
+    "builds_on": items(("name", "evidence"), 15),
+    "compared_with": items(("name", "where")),
+    "components": items(("name", "evidence"), 15),
+    # 수치를 문자열로 받으면 표 번호 칸에 JSON 조각이 들어가는 일이 있어 숫자로 받고, 표 번호를 앞에 둡니다.
+    "results": {"type": "array", "maxItems": 40, "items": {"type": "object", "properties": {
+        "where": TEXT, "dataset": TEXT, "split": TEXT, "direction": TEXT, "setting": TEXT,
+        **{m: {"type": ["number", "null"]} for m in METRICS}},
+        "required": ["where", "dataset", "split", "direction", "setting", *METRICS]}}},
+    "required": ["proposed_method", "builds_on", "compared_with", "components", "results"]}
+
+SYSTEM = "You extract structured facts from a research paper. Write only what the paper says."
+TASK = """Give:
+1. proposed_method: the name of the method this paper proposes, and other names the paper uses for it.
+2. builds_on: methods, models or frameworks that the paper says its method is based on, extends or adapts. name, and evidence = one sentence copied exactly from the paper.
+3. compared_with: other methods that appear as rows in the paper's results tables, for comparison with the proposed method. name exactly as written in the table (without the citation number), and where = the table number such as Table 2.
+4. components: pretrained models or backbones that the proposed method uses. name, and evidence = one sentence copied exactly from the paper.
+5. results: the proposed method's own results in the main comparison tables (not ablation tables). One item per dataset, test split and retrieval direction: where = the table number such as Table 2, the dataset, split as the paper names it (empty if not stated), direction as text-to-video or video-to-text, setting = what distinguishes this row from other rows of the proposed method in the same table, such as the backbone or post-processing (empty if there is one row), and R@1, R@5, R@10 as printed (null if not reported).
+If the paper does not state something, leave the list or field empty. Never guess."""
+
+
+def to_text(results: list) -> None:
+    """31.2 -> '31.2', 37.0 -> '37', null -> ''"""
+    for r in results:
+        for m in METRICS:
+            if not isinstance(r[m], str):  # 이미 바꾼 값은 그대로
+                r[m] = "" if r[m] is None else f"{r[m]:g}"
+
+
+def html_of(paper: dict):
+    return ROOT / "raw" / f'{paper["arxiv_id"]}v{paper["version"]}' / f'{paper["arxiv_id"]}v{paper["version"]}.html'
+
+
+def extract(paper: dict) -> dict:
+    """모델 한 번. 원문에 없는 수치는 비우고, 몇 개를 비웠는지 남깁니다."""
+    source = (PARSED / f'{paper["arxiv_id"]}.md').read_text(encoding="utf-8")
+    request, retries = f"# Paper\n\n{source}\n\n# Task\n\n{TASK}", 0
+    for retries in range(lint.LINT_RETRIES + 1):
+        try:
+            result = llm.chat(SYSTEM, request, schema=SCHEMA, num_predict=NUM_PREDICT)
+            break
+        except llm.Truncated:
+            if retries == lint.LINT_RETRIES:
+                raise
+            request = (f"# Paper\n\n{source}\n\n# Task\n\n{TASK}\n\n# Check result\nYour previous output was cut "
+                       "off at the output length limit. Write it again compactly: list each method once, keep "
+                       "evidence sentences short, and never repeat an item.")
+    raw = json.loads(result["text"])
+    data = json.loads(result["text"])
+    to_text(data["results"])
+    # 표 오독 점검에 걸린 행이 있으면, 무엇이 문제인지 알려 주고 결과만 한 번 더 뽑게 합니다.
+    rows = line_numbers(source)
+    flagged = [r for r in data["results"] if row_problem(
+        [float(r[m]) if r[m] else None for m in METRICS], rows)]
+    reread = None
+    if flagged:
+        listing = "\n".join(f'- {r["where"]} | {r["dataset"]} | {r["setting"]} | R@1={r["R@1"] or "null"}, '
+                            f'R@5={r["R@5"] or "null"}, R@10={r["R@10"] or "null"}' for r in flagged)
+        feedback = (f"# Task\n\n{TASK}\n\n# Check result\nThese results could not be found as adjacent R@1, R@5, "
+                    f"R@10 cells in one row of the paper:\n{listing}\nRead those table rows again. Take R@1, R@5 "
+                    "and R@10 from their own columns of the same row; an average, sum or other metric column is not "
+                    "R@1. Leave out rows that are not text-video retrieval recall results (for example "
+                    "classification or question answering accuracy). Give all results again.")
+        try:
+            again = llm.chat(SYSTEM, f"# Paper\n\n{source}\n\n{feedback}", schema=SCHEMA, num_predict=NUM_PREDICT)
+            reread = json.loads(again["text"])["results"]
+            data["results"] = merge_reread(data["results"], json.loads(json.dumps(reread)), rows)
+        except (RuntimeError, ValueError):
+            pass  # 다시 뽑기가 실패하면 처음 결과를 두고, build에서 점검에 걸린 행은 제외됩니다
+    numbers = {r[m] for r in data["results"] for m in METRICS if r[m]}
+    bad = set(lint.not_in_source(numbers, source))
+    for r in data["results"]:
+        for m in METRICS:
+            if r[m] in bad:
+                r[m] = ""
+    bib = names.bibliography(html_of(paper))
+    for section in ("builds_on", "compared_with"):
+        for r in data[section]:
+            r.update(names.link(r["name"], source, bib))
+    return {"data": data, "raw": raw, "raw_reread": reread, "flagged_first": len(flagged),
+            "blanked": sorted(bad), "bib_entries": len(bib), "retries": retries,
+            "output_tokens": result["output_tokens"]}
+
+
+def merge_reread(first: list, reread: list, rows: list) -> list:
+    """처음 결과(문자열로 바꾼 것) 중 점검을 통과한 행은 그대로 두고, 다시 뽑은 결과(모델 원본)에서는
+    점검을 통과하고 (데이터셋, 분할, 방향, 설정)이 새로운 행만 더합니다. 다시 뽑기가 맞던 행을 잃지 않게 합니다.
+    점검에 걸린 처음 행도 남겨, build에서 제외 사유와 함께 기록되게 합니다."""
+    to_text(reread)
+
+    def passes(r):
+        return row_problem([float(r[m]) if r[m] else None for m in METRICS], rows) is None
+
+    def ident(r):
+        return (names.key(r["dataset"]), names.key(r["split"]), direction_of(r["direction"]), names.key(r["setting"]))
+    kept = {ident(r) for r in first if passes(r)}
+    added = [r for r in reread if passes(r) and ident(r) not in kept]
+    return first + added
+
+
+def line_numbers(source: str) -> list:
+    """줄마다 숫자 목록. ± 편차는 제외합니다. PDF에서 온 표는 | 없이 한 줄 글이라 모든 줄을 봅니다."""
+    rows = []
+    for line in source.split("\n"):
+        line = re.sub(r"_?\{?\\pm\s*\d+(\.\d+)?\}?|±\s*\d+(\.\d+)?", " ", line)
+        found = [float(x) for x in re.findall(r"(?<![\w.])\d+(?:\.\d+)?", line)]
+        if len(found) >= 2:
+            rows.append(found)
+    return rows
+
+
+def row_problem(values: list, rows: list):
+    """결과 한 행의 표 오독 점검. 문제가 없으면 None.
+
+    R@1, R@5, R@10 가운데 두 개 이상이 있어야 하고, 원문의 한 줄에 이 순서로 연달아 있어야 합니다
+    (빈 값은 아무 숫자나 허용). VindLU 표 4의 평균 열을 R@1로 읽은 것처럼 값이 하나뿐이면 확인할 수 없습니다.
+    """
+    if sum(v is not None for v in values) < 2:
+        return "only one metric"
+    pattern = values[:max(i for i, v in enumerate(values) if v is not None) + 1]
+    for row in rows:
+        for i in range(len(row) - len(pattern) + 1):
+            if all(p is None or row[i + j] == p for j, p in enumerate(pattern)):
+                return None
+    return "metrics are not adjacent in one row of the paper"
+
+
+def dataset_key(name: str) -> str:
+    """괄호 안은 길이나 설정이라 떼어 냅니다. DiDeMo(28s) -> didemo"""
+    return names.key(re.sub(r"\(.*?\)", "", name))
+
+
+def canonical_dataset(k: str, known: set) -> str:
+    """더 짧은 데이터셋 이름이 앞부분과 같으면 그것으로 묶습니다. msrvtt1ka -> msrvtt (split은 행에 남음)"""
+    # 나머지가 분할 표시(1ka, 7k, full, test, val)나 검색 과제 이름일 때만 묶습니다.
+    # MSRVTT-QA나 MSRVTT->DiDeMo(옮겨 평가)는 다른 과제라 따로 둡니다.
+    shorter = [s for s in known if len(s) >= 4 and s != k and k.startswith(s)
+               and re.match(r"(\d|full|test|val|retrieval|captions)", k[len(s):])]
+    return min(shorter, key=len) if shorter else k
+
+
+def direction_of(text: str) -> str:
+    t = text.lower().replace(" ", "")
+    return "video-to-text" if ("video-to-text" in t or "v2t" in t or "videototext" in t) else "text-to-video"
+
+
+def build(papers: list) -> None:
+    """추출 결과를 모아 대상(방법, 데이터셋)과 관계를 만들고 kb.json, graph.ttl로 저장합니다."""
+    loaded = {p["arxiv_id"]: json.loads((KB / "extracted" / f'{p["arxiv_id"]}.json').read_text(encoding="utf-8"))
+              for p in papers if (KB / "extracted" / f'{p["arxiv_id"]}.json').exists()}
+    by_id = {p["arxiv_id"]: p for p in papers}
+    # 이름 잇기는 모델 출력과 원문만 쓰므로, 규칙을 고치면 다시 뽑지 않고 여기서 다시 계산합니다.
+    for arxiv, e in loaded.items():
+        source = (PARSED / f"{arxiv}.md").read_text(encoding="utf-8")
+        bib = names.bibliography(html_of(by_id[arxiv]))
+        e["bib_entries"] = len(bib)
+        for section in ("builds_on", "compared_with"):
+            for r in e["data"][section]:
+                r.update(names.link(r["name"], source, bib))
+    corpus = {"titles": {names.title_key(names.clean(p["title"])): p["arxiv_id"] for p in read_papers()},
+              "heads": {names.title_head(p["title"]): p["arxiv_id"] for p in read_papers()
+                        if names.title_head(p["title"])},
+              "names": {}}
+    for arxiv, e in loaded.items():
+        name = e["data"]["proposed_method"]["name"]
+        if not is_generic(name):
+            corpus["names"][names.key(name)] = arxiv
+    for p in read_papers():  # 판이 바뀌어 제목이 달라진 경우를 위해 제목의 콜론 앞 이름
+        if ":" in p["title"]:
+            corpus["names"].setdefault(names.key(p["title"].split(":")[0]), p["arxiv_id"])
+
+    # 같은 논문의 같은 이름은 한 번만, 데이터셋 이름이 비교 방법에 섞인 것은 제외합니다.
+    dataset_keys = {names.key(r["dataset"]) for e in loaded.values() for r in e["data"]["results"]}
+    dataset_keys |= {"msrvtt", "msvd", "lsmdc", "didemo", "activitynet", "vatex", "youcook2"}
+    mentions, seen = [], set()
+    for a, e in loaded.items():
+        for s in ("builds_on", "compared_with"):
+            for r in e["data"][s]:
+                k = names.key(r["name"])
+                if not k or (a, s, k) in seen or any(k.startswith(d) for d in dataset_keys if d):
+                    continue
+                seen.add((a, s, k))
+                mentions.append({"paper": a, "section": s, **r})
+    # 다른 문헌을 가리키는 데 쓰인 이름(2203.07086의 CLIP [39])은 이름만으로 코퍼스 논문에 잇지 않습니다.
+    for m in mentions:
+        if m.get("title") and not any(names.same_title(names.title_key(m["title"]), c) for c in corpus["titles"]):
+            corpus["names"].pop(names.key(m["name"]), None)
+    target = names.resolve(mentions, corpus)
+
+    methods = {}  # id -> {label, aliases, paper, reference}
+
+    def method(mid: str, name: str, reference: str = None):
+        m = methods.setdefault(mid, {"id": mid, "label": name, "aliases": [], "paper": None, "reference": reference})
+        if names.key(name) not in {names.key(a) for a in m["aliases"]}:
+            m["aliases"].append(name)
+        return m
+
+    for arxiv, e in loaded.items():
+        pm = e["data"]["proposed_method"]
+        m = method(f"paper:{arxiv}", pm["name"])
+        m["label"], m["paper"] = pm["name"], arxiv
+        for alias in pm["aliases"]:
+            method(m["id"], alias)
+    edges = []
+    for mention in mentions:
+        mid = target[(mention["paper"], mention["name"])]
+        method(mid, mention["name"], mention.get("title"))
+        if mid == f'paper:{mention["paper"]}':
+            continue  # 자기 방법을 비교 대상으로 적은 것
+        edges.append({"from": f'paper:{mention["paper"]}', "relation": mention["section"], "to": mid,
+                      "name_in_paper": mention["name"], "paper": mention["paper"],
+                      "evidence": (f'sentence: "{mention["evidence"]}"' if mention.get("evidence")
+                                   else mention.get("where", "")),
+                      "cites": mention.get("cites", [])})
+    edges, dropped_edges = filter_comparisons(edges, methods)
+    used = {e["to"] for e in edges}
+    methods = {k: m for k, m in methods.items() if m["paper"] or k in used}  # 제외한 행만 가리키던 대상은 지웁니다
+    results, rejected = [], []
+    raw_keys = {dataset_key(r["dataset"]) for e in loaded.values() for r in e["data"]["results"]} - {""}
+    read_cache, warned = {}, {}
+    for arxiv, e in loaded.items():
+        source = (PARSED / f"{arxiv}.md").read_text(encoding="utf-8")
+        rows = line_numbers(source)
+        for r in e["data"]["results"]:
+            values = {m: r[m] for m in METRICS if re.fullmatch(r"\d+(\.\d+)?", r[m])}
+            k = canonical_dataset(dataset_key(r["dataset"]), raw_keys)
+            if not values or not k:
+                rejected.append({"paper": arxiv, **r, "problem": "no metric or dataset"})
+                continue
+            problem = row_problem([float(values[m]) if m in values else None for m in METRICS], rows)
+            if problem:  # 틀린 값으로 답하는 것보다 모르는 편이 낫습니다
+                rejected.append({"paper": arxiv, **r, "problem": problem})
+                continue
+            # R@10을 코드 표 읽기와 대조합니다. 머리에 R@10이 없으면(R@50) 비우고, 다르면 경고만 붙입니다.
+            warning = None
+            number = re.search(r"([\dIVX]+)", r["where"] or "")
+            if number:
+                if (arxiv, number.group(1)) not in read_cache:
+                    read_cache[(arxiv, number.group(1))] = tables.read(source, number.group(1), raw_keys)
+                column = column_problem(values, read_cache[(arxiv, number.group(1))])
+                if column and column[0] == "no R@10 column":
+                    warning = f'R@10 removed: the table has no R@10 column there (the model read {values.pop("R@10")})'
+                elif column:
+                    warning = f'R@10 may be misread: the code table reader reads {column[1]:g}'
+                if column:
+                    warned[column[0]] = warned.get(column[0], 0) + 1
+            results.append({"method": f"paper:{arxiv}", "paper": arxiv, "dataset": r["dataset"].strip(),
+                            "dataset_key": k, "split": r["split"].strip(), "setting": r.get("setting", "").strip(),
+                            "direction": direction_of(r["direction"]), **values, "table": r["where"].strip(),
+                            **({"warning": warning} if warning else {})})
+    print(f"R@10 column check: {warned or 'no problem'}")
+
+    results += from_table_reader(loaded, rejected, methods, results, raw_keys)
+    kb = {"papers": {a: {"title": by_id[a]["title"], "method": f"paper:{a}"} for a in loaded},
+          "methods": methods, "edges": edges, "results": results,
+          "datasets": {k: sorted({r["dataset"] for r in results if r["dataset_key"] == k}, key=len)
+                       for k in {r["dataset_key"] for r in results}}}
+    save(KB / "kb.json", json.dumps(kb, ensure_ascii=False, indent=1))
+    save(KB / "rejected_results.json", json.dumps(rejected, ensure_ascii=False, indent=1))
+    save(KB / "dropped_edges.json", json.dumps(dropped_edges, ensure_ascii=False, indent=1))
+    graph(kb).serialize(KB / "graph.ttl", format="turtle")
+    extracted = sum(len(e["data"]["results"]) for e in loaded.values())
+    reasons = {p: sum(r["problem"] == p for r in rejected) for p in dict.fromkeys(r["problem"] for r in rejected)}
+    print(f'kb: papers {len(loaded)}, methods {len(methods)}, edges {len(edges)}, '
+          f'results {len(results)} of {extracted} extracted, rejected {reasons}')
+
+
+GENERIC_ROWS = {"baseline", "randombaseline", "random", "ours"}
+CITE_IN_NAME = re.compile(r"\[\d+|\(\s*[A-Z][^()]*?(?:19|20)\d{2}[a-z]?\s*\)")
+UNCITED = "no citation found for this name; it may be the paper's own variant (ablation row)"
+
+
+def table_of(edge: dict):
+    found = re.search(r"Table\s*([\dIVX]+)", edge.get("evidence") or "", re.I)
+    return found.group(1) if found else None
+
+
+def filter_comparisons(edges: list, methods: dict) -> tuple:
+    """비교 관계에서 논문 자신의 변형(ablation 행)을 거릅니다. (남은 관계, 제외한 관계와 이유).
+
+    외부 방법이라는 신호: 인용을 찾음, 참고문헌이나 코퍼스 논문에 이어짐, 이름에 인용 표시(CE[73], (Liu et al., 2019)),
+    다른 논문도 같은 대상과 비교함. Baseline, Ours 같은 일반 표현은 신호로 치지 않습니다.
+    - 제외: 외부 방법이 하나도 없는 표의 행, 이름이 그 논문의 방법 이름이나 Ours로 시작하는 행, 일반 표현.
+    - 경고만: 나머지 중 신호가 없는 행. 정당한 비교 대상(인용을 못 이은 것)도 섞여 있어 지우지 않습니다."""
+    comparisons = [e for e in edges if e["relation"] == "compared_with"]
+    citers = {}
+    for e in comparisons:
+        citers.setdefault(e["to"], set()).add(e["paper"])
+
+    def generic(e):
+        return is_generic(e["name_in_paper"]) or names.key(e["name_in_paper"]) in GENERIC_ROWS
+
+    def external(e):
+        return not generic(e) and (bool(e.get("cites")) or e["to"].split(":")[0] in ("ref", "paper")
+                                   or bool(CITE_IN_NAME.search(e["name_in_paper"])) or len(citers[e["to"]]) >= 2)
+
+    own = {}
+    for mid, m in methods.items():
+        if m["paper"] and mid == f'paper:{m["paper"]}':
+            own[m["paper"]] = [names.key(a) for a in [m["label"]] + m["aliases"]
+                               if len(names.key(a)) >= 3 and not is_generic(a)] + ["ours"]
+    tables_ = {}
+    for e in comparisons:
+        tables_.setdefault((e["paper"], table_of(e)), []).append(e)
+    ablation = {k for k, v in tables_.items() if k[1] and not any(external(e) for e in v)}
+    kept, dropped = [], []
+    for e in edges:
+        reason = None
+        if e["relation"] == "compared_with":
+            k = names.key(e["name_in_paper"])
+            if generic(e):
+                reason = "generic name"
+            elif any(k.startswith(o) for o in own.get(e["paper"], [])):
+                reason = "the paper's own method or variant"
+            elif (e["paper"], table_of(e)) in ablation:
+                reason = "table without any external method (ablation table)"
+            elif not external(e):
+                e = {**e, "warning": UNCITED}
+        if reason:
+            dropped.append({**e, "reason": reason})
+        else:
+            kept.append(e)
+    counts = {}
+    for d in dropped:
+        counts[d["reason"]] = counts.get(d["reason"], 0) + 1
+    print(f"comparison filter: dropped {counts}, warned {sum(bool(e.get('warning')) for e in kept)}")
+    return kept, dropped
+
+
+def column_problem(values: dict, read_rows: list):
+    """모델이 읽은 R@10을 코드 표 읽기(src/tables.py)와 대조합니다. (문제 종류, 코드가 읽은 R@10) 또는 None.
+
+    R@1과 R@5가 같은 행을 표 읽기에서 찾고, 그 행들의 R@10과 비교합니다.
+    - 'no R@10 column': 같은 행은 있는데 그 자리의 머리에 R@10이 없음(CLIP4Clip 표 4의 R@50). 값을 비웁니다.
+    - 'R@10 differs': 코드가 읽은 R@10과 다름. 코드도 틀릴 수 있어 값은 두고 경고만 붙입니다.
+    같은 행이 없거나 R@10이 없으면 판단하지 않습니다."""
+    if not values.get("R@10") or not values.get("R@1") or not values.get("R@5"):
+        return None
+    r1, r5, r10 = (float(values[m]) for m in METRICS)
+    same = [r for r in read_rows if r["R@1"] == r1 and r["R@5"] == r5]
+    if not same or any(r["R@10"] == r10 for r in same):
+        return None
+    if all(r["R@10"] is None for r in same):
+        return "no R@10 column", None
+    return "R@10 differs", next(r["R@10"] for r in same if r["R@10"] is not None)
+
+
+def own_row(label: str, method: dict) -> bool:
+    """표의 행 이름이 그 논문의 제안 방법인지: 'Ours'이거나 제안 방법 이름(또는 다른 이름)으로 시작."""
+    k = names.key(label)
+    return bool(k) and ("ours" in k or any(names.key(a) and k.startswith(names.key(a))
+                                           for a in [method["label"]] + method["aliases"] if len(names.key(a)) >= 3))
+
+
+def from_table_reader(loaded: dict, rejected: list, methods: dict, results: list, known: set) -> list:
+    """모델이 읽은 행이 표 오독 점검에 걸린 표에서만, 제안 방법의 행을 코드로 읽어 더합니다(src/tables.py).
+    묶음이 데이터셋이면 그 이름을, 방향이면 모델이 그 표에 적은 데이터셋을 씁니다."""
+    added, have = [], {(r["paper"], r["dataset_key"], r["direction"], r.get("R@1"), r.get("R@5")) for r in results}
+    targets = {}
+    for r in rejected:
+        number = re.search(r"([\dIVX]+)", r.get("where") or "")
+        if number and r["problem"] != "no metric or dataset":
+            targets.setdefault((r["paper"], number.group(1)), set()).add(r["dataset"])
+    for (arxiv, number), model_datasets in targets.items():
+        source = (PARSED / f"{arxiv}.md").read_text(encoding="utf-8")
+        method = methods[f"paper:{arxiv}"]
+        for row in tables.read(source, number, known):
+            if not own_row(row["label"], method) or not row["group"]:
+                continue
+            if row["group"] in ("text-to-video", "video-to-text"):
+                if len(model_datasets) != 1:
+                    continue
+                dataset, direction = next(iter(model_datasets)), row["group"]
+            else:
+                dataset, direction = row["group"], "text-to-video"
+            k = canonical_dataset(dataset_key(dataset), known | {dataset_key(dataset)})
+            values = {m: f"{row[m]:g}" for m in METRICS if row[m] is not None}
+            ident = (arxiv, k, direction, values.get("R@1"), values.get("R@5"))
+            if not k or ident in have:
+                continue
+            have.add(ident)
+            added.append({"method": f"paper:{arxiv}", "paper": arxiv, "dataset": dataset, "dataset_key": k,
+                          "split": "", "setting": ": ".join(x for x in (row["label"], row["setting"]) if x), "direction": direction,
+                          **values, "table": f"Table {number} (read by code)"})
+    print(f"table reader: added {len(added)} results from {len(targets)} tables")
+    return added
+
+
+def node(mid: str):
+    return KBN["m_" + re.sub(r"[^A-Za-z0-9_]", "_", mid)[:120]]
+
+
+def dataset_node(k: str):
+    return KBN["d_" + k.replace("+", "plus")]
+
+
+def graph(kb: dict) -> Graph:
+    g = Graph()
+    g.bind("kb", KBN)
+    relation = {"builds_on": KBN.buildsOn, "compared_with": KBN.comparedWith}
+    for mid, m in kb["methods"].items():
+        g.add((node(mid), RDF.type, KBN.Method))
+        g.add((node(mid), RDFS.label, Literal(m["label"])))
+        for alias in m["aliases"]:
+            g.add((node(mid), KBN.alias, Literal(alias)))
+        if m["reference"]:
+            g.add((node(mid), KBN.reference, Literal(m["reference"])))
+    for arxiv, p in kb["papers"].items():
+        paper = KBN[f"p_{arxiv.replace('.', '_')}"]
+        g.add((paper, RDF.type, KBN.Paper))
+        g.add((paper, RDFS.label, Literal(p["title"])))
+        g.add((paper, KBN.arxiv, Literal(arxiv)))
+        g.add((paper, KBN.proposes, node(p["method"])))
+    for e in kb["edges"]:
+        g.add((node(e["from"]), relation[e["relation"]], node(e["to"])))
+    for i, r in enumerate(kb["results"]):
+        res = KBN[f"r{i}"]
+        dataset = dataset_node(r["dataset_key"])
+        g.add((dataset, RDF.type, KBN.Dataset))
+        g.add((dataset, RDFS.label, Literal(r["dataset"])))
+        g.add((res, RDF.type, KBN.Result))
+        g.add((res, KBN.ofMethod, node(r["method"])))
+        g.add((res, KBN.onDataset, dataset))
+        g.add((res, KBN["split"], Literal(r["split"])))  # KBN.split은 문자열 메서드라 이렇게 씁니다
+        g.add((res, KBN.datasetName, Literal(r["dataset"])))  # 논문에 적힌 이름(MSR-VTT full split처럼 분할이 든 경우)
+        g.add((res, KBN["direction"], Literal(r["direction"])))
+        g.add((res, KBN.setting, Literal(r["setting"])))
+        g.add((res, KBN.evidence, Literal(f'{r["paper"]} {r["table"]}')))
+        if r.get("warning"):
+            g.add((res, KBN.warning, Literal(r["warning"])))
+        for m in METRICS:
+            if m in r:
+                g.add((res, KBN[m.replace("@", "at")], Literal(r[m], datatype=XSD.decimal)))
+    return g
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--papers", choices=["dev", "all"], default="all")
+    parser.add_argument("--resume", action="store_true")
+    parser.add_argument("--build-only", action="store_true", help="모델 없이 저장된 추출 결과로 그래프만 다시 만듦")
+    args = parser.parse_args()
+    papers = [p for p in read_papers() if args.papers == "all" or p["split"] == "dev"]
+    (KB / "extracted").mkdir(parents=True, exist_ok=True)
+    if not args.build_only:
+        RUNS.mkdir(parents=True, exist_ok=True)
+        log = RUNS / f"kb_build_{args.papers}.jsonl"
+        with log.open("a" if args.resume else "w", encoding="utf-8", newline="\n") as f:
+            for number, paper in enumerate(papers, start=1):
+                path = KB / "extracted" / f'{paper["arxiv_id"]}.json'
+                if args.resume and path.exists():
+                    continue
+                began, row = time.time(), {"id": paper["arxiv_id"], "total": len(papers)}
+                try:
+                    found = extract(paper)
+                    save(path, json.dumps(found, ensure_ascii=False, indent=1))
+                    d = found["data"]
+                    row["answer"] = {s: len(d[s]) for s in ("builds_on", "compared_with", "components", "results")}
+                    row.update(blanked=len(found["blanked"]), bib_entries=found["bib_entries"],
+                               linked=sum(bool(r.get("title")) for s in ("builds_on", "compared_with") for r in d[s]),
+                               output_tokens=found["output_tokens"])
+                except llm.CONNECTION_ERRORS:
+                    raise
+                except (RuntimeError, ValueError) as error:
+                    row.update(answer=None, error=str(error)[:300])
+                row["seconds"] = round(time.time() - began, 1)
+                f.write(json.dumps(row, ensure_ascii=False) + "\n")
+                f.flush()
+                print(f"{number}/{len(papers)} " + json.dumps(row, ensure_ascii=False), flush=True)
+    build(papers)
+
+
+if __name__ == "__main__":
+    main()

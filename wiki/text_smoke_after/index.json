@@ -1,0 +1,789 @@
+{
+ "papers": {
+  "A Straightforward Framework For Video Retrieval Using CLIP": "papers/2102.12443.md",
+  "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization": "papers/2203.07086.md",
+  "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval": "papers/2212.00986.md"
+ },
+ "entities": {
+  "CLIP": {
+   "name": "CLIP",
+   "type": "Model",
+   "aliases": [
+    "Contrastive Language-Image Pretraining",
+    "WIT-trained CLIP"
+   ],
+   "facts": [
+    {
+     "text": "The method encodes individual frames of a video using CLIP's visual encoder function $ω(u)$ to obtain image embeddings $w_i ∈ ℝ^{d}$ (where $d=512$).",
+     "evidence": "Section: Proposed method, Step 2",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "The final model uses CLIP trained on WIT (WebImageText) without finetuning.",
+     "evidence": "Section: Proposed method, last paragraph",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "The framework leverages the pre-trained language-image model CLIP to obtain video representations without requiring user annotations or parameter finetuning (Zero-Shot).",
+     "evidence": "Section: Summary",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "Used as the visual backbone for processing RGB modality frames.",
+     "evidence": "Section 4.1, Table 3",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    },
+    {
+     "text": "Used as the text backbone for producing text embeddings.",
+     "evidence": "Section 4.1, Table 3",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "MSR-VTT": {
+   "name": "MSR-VTT",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The framework evaluates on MSR-VTT, using test set splits 'Full' (all 2,990 videos) and '1k-A' (1,000 videos).",
+     "evidence": "Section: Notes, Datasets",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "For datasets with multiple sentences per video (Full MSR-VTT), the minimum rank among all associated sentences to a given video query is used for metrics.",
+     "evidence": "Section: Notes, Metrics",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "Performance on MSR-VTT Full is affected by sentences describing audio content, unlike MSVD which lacks audio tracks.",
+     "evidence": "Section: Notes, Audio Limitation",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "Evaluated using a 'full clean' split which removes videos with duplicates in the test part.",
+     "evidence": "Section 3.3, Table 12",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    },
+    {
+     "text": "Achieved R@1 of 46.5±0.8 on the full(7k) split with text-to-video retrieval direction.",
+     "evidence": "Table 11",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    },
+    {
+     "text": "The paper reports Text-to-Video Retrieval results on MSR-VTT using a 1k-A test split.",
+     "evidence": "Table 1 caption and row description.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@1 of 38.9, R@5 of 63.1, R@10 of 73.9, and MedR of 3.0 on MSR-VTT.",
+     "evidence": "Table 1, row 'Ours (MAC)'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The method uses CC3M and WebVid2M as pre-training datasets for the MSR-VTT results.",
+     "evidence": "Table 1 column 'PT Dataset'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "MSVD": {
+   "name": "MSVD",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The test set for MSVD contains 670 videos.",
+     "evidence": "Section: Notes, Datasets",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "The model performs well on MSVD because that dataset lacks audio tracks.",
+     "evidence": "Section: Notes, Audio Limitation",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "On MSVD, the proposed method obtains state-of-the-art results on most retrieval metrics.",
+     "evidence": "Section: Notes, Performance Context",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "Achieved R@1 of 56.8±0.2 with text-to-video retrieval direction.",
+     "evidence": "Table 14",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    },
+    {
+     "text": "The paper reports results on MSVD with a 10s clip duration.",
+     "evidence": "Table 2 column header 'MSVD(10s)'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@1 of 36.9, R@5 of 65.1, and R@10 of 75.7 on MSVD.",
+     "evidence": "Table 2, row 'Ours (MAC)', columns under MSVD(10s).",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The method uses CC3M and WebVid2M as pre-training datasets for the MSVD results.",
+     "evidence": "Table 2 column 'PT Config'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "LSMDC": {
+   "name": "LSMDC",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "For LSMDC, the test set contains 1,000 videos from movies independent of training/validation splits.",
+     "evidence": "Section: Notes, Datasets",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "On LSMDC, the proposed method positions second-best.",
+     "evidence": "Section: Notes, Performance Context",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "Achieved R@1 of 26.9±0.6 with text-to-video retrieval direction.",
+     "evidence": "Table 13",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "WIT": {
+   "name": "WIT",
+   "type": "Dataset",
+   "aliases": [
+    "WebImageText"
+   ],
+   "facts": [
+    {
+     "text": "The proposed CLIP method uses weights trained on WIT (WebImageText) for all experiments.",
+     "evidence": "Section: Notes, Training Data",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "The tables denote the training data as 'WIT' or 'W'.",
+     "evidence": "Table 2, Table 3, Table 4 headers",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    }
+   ]
+  },
+  "SSB": {
+   "name": "SSB",
+   "type": "Model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "On MSR-VTT 1k-A, the proposed method surpasses the previous best model (SSB) for the Text-to-Video task in R@1.",
+     "evidence": "Section: Notes, Performance Context",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    }
+   ]
+  },
+  "_avg": {
+   "name": "Δ_avg",
+   "type": "Method",
+   "aliases": [
+    "Average aggregation"
+   ],
+   "facts": [
+    {
+     "text": "Δ_{avg} calculates the average value of the matrix columns (average of frame-level features).",
+     "evidence": "Section: Proposed method, Δ_{avg}",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "The paper selects Δ_{avg} for further experiments based on exploratory results showing it achieves performance similar to k-means methods but with lower calculation complexity.",
+     "evidence": "Section: Proposed method, last paragraph",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    }
+   ]
+  },
+  "_s": {
+   "name": "Δ_s",
+   "type": "Method",
+   "aliases": [
+    "Single frame sampling"
+   ],
+   "facts": [
+    {
+     "text": "Δ_{s} returns the features of the 30th frame (sampling one frame).",
+     "evidence": "Section: Proposed method, Δ_{s}",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    }
+   ]
+  },
+  "_k": {
+   "name": "Δ_k",
+   "type": "Method",
+   "aliases": [
+    "K-means aggregation"
+   ],
+   "facts": [
+    {
+     "text": "Δ_{k} uses k-means clustering to return k independent video embeddings, with retrieval metrics calculated using the minimum rank among these representations.",
+     "evidence": "Section: Proposed method, Δ_{k}",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    }
+   ]
+  },
+  "R-1": {
+   "name": "R@1",
+   "type": "Metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports Recall at Rank (R@k) for k ∈ {1, 5, 10}.",
+     "evidence": "Section: Notes, Metrics",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "Reported value of 46.5±0.8 for MDMMT-2 full on MSR-VTT-1k-A.",
+     "evidence": "Table 11",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    },
+    {
+     "text": "The paper reports R@1 scores for MSR-VTT, ActivityNet, DiDeMo, and MSVD.",
+     "evidence": "Table 1 and Table 2 columns.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@1 of 38.9 on MSR-VTT.",
+     "evidence": "Table 1, row 'Ours (MAC)', column 'R@1 ↑'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@1 of 79.3 on Flickr30k.",
+     "evidence": "Table 3, row 'Ours (MAC)', column 'R@1 ↑'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The paper reports R@1 scores for MSR-VTT, ActivityNet, DiDeMo, and MSVD.",
+     "evidence": "Table 1 and Table 2 columns.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@1 of 38.9 on MSR-VTT.",
+     "evidence": "Table 1, row 'Ours (MAC)', column 'R@1 ↑'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@1 of 79.3 on Flickr30k.",
+     "evidence": "Table 3, row 'Ours (MAC)', column 'R@1 ↑'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "R-5": {
+   "name": "R@5",
+   "type": "Metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports Recall at Rank (R@k) for k ∈ {1, 5, 10}.",
+     "evidence": "Section: Notes, Metrics",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "Reported value of 74.3±0.6 for MDMMT-2 full on MSR-VTT-1k-A.",
+     "evidence": "Table 11",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    },
+    {
+     "text": "The paper reports R@5 scores for MSR-VTT, ActivityNet, DiDeMo, and MSVD.",
+     "evidence": "Table 1 and Table 2 columns.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@5 of 63.1 on MSR-VTT.",
+     "evidence": "Table 1, row 'Ours (MAC)', column 'R@5 ↑'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@5 of 94.7 on Flickr30k.",
+     "evidence": "Table 3, row 'Ours (MAC)', column 'R@5 ↑'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "R-10": {
+   "name": "R@10",
+   "type": "Metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports Recall at Rank (R@k) for k ∈ {1, 5, 10}.",
+     "evidence": "Section: Notes, Metrics",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "Reported value of 83.3±0.2 for MDMMT-2 full on MSR-VTT-1k-A.",
+     "evidence": "Table 11",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    },
+    {
+     "text": "The paper reports R@10 scores for MSR-VTT, ActivityNet, DiDeMo, and MSVD.",
+     "evidence": "Table 1 and Table 2 columns.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@10 of 73.9 on MSR-VTT.",
+     "evidence": "Table 1, row 'Ours (MAC)', column 'R@10 ↑'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@10 of 97.2 on Flickr30k.",
+     "evidence": "Table 3, row 'Ours (MAC)', column 'R@10 ↑'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "MdR": {
+   "name": "MdR",
+   "type": "Metric",
+   "aliases": [
+    "Median Rank",
+    "MedR"
+   ],
+   "facts": [
+    {
+     "text": "The paper reports Recall at Rank (R@k) for k ∈ {1, 5, 10} and Median Rank (MdR).",
+     "evidence": "Section: Notes, Metrics",
+     "paper": "A Straightforward Framework For Video Retrieval Using CLIP"
+    },
+    {
+     "text": "Reported value of 2.0±0.0 for MDMMT-2 full on MSR-VTT-1k-A.",
+     "evidence": "Table 11",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    },
+    {
+     "text": "The paper reports MedR (Median Rank) for MSR-VTT.",
+     "evidence": "Table 1 column 'MedR ↓'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves a MedR of 3.0 on MSR-VTT.",
+     "evidence": "Table 1, row 'Ours (MAC)', column 'MedR ↓'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The metric is used to evaluate retrieval performance alongside R@k metrics.",
+     "evidence": "Presence in Table 1 and Table 2 headers.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "irCSN152-IG65M": {
+   "name": "irCSN152-IG65M",
+   "type": "Model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the motion modality expert to process multiple consecutive frames.",
+     "evidence": "Section 4.1, Table 3",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "Slow-Fast": {
+   "name": "Slow-Fast",
+   "type": "Model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the audio modality expert, trained on VGG-Sound.",
+     "evidence": "Section 4.1, Table 3",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "VGG-Sound": {
+   "name": "VGG-Sound",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the training dataset for the Slow-Fast audio model.",
+     "evidence": "Section 4.1, Table 3",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "YouCook2": {
+   "name": "YouCook2",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Achieved R@1 of 32.0±0.7 with text-to-video retrieval direction.",
+     "evidence": "Table 15",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "TGIF": {
+   "name": "TGIF",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Achieved R@1 of 25.5±0.1 with text-to-video retrieval direction.",
+     "evidence": "Table 16",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "HT100M": {
+   "name": "HT100M",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as a noisy dataset for Stage S0 training with a frozen text backbone.",
+     "evidence": "Section 3.2",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "10V-3I": {
+   "name": "10V+3I",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Represents the combination of text-video datasets (10V) and text-image datasets (3I) used for Stages S1 and S2.",
+     "evidence": "Section 3.2",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    },
+    {
+     "text": "Used as the training data for all reported results in Tables 11-16.",
+     "evidence": "Table headers (Tables 11-16)",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "MnR": {
+   "name": "MnR",
+   "type": "Metric",
+   "aliases": [
+    "Mean Rank"
+   ],
+   "facts": [
+    {
+     "text": "Reported value of 14.1±0.1 for MDMMT-2 full on MSR-VTT-1k-A.",
+     "evidence": "Table 11",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "Gated-Embedding-Units": {
+   "name": "Gated Embedding Units",
+   "type": "Method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used in the text embedding projection to map text embeddings to distinct spaces for each modality.",
+     "evidence": "Section 3.1",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "Double-positional-encoding": {
+   "name": "Double positional encoding",
+   "type": "Method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Adds two biases to each embedding for the timestamp of the beginning and end of the video segment.",
+     "evidence": "Section 3.1",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "Mean-technique": {
+   "name": "Mean technique",
+   "type": "Method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for processing non-square inputs by averaging embeddings from three crops (left/bottom, center, right/top).",
+     "evidence": "Section 3.1",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "Bi-directional-max-margin-ranking-loss": {
+   "name": "Bi-directional max-margin ranking loss",
+   "type": "Method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for training with a margin m=0.05 and batch size B=256.",
+     "evidence": "Section 3.4, Equation (1)",
+     "paper": "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization"
+    }
+   ]
+  },
+  "ActivityNet": {
+   "name": "ActivityNet",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports results on ActivityNet with 180s clip duration.",
+     "evidence": "Table 2 column header 'ActivityNet(180s)'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@1 of 30.6, R@5 of 60.5, and R@10 of 74.7 on ActivityNet.",
+     "evidence": "Table 2, row 'Ours (MAC)', columns under ActivityNet(180s).",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The retrieval task is Paragraph-to-Video using concatenated captions.",
+     "evidence": "Section 'Conditions' under Table 2.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "DiDeMo": {
+   "name": "DiDeMo",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports results on DiDeMo with 28s clip duration.",
+     "evidence": "Table 2 column header 'DiDeMo(28s)'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@1 of 36.7, R@5 of 64.5, and R@10 of 75.3 on DiDeMo.",
+     "evidence": "Table 2, row 'Ours (MAC)', columns under DiDeMo(28s).",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The retrieval task is Paragraph-to-Video using concatenated captions.",
+     "evidence": "Section 'Conditions' under Table 2.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "Flickr30k": {
+   "name": "Flickr30k",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports Text-to-Image Retrieval results on Flickr30k.",
+     "evidence": "Section header 'Text-to-Image Retrieval on Flickr30k'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "MAC achieves an R@1 of 79.3, R@5 of 94.7, and R@10 of 97.2 on Flickr30k.",
+     "evidence": "Table 3, row 'Ours (MAC)'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The method treats the image as a single-frame video for this task.",
+     "evidence": "Section 'Notes', bullet point 'Omnivorous Capability'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "CC3M": {
+   "name": "CC3M",
+   "type": "Dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CC3M is used as a pre-training dataset for the MAC method.",
+     "evidence": "Table 1 column 'PT Dataset'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "CC3M is also listed in the pre-training configuration for ActivityNet and DiDeMo results.",
+     "evidence": "Table 2 column 'PT Config'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "CC3M is used as a pre-training dataset for Flickr30k results.",
+     "evidence": "Table 3 column 'PT Dataset'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "CC3M is used as a pre-training dataset for the MAC method.",
+     "evidence": "Table 1 column 'PT Dataset'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "CC3M is also listed in the pre-training configuration for ActivityNet and DiDeMo results.",
+     "evidence": "Table 2 column 'PT Config'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "CC3M is used as a pre-training dataset for Flickr30k results.",
+     "evidence": "Table 3 column 'PT Dataset'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "WebVid2M": {
+   "name": "WebVid2M",
+   "type": "Dataset",
+   "aliases": [
+    "WV2M"
+   ],
+   "facts": [
+    {
+     "text": "WebVid2M is used as a pre-training dataset for the MAC method.",
+     "evidence": "Table 1 column 'PT Dataset'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "WebVid2M is also listed in the pre-training configuration for ActivityNet and DiDeMo results.",
+     "evidence": "Table 2 column 'PT Config'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "WebVid2M (abbreviated as WV2M) is used as a pre-training dataset for Flickr30k results.",
+     "evidence": "Table 3 column 'PT Dataset'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "WebVid2M is used as a pre-training dataset for the MAC method.",
+     "evidence": "Table 1 column 'PT Dataset'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "WebVid2M is also listed in the pre-training configuration for ActivityNet and DiDeMo results.",
+     "evidence": "Table 2 column 'PT Config'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "WebVid2M (abbreviated as WV2M) is used as a pre-training dataset for Flickr30k results.",
+     "evidence": "Table 3 column 'PT Dataset'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "DistilBERT": {
+   "name": "DistilBERT",
+   "type": "Model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The text encoder in the MAC framework uses DistilBERT.",
+     "evidence": "Section 'Proposed method', bullet point 'Dual-stream Encoder'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "DistilBERT is trained on Wikipedia and Toronto Book Corpus.",
+     "evidence": "Section 'Notes', bullet point 'Architecture'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The text encoder processes masked text tokens for contrastive alignment.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The text encoder in the MAC framework uses DistilBERT.",
+     "evidence": "Section 'Proposed method', bullet point 'Dual-stream Encoder'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "DistilBERT is trained on Wikipedia and Toronto Book Corpus.",
+     "evidence": "Section 'Notes', bullet point 'Architecture'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The text encoder processes masked text tokens for contrastive alignment.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "ViT-B-16": {
+   "name": "ViT-B/16",
+   "type": "Model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The video encoder is initialized with ViT-B/16 pretrained on ImageNet-21k.",
+     "evidence": "Section 'Notes', bullet point 'Architecture'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The video encoder uses a divided space-time self-attention architecture.",
+     "evidence": "Section 'Proposed method', bullet point 'Dual-stream Encoder'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The video encoder processes visible regions after high-ratio masking.",
+     "evidence": "Section 'Proposed method', bullet point 'Video Masking'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The video encoder is initialized with ViT-B/16 pretrained on ImageNet-21k.",
+     "evidence": "Section 'Notes', bullet point 'Architecture'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The video encoder uses a divided space-time self-attention architecture.",
+     "evidence": "Section 'Proposed method', bullet point 'Dual-stream Encoder'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The video encoder processes visible regions after high-ratio masking.",
+     "evidence": "Section 'Proposed method', bullet point 'Video Masking'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  },
+  "InfoNCE": {
+   "name": "InfoNCE",
+   "type": "Method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "A contrastive loss (InfoNCE) is applied to align paired masked views.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The loss pulls paired masked video patches and text tokens together.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The loss pushes unpaired samples apart in the shared feature space.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "A contrastive loss (InfoNCE) is applied to align paired masked views.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The loss pulls paired masked video patches and text tokens together.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    },
+    {
+     "text": "The loss pushes unpaired samples apart in the shared feature space.",
+     "evidence": "Section 'Proposed method', bullet point 'Contrastive Objective'.",
+     "paper": "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval"
+    }
+   ]
+  }
+ },
+ "listing": [
+  "- papers/2102.12443.md | A Straightforward Framework For Video Retrieval Using CLIP | proposes: A Straightforward Framework For Video Retrieval Using CLIP | other names: CLIP (Proposed), Zero-Shot Video Retrieval using CLIP",
+  "- papers/2203.07086.md | MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization | proposes: MDMMT-2 | other names: Multidomain Multimodal Transformer",
+  "- papers/2212.00986.md | Masked Contrastive Pre-Training for Efficient Video-Text Retrieval | proposes: Masked Contrastive Pre-Training | other names: MAC"
+ ],
+ "findings": []
+}

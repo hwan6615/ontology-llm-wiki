@@ -1,0 +1,142 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_220315086 a pwa:Paper ;
+    rdfs:label "X-Pool: Cross-Modal Language-Video Attention for Text-Video Retrieval" ;
+    pwa:proposes "X-Pool" ;
+    pwa:reports pwa:r220315086_0,
+        pwa:r220315086_1,
+        pwa:r220315086_2,
+        pwa:r220315086_3,
+        pwa:r220315086_4,
+        pwa:r220315086_5,
+        pwa:r220315086_6,
+        pwa:r220315086_7,
+        pwa:r220315086_8 .
+
+pwa:r220315086_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 2.0 ;
+    pwa:p_method "X-Pool" ;
+    pwa:p_mnr 14.3 ;
+    pwa:p_r1 46.9 ;
+    pwa:p_r10 82.2 ;
+    pwa:p_r5 72.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "9k-Train" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220315086_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 2.0 ;
+    pwa:p_method "X-Pool" ;
+    pwa:p_mnr 14.6 ;
+    pwa:p_r1 43.9 ;
+    pwa:p_r10 82.3 ;
+    pwa:p_r5 72.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "7k-Train" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220315086_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_medr 2.0 ;
+    pwa:p_method "X-Pool" ;
+    pwa:p_mnr 9.3 ;
+    pwa:p_r1 47.2 ;
+    pwa:p_r10 86.0 ;
+    pwa:p_r5 77.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220315086_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_medr 8.0 ;
+    pwa:p_method "X-Pool" ;
+    pwa:p_mnr 53.2 ;
+    pwa:p_r1 25.2 ;
+    pwa:p_r10 53.5 ;
+    pwa:p_r5 43.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220315086_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 2.0 ;
+    pwa:p_method "X-Pool" ;
+    pwa:p_mnr 9.0 ;
+    pwa:p_r1 44.4 ;
+    pwa:p_r10 84.0 ;
+    pwa:p_r5 73.3 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "9k-Train" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220315086_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_medr 1.0 ;
+    pwa:p_method "X-Pool" ;
+    pwa:p_mnr 3.3 ;
+    pwa:p_r1 66.4 ;
+    pwa:p_r10 94.2 ;
+    pwa:p_r5 90.0 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220315086_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_medr 10.0 ;
+    pwa:p_method "X-Pool" ;
+    pwa:p_mnr 47.4 ;
+    pwa:p_r1 22.7 ;
+    pwa:p_r10 51.2 ;
+    pwa:p_r5 42.6 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220315086_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Section 5.2 and Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_frames "12 sampled" ;
+    pwa:p_method "X-Pool" ;
+    pwa:p_r1 46.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "9k-Train" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220315086_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Figure B1 and Section B" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_frames "all at inference time after training on 12 sampled frames" ;
+    pwa:p_method "X-Pool" ;
+    pwa:p_r1 46.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "9k-Train" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+

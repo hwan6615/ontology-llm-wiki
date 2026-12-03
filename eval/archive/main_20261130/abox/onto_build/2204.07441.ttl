@@ -1,0 +1,120 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_220407441 a pwa:Paper ;
+    rdfs:label "COTS: Collaborative Two-Stream Vision-Language Pre-Training Model for Cross-Modal Retrieval" ;
+    pwa:proposes "COTS" ;
+    pwa:reports pwa:r220407441_0,
+        pwa:r220407441_1,
+        pwa:r220407441_2,
+        pwa:r220407441_3,
+        pwa:r220407441_4,
+        pwa:r220407441_5,
+        pwa:r220407441_6,
+        pwa:r220407441_7 .
+
+pwa:r220407441_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "CC14M" ;
+    pwa:p_r1 66.9 ;
+    pwa:p_r10 94.0 ;
+    pwa:p_r5 88.8 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "COTS (ours)" ;
+    pwa:p_testsplit "Flickr30K (1K) test set" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220407441_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "CC14M" ;
+    pwa:p_r1 50.5 ;
+    pwa:p_r10 86.1 ;
+    pwa:p_r5 77.6 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "COTS (ours)" ;
+    pwa:p_testsplit "Flickr30K (1K) test set" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220407441_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "CC14M" ;
+    pwa:p_r1 66.9 ;
+    pwa:p_r10 94.0 ;
+    pwa:p_r5 88.8 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "COTS (ours)" ;
+    pwa:p_testsplit "MSCOCO (5K) test set" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220407441_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "CC14M" ;
+    pwa:p_r1 50.5 ;
+    pwa:p_r10 86.1 ;
+    pwa:p_r5 77.6 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "COTS (ours)" ;
+    pwa:p_testsplit "MSCOCO (5K) test set" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220407441_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "CC14M" ;
+    pwa:p_r1 60.4 ;
+    pwa:p_r10 91.7 ;
+    pwa:p_r5 84.7 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "COTS (ours)" ;
+    pwa:p_testsplit "MSCOCO (5K) test set" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220407441_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "CC14M" ;
+    pwa:p_r1 43.8 ;
+    pwa:p_r10 81.3 ;
+    pwa:p_r5 71.6 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "COTS (ours)" ;
+    pwa:p_testsplit "MSCOCO (5K) test set" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220407441_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "CC14M" ;
+    pwa:p_r1 29.0 ;
+    pwa:p_r10 67.7 ;
+    pwa:p_r5 57.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "COTS (ours)" ;
+    pwa:p_testsplit "MSR-VTT 7K split" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220407441_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "CC14M" ;
+    pwa:p_r1 33.1 ;
+    pwa:p_r10 72.8 ;
+    pwa:p_r5 61.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "COTS (ours)" ;
+    pwa:p_testsplit "MSR-VTT 1KA split" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+

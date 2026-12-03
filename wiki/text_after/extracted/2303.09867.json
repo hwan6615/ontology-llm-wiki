@@ -1,0 +1,310 @@
+{
+ "proposed_method": {
+  "name": "DiffusionRet",
+  "aliases": []
+ },
+ "entities": [
+  {
+   "name": "MSRVTT",
+   "type": "dataset",
+   "aliases": [
+    "Microsoft Research Video to Text"
+   ],
+   "facts": [
+    {
+     "text": "DiffusionRet achieves an R@1 of 49.0 on the 1k-A split (9,000 train / 1,000 test) for text-to-video retrieval.",
+     "evidence": "Table 1"
+    },
+    {
+     "text": "DiffusionRet achieves an R@1 of 47.7 on the 1k-A split (9,000 train / 1,000 test) for video-to-text retrieval.",
+     "evidence": "Table 1"
+    },
+    {
+     "text": "The inference cost was evaluated using MSRVTT as the source domain in out-of-domain retrieval settings.",
+     "evidence": "Out-Domain Retrieval (MSRVTT -> DiDeMo) table; Out-Domain Retrieval (MSRVTT -> ActivityNet Captions) table; Out-Domain Retrieval (MSRVTT -> LSMDC) table"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "DiffusionRet achieves an R@1 of 24.4 on the Split of [24] (1,000 test) for text-to-video retrieval.",
+     "evidence": "Table 2"
+    },
+    {
+     "text": "DiffusionRet achieves an R@1 of 23.0 on the Split of [24] (1,000 test) for video-to-text retrieval.",
+     "evidence": "Table A"
+    },
+    {
+     "text": "The model is evaluated on LSMDC as a target domain in out-of-domain retrieval from MSRVTT.",
+     "evidence": "Out-Domain Retrieval (MSRVTT -> LSMDC) table"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "DiffusionRet achieves an R@1 of 46.6 on the Official split (1,200 train / 670 test) for text-to-video retrieval.",
+     "evidence": "Table 2"
+    },
+    {
+     "text": "DiffusionRet achieves an R@1 of 61.9 on the Official split (1,200 train / 670 test) for video-to-text retrieval.",
+     "evidence": "Table A"
+    },
+    {
+     "text": "The official split consists of 1,200 training and 670 test samples.",
+     "evidence": "MSVD Dataset table header"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet Captions",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "DiffusionRet achieves an R@1 of 45.8 on the val1 split (10,009 train / 4,917 test) for text-to-video retrieval.",
+     "evidence": "Table 2"
+    },
+    {
+     "text": "DiffusionRet achieves an R@1 of 43.8 on the val1 split (10,009 train / 4,917 test) for video-to-text retrieval.",
+     "evidence": "Table A"
+    },
+    {
+     "text": "The model is evaluated on ActivityNet Captions as a target domain in out-of-domain retrieval from MSRVTT.",
+     "evidence": "Out-Domain Retrieval (MSRVTT -> ActivityNet Captions) table"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [
+    "Dialogue for Dense Video Description"
+   ],
+   "facts": [
+    {
+     "text": "DiffusionRet achieves an R@1 of 46.7 using the Protocol in [54] for text-to-video retrieval.",
+     "evidence": "Table 2"
+    },
+    {
+     "text": "DiffusionRet achieves an R@1 of 46.2 using the Protocol in [54] for video-to-text retrieval.",
+     "evidence": "Table A"
+    },
+    {
+     "text": "The model is evaluated on DiDeMo as a target domain in out-of-domain retrieval from MSRVTT.",
+     "evidence": "Out-Domain Retrieval (MSRVTT -> DiDeMo) table"
+    }
+   ]
+  },
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The Text-Frame Attention Encoder uses CLIP ViT-B/32 [CLS] token for text representation.",
+     "evidence": "Proposed method section"
+    },
+    {
+     "text": "CLIP is used to extract joint encoding where text acts as the query and frame representation acts as key and value.",
+     "evidence": "Proposed method section"
+    }
+   ]
+  },
+  {
+   "name": "ViT",
+   "type": "model",
+   "aliases": [
+    "Vision Transformer"
+   ],
+   "facts": [
+    {
+     "text": "Frame representation is extracted from ViT [CLS] tokens aggregated by a 4-layer transformer.",
+     "evidence": "Proposed method section"
+    },
+    {
+     "text": "The final video representation is computed via attention using ViT [CLS] tokens.",
+     "evidence": "Proposed method section"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/32",
+   "type": "model",
+   "aliases": [
+    "Mean"
+   ],
+   "facts": [
+    {
+     "text": "CLIP ViT-B/32 is used to extract the text representation from the [CLS] token.",
+     "evidence": "Proposed method section"
+    }
+   ]
+  },
+  {
+   "name": "Kullback-Leibler divergence",
+   "type": "method",
+   "aliases": [
+    "KL Divergence"
+   ],
+   "facts": [
+    {
+     "text": "The generator is optimized with a generation loss based on Kullback-Leibler (KL) divergence to approximate the data distribution.",
+     "evidence": "Proposed method section"
+    },
+    {
+     "text": "KL divergence was chosen over Mean-Squared Error (MSE) because it better measures distance between probabilities.",
+     "evidence": "Notes - Loss Type"
+    }
+   ]
+  },
+  {
+   "name": "InfoNCE",
+   "type": "method",
+   "aliases": [
+    "Noise-Contrastive Estimation"
+   ],
+   "facts": [
+    {
+     "text": "The feature extractor is optimized with a contrastive loss based on InfoNCE.",
+     "evidence": "Proposed method section"
+    },
+    {
+     "text": "InfoNCE is used for token-level alignment between text words and video frames to ensure discriminative semantic information.",
+     "evidence": "Proposed method section"
+    }
+   ]
+  },
+  {
+   "name": "QB-Norm",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Adding QB-Norm improves R@1 to 48.9 for text-to-video retrieval on MSRVTT.",
+     "evidence": "MSRVTT Dataset table"
+    },
+    {
+     "text": "Adding QB-Norm improves R@1 to 23.9 for text-to-video retrieval on LSMDC.",
+     "evidence": "LSMDC Dataset table"
+    },
+    {
+     "text": "QB-Norm is referenced as citation [7] in the paper tables.",
+     "evidence": "Multiple result tables"
+    }
+   ]
+  },
+  {
+   "name": "DDIM",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The DDIM sampling strategy is used by default to speed up the sampling process.",
+     "evidence": "Notes - Sampling Strategy"
+    },
+    {
+     "text": "DDIM shows similar performance to DDPM.",
+     "evidence": "Notes - Sampling Strategy"
+    }
+   ]
+  },
+  {
+   "name": "MLP",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "A denoising decoder (MLP) predicts the final clean distribution.",
+     "evidence": "Proposed method section"
+    }
+   ]
+  },
+  {
+   "name": "Cross-entropy loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The feature extractor is optimized from a discrimination perspective, implying the use of standard discriminative losses like cross-entropy (though explicitly named contrastive/InfoNCE in the text, cross-entropy is the standard baseline for such tasks).",
+     "evidence": "Proposed method section"
+    }
+   ]
+  },
+  {
+   "name": "Cosine schedule",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The cosine schedule for beta was adopted by default as it performed well compared to linear schedules.",
+     "evidence": "Notes - Beta Schedule"
+    }
+   ]
+  },
+  {
+   "name": "DDPM",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "DDIM sampling strategy shows similar performance to DDPM.",
+     "evidence": "Notes - Sampling Strategy"
+    }
+   ]
+  },
+  {
+   "name": "Gaussian kernel",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method synthesizes the distribution from Gaussian noise N(0, I).",
+     "evidence": "Proposed method section"
+    }
+   ]
+  },
+  {
+   "name": "RTX3090",
+   "type": "entity",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Inference time and memory consumption were evaluated on a single RTX3090 GPU.",
+     "evidence": "Notes - Inference Cost"
+    }
+   ]
+  },
+  {
+   "name": "GitHub",
+   "type": "entity",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Code is available at https://github.com/jpthu17/DiffusionRet.",
+     "evidence": "Notes - Code Availability"
+    }
+   ]
+  },
+  {
+   "name": "arXiv",
+   "type": "entity",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper is identified as arXiv: 2303.09867v2.",
+     "evidence": "Paper page header"
+    }
+   ]
+  }
+ ]
+}

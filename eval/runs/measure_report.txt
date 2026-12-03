@@ -1,0 +1,152 @@
+
+== rag_build  (questions 251, errors 0)
+build       aggregate         30   0.533  answered 0.967
+build       all              146   0.438  answered 0.863
+build       compare           30   0.533  answered 0.900
+build       lookup            86   0.372  answered 0.814
+build       name-aggregate    16   0.438  answered 1.000
+build       name-all         105   0.324  answered 0.762
+build       name-compare      21   0.190  answered 0.619
+build       name-lookup       68   0.338  answered 0.750
+
+== rag_after  (questions 470, errors 0)
+build       aggregate         30   0.500  answered 0.967
+build       all              146   0.411  answered 0.856
+build       compare           30   0.533  answered 0.900
+build       lookup            86   0.337  answered 0.802
+build       name-aggregate    16   0.500  answered 0.938
+build       name-all         105   0.352  answered 0.762
+build       name-compare      21   0.238  answered 0.619
+build       name-lookup       68   0.353  answered 0.765
+incremental aggregate         30   0.500  answered 0.967
+incremental all              120   0.433  answered 0.800
+incremental compare           30   0.467  answered 0.867
+incremental lookup            60   0.383  answered 0.683
+incremental name-aggregate    21   0.286  answered 0.857
+incremental name-all          99   0.273  answered 0.657
+incremental name-compare      24   0.333  answered 0.750
+incremental name-lookup       54   0.241  answered 0.537
+
+== rag_build_nofilter  (questions 146, errors 0)
+build       aggregate         30   0.133  answered 0.567
+build       all              146   0.301  answered 0.603
+build       compare           30   0.533  answered 0.867
+build       lookup            86   0.279  answered 0.523
+
+== rag_after_nofilter  (questions 266, errors 0)
+build       aggregate         30   0.133  answered 0.533
+build       all              146   0.267  answered 0.568
+build       compare           30   0.467  answered 0.767
+build       lookup            86   0.244  answered 0.512
+incremental aggregate         30   0.267  answered 0.633
+incremental all              120   0.242  answered 0.550
+incremental compare           30   0.433  answered 0.800
+incremental lookup            60   0.133  answered 0.383
+
+== rag_build_plainnames  (questions 105, errors 0)
+build       name-aggregate    16   0.062  answered 0.438
+build       name-all         105   0.219  answered 0.429
+build       name-compare      21   0.381  answered 0.524
+build       name-lookup       68   0.206  answered 0.397
+
+== rag_after_plainnames  (questions 204, errors 0)
+build       name-aggregate    16   0.250  answered 0.750
+build       name-all         105   0.210  answered 0.476
+build       name-compare      21   0.286  answered 0.619
+build       name-lookup       68   0.176  answered 0.368
+incremental name-aggregate    21   0.238  answered 0.714
+incremental name-all          99   0.273  answered 0.444
+incremental name-compare      24   0.542  answered 0.667
+incremental name-lookup       54   0.167  answered 0.241
+
+== wiki_build  (questions 251, errors 0)
+build       aggregate         30   0.733  answered 1.000
+build       all              146   0.548  answered 0.808
+build       compare           30   0.667  answered 1.000
+build       lookup            86   0.442  answered 0.674
+build       name-aggregate    16   0.625  answered 1.000
+build       name-all         105   0.486  answered 0.790
+build       name-compare      21   0.619  answered 1.000
+build       name-lookup       68   0.412  answered 0.676
+
+== wiki_after  (questions 470, errors 0)
+build       aggregate         30   0.733  answered 1.000
+build       all              146   0.548  answered 0.808
+build       compare           30   0.667  answered 1.000
+build       lookup            86   0.442  answered 0.674
+build       name-aggregate    16   0.812  answered 0.938
+build       name-all         105   0.390  answered 0.638
+build       name-compare      21   0.381  answered 0.810
+build       name-lookup       68   0.294  answered 0.515
+incremental aggregate         30   0.433  answered 1.000
+incremental all              120   0.492  answered 0.842
+incremental compare           30   0.733  answered 0.967
+incremental lookup            60   0.400  answered 0.700
+incremental name-aggregate    21   0.190  answered 0.952
+incremental name-all          99   0.404  answered 0.687
+incremental name-compare      24   0.500  answered 0.833
+incremental name-lookup       54   0.444  answered 0.519
+
+== onto_build  (questions 251, errors 0)
+build       aggregate         30   0.267  answered 0.933
+build       all              146   0.336  answered 0.726
+build       compare           30   0.400  answered 0.867
+build       lookup            86   0.337  answered 0.605
+build       name-aggregate    16   0.438  answered 1.000
+build       name-all         105   0.333  answered 0.714
+build       name-compare      21   0.429  answered 0.952
+build       name-lookup       68   0.279  answered 0.574
+
+== onto_build_strict  (questions 251, errors 0)
+build       aggregate         30   0.500  answered 0.700
+build       all              146   0.219  answered 0.418
+build       compare           30   0.267  answered 0.600
+build       lookup            86   0.105  answered 0.256
+build       name-aggregate    16   0.562  answered 0.938
+build       name-all         105   0.190  answered 0.438
+build       name-compare      21   0.286  answered 0.667
+build       name-lookup       68   0.074  answered 0.250
+
+== onto_after  (questions 470, errors 0)
+build       aggregate         30   0.267  answered 0.933
+build       all              146   0.336  answered 0.726
+build       compare           30   0.400  answered 0.867
+build       lookup            86   0.337  answered 0.605
+build       name-aggregate    16   0.500  answered 1.000
+build       name-all         105   0.352  answered 0.705
+build       name-compare      21   0.524  answered 0.952
+build       name-lookup       68   0.265  answered 0.559
+incremental aggregate         30   0.367  answered 1.000
+incremental all              120   0.308  answered 0.675
+incremental compare           30   0.500  answered 0.933
+incremental lookup            60   0.183  answered 0.383
+incremental name-aggregate    21   0.524  answered 1.000
+incremental name-all          99   0.343  answered 0.576
+incremental name-compare      24   0.500  answered 0.917
+incremental name-lookup       54   0.204  answered 0.259
+
+== onto_after_strict  (questions 470, errors 0)
+build       aggregate         30   0.467  answered 0.700
+build       all              146   0.212  answered 0.418
+build       compare           30   0.267  answered 0.600
+build       lookup            86   0.105  answered 0.256
+build       name-aggregate    16   0.625  answered 0.938
+build       name-all         105   0.210  answered 0.410
+build       name-compare      21   0.381  answered 0.571
+build       name-lookup       68   0.059  answered 0.235
+incremental aggregate         30   0.133  answered 0.733
+incremental all              120   0.117  answered 0.325
+incremental compare           30   0.167  answered 0.400
+incremental lookup            60   0.083  answered 0.083
+incremental name-aggregate    21   0.190  answered 0.762
+incremental name-all          99   0.152  answered 0.323
+incremental name-compare      24   0.250  answered 0.458
+incremental name-lookup       54   0.093  answered 0.093
+
+== broken after incremental (build questions right before, wrong after)
+onto_build -> onto_after: 1 / 84
+onto_build_strict -> onto_after_strict: 2 / 52
+rag_build -> rag_after: 6 / 98
+rag_build_nofilter -> rag_after_nofilter: 9 / 44
+rag_build_plainnames -> rag_after_plainnames: 8 / 23
+wiki_build -> wiki_after: 14 / 131

@@ -1,0 +1,480 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_230111116 a pwa:Paper ;
+    rdfs:label "Revisiting Temporal Modeling for CLIP-based Image-to-Video Knowledge Transferring" ;
+    pwa:proposes "Spatial-Temporal Auxiliary Network" ;
+    pwa:reports pwa:r230111116_0,
+        pwa:r230111116_1,
+        pwa:r230111116_10,
+        pwa:r230111116_11,
+        pwa:r230111116_12,
+        pwa:r230111116_13,
+        pwa:r230111116_14,
+        pwa:r230111116_15,
+        pwa:r230111116_16,
+        pwa:r230111116_17,
+        pwa:r230111116_18,
+        pwa:r230111116_19,
+        pwa:r230111116_2,
+        pwa:r230111116_20,
+        pwa:r230111116_21,
+        pwa:r230111116_22,
+        pwa:r230111116_23,
+        pwa:r230111116_24,
+        pwa:r230111116_25,
+        pwa:r230111116_26,
+        pwa:r230111116_27,
+        pwa:r230111116_28,
+        pwa:r230111116_29,
+        pwa:r230111116_3,
+        pwa:r230111116_30,
+        pwa:r230111116_31,
+        pwa:r230111116_32,
+        pwa:r230111116_33,
+        pwa:r230111116_34,
+        pwa:r230111116_4,
+        pwa:r230111116_5,
+        pwa:r230111116_6,
+        pwa:r230111116_7,
+        pwa:r230111116_8,
+        pwa:r230111116_9 .
+
+pwa:r230111116_0 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 46.9 ;
+    pwa:p_r10 82.8 ;
+    pwa:p_r5 72.8 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "Test-1k-A" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" .
+
+pwa:r230111116_1 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 49.0 ;
+    pwa:p_r10 83.5 ;
+    pwa:p_r5 74.8 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "Test-1k-A" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" .
+
+pwa:r230111116_10 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_mdr 9.0 ;
+    pwa:p_r1 23.1 ;
+    pwa:p_r10 51.0 ;
+    pwa:p_r5 42.2 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "3d-convolution" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_11 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_mdr 6.0 ;
+    pwa:p_r1 29.2 ;
+    pwa:p_r10 58.8 ;
+    pwa:p_r5 49.5 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "3d-convolution" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_12 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 46.7 ;
+    pwa:p_r10 86.0 ;
+    pwa:p_r5 76.1 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_13 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 47.5 ;
+    pwa:p_r10 86.5 ;
+    pwa:p_r5 77.6 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "3d-convolution" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_14 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_r1 51.5 ;
+    pwa:p_r10 88.5 ;
+    pwa:p_r5 80.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_15 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "Kinetics-400" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_top1accuracy 84.2 ;
+    pwa:p_top5accuracy 96.5 ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_16 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "Kinetics-400" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_top1accuracy 84.9 ;
+    pwa:p_top5accuracy 96.8 ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_17 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "Kinetics-400" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "3d-convolution" ;
+    pwa:p_top1accuracy 83.1 ;
+    pwa:p_top5accuracy 96.0 ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_18 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "Something-Something-v2" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_top1accuracy 67.6 ;
+    pwa:p_top5accuracy 91.4 ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_19 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "Something-Something-v2" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_top1accuracy 69.5 ;
+    pwa:p_top5accuracy 92.7 ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_2 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_r1 54.1 ;
+    pwa:p_r10 87.8 ;
+    pwa:p_r5 79.5 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "Test-1k-A" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" .
+
+pwa:r230111116_20 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "Something-Something-v2" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "3d-convolution" ;
+    pwa:p_top1accuracy 65.2 ;
+    pwa:p_top5accuracy 90.5 ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_21 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_r1 49.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_22 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "DiDemo" ;
+    pwa:p_r1 51.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_23 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "Kinetics-400" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_top1accuracy 84.2 ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_24 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "Something-Something-v2" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_top1accuracy 67.6 ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_25 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_r1 49.0 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_26 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "Kinetics-400" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_top1accuracy 84.2 ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_27 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_r1 46.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_28 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "Something-Something-v2" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_top1accuracy 65.2 ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_29 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Figure 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_r1 46.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_3 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 46.6 ;
+    pwa:p_r10 82.2 ;
+    pwa:p_r5 72.8 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "Test-1k-A" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "3d-convolution" ;
+    pwa:p_videobackbone "CLIP-B/32" .
+
+pwa:r230111116_30 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Figure 3" ;
+    pwa:p_dataset "Something-Something-v2" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_top1accuracy 65.9 ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_31 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 10" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_r1 46.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_32 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 10" ;
+    pwa:p_dataset "DiDemo" ;
+    pwa:p_r1 46.2 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_33 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 10" ;
+    pwa:p_dataset "Kinetics-400" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_top1accuracy 67.6 ;
+    pwa:p_videobackbone "CLIP-B/16" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_34 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 11" ;
+    pwa:p_averagedsimilaritymarginbetweenpositiveandnegativesamples 0.34 ;
+    pwa:p_averagedsimilarityscoresofpositivepairs 0.50 ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_4 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 46.2 ;
+    pwa:p_r10 80.0 ;
+    pwa:p_r5 70.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_5 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_r1 51.3 ;
+    pwa:p_r10 83.4 ;
+    pwa:p_r5 75.1 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_6 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 46.5 ;
+    pwa:p_r10 80.9 ;
+    pwa:p_r5 71.5 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "3d-convolution" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_7 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_r1 54.6 ;
+    pwa:p_r10 85.1 ;
+    pwa:p_r5 78.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "3d-convolution" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_8 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_mdr 9.0 ;
+    pwa:p_r1 23.7 ;
+    pwa:p_r10 51.8 ;
+    pwa:p_r5 42.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+
+pwa:r230111116_9 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_mdr 9.0 ;
+    pwa:p_r1 26.2 ;
+    pwa:p_r10 53.9 ;
+    pwa:p_r5 46.0 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_structure "branch" ;
+    pwa:p_temporalmodule "self-attention" ;
+    pwa:p_videobackbone "CLIP-B/32" ;
+    pwa:warning "\"split\" is missing" .
+

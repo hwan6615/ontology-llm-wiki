@@ -1,0 +1,7 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_220407441 a pwa:Paper ;
+    rdfs:label "COTS: Collaborative Two-Stream Vision-Language Pre-Training Model for Cross-Modal Retrieval" ;
+    pwa:proposes "COTS" .
+

@@ -1,0 +1,12 @@
+{"at": "2212.00986", "event": "overruled", "name": "MSR-VTT", "reason": "Adds facts to an existing page (MSR-VTT). Rule 1 allows adding facts to existing pages; this is correct reuse, not a reason to reject. However, the instruction implies 'keep: false' only for new pages"}
+{"at": "2212.00986", "event": "overruled", "name": "MSVD", "reason": "Adds facts to an existing page (MSVD). Rule 1 allows adding facts to existing pages. Creating a new page for this is incorrect reuse."}
+{"at": "2212.00986", "event": "overruled", "name": "R@1", "reason": "Adds facts to an existing page (R@1). Rule 1 allows adding facts to existing pages. Creating a new page is incorrect reuse."}
+{"at": "2212.00986", "event": "overruled", "name": "R@5", "reason": "Adds facts to an existing page (R@5). Rule 1 allows adding facts to existing pages. Creating a new page is incorrect reuse."}
+{"at": "2212.00986", "event": "overruled", "name": "R@10", "reason": "Adds facts to an existing page (R@10). Rule 1 allows adding facts to existing pages. Creating a new page is incorrect reuse."}
+{"at": "2212.00986", "event": "same_as", "name": "MedR", "into": "MdR"}
+{"at": "2212.00986", "event": "drop", "name": "CC3M", "type": "Dataset", "reason": "Duplicate of entry 5 and 6 (CC3M/WebVid2M). Adds facts to existing pages. Rule 1 allows adding facts to existing pages."}
+{"at": "2212.00986", "event": "drop", "name": "WebVid2M", "type": "Dataset", "reason": "Duplicate of entry 6 and 14 (WebVid2M). Adds facts to existing pages."}
+{"at": "2212.00986", "event": "drop", "name": "DistilBERT", "type": "Model", "reason": "Duplicate of entry 7 (DistilBERT). Adds facts to existing pages."}
+{"at": "2212.00986", "event": "drop", "name": "ViT-B/16", "type": "Model", "reason": "Duplicate of entry 8 (ViT-B/16). Adds facts to existing pages."}
+{"at": "2212.00986", "event": "drop", "name": "InfoNCE", "type": "Method", "reason": "Duplicate of entry 9 (InfoNCE). Adds facts to existing pages."}
+{"at": "2212.00986", "event": "overruled", "name": "R@1", "reason": "Duplicate of entry 10 (R@1). Adds facts to existing pages."}

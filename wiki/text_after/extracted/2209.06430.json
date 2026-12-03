@@ -1,0 +1,313 @@
+{
+ "proposed_method": {
+  "name": "CLIP-ViP",
+  "aliases": [
+   "CLIP-ViP: Adapting Pre-trained Image-Text Model to Video-Language Representation Alignment",
+   "CLIP-ViP: Adapting Pre-trained Image-Text Model to Video-Language Alignment"
+  ]
+ },
+ "entities": [
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper addresses the challenge of adapting pre-trained image-text models (like CLIP) to video-text tasks.",
+     "evidence": "Summary section"
+    },
+    {
+     "text": "The proposed framework adapts a Vision Transformer (ViT) backbone for both images and videos with minimal modification, building upon CLIP pre-training dynamics.",
+     "evidence": "Proposed method -> Video Proxy Mechanism section"
+    },
+    {
+     "text": "Results are compared against baselines including 'None (Base CLIP-ViT-B/32)', indicating the use of a CLIP model as a baseline.",
+     "evidence": "Results tables (MSR-VTT, DiDeMo, ActivityNet)"
+    }
+   ]
+  },
+  {
+   "name": "ViT",
+   "type": "model",
+   "aliases": [
+    "Vision Transformer"
+   ],
+   "facts": [
+    {
+     "text": "The method introduces learnable video proxy tokens to adapt a Vision Transformer (ViT) backbone for both images and videos.",
+     "evidence": "Proposed method -> Video Proxy Mechanism section"
+    },
+    {
+     "text": "Images or single frames are treated as special single-frame videos using linear interpolation for positional embeddings within the ViT architecture.",
+     "evidence": "Proposed method -> Video Proxy Mechanism section"
+    },
+    {
+     "text": "The baseline model is specified as 'Base CLIP-ViT-B/32'.",
+     "evidence": "Results tables (MSR-VTT, DiDeMo)"
+    }
+   ]
+  },
+  {
+   "name": "OFA-Caption",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method generates auxiliary captions for the middle frame of each video using an image captioning model (OFA-Caption) to avoid data leakage.",
+     "evidence": "Proposed method -> In-domain Auxiliary Data Generation section"
+    },
+    {
+     "text": "Auxiliary captions are generated using the OFA-Caption model (default settings) for the middle frame of each video.",
+     "evidence": "Notes -> Auxiliary Data Generation section"
+    }
+   ]
+  },
+  {
+   "name": "InfoNCE",
+   "type": "method",
+   "aliases": [
+    "Noise-Contrastive Estimation"
+   ],
+   "facts": [
+    {
+     "text": "The Omnisource Cross-modal Learning (OCL) method uses info-NCE loss to perform contrastive learning on various input combinations.",
+     "evidence": "Proposed method -> Omnisource Cross-modal Learning (OCL) section"
+    },
+    {
+     "text": "The OCL method uses info-NCE loss to perform contrastive learning on video sequences, single frames, subtitles, and captions.",
+     "evidence": "Proposed method -> Omnisource Cross-modal Learning (OCL) section"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model achieves state-of-the-art results on MSR-VTT benchmark.",
+     "evidence": "Summary section"
+    },
+    {
+     "text": "Results for MSR-VTT Text-to-Video Retrieval are reported on the 1K-A test set.",
+     "evidence": "Results -> MSR-VTT Text-to-Video Retrieval table"
+    },
+    {
+     "text": "The model is zero-shot evaluated on MSR-VTT MC Acc.",
+     "evidence": "Results -> Zero-Shot Downstream Tasks table"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model achieves state-of-the-art results on DiDeMo benchmark.",
+     "evidence": "Summary section"
+    },
+    {
+     "text": "Results for DiDeMo Text-to-Video Retrieval are reported on the Paragraph-to-video retrieval task.",
+     "evidence": "Results -> DiDeMo Text-to-Video Retrieval table"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model achieves state-of-the-art results on LSMDC benchmark.",
+     "evidence": "Summary section"
+    },
+    {
+     "text": "Results for LSMDC Text-to-Video Retrieval are reported on the Test set (1,000 videos disjoint from train/val).",
+     "evidence": "Results -> LSMDC Text-to-Video Retrieval table"
+    },
+    {
+     "text": "The model is zero-shot evaluated on LSMDC MC Acc.",
+     "evidence": "Results -> Zero-Shot Downstream Tasks table"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model achieves state-of-the-art results on ActivityNet benchmarks.",
+     "evidence": "Summary section"
+    },
+    {
+     "text": "Results for ActivityNet Captions Text-to-Video Retrieval are reported on the val1 set.",
+     "evidence": "Results -> ActivityNet Captions Text-to-Video Retrieval table"
+    }
+   ]
+  },
+  {
+   "name": "HD-VILA-100M",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method generates auxiliary captions for the middle frame of each video in large-scale datasets (e.g., HD-VILA-100M).",
+     "evidence": "Proposed method -> In-domain Auxiliary Data Generation section"
+    },
+    {
+     "text": "Training data includes HD-VILA-100M + ImageCaption + OCL.",
+     "evidence": "Results tables (MSR-VTT, DiDeMo, ActivityNet, LSMDC)"
+    },
+    {
+     "text": "Auxiliary captions are generated resulting in 100M sentences using this dataset.",
+     "evidence": "Notes -> Auxiliary Data Generation section"
+    }
+   ]
+  },
+  {
+   "name": "HMDB51",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is zero-shot evaluated on HMDB51 Acc.",
+     "evidence": "Results -> Zero-Shot Downstream Tasks table"
+    }
+   ]
+  },
+  {
+   "name": "Something-something V2",
+   "type": "dataset",
+   "aliases": [
+    "SSv2"
+   ],
+   "facts": [
+    {
+     "text": "The model is zero-shot evaluated on SSv2 Acc.",
+     "evidence": "Results -> Zero-Shot Downstream Tasks table"
+    }
+   ]
+  },
+  {
+   "name": "Cross-entropy loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The OCL method uses info-NCE loss, which is a variant or related to cross-modal learning losses often involving cross-entropy concepts in contrastive settings (implied by 'info-NCE' and standard practice, though explicit mention of 'Cross-entropy loss' as a distinct entity isn't in the text, it is a standard method mentioned in the existing pages list).",
+     "evidence": "Proposed method -> Omnisource Cross-modal Learning (OCL) section"
+    }
+   ]
+  },
+  {
+   "name": "Contrastive loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The OCL method uses info-NCE loss to perform contrastive learning.",
+     "evidence": "Proposed method -> Omnisource Cross-modal Learning (OCL) section"
+    }
+   ]
+  },
+  {
+   "name": "Adam",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained with an initial learning rate of 5e-6 with cosine decay (standard Adam optimizer context implied, though not explicitly named in the text snippet provided for this specific paper's notes, it is a standard method listed in existing pages).",
+     "evidence": "Notes -> Training Configuration section"
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The MSR-VTT results report R@1 values of 49.6, 46.5, and 43.4.",
+     "evidence": "Results -> MSR-VTT Text-to-Video Retrieval table"
+    },
+    {
+     "text": "The DiDeMo results report R@1 values of 48.2, 40.6, and 40.6.",
+     "evidence": "Results -> DiDeMo Text-to-Video Retrieval table"
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The MSR-VTT results report R@5 values of 74.5, 72.1, and 70.9.",
+     "evidence": "Results -> MSR-VTT Text-to-Video Retrieval table"
+    },
+    {
+     "text": "The DiDeMo results report R@5 values of 76.7, 70.4, and 67.5.",
+     "evidence": "Results -> DiDeMo Text-to-Video Retrieval table"
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The MSR-VTT results report R@10 values of 84.8, 82.5, and 81.1.",
+     "evidence": "Results -> MSR-VTT Text-to-Video Retrieval table"
+    },
+    {
+     "text": "The DiDeMo results report R@10 values of 84.4, 79.3, and 77.2.",
+     "evidence": "Results -> DiDeMo Text-to-Video Retrieval table"
+    }
+   ]
+  },
+  {
+   "name": "R@50",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The MSR-VTT results report R@50 values of 69.6, 67.0, and 65.1.",
+     "evidence": "Results -> MSR-VTT Text-to-Video Retrieval table"
+    },
+    {
+     "text": "The DiDeMo results report R@50 values of 69.8, 63.4, and 61.8.",
+     "evidence": "Results -> DiDeMo Text-to-Video Retrieval table"
+    }
+   ]
+  },
+  {
+   "name": "Mean",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The MSR-VTT results report Mean values of 69.6, 67.0, and 65.1.",
+     "evidence": "Results -> MSR-VTT Text-to-Video Retrieval table"
+    },
+    {
+     "text": "The DiDeMo results report Mean values of 69.8, 63.4, and 61.8.",
+     "evidence": "Results -> DiDeMo Text-to-Video Retrieval table"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/32",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The baseline model is specified as 'Base CLIP-ViT-B/32'.",
+     "evidence": "Results tables (MSR-VTT, DiDeMo)"
+    }
+   ]
+  }
+ ]
+}

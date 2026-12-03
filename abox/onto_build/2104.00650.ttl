@@ -1,0 +1,660 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_210400650 a pwa:Paper ;
+    rdfs:label "Frozen in Time: A Joint Video and Image Encoder for End-to-End Retrieval" ;
+    pwa:proposes "Frozen in Time" ;
+    pwa:reports pwa:r210400650_0,
+        pwa:r210400650_1,
+        pwa:r210400650_10,
+        pwa:r210400650_11,
+        pwa:r210400650_12,
+        pwa:r210400650_13,
+        pwa:r210400650_14,
+        pwa:r210400650_15,
+        pwa:r210400650_16,
+        pwa:r210400650_17,
+        pwa:r210400650_18,
+        pwa:r210400650_19,
+        pwa:r210400650_2,
+        pwa:r210400650_20,
+        pwa:r210400650_21,
+        pwa:r210400650_22,
+        pwa:r210400650_23,
+        pwa:r210400650_24,
+        pwa:r210400650_25,
+        pwa:r210400650_26,
+        pwa:r210400650_27,
+        pwa:r210400650_28,
+        pwa:r210400650_29,
+        pwa:r210400650_3,
+        pwa:r210400650_30,
+        pwa:r210400650_31,
+        pwa:r210400650_32,
+        pwa:r210400650_33,
+        pwa:r210400650_34,
+        pwa:r210400650_35,
+        pwa:r210400650_36,
+        pwa:r210400650_37,
+        pwa:r210400650_38,
+        pwa:r210400650_39,
+        pwa:r210400650_4,
+        pwa:r210400650_40,
+        pwa:r210400650_41,
+        pwa:r210400650_42,
+        pwa:r210400650_43,
+        pwa:r210400650_44,
+        pwa:r210400650_45,
+        pwa:r210400650_46,
+        pwa:r210400650_47,
+        pwa:r210400650_48,
+        pwa:r210400650_49,
+        pwa:r210400650_5,
+        pwa:r210400650_50,
+        pwa:r210400650_6,
+        pwa:r210400650_7,
+        pwa:r210400650_8,
+        pwa:r210400650_9 .
+
+pwa:r210400650_0 a pwa:Record,
+        pwa:k_datasetstatistics ;
+    pwa:evidence "Table 1" ;
+    pwa:p_avgdursecs 18.0 ;
+    pwa:p_clips "2.5M" ;
+    pwa:p_dataset "WebVid-2M" ;
+    pwa:p_domain "open" ;
+    pwa:p_hours "13K" ;
+    pwa:p_senttime "2.5M" .
+
+pwa:r210400650_1 a pwa:Record,
+        pwa:k_datasetstatistics ;
+    pwa:evidence "Table 1" ;
+    pwa:p_avgdursecs 4.0 ;
+    pwa:p_clips "136M" ;
+    pwa:p_dataset "HowTo100M (HT100M)" ;
+    pwa:p_domain "instruction" ;
+    pwa:p_hours "134.5K" ;
+    pwa:p_senttime "136M" .
+
+pwa:r210400650_10 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_finetuning "MSVD" ;
+    pwa:p_medr 3.0 ;
+    pwa:p_pretraining "CC3M,WebVid-2M" ;
+    pwa:p_r1 33.7 ;
+    pwa:p_r10 76.3 ;
+    pwa:p_r5 64.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" .
+
+pwa:r210400650_11 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_finetuning "DiDeMo" ;
+    pwa:p_gtproposals "yes" ;
+    pwa:p_medr 3.0 ;
+    pwa:p_pretraining "CC3M,WebVid-2M" ;
+    pwa:p_r1 34.6 ;
+    pwa:p_r10 74.7 ;
+    pwa:p_r5 65.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" .
+
+pwa:r210400650_12 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_finetuning "DiDeMo" ;
+    pwa:p_gtproposals "no" ;
+    pwa:p_medr 3.0 ;
+    pwa:p_pretraining "CC3M,WebVid-2M" ;
+    pwa:p_r1 31.0 ;
+    pwa:p_r10 72.4 ;
+    pwa:p_r5 59.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" .
+
+pwa:r210400650_13 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_finetuning "none (zero-shot)" ;
+    pwa:p_gtproposals "yes" ;
+    pwa:p_medr 7.0 ;
+    pwa:p_pretraining "CC3M,WebVid-2M" ;
+    pwa:p_r1 20.2 ;
+    pwa:p_r10 58.5 ;
+    pwa:p_r5 46.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" .
+
+pwa:r210400650_14 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_finetuning "none (zero-shot)" ;
+    pwa:p_gtproposals "no" ;
+    pwa:p_medr 7.0 ;
+    pwa:p_pretraining "CC3M,WebVid-2M" ;
+    pwa:p_r1 21.1 ;
+    pwa:p_r10 56.2 ;
+    pwa:p_r5 46.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" .
+
+pwa:r210400650_15 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_finetuning "LSMDC" ;
+    pwa:p_medr 20.0 ;
+    pwa:p_pretraining "CC3M,WebVid-2M" ;
+    pwa:p_r1 15.0 ;
+    pwa:p_r10 40.3 ;
+    pwa:p_r5 30.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" .
+
+pwa:r210400650_16 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "Flickr30K" ;
+    pwa:p_finetuning "Flickr30K" ;
+    pwa:p_pretraining "CC3M" ;
+    pwa:p_r1 54.2 ;
+    pwa:p_r10 89.8 ;
+    pwa:p_r5 83.2 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_split "test" .
+
+pwa:r210400650_17 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "Flickr30K" ;
+    pwa:p_finetuning "Flickr30K" ;
+    pwa:p_pretraining "CC3M,WebVid-2M" ;
+    pwa:p_r1 61.0 ;
+    pwa:p_r10 92.7 ;
+    pwa:p_r5 87.5 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_split "test" .
+
+pwa:r210400650_18 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 10" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_finetuning "ActivityNet" ;
+    pwa:p_medr 3.0 ;
+    pwa:p_pretraining "CC3M,WebVid-2M" ;
+    pwa:p_r1 28.8 ;
+    pwa:p_r5 60.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "val1k" .
+
+pwa:r210400650_19 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 55.0 ;
+    pwa:p_pretrainingsource "none" ;
+    pwa:p_r1 5.6 ;
+    pwa:p_r10 22.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_2 a pwa:Record,
+        pwa:k_datasetstatistics ;
+    pwa:evidence "Table 15" ;
+    pwa:p_avgdursecs 18.0 ;
+    pwa:p_clips "10M" ;
+    pwa:p_dataset "WebVid-10M" ;
+    pwa:p_domain "open" ;
+    pwa:p_hours "52K" ;
+    pwa:p_senttime "10M" .
+
+pwa:r210400650_20 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 9.0 ;
+    pwa:p_pretrainingsource "ImageNet" ;
+    pwa:p_r1 15.2 ;
+    pwa:p_r10 54.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_21 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 5.0 ;
+    pwa:p_pretrainingsource "HowTo-17M subset" ;
+    pwa:p_r1 24.1 ;
+    pwa:p_r10 63.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_22 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 5.0 ;
+    pwa:p_pretrainingsource "CC3M" ;
+    pwa:p_r1 24.5 ;
+    pwa:p_r10 62.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_23 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 5.0 ;
+    pwa:p_pretrainingsource "WebVid2M" ;
+    pwa:p_r1 26.0 ;
+    pwa:p_r10 64.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_24 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 4.0 ;
+    pwa:p_pretrainingsource "CC3M + WebVid2M" ;
+    pwa:p_r1 27.3 ;
+    pwa:p_r10 68.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_25 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_finetuningframes 1.0 ;
+    pwa:p_medr 7.0 ;
+    pwa:p_pretrainingframes 1.0 ;
+    pwa:p_ptthrs 16.2 ;
+    pwa:p_r1 18.8 ;
+    pwa:p_r10 56.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_26 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_finetuningframes 4.0 ;
+    pwa:p_medr 5.0 ;
+    pwa:p_pretrainingframes 1.0 ;
+    pwa:p_ptthrs 16.2 ;
+    pwa:p_r1 24.9 ;
+    pwa:p_r10 67.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_27 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_finetuningframes 4.0 ;
+    pwa:p_medr 5.0 ;
+    pwa:p_pretrainingframes 4.0 ;
+    pwa:p_ptthrs 45.6 ;
+    pwa:p_r1 26.0 ;
+    pwa:p_r10 64.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_28 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_finetuningframes 4.0 ;
+    pwa:p_medr 5.0 ;
+    pwa:p_pretrainingframes "1->4" ;
+    pwa:p_ptthrs 22.1 ;
+    pwa:p_r1 26.6 ;
+    pwa:p_r10 65.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_29 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_finetuningframes 8.0 ;
+    pwa:p_medr 4.0 ;
+    pwa:p_pretrainingframes 8.0 ;
+    pwa:p_ptthrs 98.0 ;
+    pwa:p_r1 25.4 ;
+    pwa:p_r10 67.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_3 a pwa:Record,
+        pwa:k_datasetstatistics ;
+    pwa:evidence "Section 5" ;
+    pwa:p_clips "12M" ;
+    pwa:p_dataset "Conceptual-Captions 12M (CC12M)" ;
+    pwa:p_domain "image" .
+
+pwa:r210400650_30 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_finetuningframes 8.0 ;
+    pwa:p_medr 4.0 ;
+    pwa:p_pretrainingframes "1->4->8" ;
+    pwa:p_ptthrs 36.0 ;
+    pwa:p_r1 27.4 ;
+    pwa:p_r10 67.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_31 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 4.0 ;
+    pwa:p_pretrainingsource "COCO" ;
+    pwa:p_r1 27.2 ;
+    pwa:p_r10 67.5 ;
+    pwa:p_r5 56.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_32 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 4.0 ;
+    pwa:p_pretrainingsource "WV-2M" ;
+    pwa:p_r1 27.5 ;
+    pwa:p_r10 67.6 ;
+    pwa:p_r5 56.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_33 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 4.0 ;
+    pwa:p_pretrainingsource "WV-10M" ;
+    pwa:p_r1 28.9 ;
+    pwa:p_r10 68.6 ;
+    pwa:p_r5 57.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_34 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 3.0 ;
+    pwa:p_pretrainingsource "CC3M, WV2M" ;
+    pwa:p_r1 31.0 ;
+    pwa:p_r10 70.5 ;
+    pwa:p_r5 59.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_35 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 3.0 ;
+    pwa:p_pretrainingsource "CC3M, WV2M, COCO" ;
+    pwa:p_r1 32.5 ;
+    pwa:p_r10 71.2 ;
+    pwa:p_r5 61.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_36 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 3.0 ;
+    pwa:p_pretrainingsource "CC3M, WV10M" ;
+    pwa:p_r1 33.4 ;
+    pwa:p_r10 70.7 ;
+    pwa:p_r5 59.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_37 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 3.0 ;
+    pwa:p_pretrainingsource "CC3M, CC12M, WV10M" ;
+    pwa:p_r1 34.0 ;
+    pwa:p_r10 73.1 ;
+    pwa:p_r5 61.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_38 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 13" ;
+    pwa:p_attentionmethod "Divided Space-Time [32]" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 18.0 ;
+    pwa:p_r1 13.0 ;
+    pwa:p_r10 40.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_39 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 13" ;
+    pwa:p_attentionmethod "Ours (modified)" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 16.0 ;
+    pwa:p_r1 14.6 ;
+    pwa:p_r10 42.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_4 a pwa:Record,
+        pwa:k_datasetstatistics ;
+    pwa:evidence "Table 9" ;
+    pwa:p_clips "0.6M" ;
+    pwa:p_dataset "COCO Captions" ;
+    pwa:p_domain "image" .
+
+pwa:r210400650_40 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 14" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 4.0 ;
+    pwa:p_r1 30.7 ;
+    pwa:p_r10 68.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:p_temporalexpansion "Zero-pad" .
+
+pwa:r210400650_41 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 14" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 4.0 ;
+    pwa:p_r1 29.4 ;
+    pwa:p_r10 69.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:p_temporalexpansion "Nearest Neighbour" .
+
+pwa:r210400650_42 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 14" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 4.0 ;
+    pwa:p_r1 28.3 ;
+    pwa:p_r10 69.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:p_temporalexpansion "Bilinear" .
+
+pwa:r210400650_43 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 14.5 ;
+    pwa:p_r1 11.5 ;
+    pwa:p_r10 44.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:p_videobackbone "ResNet-101" .
+
+pwa:r210400650_44 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 59.5 ;
+    pwa:p_r1 3.6 ;
+    pwa:p_r10 20.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:p_videobackbone "S3D-G" .
+
+pwa:r210400650_45 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 20.0 ;
+    pwa:p_r1 9.3 ;
+    pwa:p_r10 38.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:p_videobackbone "R(3D)-101" .
+
+pwa:r210400650_46 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 4.0 ;
+    pwa:p_r1 26.8 ;
+    pwa:p_r10 68.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:p_videobackbone "S-Tformer 224_16 B" .
+
+pwa:r210400650_47 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 12" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 10.0 ;
+    pwa:p_r1 15.1 ;
+    pwa:p_r10 51.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:p_textbackbone "t5-small" .
+
+pwa:r210400650_48 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 12" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 6.0 ;
+    pwa:p_r1 24.0 ;
+    pwa:p_r10 62.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:p_textbackbone "t5-base" .
+
+pwa:r210400650_49 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 12" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 4.0 ;
+    pwa:p_r1 26.8 ;
+    pwa:p_r10 68.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:p_textbackbone "distilbert-base-uncased" .
+
+pwa:r210400650_5 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_finetuning "MSR-VTT" ;
+    pwa:p_frames 4.0 ;
+    pwa:p_medr 4.0 ;
+    pwa:p_pretraining "CC3M" ;
+    pwa:p_r1 25.5 ;
+    pwa:p_r10 66.1 ;
+    pwa:p_r5 54.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_50 a pwa:Record,
+        pwa:k_ablationstudy ;
+    pwa:evidence "Table 12" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 4.0 ;
+    pwa:p_r1 27.5 ;
+    pwa:p_r10 67.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" ;
+    pwa:p_textbackbone "bert-base-uncased" .
+
+pwa:r210400650_6 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_finetuning "MSR-VTT" ;
+    pwa:p_frames 4.0 ;
+    pwa:p_medr 3.0 ;
+    pwa:p_pretraining "CC3M,WebVid-2M" ;
+    pwa:p_r1 31.0 ;
+    pwa:p_r10 70.5 ;
+    pwa:p_r5 59.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_7 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_finetuning "MSR-VTT" ;
+    pwa:p_frames 4.0 ;
+    pwa:p_medr 3.0 ;
+    pwa:p_pretraining "CC3M,WebVid-2M,COCO" ;
+    pwa:p_r1 32.5 ;
+    pwa:p_r10 71.2 ;
+    pwa:p_r5 61.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_8 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_finetuning "MSR-VTT (zero-shot)" ;
+    pwa:p_medr 7.0 ;
+    pwa:p_pretraining "CC3M,WebVid-2M" ;
+    pwa:p_r1 23.2 ;
+    pwa:p_r10 56.6 ;
+    pwa:p_r5 44.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+
+pwa:r210400650_9 a pwa:Record,
+        pwa:k_downstreamresult ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_finetuning "MSR-VTT (zero-shot)" ;
+    pwa:p_medr 7.0 ;
+    pwa:p_pretraining "CC3M,WebVid-2M,COCO" ;
+    pwa:p_r1 24.7 ;
+    pwa:p_r10 57.2 ;
+    pwa:p_r5 46.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1K-A" .
+

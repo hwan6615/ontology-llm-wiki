@@ -1,0 +1,171 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:k_datasetresult a owl:Class ;
+    rdfs:label "dataset_result" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:k_datasetstatistics a owl:Class ;
+    rdfs:label "dataset_statistics" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:k_fact a owl:Class ;
+    rdfs:label "fact" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:k_methoddefinition a owl:Class ;
+    rdfs:label "method_definition" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:k_methodproposal a owl:Class ;
+    rdfs:label "method_proposal" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:k_result a owl:Class ;
+    rdfs:label "result" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:k_resultrecord a owl:Class ;
+    rdfs:label "result_record" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:p_accuracy a owl:DatatypeProperty ;
+    rdfs:label "accuracy" .
+
+pwa:p_aliases a owl:DatatypeProperty ;
+    rdfs:label "aliases" .
+
+pwa:p_architecture a owl:DatatypeProperty ;
+    rdfs:label "architecture" .
+
+pwa:p_b4 a owl:DatatypeProperty ;
+    rdfs:label "B@4" .
+
+pwa:p_cider a owl:DatatypeProperty ;
+    rdfs:label "CIDEr" .
+
+pwa:p_dataset a owl:DatatypeProperty ;
+    rdfs:label "dataset" .
+
+pwa:p_description a owl:DatatypeProperty ;
+    rdfs:label "description" .
+
+pwa:p_epochsmsrvtt a owl:DatatypeProperty ;
+    rdfs:label "epochs_MSR-VTT" ;
+    pwa:alias "training_epochs_MSR-VTT" .
+
+pwa:p_evidence a owl:DatatypeProperty ;
+    rdfs:label "evidence" .
+
+pwa:p_frames a owl:DatatypeProperty ;
+    rdfs:label "#frames" .
+
+pwa:p_learningrateinitial a owl:DatatypeProperty ;
+    rdfs:label "learning_rate_initial" ;
+    pwa:alias "learning_rate_visual_textual_encoder" .
+
+pwa:p_loss a owl:DatatypeProperty ;
+    rdfs:label "loss" .
+
+pwa:p_map a owl:DatatypeProperty ;
+    rdfs:label "mAP" ;
+    pwa:alias "full" .
+
+pwa:p_mdr a owl:DatatypeProperty ;
+    rdfs:label "MdR" ;
+    pwa:alias "metric_MdR" .
+
+pwa:p_medr a owl:DatatypeProperty ;
+    rdfs:label "MedR" .
+
+pwa:p_meteor a owl:DatatypeProperty ;
+    rdfs:label "METEOR" .
+
+pwa:p_method a owl:DatatypeProperty ;
+    rdfs:label "method" .
+
+pwa:p_minibatchsize a owl:DatatypeProperty ;
+    rdfs:label "mini_batch_size" .
+
+pwa:p_mnr a owl:DatatypeProperty ;
+    rdfs:label "MnR" ;
+    pwa:alias "metric_MnR" .
+
+pwa:p_model a owl:DatatypeProperty ;
+    rdfs:label "model" ;
+    pwa:alias "base_model",
+        "module" .
+
+pwa:p_name a owl:DatatypeProperty ;
+    rdfs:label "name" .
+
+pwa:p_optimizer a owl:DatatypeProperty ;
+    rdfs:label "optimizer" .
+
+pwa:p_outputdimensiongraph a owl:DatatypeProperty ;
+    rdfs:label "output_dimension_graph" ;
+    pwa:alias "embedding_dimension" .
+
+pwa:p_pretrainingframes a owl:DatatypeProperty ;
+    rdfs:label "pretraining_frames" ;
+    pwa:alias "frames_pretrain" .
+
+pwa:p_pretrainingsource a owl:DatatypeProperty ;
+    rdfs:label "pretraining_source" ;
+    pwa:alias "pretraining_data" .
+
+pwa:p_r1 a owl:DatatypeProperty ;
+    rdfs:label "R@1" ;
+    pwa:alias "metric_R@1",
+        "top-1" .
+
+pwa:p_r10 a owl:DatatypeProperty ;
+    rdfs:label "R@10" ;
+    pwa:alias "metric_R@10" .
+
+pwa:p_r5 a owl:DatatypeProperty ;
+    rdfs:label "R@5" ;
+    pwa:alias "metric_R@5" .
+
+pwa:p_r50 a owl:DatatypeProperty ;
+    rdfs:label "R@50" .
+
+pwa:p_retrievaldirection a owl:DatatypeProperty ;
+    rdfs:label "retrieval_direction" ;
+    pwa:alias "direction",
+        "recognition_direction" .
+
+pwa:p_rsum a owl:DatatypeProperty ;
+    rdfs:label "Rsum" .
+
+pwa:p_setting a owl:DatatypeProperty ;
+    rdfs:label "setting" .
+
+pwa:p_split a owl:DatatypeProperty ;
+    rdfs:label "split" .
+
+pwa:p_structure a owl:DatatypeProperty ;
+    rdfs:label "structure" .
+
+pwa:p_task a owl:DatatypeProperty ;
+    rdfs:label "task" .
+
+pwa:p_testsplit a owl:DatatypeProperty ;
+    rdfs:label "test_split" .
+
+pwa:p_top1accuracy a owl:DatatypeProperty ;
+    rdfs:label "top-1 accuracy" ;
+    pwa:alias "Top-1_acc" .
+
+pwa:p_trainingdata a owl:DatatypeProperty ;
+    rdfs:label "training_data" ;
+    pwa:alias "train_data" .
+
+pwa:p_videobackbone a owl:DatatypeProperty ;
+    rdfs:label "video_backbone" ;
+    pwa:alias "backbone",
+        "model_size" .
+
+pwa:Record a owl:Class .
+

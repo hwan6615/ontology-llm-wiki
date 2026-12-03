@@ -1,0 +1,295 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_230309867 a pwa:Paper ;
+    rdfs:label "DiffusionRet: Generative Text-Video Retrieval with Diffusion Model" ;
+    pwa:proposes "DiffusionRet" ;
+    pwa:reports pwa:r230309867_0,
+        pwa:r230309867_1,
+        pwa:r230309867_10,
+        pwa:r230309867_11,
+        pwa:r230309867_12,
+        pwa:r230309867_13,
+        pwa:r230309867_14,
+        pwa:r230309867_15,
+        pwa:r230309867_16,
+        pwa:r230309867_17,
+        pwa:r230309867_18,
+        pwa:r230309867_19,
+        pwa:r230309867_2,
+        pwa:r230309867_20,
+        pwa:r230309867_3,
+        pwa:r230309867_4,
+        pwa:r230309867_5,
+        pwa:r230309867_6,
+        pwa:r230309867_7,
+        pwa:r230309867_8,
+        pwa:r230309867_9 .
+
+pwa:r230309867_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_candidategallerysize "1,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 12.1 ;
+    pwa:p_r1 49.0 ;
+    pwa:p_r10 82.7 ;
+    pwa:p_r5 75.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_rsum 206.9 ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" .
+
+pwa:r230309867_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "3,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 59.02 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+
+pwa:r230309867_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "5,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 32.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+
+pwa:r230309867_11 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "5,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 33.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+
+pwa:r230309867_12 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "5,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 33.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+
+pwa:r230309867_13 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "5,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 33.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+
+pwa:r230309867_14 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_candidategallerysize "1,000" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_mdr 8.0 ;
+    pwa:p_mnr 40.7 ;
+    pwa:p_r1 24.4 ;
+    pwa:p_r10 54.3 ;
+    pwa:p_r5 43.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_rsum 121.8 ;
+    pwa:p_trainingdata "split of [24] with 1,000 videos for testing" .
+
+pwa:r230309867_15 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_candidategallerysize "1,000" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 15.7 ;
+    pwa:p_r1 46.6 ;
+    pwa:p_r10 84.1 ;
+    pwa:p_r5 75.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_rsum 206.6 ;
+    pwa:p_trainingdata "official split of 1,200 and 670 as the train and test set" .
+
+pwa:r230309867_16 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_candidategallerysize "1,000" ;
+    pwa:p_dataset "ActivityNet Captions" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 6.5 ;
+    pwa:p_r1 45.8 ;
+    pwa:p_r10 86.3 ;
+    pwa:p_r5 75.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_rsum 207.7 ;
+    pwa:p_trainingdata "val1 split of 10,009 and 4,917 as the train and test set" .
+
+pwa:r230309867_17 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_candidategallerysize "1,000" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.3 ;
+    pwa:p_r1 46.7 ;
+    pwa:p_r10 82.7 ;
+    pwa:p_r5 74.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_rsum 204.1 ;
+    pwa:p_trainingdata "follow the training and evaluation protocol in [54]" .
+
+pwa:r230309867_18 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_candidategallerysize "1,000" ;
+    pwa:p_dataset "MSRVTT->DiDeMo" ;
+    pwa:p_mdr 3.0 ;
+    pwa:p_r1 33.2 ;
+    pwa:p_r10 68.4 ;
+    pwa:p_r5 59.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "pre-trained models on the MSRVTT dataset" ;
+    pwa:warning "\"MnR\" is missing" .
+
+pwa:r230309867_19 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_candidategallerysize "1,000" ;
+    pwa:p_dataset "MSRVTT->LSMDC" ;
+    pwa:p_mdr 21.0 ;
+    pwa:p_r1 17.1 ;
+    pwa:p_r10 41.0 ;
+    pwa:p_r5 32.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "pre-trained models on the MSRVTT dataset" ;
+    pwa:warning "\"MnR\" is missing" .
+
+pwa:r230309867_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "3,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 59.32 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+
+pwa:r230309867_20 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table B" ;
+    pwa:p_candidategallerysize "1,000" ;
+    pwa:p_dataset "MSRVTT->ActivityNet Captions" ;
+    pwa:p_mdr 3.0 ;
+    pwa:p_r1 31.5 ;
+    pwa:p_r10 73.8 ;
+    pwa:p_r5 60.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_rsum 165.3 ;
+    pwa:p_trainingdata "pre-trained models on the MSRVTT dataset" ;
+    pwa:warning "\"MnR\" is missing" .
+
+pwa:r230309867_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "3,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 59.55 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+
+pwa:r230309867_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "3,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 59.70 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+
+pwa:r230309867_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "3,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 60.66 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+
+pwa:r230309867_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "3,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 62.04 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+
+pwa:r230309867_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "5,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 43.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+
+pwa:r230309867_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "5,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 37.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+
+pwa:r230309867_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_candidategallerysize "5,000" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_r1 32.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1k-A split (9,000 videos for training and 1,000 for testing)" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@5\" is missing" .
+

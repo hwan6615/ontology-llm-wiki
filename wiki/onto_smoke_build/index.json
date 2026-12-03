@@ -1,0 +1,585 @@
+{
+ "papers": {
+  "A Straightforward Framework For Video Retrieval Using CLIP": "papers/2102.12443.md",
+  "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization": "papers/2203.07086.md"
+ },
+ "listing": [
+  "- papers/2102.12443.md | A Straightforward Framework For Video Retrieval Using CLIP | proposes: CLIP | other names: CLIP",
+  "- papers/2203.07086.md | MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization | proposes: MDMMT-2 | other names: Multidomain Multimodal Transformer for Video Retrieval"
+ ],
+ "schema": {
+  "kinds": {
+   "methodproposal": {
+    "name": "method_proposal",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2203.07086"
+    ],
+    "promoted": true
+   },
+   "result": {
+    "name": "result",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2203.07086"
+    ],
+    "promoted": true
+   }
+  },
+  "fields": {
+   "method": {
+    "name": "method",
+    "aliases": [],
+    "papers": [
+     "2102.12443"
+    ],
+    "promoted": false
+   },
+   "description": {
+    "name": "description",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2203.07086"
+    ],
+    "promoted": true
+   },
+   "aggregationfunction": {
+    "name": "aggregation_function",
+    "aliases": [],
+    "papers": [
+     "2102.12443"
+    ],
+    "promoted": false
+   },
+   "dataset": {
+    "name": "dataset",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2203.07086"
+    ],
+    "promoted": true
+   },
+   "split": {
+    "name": "split",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2203.07086"
+    ],
+    "promoted": true
+   },
+   "direction": {
+    "name": "direction",
+    "aliases": [],
+    "papers": [
+     "2102.12443"
+    ],
+    "promoted": false
+   },
+   "trainingdata": {
+    "name": "training_data",
+    "aliases": [],
+    "papers": [
+     "2102.12443",
+     "2203.07086"
+    ],
+    "promoted": true
+   },
+   "r1": {
+    "name": "R@1",
+    "aliases": [],
+    "papers": [
+     "2102.12443"
+    ],
+    "promoted": false
+   },
+   "r5": {
+    "name": "R@5",
+    "aliases": [],
+    "papers": [
+     "2102.12443"
+    ],
+    "promoted": false
+   },
+   "r10": {
+    "name": "R@10",
+    "aliases": [],
+    "papers": [
+     "2102.12443"
+    ],
+    "promoted": false
+   },
+   "mdr": {
+    "name": "MdR",
+    "aliases": [],
+    "papers": [
+     "2102.12443"
+    ],
+    "promoted": false
+   },
+   "name": {
+    "name": "name",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "architectureparts": {
+    "name": "architecture_parts",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "trainingprocedure": {
+    "name": "training_procedure",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "modalities": {
+    "name": "modalities",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "trainingsplit": {
+    "name": "training_split",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "retrievaldirection": {
+    "name": "retrieval_direction",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "backbonetext": {
+    "name": "backbone_text",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "experts": {
+    "name": "experts",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "aggregatorlayers": {
+    "name": "aggregator_layers",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "aggregatorheads": {
+    "name": "aggregator_heads",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "trainingstages": {
+    "name": "training_stages",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "visualextraction": {
+    "name": "visual_extraction",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "metricr1": {
+    "name": "metric_R@1",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "metricr5": {
+    "name": "metric_R@5",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "metricr10": {
+    "name": "metric_R@10",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "metricmnr": {
+    "name": "metric_MnR",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   },
+   "metricmdr": {
+    "name": "metric_MdR",
+    "aliases": [],
+    "papers": [
+     "2203.07086"
+    ],
+    "promoted": false
+   }
+  }
+ },
+ "records": {
+  "2102.12443": [
+   {
+    "kind": "method_proposal",
+    "fields": {
+     "method": "CLIP",
+     "description": "A framework for video retrieval using CLIP without parameter finetuning (Zero-Shot)",
+     "aggregation_function": "average of frame-level features"
+    },
+    "evidence": "Abstract"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "1k-A",
+     "direction": "text-to-video",
+     "training_data": "WIT",
+     "R@1": "31.2",
+     "R@5": "53.7",
+     "R@10": "64.2",
+     "MdR": "4"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "1k-A",
+     "direction": "video-to-text",
+     "training_data": "WIT",
+     "R@1": "27.2",
+     "R@5": "51.7",
+     "R@10": "62.6",
+     "MdR": "5"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "Full",
+     "direction": "text-to-video",
+     "training_data": "WIT",
+     "R@1": "21.4",
+     "R@5": "41.1",
+     "R@10": "50.4",
+     "MdR": "10"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "Full",
+     "direction": "video-to-text",
+     "training_data": "WIT",
+     "R@1": "40.3",
+     "R@5": "69.7",
+     "R@10": "79.2",
+     "MdR": "2"
+    },
+    "evidence": "Table 2"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSVD",
+     "split": "test",
+     "direction": "text-to-video",
+     "training_data": "WIT",
+     "R@1": "37",
+     "R@5": "64.1",
+     "R@10": "73.8",
+     "MdR": "3"
+    },
+    "evidence": "Table 3"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSVD",
+     "split": "test",
+     "direction": "video-to-text",
+     "training_data": "WIT",
+     "R@1": "59.9",
+     "R@5": "85.2",
+     "R@10": "90.7",
+     "MdR": "1"
+    },
+    "evidence": "Table 3"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "LSMDC",
+     "split": "test",
+     "direction": "text-to-video",
+     "training_data": "WIT",
+     "R@1": "11.3",
+     "R@5": "22.7",
+     "R@10": "29.2",
+     "MdR": "56.5"
+    },
+    "evidence": "Table 4"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "LSMDC",
+     "split": "test",
+     "direction": "video-to-text",
+     "training_data": "WIT",
+     "R@1": "6.8",
+     "R@5": "16.4",
+     "R@10": "22.1",
+     "MdR": "73"
+    },
+    "evidence": "Table 4"
+   }
+  ],
+  "2203.07086": [
+   {
+    "kind": "method_proposal",
+    "fields": {
+     "name": "MDMMT-2",
+     "description": "Multidomain Multimodal Transformer for Video Retrieval",
+     "architecture_parts": "pre-trained experts, aggregator, text encoder, text embedding projection",
+     "training_procedure": "three-stage (S0, S1, S2)",
+     "modalities": "fused RGB, motion, and audio"
+    },
+    "evidence": "Abstract"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT-1k-A",
+     "split": "full(7k) and 1k-A(9k)",
+     "training_split": "original testing protocol (without dual softmax on inference)",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "visual_extraction": "center crop (except MSR-VTT where mean is also reported)",
+     "metric_R@1": "46.5±0.8",
+     "metric_R@5": "74.3±0.6",
+     "metric_R@10": "83.3±0.2",
+     "metric_MnR": "14.1±0.1",
+     "metric_MdR": "2.0±0.0"
+    },
+    "evidence": "Table 11"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT-1k-A",
+     "split": "full(7k) and 1k-A(9k)",
+     "training_split": "original testing protocol (without dual softmax on inference)",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "visual_extraction": "mean",
+     "metric_R@1": "48.5±0.3",
+     "metric_R@5": "75.4±0.3",
+     "metric_R@10": "83.9±0.5",
+     "metric_MnR": "13.8±0.3",
+     "metric_MdR": "2.0±0.0"
+    },
+    "evidence": "Table 11"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "full clean",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "visual_extraction": "center crop",
+     "metric_R@1": "33.4±0.1",
+     "metric_R@5": "60.1±0.1",
+     "metric_R@10": "70.5±0.1",
+     "metric_MnR": "39.2±0.2",
+     "metric_MdR": "3.0±0.0"
+    },
+    "evidence": "Table 12"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "full clean",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "visual_extraction": "mean",
+     "metric_R@1": "33.7±0.1",
+     "metric_R@5": "60.5±0.0",
+     "metric_R@10": "70.8±0.1",
+     "metric_MnR": "37.8±0.3",
+     "metric_MdR": "3.0±0.0"
+    },
+    "evidence": "Table 12"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSR-VTT",
+     "split": "full clean",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "visual_extraction": "center crop (trained and tested)",
+     "metric_R@1": "33.3",
+     "metric_R@5": "59.8",
+     "metric_R@10": "70.2",
+     "metric_MnR": "38.7",
+     "metric_MdR": "3.0"
+    },
+    "evidence": "Table 12"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "LSMDC",
+     "split": "test",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "metric_R@1": "26.9±0.6",
+     "metric_R@5": "46.7±0.5",
+     "metric_R@10": "55.9±0.4",
+     "metric_MnR": "48.0±0.5",
+     "metric_MdR": "6.7±0.5"
+    },
+    "evidence": "Table 13"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "MSVD",
+     "split": "test",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "metric_R@1": "56.8±0.2",
+     "metric_R@5": "83.1±0.2",
+     "metric_R@10": "89.2±0.1",
+     "metric_MnR": "8.8±0.0",
+     "metric_MdR": "1.0±0.0"
+    },
+    "evidence": "Table 14"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "YouCook2",
+     "split": "test",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "metric_R@1": "32.0±0.7",
+     "metric_R@5": "64.0±0.3",
+     "metric_R@10": "74.8±0.2",
+     "metric_MnR": "12.7±0.3",
+     "metric_MdR": "3.0±0.0"
+    },
+    "evidence": "Table 15"
+   },
+   {
+    "kind": "result",
+    "fields": {
+     "dataset": "TGIF",
+     "split": "test",
+     "training_data": "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7",
+     "retrieval_direction": "text-to-video",
+     "backbone_text": "CLIP ViT-B/32",
+     "experts": "CLIP ViT-L/14, irCSN152-IG65M, SF",
+     "aggregator_layers": "9",
+     "aggregator_heads": "8",
+     "training_stages": "S0, S1, S2",
+     "metric_R@1": "25.5±0.1",
+     "metric_R@5": "46.1±0.0",
+     "metric_R@10": "55.7±0.1",
+     "metric_MnR": "94.1±0.3",
+     "metric_MdR": "7.0±0.0"
+    },
+    "evidence": "Table 16"
+   }
+  ]
+ }
+}

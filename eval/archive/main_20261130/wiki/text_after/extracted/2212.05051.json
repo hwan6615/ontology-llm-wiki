@@ -1,0 +1,289 @@
+{
+ "proposed_method": {
+  "name": "VindLU",
+  "aliases": [
+   "VIdeo aND Language Understanding"
+  ]
+ },
+ "entities": [
+  {
+   "name": "ViT",
+   "type": "model",
+   "aliases": [
+    "Vision Transformer"
+   ],
+   "facts": [
+    {
+     "text": "The vision encoder is based on ViT-B/16 initialized with BEiT-base weights.",
+     "evidence": "Notes - Model Architecture"
+    },
+    {
+     "text": "An isotropic ViT encoder scaled from base to large sizes is used for scaling.",
+     "evidence": "Proposed method - Scaling"
+    }
+   ]
+  },
+  {
+   "name": "BERT",
+   "type": "model",
+   "aliases": [
+    "Bidirectional Encoder Representations from Transformers"
+   ],
+   "facts": [
+    {
+     "text": "The text encoder uses the first 9 layers of BERT-base.",
+     "evidence": "Notes - Model Architecture"
+    },
+    {
+     "text": "Multimodal fusion module uses the last 3 layers of BERT-base.",
+     "evidence": "Notes - Model Architecture"
+    }
+   ]
+  },
+  {
+   "name": "Temporal Attention",
+   "type": "method",
+   "aliases": [
+    "TA"
+   ],
+   "facts": [
+    {
+     "text": "Temporal Attention (TA) is inserted before spatial attention in each Transformer layer.",
+     "evidence": "Proposed method - Temporal Modeling"
+    }
+   ]
+  },
+  {
+   "name": "Cross-Attention",
+   "type": "method",
+   "aliases": [
+    "Cross-attention"
+   ],
+   "facts": [
+    {
+     "text": "Video cues are injected into textual features using Cross-Attention in the last layers of the text encoder.",
+     "evidence": "Proposed method - Multimodal Fusion"
+    }
+   ]
+  },
+  {
+   "name": "Masked Language Modeling",
+   "type": "method",
+   "aliases": [
+    "MLM"
+   ],
+   "facts": [
+    {
+     "text": "The pretraining objectives combine Video-text Contrastive, Video-text Matching, and Masked Language Modeling.",
+     "evidence": "Proposed method - Pretraining Objectives"
+    }
+   ]
+  },
+  {
+   "name": "WebVid-2M",
+   "type": "dataset",
+   "aliases": [
+    "WebVid 2 Million"
+   ],
+   "facts": [
+    {
+     "text": "The 5M pretraining corpus consists of WebVid-2M and CC3M.",
+     "evidence": "Notes - Pretraining Data Composition"
+    },
+    {
+     "text": "WebVid-10M (excluding the 2M from WebVid-2M) is added to form the 25M corpus.",
+     "evidence": "Notes - Pretraining Data Composition"
+    }
+   ]
+  },
+  {
+   "name": "CC3M",
+   "type": "dataset",
+   "aliases": [
+    "Conceptual Captions 3 Million"
+   ],
+   "facts": [
+    {
+     "text": "The 5M pretraining corpus consists of WebVid-2M and CC3M.",
+     "evidence": "Notes - Pretraining Data Composition"
+    }
+   ]
+  },
+  {
+   "name": "COCO",
+   "type": "dataset",
+   "aliases": [
+    "MSCoCo"
+   ],
+   "facts": [
+    {
+     "text": "The 17M corpus adds COCO, Visual Genome, SBU Captions, and CC12M to the 5M corpus.",
+     "evidence": "Notes - Pretraining Data Composition"
+    }
+   ]
+  },
+  {
+   "name": "CC12M",
+   "type": "dataset",
+   "aliases": [
+    "Conceptual Captions 12 Million"
+   ],
+   "facts": [
+    {
+     "text": "The 17M corpus adds COCO, Visual Genome, SBU Captions, and CC12M to the 5M corpus.",
+     "evidence": "Notes - Pretraining Data Composition"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [
+    "Microsoft Research Video to Text"
+   ],
+   "facts": [
+    {
+     "text": "VindLU achieves state-of-the-art results on text-to-video retrieval tasks like MSR-VTT.",
+     "evidence": "Summary"
+    },
+    {
+     "text": "Results are reported for MSR-VTT with 12 evaluation frames in Table 4.",
+     "evidence": "Text-to-Video Retrieval - Table 4"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [
+    "Dialogue for Dense Video Description"
+   ],
+   "facts": [
+    {
+     "text": "VindLU achieves state-of-the-art results on text-to-video retrieval tasks like DiDeMo.",
+     "evidence": "Summary"
+    },
+    {
+     "text": "Results are reported for DiDeMo with 12 evaluation frames in Table 4.",
+     "evidence": "Text-to-Video Retrieval - Table 4"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet-Captions",
+   "type": "dataset",
+   "aliases": [
+    "ActivityNet Captions"
+   ],
+   "facts": [
+    {
+     "text": "VindLU achieves state-of-the-art results on text-to-video retrieval tasks like ActivityNet.",
+     "evidence": "Summary"
+    },
+    {
+     "text": "Results are reported for ActivityNet-Captions with 12 or 32 evaluation frames in Table 4.",
+     "evidence": "Text-to-Video Retrieval - Table 4"
+    }
+   ]
+  },
+  {
+   "name": "Something-something V2",
+   "type": "dataset",
+   "aliases": [
+    "SSv2"
+   ],
+   "facts": [
+    {
+     "text": "Results are reported for SSv2-Label and SSv2-Template datasets in Table 5.",
+     "evidence": "Text-to-Video Retrieval (Temporally-heavy datasets) - Table 5"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet-QA",
+   "type": "dataset",
+   "aliases": [
+    "ActivityNet Question Answering"
+   ],
+   "facts": [
+    {
+     "text": "VindLU is evaluated on ActivityNet-QA for video question-answering in Table 6.",
+     "evidence": "Video Question-Answering - Table 6"
+    }
+   ]
+  },
+  {
+   "name": "MSRVTT-QA",
+   "type": "dataset",
+   "aliases": [
+    "MSR-VTT Question Answering"
+   ],
+   "facts": [
+    {
+     "text": "VindLU is evaluated on MSRVTT-QA for video question-answering in Table 6.",
+     "evidence": "Video Question-Answering - Table 6"
+    }
+   ]
+  },
+  {
+   "name": "TVQA",
+   "type": "dataset",
+   "aliases": [
+    "The Movie QA"
+   ],
+   "facts": [
+    {
+     "text": "VindLU is evaluated on TVQA for video question-answering in Table 6.",
+     "evidence": "Video Question-Answering - Table 6"
+    }
+   ]
+  },
+  {
+   "name": "Kinetics-400",
+   "type": "dataset",
+   "aliases": [
+    "Kinetics 400"
+   ],
+   "facts": [
+    {
+     "text": "VindLU is evaluated on Kinetics-400 for action recognition in Table 7.",
+     "evidence": "Action Recognition (Kinetics-400) - Table 7"
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [
+    "Recall at 1"
+   ],
+   "facts": [
+    {
+     "text": "R@1 is used as the metric for text-to-video retrieval tasks in Table 4.",
+     "evidence": "Text-to-Video Retrieval - Table 4"
+    },
+    {
+     "text": "R@1 is used as the metric for text-to-video retrieval tasks in Table 5.",
+     "evidence": "Text-to-Video Retrieval (Temporally-heavy datasets) - Table 5"
+    }
+   ]
+  },
+  {
+   "name": "Top-1 acc.",
+   "type": "metric",
+   "aliases": [
+    "Top-1 accuracy"
+   ],
+   "facts": [
+    {
+     "text": "Top-1 acc. is used as the metric for video question-answering tasks in Table 6.",
+     "evidence": "Video Question-Answering - Table 6"
+    },
+    {
+     "text": "Top-1 acc. is used as the metric for action recognition in Table 7.",
+     "evidence": "Action Recognition (Kinetics-400) - Table 7"
+    }
+   ]
+  }
+ ]
+}

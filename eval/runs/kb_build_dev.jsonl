@@ -1,0 +1,3 @@
+{"id": "2102.12443", "total": 3, "answer": {"builds_on": 2, "compared_with": 20, "components": 1, "results": 8}, "blanked": 0, "bib_entries": 19, "linked": 20, "output_tokens": 1037, "seconds": 26.4}
+{"id": "2203.07086", "total": 3, "answer": {"builds_on": 5, "compared_with": 40, "components": 4, "results": 7}, "blanked": 0, "bib_entries": 52, "linked": 42, "output_tokens": 1776, "seconds": 44.6}
+{"id": "2212.00986", "total": 3, "answer": {"builds_on": 3, "compared_with": 22, "components": 2, "results": 8}, "blanked": 0, "bib_entries": 61, "linked": 23, "output_tokens": 1176, "seconds": 30.2}

@@ -1,0 +1,349 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_221111427 a pwa:Paper ;
+    rdfs:label "Expectation-Maximization Contrastive Learning for Compact Video-and-Language Representations" ;
+    pwa:proposes "Expectation-Maximization Contrastive Learning" ;
+    pwa:reports pwa:r221111427_0,
+        pwa:r221111427_1,
+        pwa:r221111427_10,
+        pwa:r221111427_11,
+        pwa:r221111427_12,
+        pwa:r221111427_13,
+        pwa:r221111427_14,
+        pwa:r221111427_15,
+        pwa:r221111427_16,
+        pwa:r221111427_17,
+        pwa:r221111427_18,
+        pwa:r221111427_19,
+        pwa:r221111427_2,
+        pwa:r221111427_20,
+        pwa:r221111427_21,
+        pwa:r221111427_22,
+        pwa:r221111427_23,
+        pwa:r221111427_24,
+        pwa:r221111427_25,
+        pwa:r221111427_26,
+        pwa:r221111427_3,
+        pwa:r221111427_4,
+        pwa:r221111427_5,
+        pwa:r221111427_6,
+        pwa:r221111427_7,
+        pwa:r221111427_8,
+        pwa:r221111427_9 .
+
+pwa:r221111427_0 a pwa:Record,
+        pwa:k_methodproposal ;
+    pwa:evidence "Abstract" ;
+    pwa:p_description "find a compact set of bases for the latent space using Expectation-Maximization algorithm to reduce rank and increase representing power for semantics" ;
+    pwa:p_evidence "Abstract" ;
+    pwa:p_method "Expectation-Maximization Contrastive Learning" .
+
+pwa:r221111427_1 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_r1 51.6 ;
+    pwa:p_r10 85.3 ;
+    pwa:p_r5 78.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "EMCL-Net with inverted softmax" ;
+    pwa:p_split "1k-A (9,000 training, 1,000 testing)" .
+
+pwa:r221111427_10 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_mdr 8.0 ;
+    pwa:p_r1 25.9 ;
+    pwa:p_r10 53.7 ;
+    pwa:p_r5 46.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "EMCL-Net with inverted softmax" ;
+    pwa:p_split "standard (1,000 testing)" .
+
+pwa:r221111427_11 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_mdr 11.0 ;
+    pwa:p_r1 22.6 ;
+    pwa:p_r10 49.1 ;
+    pwa:p_r5 41.0 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "EMCL-Net with inverted softmax" ;
+    pwa:p_split "standard (1,000 testing)" .
+
+pwa:r221111427_12 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_mdr 8.0 ;
+    pwa:p_r1 26.7 ;
+    pwa:p_r10 54.4 ;
+    pwa:p_r5 44.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "EMCL-Net with inverted softmax" ;
+    pwa:p_split "standard (1,000 testing)" .
+
+pwa:r221111427_13 a pwa:Record,
+        pwa:k_generalizationresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_baseline "MMT" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 27.1 ;
+    pwa:p_r10 70.5 ;
+    pwa:p_r5 57.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "EMCL jointly trained with baseline" .
+
+pwa:r221111427_14 a pwa:Record,
+        pwa:k_generalizationresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_baseline "MMT" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 26.2 ;
+    pwa:p_r10 70.8 ;
+    pwa:p_r5 57.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "EMCL out-of-the-box inference with no extra training" .
+
+pwa:r221111427_15 a pwa:Record,
+        pwa:k_generalizationresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_baseline "MMT" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 27.8 ;
+    pwa:p_r10 69.8 ;
+    pwa:p_r5 59.3 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "EMCL jointly trained with baseline" .
+
+pwa:r221111427_16 a pwa:Record,
+        pwa:k_generalizationresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_baseline "MMT" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 27.2 ;
+    pwa:p_r10 70.4 ;
+    pwa:p_r5 59.8 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "EMCL out-of-the-box inference with no extra training" .
+
+pwa:r221111427_17 a pwa:Record,
+        pwa:k_generalizationresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_baseline "CLIP4Clip" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 46.9 ;
+    pwa:p_r10 81.8 ;
+    pwa:p_r5 72.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "EMCL jointly trained with baseline" .
+
+pwa:r221111427_18 a pwa:Record,
+        pwa:k_generalizationresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_baseline "CLIP4Clip" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 44.6 ;
+    pwa:p_r10 79.5 ;
+    pwa:p_r5 71.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "EMCL out-of-the-box inference with no extra training" .
+
+pwa:r221111427_19 a pwa:Record,
+        pwa:k_generalizationresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_baseline "CLIP4Clip" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 46.6 ;
+    pwa:p_r10 82.3 ;
+    pwa:p_r5 73.3 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "EMCL jointly trained with baseline" .
+
+pwa:r221111427_2 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_r1 51.8 ;
+    pwa:p_r10 88.0 ;
+    pwa:p_r5 80.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "EMCL-Net with inverted softmax" ;
+    pwa:p_split "1k-A (9,000 training, 1,000 testing)" .
+
+pwa:r221111427_20 a pwa:Record,
+        pwa:k_generalizationresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_baseline "CLIP4Clip" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 45.0 ;
+    pwa:p_r10 79.2 ;
+    pwa:p_r5 71.2 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "EMCL out-of-the-box inference with no extra training" .
+
+pwa:r221111427_21 a pwa:Record,
+        pwa:k_generalizationresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_baseline "DCR" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 48.0 ;
+    pwa:p_r10 83.0 ;
+    pwa:p_r5 73.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "EMCL jointly trained with baseline" .
+
+pwa:r221111427_22 a pwa:Record,
+        pwa:k_generalizationresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_baseline "DCR" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 47.5 ;
+    pwa:p_r10 83.8 ;
+    pwa:p_r5 74.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "EMCL out-of-the-box inference with no extra training" .
+
+pwa:r221111427_23 a pwa:Record,
+        pwa:k_generalizationresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_baseline "DCR" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 45.9 ;
+    pwa:p_r10 83.5 ;
+    pwa:p_r5 73.5 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "EMCL jointly trained with baseline" .
+
+pwa:r221111427_24 a pwa:Record,
+        pwa:k_generalizationresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_baseline "DCR" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r1 45.9 ;
+    pwa:p_r10 83.5 ;
+    pwa:p_r5 73.6 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "EMCL out-of-the-box inference with no extra training" .
+
+pwa:r221111427_25 a pwa:Record,
+        pwa:k_taskresult ;
+    pwa:evidence "Table 5" ;
+    pwa:p_bleu4 45.3 ;
+    pwa:p_cider 54.6 ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_meteor 30.2 ;
+    pwa:p_rougel 63.2 ;
+    pwa:p_setting "Base modelcap + EMCL" ;
+    pwa:p_task "video_captioning" .
+
+pwa:r221111427_26 a pwa:Record,
+        pwa:k_taskresult ;
+    pwa:evidence "Table 6" ;
+    pwa:p_accuracy 45.8 ;
+    pwa:p_dataset "MSRVTT-QA" ;
+    pwa:p_setting "Base modelqa + EMCL" ;
+    pwa:p_task "video_question_answering" .
+
+pwa:r221111427_3 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 8.0 ;
+    pwa:p_r1 25.9 ;
+    pwa:p_r5 46.4 ;
+    pwa:p_r50 53.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "EMCL-Net with inverted softmax" ;
+    pwa:p_split "1k-A (9,000 training, 1,000 testing)" .
+
+pwa:r221111427_4 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 8.0 ;
+    pwa:p_r1 26.7 ;
+    pwa:p_r10 54.4 ;
+    pwa:p_r5 44.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "EMCL-Net with inverted softmax" ;
+    pwa:p_split "1k-A (9,000 training, 1,000 testing)" .
+
+pwa:r221111427_5 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_r1 50.6 ;
+    pwa:p_r5 78.7 ;
+    pwa:p_r50 98.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "EMCL-Net with inverted softmax" ;
+    pwa:p_split "vall (10,009 training, 4,917 testing)" .
+
+pwa:r221111427_6 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_r1 50.6 ;
+    pwa:p_r5 78.9 ;
+    pwa:p_r50 98.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "EMCL-Net with inverted softmax" ;
+    pwa:p_split "vall (10,009 training, 4,917 testing)" .
+
+pwa:r221111427_7 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_r1 50.6 ;
+    pwa:p_r5 78.7 ;
+    pwa:p_r50 98.1 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "EMCL-Net with inverted softmax" ;
+    pwa:p_split "vall (10,009 training, 4,917 testing)" .
+
+pwa:r221111427_8 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_r1 50.6 ;
+    pwa:p_r5 78.9 ;
+    pwa:p_r50 98.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "EMCL-Net with inverted softmax" ;
+    pwa:p_split "vall (10,009 training, 4,917 testing)" .
+
+pwa:r221111427_9 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_mdr 10.0 ;
+    pwa:p_r1 23.9 ;
+    pwa:p_r10 50.9 ;
+    pwa:p_r5 42.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "EMCL-Net with inverted softmax" ;
+    pwa:p_split "standard (1,000 testing)" .
+

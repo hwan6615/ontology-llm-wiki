@@ -1,0 +1,179 @@
+{
+ "report": {
+  "paper": "2212.00986",
+  "output_tokens": 1267,
+  "builds_on": {
+   "raw": 4,
+   "name_in_source": 4,
+   "evidence_copied": 4
+  },
+  "compared_with": {
+   "raw": 22,
+   "name_in_source": 22,
+   "evidence_copied": null
+  },
+  "components": {
+   "raw": 2,
+   "name_in_source": 2,
+   "evidence_copied": 2
+  },
+  "datasets": {
+   "raw": 7,
+   "name_in_source": 7,
+   "evidence_copied": 7
+  }
+ },
+ "data": {
+  "proposed_method": {
+   "name": "Masked Contrastive Pre-Training (MAC)"
+  },
+  "builds_on": [
+   {
+    "name": "MAE",
+    "evidence": "Instead of blindly applying the mask-then-prediction paradigm from MAE, we propose a masked-then-alignment paradigm for efficient video-text alignment."
+   },
+   {
+    "name": "BERT",
+    "evidence": "We follow the BERT-wwm [11] to replace the whole words with [MASK]."
+   },
+   {
+    "name": "ViT",
+    "evidence": "We initialize the spatial blocks with ViT-B/16 [15] pretrained on the ImageNet-21k [27]."
+   },
+   {
+    "name": "DistilBERT",
+    "evidence": "For the text encoder, we use DistilBERT [40], which is trained on Wikipedia and Toronto Book Corpus."
+   }
+  ],
+  "compared_with": [
+   {
+    "name": "ActBERT",
+    "table": "Table 1"
+   },
+   {
+    "name": "HERO",
+    "table": "Table 1"
+   },
+   {
+    "name": "CE",
+    "table": "Table 1"
+   },
+   {
+    "name": "UniVL",
+    "table": "Table 1"
+   },
+   {
+    "name": "ClipBERT",
+    "table": "Table 1"
+   },
+   {
+    "name": "MMT",
+    "table": "Table 1"
+   },
+   {
+    "name": "TACo",
+    "table": "Table 1"
+   },
+   {
+    "name": "SupportSet",
+    "table": "Table 1"
+   },
+   {
+    "name": "HiT",
+    "table": "Table 1"
+   },
+   {
+    "name": "ALPRO",
+    "table": "Table 1"
+   },
+   {
+    "name": "Frozen",
+    "table": "Table 1"
+   },
+   {
+    "name": "VIOLET",
+    "table": "Table 1"
+   },
+   {
+    "name": "BridgeFormer",
+    "table": "Table 1"
+   },
+   {
+    "name": "MILES",
+    "table": "Table 1"
+   },
+   {
+    "name": "All-in-one",
+    "table": "Table 1"
+   },
+   {
+    "name": "SGRAF",
+    "table": "Table 3"
+   },
+   {
+    "name": "ViLT",
+    "table": "Table 3"
+   },
+   {
+    "name": "UNITER",
+    "table": "Table 3"
+   },
+   {
+    "name": "Frozen",
+    "table": "Table 4"
+   },
+   {
+    "name": "VIOLET",
+    "table": "Table 4"
+   },
+   {
+    "name": "BridgeFormer",
+    "table": "Table 4"
+   },
+   {
+    "name": "MILES",
+    "table": "Table 4"
+   }
+  ],
+  "components": [
+   {
+    "name": "ViT-B/16",
+    "evidence": "We initialize the spatial blocks with ViT-B/16 [15] pretrained on the ImageNet-21k [27]."
+   },
+   {
+    "name": "DistilBERT",
+    "evidence": "For the text encoder, we use DistilBERT [40], which is trained on Wikipedia and Toronto Book Corpus."
+   }
+  ],
+  "datasets": [
+   {
+    "name": "WebVid-2M",
+    "evidence": "We use WebVid-2M [3] with 2.5M video-text pairs."
+   },
+   {
+    "name": "CC3M",
+    "evidence": "Google Conceptual Captioning (CC3M) [41] with 3.3M image-text pairs is also used."
+   },
+   {
+    "name": "MSR-VTT",
+    "evidence": "MSR-VTT [56] contains 10k videos with a length that ranges from 10 to 32 seconds and 200k captions."
+   },
+   {
+    "name": "DiDeMo",
+    "evidence": "DiDeMo [1] contains 10K videos with 40K sentences."
+   },
+   {
+    "name": "ActivityNet",
+    "evidence": "ActivityNet [7] contains 20K videos with 100K captions."
+   },
+   {
+    "name": "MSVD",
+    "evidence": "MSVD [8] contains 1.9k videos with a length that ranges from 1 to 62 seconds and 80K captions."
+   },
+   {
+    "name": "Flickr30k",
+    "evidence": "We thereby evaluate on the image-text dataset Flickr30k [58] , which contains 30k images with 5 captions per image."
+   }
+  ]
+ }
+}

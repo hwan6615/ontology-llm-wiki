@@ -1,0 +1,182 @@
+{
+ "proposed_method": {
+  "name": "X-Pool",
+  "aliases": [
+   "cross-modal attention model"
+  ]
+ },
+ "records": [
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "9k-Train",
+    "direction": "text-to-video",
+    "method": "X-Pool",
+    "R@1": "46.9",
+    "R@5": "72.8",
+    "R@10": "82.2",
+    "MdR": "2.0",
+    "MnR": "14.3"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "7k-Train",
+    "direction": "text-to-video",
+    "method": "X-Pool",
+    "R@1": "43.9",
+    "R@5": "72.5",
+    "R@10": "82.3",
+    "MdR": "2.0",
+    "MnR": "14.6"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "direction": "text-to-video",
+    "method": "X-Pool",
+    "R@1": "47.2",
+    "R@5": "77.4",
+    "R@10": "86.0",
+    "MdR": "2.0",
+    "MnR": "9.3"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "direction": "text-to-video",
+    "method": "X-Pool",
+    "R@1": "25.2",
+    "R@5": "43.7",
+    "R@10": "53.5",
+    "MdR": "8.0",
+    "MnR": "53.2"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "9k-Train",
+    "direction": "video-to-text",
+    "method": "X-Pool",
+    "R@1": "44.4",
+    "R@5": "73.3",
+    "R@10": "84.0",
+    "MdR": "2.0",
+    "MnR": "9.0"
+   },
+   "evidence": "Table A1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "direction": "video-to-text",
+    "method": "X-Pool",
+    "R@1": "66.4",
+    "R@5": "90.0",
+    "R@10": "94.2",
+    "MdR": "1.0",
+    "MnR": "3.3"
+   },
+   "evidence": "Table A2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "direction": "video-to-text",
+    "method": "X-Pool",
+    "R@1": "22.7",
+    "R@5": "42.6",
+    "R@10": "51.2",
+    "MdR": "10.0",
+    "MnR": "47.4"
+   },
+   "evidence": "Table A3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "9k-Train",
+    "direction": "text-to-video",
+    "method": "X-Pool",
+    "frames": "12 sampled",
+    "R@1": "46.9"
+   },
+   "evidence": "Section 5.2 and Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "9k-Train",
+    "direction": "text-to-video",
+    "method": "X-Pool",
+    "frames": "all at inference time after training on 12 sampled frames",
+    "R@1": "46.9"
+   },
+   "evidence": "Figure B1 and Section B"
+  }
+ ],
+ "raw": [
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=9k-Train; direction=text-to-video; method=X-Pool; R@1=46.9; R@5=72.8; R@10=82.2; MdR=2.0; MnR=14.3",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=7k-Train; direction=text-to-video; method=X-Pool; R@1=43.9; R@5=72.5; R@10=82.3; MdR=2.0; MnR=14.6",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; direction=text-to-video; method=X-Pool; R@1=47.2; R@5=77.4; R@10=86.0; MdR=2.0; MnR=9.3",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; direction=text-to-video; method=X-Pool; R@1=25.2; R@5=43.7; R@10=53.5; MdR=8.0; MnR=53.2",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=9k-Train; direction=video-to-text; method=X-Pool; R@1=44.4; R@5=73.3; R@10=84.0; MdR=2.0; MnR=9.0",
+   "evidence": "Table A1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; direction=video-to-text; method=X-Pool; R@1=66.4; R@5=90.0; R@10=94.2; MdR=1.0; MnR=3.3",
+   "evidence": "Table A2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; direction=video-to-text; method=X-Pool; R@1=22.7; R@5=42.6; R@10=51.2; MdR=10.0; MnR=47.4",
+   "evidence": "Table A3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=9k-Train; direction=text-to-video; method=X-Pool; frames=12 sampled; R@1=46.9",
+   "evidence": "Section 5.2 and Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=9k-Train; direction=text-to-video; method=X-Pool; frames=all at inference time after training on 12 sampled frames; R@1=46.9",
+   "evidence": "Figure B1 and Section B"
+  }
+ ]
+}

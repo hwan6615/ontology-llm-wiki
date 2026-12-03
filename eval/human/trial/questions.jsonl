@@ -1,0 +1,3 @@
+{"id": "h1", "type": "relation", "question": "Which papers compare against ClipBERT?"}
+{"id": "h2", "type": "comparison", "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?"}
+{"id": "h3", "type": "explanation", "question": "What does CenterCLIP build on, and what does it change?"}

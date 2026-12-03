@@ -1,0 +1,22 @@
+# Index
+
+- papers/2103.05457.md | Rudder: A Cross Lingual Video and Text Retrieval Dataset | proposes: Partial Order Contrastive Loss | other names: PO loss, quadruplet-based partial order loss
+- papers/2103.10699.md | MDMMT: Multidomain Multimodal Transformer for Video Retrieval | proposes: MDMMT | other names: Multidomain Multimodal Transformer
+- papers/2104.00650.md | Frozen in Time: A Joint Video and Image Encoder for End-to-End Retrieval | proposes: Frozen in Time | other names: end-to-end model, dual encoder architecture
+- papers/2104.08860.md | CLIP4Clip: An Empirical Study of CLIP for End to End Video Clip Retrieval | proposes: CLIP4Clip | other names: (none)
+- papers/2106.11097.md | CLIP2Video: Mastering Video-Text Retrieval via Image CLIP | proposes: CLIP2Video | other names: (none)
+- papers/2109.04290.md | Improving Video-Text Retrieval by Multi-Stream Corpus Alignment and Dual Softmax Loss | proposes: CAMoE | other names: Corpus Alignment network with single gate Mixture-of-Experts
+- papers/2111.05610.md | CLIP2TV: Align, Match and Distill for Video-Text Retrieval | proposes: CLIP2TV | other names: CLIP2TV w/o DS
+- papers/2112.01832.md | Lightweight Attentional Feature Fusion: A New Baseline for Text-to-Video Retrieval | proposes: Lightweight Attentional Feature Fusion | other names: LAFF, Attention-free, LAFF-ml
+- papers/2112.12777.md | Cross Modal Retrieval with Querybank Normalisation | proposes: Querybank Normalisation | other names: QB-Norm
+- papers/2201.04850.md | Bridging Video-text Retrieval with Multiple Choice Questions | proposes: Multiple Choice Questions (MCQ) with BridgeFormer | other names: MCQ
+- papers/2203.07111.md | Disentangled Representation Learning for Text-Video Retrieval | proposes: Disentangled Representation | other names: WTI + CDCR
+- papers/2203.15086.md | X-Pool: Cross-Modal Language-Video Attention for Text-Video Retrieval | proposes: X-Pool | other names: Cross-Modal Language-Video Attention
+- papers/2204.03382.md | Tencent Text-Video Retrieval: Hierarchical Cross-Modal Interactions with Multi-Level Representations | proposes: Hierarchical Cross-Modal Interaction | other names: HCMI
+- papers/2204.07441.md | COTS: Collaborative Two-Stream Vision-Language Pre-Training Model for Cross-Modal Retrieval | proposes: COTS | other names: COllaborative Two-Stream
+- papers/2205.00823.md | CenterCLIP: Token Clustering for Efficient Text-Video Retrieval | proposes: CenterCLIP | other names: (none)
+- papers/2205.01917.md | CoCa: Contrastive Captioners are Image-Text Foundation Models | proposes: Contrastive Captioners | other names: CoCa
+- papers/2206.12845.md | RoME: Role-aware Mixture-of-Expert Transformer for Text-to-Video Retrieval | proposes: RoME | other names: Role-aware Mixture-of-Expert Transformer
+- papers/2207.07285.md | X-CLIP: End-to-End Multi-grained Contrastive Learning for Video-Text Retrieval | proposes: X-CLIP | other names: (none)
+- papers/2209.06430.md | CLIP-ViP: Adapting Pre-trained Image-Text Model to Video-Language Representation Alignment | proposes: CLIP-ViP | other names: CLIP-ViP: Adapting Pre-trained Image-Text Model to Video-Language Representation Alignment, CLIP-ViP: Adapting Pre-trained Image-Text Model to Video-Language Alignment
+- papers/2211.11427.md | Expectation-Maximization Contrastive Learning for Compact Video-and-Language Representations | proposes: Expectation-Maximization Contrastive Learning | other names: EMCL

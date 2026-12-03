@@ -1,0 +1,33 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:k_methodproposal a owl:Class ;
+    rdfs:label "method_proposal" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:k_result a owl:Class ;
+    rdfs:label "result" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:p_backbonetext a owl:DatatypeProperty ;
+    rdfs:label "backbone_text" ;
+    pwa:alias "video_encoder_architecture" .
+
+pwa:p_dataset a owl:DatatypeProperty ;
+    rdfs:label "dataset" .
+
+pwa:p_description a owl:DatatypeProperty ;
+    rdfs:label "description" .
+
+pwa:p_retrievaldirection a owl:DatatypeProperty ;
+    rdfs:label "retrieval_direction" .
+
+pwa:p_split a owl:DatatypeProperty ;
+    rdfs:label "split" .
+
+pwa:p_trainingdata a owl:DatatypeProperty ;
+    rdfs:label "training_data" .
+
+pwa:Record a owl:Class .
+

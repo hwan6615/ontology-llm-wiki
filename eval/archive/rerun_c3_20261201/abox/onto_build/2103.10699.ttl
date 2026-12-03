@@ -1,0 +1,105 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_210310699 a pwa:Paper ;
+    rdfs:label "MDMMT: Multidomain Multimodal Transformer for Video Retrieval" ;
+    pwa:proposes "MDMMT" ;
+    pwa:reports pwa:r210310699_0,
+        pwa:r210310699_1,
+        pwa:r210310699_2,
+        pwa:r210310699_3,
+        pwa:r210310699_4,
+        pwa:r210310699_5,
+        pwa:r210310699_6 .
+
+pwa:r210310699_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_mdr "6.0±0.0" ;
+    pwa:p_mnr "52.8±0.2" ;
+    pwa:p_r1 "23.1±0.1" ;
+    pwa:p_r10 "61.8±0.1" ;
+    pwa:p_r5 "49.8±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "full clean" ;
+    pwa:p_trainingdata "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)" .
+
+pwa:r210310699_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_mdr "2.0±0.0" ;
+    pwa:p_mnr "16.5±0.4" ;
+    pwa:p_r1 "38.9±0.6" ;
+    pwa:p_r10 "79.7±0.6" ;
+    pwa:p_r5 "69.0±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1k-A" ;
+    pwa:p_trainingdata "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)" .
+
+pwa:r210310699_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_mdr "2.0±0.0" ;
+    pwa:p_mnr "21.3±0.4" ;
+    pwa:p_r1 "37.4±1.5" ;
+    pwa:p_r10 "79.4±0.4" ;
+    pwa:p_r5 "68.8±0.4" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1k-B" ;
+    pwa:p_trainingdata "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)" .
+
+pwa:r210310699_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_mdr "7.0±0.0" ;
+    pwa:p_mnr "70.8±0.1" ;
+    pwa:p_r1 "20.1±0.5" ;
+    pwa:p_r10 "58.0±0.6" ;
+    pwa:p_r5 "45.1±0.5" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test (single random segment)" ;
+    pwa:p_trainingdata "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)" .
+
+pwa:r210310699_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_mdr "12.3±0.5" ;
+    pwa:p_mnr "58.0±1.1" ;
+    pwa:p_r1 "18.8±0.7" ;
+    pwa:p_r10 "47.9±0.7" ;
+    pwa:p_r5 "38.5±0.4" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test (public test)" ;
+    pwa:p_trainingdata "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)" .
+
+pwa:r210310699_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_mdr "6.0±0.0" ;
+    pwa:p_mnr "52.8±0.2" ;
+    pwa:p_r1 "23.1±0.1" ;
+    pwa:p_r10 "61.8±0.1" ;
+    pwa:p_r5 "49.8±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "full clean" ;
+    pwa:p_trainingdata "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)" .
+
+pwa:r210310699_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_mdr "6.0±0.0" ;
+    pwa:p_mnr "52.8±0.2" ;
+    pwa:p_r1 "23.1±0.1" ;
+    pwa:p_r10 "61.8±0.1" ;
+    pwa:p_r5 "49.8±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "full clean" ;
+    pwa:p_trainingdata "McALVYMTS (MSRVTT+ActivityNet+LSMDC+TwitterVines+YouCook2+MSVD+TGIF)" .
+

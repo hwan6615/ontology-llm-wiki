@@ -1,0 +1,504 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_230917093 a pwa:Paper ;
+    rdfs:label "Prototype-based Aleatoric Uncertainty Quantification for Cross-modal Retrieval" ;
+    pwa:proposes "Prototype-based Aleatoric Uncertainty Quantification" ;
+    pwa:reports pwa:r230917093_0,
+        pwa:r230917093_1,
+        pwa:r230917093_10,
+        pwa:r230917093_11,
+        pwa:r230917093_12,
+        pwa:r230917093_13,
+        pwa:r230917093_14,
+        pwa:r230917093_15,
+        pwa:r230917093_16,
+        pwa:r230917093_17,
+        pwa:r230917093_18,
+        pwa:r230917093_19,
+        pwa:r230917093_2,
+        pwa:r230917093_20,
+        pwa:r230917093_21,
+        pwa:r230917093_22,
+        pwa:r230917093_23,
+        pwa:r230917093_24,
+        pwa:r230917093_25,
+        pwa:r230917093_26,
+        pwa:r230917093_27,
+        pwa:r230917093_28,
+        pwa:r230917093_29,
+        pwa:r230917093_3,
+        pwa:r230917093_30,
+        pwa:r230917093_31,
+        pwa:r230917093_32,
+        pwa:r230917093_4,
+        pwa:r230917093_5,
+        pwa:r230917093_6,
+        pwa:r230917093_7,
+        pwa:r230917093_8,
+        pwa:r230917093_9 .
+
+pwa:r230917093_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.5 ;
+    pwa:p_r1 45.6 ;
+    pwa:p_r10 81.5 ;
+    pwa:p_r5 72.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "baseline" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230917093_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.9 ;
+    pwa:p_r1 45.2 ;
+    pwa:p_r10 81.5 ;
+    pwa:p_r5 71.6 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "baseline" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230917093_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 12.9 ;
+    pwa:p_r1 48.6 ;
+    pwa:p_r10 84.5 ;
+    pwa:p_r5 76.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "ours" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230917093_11 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 9.8 ;
+    pwa:p_r1 48.1 ;
+    pwa:p_r10 85.7 ;
+    pwa:p_r5 74.2 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "ours" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230917093_12 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_r1 80.1 ;
+    pwa:p_r10 98.2 ;
+    pwa:p_r5 95.7 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "baseline" ;
+    pwa:p_split "1K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_13 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_r1 67.1 ;
+    pwa:p_r10 96.6 ;
+    pwa:p_r5 91.4 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "baseline" ;
+    pwa:p_split "1K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_14 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_r1 62.9 ;
+    pwa:p_r10 91.6 ;
+    pwa:p_r5 84.9 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "baseline" ;
+    pwa:p_split "5K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_15 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_r1 46.5 ;
+    pwa:p_r10 82.9 ;
+    pwa:p_r5 73.8 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "baseline" ;
+    pwa:p_split "5K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_16 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_r1 80.4 ;
+    pwa:p_r10 98.5 ;
+    pwa:p_r5 96.2 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "1K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_17 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_r1 67.7 ;
+    pwa:p_r10 96.6 ;
+    pwa:p_r5 91.8 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "1K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_18 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_r1 63.6 ;
+    pwa:p_r10 92.2 ;
+    pwa:p_r5 85.2 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "5K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_19 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_r1 46.8 ;
+    pwa:p_r10 83.7 ;
+    pwa:p_r5 74.4 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "5K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.0 ;
+    pwa:p_r1 48.5 ;
+    pwa:p_r10 82.5 ;
+    pwa:p_r5 72.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "ours" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230917093_20 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_noiseratio 0.0 ;
+    pwa:p_r1 80.4 ;
+    pwa:p_r10 98.5 ;
+    pwa:p_r5 96.2 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "1K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_21 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_noiseratio 0.0 ;
+    pwa:p_r1 67.7 ;
+    pwa:p_r10 96.6 ;
+    pwa:p_r5 91.8 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "1K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_22 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_noiseratio 0.0 ;
+    pwa:p_r1 63.6 ;
+    pwa:p_r10 92.2 ;
+    pwa:p_r5 85.2 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "5K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_23 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_noiseratio 0.0 ;
+    pwa:p_r1 46.8 ;
+    pwa:p_r10 83.7 ;
+    pwa:p_r5 74.4 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "5K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_24 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_noiseratio 20.0 ;
+    pwa:p_r1 78.2 ;
+    pwa:p_r10 98.1 ;
+    pwa:p_r5 95.2 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "1K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_25 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_noiseratio 20.0 ;
+    pwa:p_r1 64.5 ;
+    pwa:p_r10 95.4 ;
+    pwa:p_r5 90.0 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "1K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_26 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_noiseratio 20.0 ;
+    pwa:p_r1 59.3 ;
+    pwa:p_r10 90.4 ;
+    pwa:p_r5 82.9 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "5K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_27 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_noiseratio 20.0 ;
+    pwa:p_r1 44.2 ;
+    pwa:p_r10 81.3 ;
+    pwa:p_r5 71.3 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "5K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_28 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_noiseratio 50.0 ;
+    pwa:p_r1 76.4 ;
+    pwa:p_r10 97.6 ;
+    pwa:p_r5 94.1 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "1K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_29 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_noiseratio 50.0 ;
+    pwa:p_r1 62.3 ;
+    pwa:p_r10 94.6 ;
+    pwa:p_r5 88.5 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "1K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 9.7 ;
+    pwa:p_r1 48.3 ;
+    pwa:p_r10 83.2 ;
+    pwa:p_r5 73.0 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "ours" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230917093_30 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_noiseratio 50.0 ;
+    pwa:p_r1 57.3 ;
+    pwa:p_r10 88.8 ;
+    pwa:p_r5 81.5 ;
+    pwa:p_retrievaldirection "image-to-text" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "5K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_31 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "MS-COCO" ;
+    pwa:p_noiseratio 50.0 ;
+    pwa:p_r1 41.9 ;
+    pwa:p_r10 79.6 ;
+    pwa:p_r5 69.4 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_setting "ours" ;
+    pwa:p_split "5K" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r230917093_32 a pwa:Record,
+        pwa:k_fact ;
+    pwa:evidence "Section 4.2" ;
+    pwa:p_epochsmsrvtt 5.0 ;
+    pwa:p_learningrateinitial "1e-7 (video-text) or 1e-5 (image-text)" ;
+    pwa:p_learningrateotherlayers "1e-4 (video-text)" ;
+    pwa:p_method "PAU" ;
+    pwa:p_optimizer "Adam (video-text) or AdamW (image-text)" ;
+    pwa:p_outputdimensiongraph 512.0 ;
+    pwa:p_prototypenumberk 8.0 ;
+    pwa:p_trainingepochsdidemo 20.0 ;
+    pwa:p_trainingepochsmscoco 5.0 ;
+    pwa:p_trainingepochsmsvd 3.0 ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230917093_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.0 ;
+    pwa:p_r1 46.3 ;
+    pwa:p_r10 84.9 ;
+    pwa:p_r5 76.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "baseline" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230917093_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 7.5 ;
+    pwa:p_r1 60.1 ;
+    pwa:p_r10 87.3 ;
+    pwa:p_r5 82.8 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "baseline" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230917093_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 9.6 ;
+    pwa:p_r1 47.3 ;
+    pwa:p_r10 85.5 ;
+    pwa:p_r5 77.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "ours" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230917093_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 2.4 ;
+    pwa:p_r1 68.9 ;
+    pwa:p_r10 97.1 ;
+    pwa:p_r5 93.1 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "ours" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230917093_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.7 ;
+    pwa:p_r1 47.0 ;
+    pwa:p_r10 86.1 ;
+    pwa:p_r5 76.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "baseline" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r230917093_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 8.4 ;
+    pwa:p_r1 46.9 ;
+    pwa:p_r10 84.2 ;
+    pwa:p_r5 74.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "baseline" ;
+    pwa:warning "\"training_data\" is missing" .
+

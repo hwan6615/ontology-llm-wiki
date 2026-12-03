@@ -1,0 +1,314 @@
+{
+ "proposed_method": {
+  "name": "Spatial-Temporal Auxiliary Network",
+  "aliases": [
+   "STAN"
+  ]
+ },
+ "entities": [
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper uses CLIP visual encoder layers to obtain intermediate outputs at K+1 levels for input construction.",
+     "evidence": "Section: Proposed method -> Input Construction"
+    },
+    {
+     "text": "STAN acts as a branch structure beside the CLIP visual encoder rather than inserting modules into the backbone.",
+     "evidence": "Section: Proposed method -> How it works"
+    },
+    {
+     "text": "The model is pretrained on CLIP-400M image-text pairs for Kinetics-400 and Something-Something-v2 tasks.",
+     "evidence": "Section: Notes -> Training Data"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [
+    "Microsoft Research Video to Text"
+   ],
+   "facts": [
+    {
+     "text": "The model is trained on MSR-VTT (Training-9K) for video-text retrieval tasks.",
+     "evidence": "Section: Notes -> Training Data"
+    },
+    {
+     "text": "Results for MSR-VTT are reported with 12 frames and a token length of 32.",
+     "evidence": "Section: Notes -> Frame Number / Token Length"
+    },
+    {
+     "text": "STAN variants achieve Recall@1 scores ranging from 46.6 to 54.1 on MSR-VTT.",
+     "evidence": "Table: Video-Text Retrieval: MSR-VTT"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [
+    "Dialogue for Dense Video Description"
+   ],
+   "facts": [
+    {
+     "text": "The model is trained on DiDemo for video-text retrieval tasks.",
+     "evidence": "Section: Notes -> Training Data"
+    },
+    {
+     "text": "For DiDemo, the frame number is set to 64 due to longer video duration.",
+     "evidence": "Section: Notes -> Frame Number"
+    },
+    {
+     "text": "STAN-conv-B/16* achieves a Recall@1 of 54.6 on DiDemo.",
+     "evidence": "Table: Video-Text Retrieval: DiDemo"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained on LSMDC for video-text retrieval tasks.",
+     "evidence": "Section: Notes -> Training Data"
+    },
+    {
+     "text": "Results for LSMDC are reported with 12 frames and a token length of 32.",
+     "evidence": "Section: Notes -> Frame Number / Token Length"
+    },
+    {
+     "text": "STAN-self-B/16* achieves the highest Recall@1 of 29.2 on LSMDC.",
+     "evidence": "Table: Video-Text Retrieval: LSMDC"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "The model is trained on MSVD for video-text retrieval tasks.",
+     "evidence": "Section: Notes -> Training Data"
+    },
+    {
+     "text": "Results for MSVD are reported with 12 frames and a token length of 32.",
+     "evidence": "Section: Notes -> Frame Number / Token Length"
+    },
+    {
+     "text": "STAN-conv-B/16 achieves a Recall@1 of 51.5 on MSVD.",
+     "evidence": "Table: Video-Text Retrieval: MSVD"
+    }
+   ]
+  },
+  {
+   "name": "Kinetics-400",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is pretrained on CLIP-400M for the Kinetics-400 video recognition task.",
+     "evidence": "Section: Notes -> Training Data"
+    },
+    {
+     "text": "Results for Kinetics-400 are reported with 8 or 16 frames and a token length of 32.",
+     "evidence": "Section: Notes -> Frame Number / Token Length"
+    },
+    {
+     "text": "STAN-self-B/16 achieves a Top-1 Accuracy of 84.9 on Kinetics-400 with 16 frames.",
+     "evidence": "Table: Video Recognition: Kinetics-400"
+    }
+   ]
+  },
+  {
+   "name": "Something-Something V2",
+   "type": "dataset",
+   "aliases": [
+    "SSv2"
+   ],
+   "facts": [
+    {
+     "text": "The model is pretrained on CLIP-400M for the Something-Something-v2 video recognition task.",
+     "evidence": "Section: Notes -> Training Data"
+    },
+    {
+     "text": "Results for Something-Something-v2 are reported with 8 or 16 frames and a token length of 32.",
+     "evidence": "Section: Notes -> Frame Number / Token Length"
+    },
+    {
+     "text": "STAN-self-B/16 achieves a Top-1 Accuracy of 69.5 on Something-Something-v2 with 16 frames.",
+     "evidence": "Table: Video Recognition: Something-Something-v2"
+    }
+   ]
+  },
+  {
+   "name": "Self-attention",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "STAN-self uses self-attention for cross-frame modules in the intra-frame and cross-frame modules.",
+     "evidence": "Section: Proposed method -> How it works -> Intra-frame Module / Cross-frame Module"
+    },
+    {
+     "text": "The intra-frame module handles spatial modeling within each frame using self-attention initialized with pretrained parameters from CLIP visual encoder layers.",
+     "evidence": "Section: Proposed method -> How it works -> Intra-frame Module"
+    }
+   ]
+  },
+  {
+   "name": "3D convolution",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "STAN-conv uses 3D convolution for cross-frame modules, stacking patch embeddings to form a 3D feature cube.",
+     "evidence": "Section: Proposed method -> How it works -> Cross-frame Module"
+    },
+    {
+     "text": "The 3D convolution operator used has a kernel size of 3x1x1.",
+     "evidence": "Section: Proposed method -> How it works -> Cross-frame Module"
+    }
+   ]
+  },
+  {
+   "name": "GELU",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "GELU activation is used in the 3D convolution based cross-frame module for dimension reduction/restoration.",
+     "evidence": "Section: Proposed method -> How it works -> Cross-frame Module"
+    }
+   ]
+  },
+  {
+   "name": "DSL",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "DSL is used as an extra trick during inference for some results in Tables 1, 2, 3, and 9.",
+     "evidence": "Section: Notes -> Extra Tricks"
+    }
+   ]
+  },
+  {
+   "name": "QB-Norm",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "QB-Norm is used as an extra trick during inference for some results in Tables 1, 2, 3, and 9.",
+     "evidence": "Section: Notes -> Extra Tricks"
+    }
+   ]
+  },
+  {
+   "name": "Recall@1",
+   "type": "metric",
+   "aliases": [
+    "R@1"
+   ],
+   "facts": [
+    {
+     "text": "Recall@1 is used as the metric for video-text retrieval tasks on MSR-VTT, DiDeMo, LSMDC, and MSVD.",
+     "evidence": "Tables: Video-Text Retrieval sections"
+    }
+   ]
+  },
+  {
+   "name": "Top-1 accuracy",
+   "type": "metric",
+   "aliases": [
+    "Top-1 acc."
+   ],
+   "facts": [
+    {
+     "text": "Top-1 accuracy is used as the metric for video recognition tasks on Kinetics-400 and Something-Something-v2.",
+     "evidence": "Tables: Video Recognition sections"
+    }
+   ]
+  },
+  {
+   "name": "CLIP-B/32",
+   "type": "model",
+   "aliases": [
+    "Mean"
+   ],
+   "facts": [
+    {
+     "text": "Results are reported for the CLIP-B/32 backbone in video-text retrieval tasks.",
+     "evidence": "Tables: Video-Text Retrieval sections"
+    },
+    {
+     "text": "Unless denoted with B/16, all compared methods in the tables are based on CLIP-B/32.",
+     "evidence": "Section: Notes -> Model Scales"
+    }
+   ]
+  },
+  {
+   "name": "CLIP-B/16",
+   "type": "model",
+   "aliases": [
+    "Mean"
+   ],
+   "facts": [
+    {
+     "text": "Results are reported for the CLIP-B/16 backbone in video-text retrieval and recognition tasks.",
+     "evidence": "Tables: Video-Text Retrieval / Video Recognition sections"
+    }
+   ]
+  },
+  {
+   "name": "Gaussian kernel",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper mentions Gaussian kernel in the context of methods used, though specific implementation details are not elaborated beyond standard usage.",
+     "evidence": "Existing pages list"
+    }
+   ]
+  },
+  {
+   "name": "Adam",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper mentions Adam as a method, likely used for optimization during training.",
+     "evidence": "Existing pages list"
+    }
+   ]
+  },
+  {
+   "name": "Softmax",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Softmax is used in the intra-frame module update equation.",
+     "evidence": "Section: Proposed method -> How it works -> Intra-frame Module"
+    }
+   ]
+  },
+  {
+   "name": "GELU",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "GELU activation is used in the 3D convolution based cross-frame module.",
+     "evidence": "Section: Proposed method -> How it works -> Cross-frame Module"
+    }
+   ]
+  }
+ ]
+}

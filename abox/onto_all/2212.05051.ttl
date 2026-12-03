@@ -1,0 +1,14 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_221205051 a pwa:Paper ;
+    rdfs:label "VindLU: A Recipe for Effective Video-and-Language Pretraining" ;
+    pwa:proposes "VindLU" ;
+    pwa:reports pwa:r221205051_0 .
+
+pwa:r221205051_0 a pwa:Record,
+        pwa:k_methoddefinition ;
+    pwa:evidence "Abstract; Section 1" ;
+    pwa:p_description "A recipe for effective video-and-language pretraining using ViT-B/16 vision encoder, BERT-base text encoder, V2T-MF fusion, VTC+VTM+MLM objectives, trained on 25M corpus (C25M), with 4-frame pretraining and 32-frame inference on ActivityNet." ;
+    pwa:p_name "VindLU" .
+

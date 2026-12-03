@@ -1,0 +1,111 @@
+{
+ "report": {
+  "paper": "2102.12443",
+  "output_tokens": 961,
+  "builds_on": {
+   "raw": 2,
+   "name_in_source": 2,
+   "evidence_copied": 2
+  },
+  "compared_with": {
+   "raw": 12,
+   "name_in_source": 12,
+   "evidence_copied": null
+  },
+  "components": {
+   "raw": 1,
+   "name_in_source": 0,
+   "evidence_copied": 1
+  },
+  "datasets": {
+   "raw": 3,
+   "name_in_source": 3,
+   "evidence_copied": 3
+  }
+ },
+ "data": {
+  "proposed_method": {
+   "name": "CLIP Video Representation"
+  },
+  "builds_on": [
+   {
+    "name": "CLIP",
+    "evidence": "In this work, we chose CLIP as the base image-text model."
+   },
+   {
+    "name": "Mithun et al.",
+    "evidence": "Similarly to Mithun et al. [12], our approach consists of using pre-trained models that measure the similarity between image and text."
+   }
+  ],
+  "compared_with": [
+   {
+    "name": "JSFusion",
+    "table": "To conduct our experiments, we follow the testing methodologies used in previous works [5, 7] and report standard retrieval metrics."
+   },
+   {
+    "name": "HT100M",
+    "table": "To conduct our experiments, we follow the testing methodologies used in previous works [5, 7] and report standard retrieval metrics."
+   },
+   {
+    "name": "CE",
+    "table": "To conduct our experiments, we follow the testing methodologies used in previous works [5, 7] and report standard retrieval metrics."
+   },
+   {
+    "name": "AVLnet",
+    "table": "To conduct our experiments, we follow the testing methodologies used in previous works [5, 7] and report standard retrieval metrics."
+   },
+   {
+    "name": "MMT",
+    "table": "To conduct our experiments, we follow the testing methodologies used in previous works [5, 7] and report standard retrieval metrics."
+   },
+   {
+    "name": "SSB",
+    "table": "To conduct our experiments, we follow the testing methodologies used in previous works [5, 7] and report standard retrieval metrics."
+   },
+   {
+    "name": "VSE",
+    "table": "To conduct our experiments, we follow the testing methodologies used in previous works [5, 7] and report standard retrieval metrics."
+   },
+   {
+    "name": "VSE++",
+    "table": "To conduct our experiments, we follow the testing methodologies used in previous works [5, 7] and report standard retrieval metrics."
+   },
+   {
+    "name": "Multi Cues",
+    "table": "To conduct our experiments, we follow the testing methodologies used in previous works [5, 7] and report standard retrieval metrics."
+   },
+   {
+    "name": "W2VV",
+    "table": "To conduct our experiments, we follow the testing methodologies used in previous works [5, 7] and report standard retrieval metrics."
+   },
+   {
+    "name": "Dual Enc.",
+    "table": "To conduct our experiments, we follow the testing methodologies used in previous works [5, 7] and report standard retrieval metrics."
+   },
+   {
+    "name": "E2E",
+    "table": "To conduct our experiments, we follow the testing methodologies used in previous works [5, 7] and report standard retrieval metrics."
+   }
+  ],
+  "components": [
+   {
+    "name": "CLIP (ViT-B/32 image encoder and transformer text encoder)",
+    "evidence": "As a siamese neural network, it is composed of an image (ViT-B/32) and text encoder (transformer) that funnel information into a common space where objects can be compared using cosine similarity [14]."
+   }
+  ],
+  "datasets": [
+   {
+    "name": "MSR-VTT",
+    "evidence": "The datasets involved in this work are listed below. MSR-VTT is a dataset composed of 10,000 videos..."
+   },
+   {
+    "name": "MSVD",
+    "evidence": "MSVD contains 1970 videos, each with a length that ranges from one to 62 seconds."
+   },
+   {
+    "name": "LSMDC",
+    "evidence": "LSMDC is comprised 118,081 videos, each with a length that ranges from two to 30 seconds."
+   }
+  ]
+ }
+}

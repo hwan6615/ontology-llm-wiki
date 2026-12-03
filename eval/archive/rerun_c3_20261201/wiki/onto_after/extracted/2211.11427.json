@@ -1,0 +1,515 @@
+{
+ "proposed_method": {
+  "name": "Expectation-Maximization Contrastive Learning",
+  "aliases": [
+   "EMCL"
+  ]
+ },
+ "records": [
+  {
+   "kind": "method_proposal",
+   "fields": {
+    "method": "Expectation-Maximization Contrastive Learning",
+    "description": "find a compact set of bases for the latent space using Expectation-Maximization algorithm to reduce rank and increase representing power for semantics",
+    "evidence": "Abstract"
+   },
+   "evidence": "Abstract"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A (9,000 training, 1,000 testing)",
+    "retrieval_direction": "text-to-video",
+    "setting": "EMCL-Net with inverted softmax",
+    "R@1": "51.6",
+    "R@5": "78.1",
+    "R@10": "85.3",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A (9,000 training, 1,000 testing)",
+    "retrieval_direction": "text-to-video",
+    "setting": "EMCL-Net with inverted softmax",
+    "R@1": "51.8",
+    "R@5": "80.2",
+    "R@10": "88.0",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A (9,000 training, 1,000 testing)",
+    "retrieval_direction": "video-to-text",
+    "setting": "EMCL-Net with inverted softmax",
+    "R@1": "25.9",
+    "R@5": "46.4",
+    "R@50": "53.7",
+    "MdR": "8.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A (9,000 training, 1,000 testing)",
+    "retrieval_direction": "video-to-text",
+    "setting": "EMCL-Net with inverted softmax",
+    "R@1": "26.7",
+    "R@5": "44.7",
+    "R@10": "54.4",
+    "MdR": "8.0"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "vall (10,009 training, 4,917 testing)",
+    "retrieval_direction": "text-to-video",
+    "setting": "EMCL-Net with inverted softmax",
+    "R@1": "50.6",
+    "R@5": "78.7",
+    "R@50": "98.1",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "vall (10,009 training, 4,917 testing)",
+    "retrieval_direction": "text-to-video",
+    "setting": "EMCL-Net with inverted softmax",
+    "R@1": "50.6",
+    "R@5": "78.9",
+    "R@50": "98.4",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "vall (10,009 training, 4,917 testing)",
+    "retrieval_direction": "video-to-text",
+    "setting": "EMCL-Net with inverted softmax",
+    "R@1": "50.6",
+    "R@5": "78.7",
+    "R@50": "98.1",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "vall (10,009 training, 4,917 testing)",
+    "retrieval_direction": "video-to-text",
+    "setting": "EMCL-Net with inverted softmax",
+    "R@1": "50.6",
+    "R@5": "78.9",
+    "R@50": "98.4",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "LSMDC",
+    "split": "standard (1,000 testing)",
+    "retrieval_direction": "text-to-video",
+    "setting": "EMCL-Net with inverted softmax",
+    "R@1": "23.9",
+    "R@5": "42.4",
+    "R@10": "50.9",
+    "MdR": "10.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "LSMDC",
+    "split": "standard (1,000 testing)",
+    "retrieval_direction": "text-to-video",
+    "setting": "EMCL-Net with inverted softmax",
+    "R@1": "25.9",
+    "R@5": "46.4",
+    "R@10": "53.7",
+    "MdR": "8.0"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "LSMDC",
+    "split": "standard (1,000 testing)",
+    "retrieval_direction": "video-to-text",
+    "setting": "EMCL-Net with inverted softmax",
+    "R@1": "22.6",
+    "R@5": "41.0",
+    "R@10": "49.1",
+    "MdR": "11.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "LSMDC",
+    "split": "standard (1,000 testing)",
+    "retrieval_direction": "video-to-text",
+    "setting": "EMCL-Net with inverted softmax",
+    "R@1": "26.7",
+    "R@5": "44.7",
+    "R@10": "54.4",
+    "MdR": "8.0"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "baseline": "MMT",
+    "setting": "EMCL jointly trained with baseline",
+    "retrieval_direction": "text-to-video",
+    "R@1": "27.1",
+    "R@5": "57.6",
+    "R@10": "70.5",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "baseline": "MMT",
+    "setting": "EMCL out-of-the-box inference with no extra training",
+    "retrieval_direction": "text-to-video",
+    "R@1": "26.2",
+    "R@5": "57.2",
+    "R@10": "70.8",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "baseline": "MMT",
+    "setting": "EMCL jointly trained with baseline",
+    "retrieval_direction": "video-to-text",
+    "R@1": "27.8",
+    "R@5": "59.3",
+    "R@10": "69.8",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "baseline": "MMT",
+    "setting": "EMCL out-of-the-box inference with no extra training",
+    "retrieval_direction": "video-to-text",
+    "R@1": "27.2",
+    "R@5": "59.8",
+    "R@10": "70.4",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "baseline": "CLIP4Clip",
+    "setting": "EMCL jointly trained with baseline",
+    "retrieval_direction": "text-to-video",
+    "R@1": "46.9",
+    "R@5": "72.5",
+    "R@10": "81.8",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "baseline": "CLIP4Clip",
+    "setting": "EMCL out-of-the-box inference with no extra training",
+    "retrieval_direction": "text-to-video",
+    "R@1": "44.6",
+    "R@5": "71.4",
+    "R@10": "79.5",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "baseline": "CLIP4Clip",
+    "setting": "EMCL jointly trained with baseline",
+    "retrieval_direction": "video-to-text",
+    "R@1": "46.6",
+    "R@5": "73.3",
+    "R@10": "82.3",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "baseline": "CLIP4Clip",
+    "setting": "EMCL out-of-the-box inference with no extra training",
+    "retrieval_direction": "video-to-text",
+    "R@1": "45.0",
+    "R@5": "71.2",
+    "R@10": "79.2",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "baseline": "DCR",
+    "setting": "EMCL jointly trained with baseline",
+    "retrieval_direction": "text-to-video",
+    "R@1": "48.0",
+    "R@5": "73.7",
+    "R@10": "83.0",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "baseline": "DCR",
+    "setting": "EMCL out-of-the-box inference with no extra training",
+    "retrieval_direction": "text-to-video",
+    "R@1": "47.5",
+    "R@5": "74.9",
+    "R@10": "83.8",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "baseline": "DCR",
+    "setting": "EMCL jointly trained with baseline",
+    "retrieval_direction": "video-to-text",
+    "R@1": "45.9",
+    "R@5": "73.5",
+    "R@10": "83.5",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "baseline": "DCR",
+    "setting": "EMCL out-of-the-box inference with no extra training",
+    "retrieval_direction": "video-to-text",
+    "R@1": "45.9",
+    "R@5": "73.6",
+    "R@10": "83.5",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "task_result",
+   "fields": {
+    "task": "video_captioning",
+    "dataset": "MSR-VTT",
+    "setting": "Base modelcap + EMCL",
+    "BLEU-4": "45.3",
+    "METEOR": "30.2",
+    "ROUGE-L": "63.2",
+    "CIDEr": "54.6"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "task_result",
+   "fields": {
+    "task": "video_question_answering",
+    "dataset": "MSRVTT-QA",
+    "setting": "Base modelqa + EMCL",
+    "Accuracy": "45.8"
+   },
+   "evidence": "Table 6"
+  }
+ ],
+ "raw": [
+  {
+   "kind": "method_proposal",
+   "fields": "method=Expectation-Maximization Contrastive Learning; description=find a compact set of bases for the latent space using Expectation-Maximization algorithm to reduce rank and increase representing power for semantics; evidence=Abstract",
+   "evidence": "Abstract"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=MSR-VTT; split=1k-A (9,000 training, 1,000 testing); retrieval_direction=text-to-video; setting=EMCL-Net with inverted softmax; metric=R@1=51.6; metric=R@5=78.1; metric=R@10=85.3; metric=MdR=1.0",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=MSR-VTT; split=1k-A (9,000 training, 1,000 testing); retrieval_direction=text-to-video; setting=EMCL-Net with inverted softmax; metric=R@1=51.8; metric=R@5=80.2; metric=R@10=88.0; metric=MdR=1.0",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=MSR-VTT; split=1k-A (9,000 training, 1,000 testing); retrieval_direction=video-to-text; setting=EMCL-Net with inverted softmax; metric=R@1=25.9; metric=R@5=46.4; metric=R@50=53.7; metric=MdR=8.0",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=MSR-VTT; split=1k-A (9,000 training, 1,000 testing); retrieval_direction=video-to-text; setting=EMCL-Net with inverted softmax; metric=R@1=26.7; metric=R@5=44.7; metric=R@10=54.4; metric=MdR=8.0",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=ActivityNet; split=vall (10,009 training, 4,917 testing); retrieval_direction=text-to-video; setting=EMCL-Net with inverted softmax; metric=R@1=50.6; metric=R@5=78.7; metric=R@50=98.1; metric=MdR=1.0",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=ActivityNet; split=vall (10,009 training, 4,917 testing); retrieval_direction=text-to-video; setting=EMCL-Net with inverted softmax; metric=R@1=50.6; metric=R@5=78.9; metric=R@50=98.4; metric=MdR=1.0",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=ActivityNet; split=vall (10,009 training, 4,917 testing); retrieval_direction=video-to-text; setting=EMCL-Net with inverted softmax; metric=R@1=50.6; metric=R@5=78.7; metric=R@50=98.1; metric=MdR=1.0",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=ActivityNet; split=vall (10,009 training, 4,917 testing); retrieval_direction=video-to-text; setting=EMCL-Net with inverted softmax; metric=R@1=50.6; metric=R@5=78.9; metric=R@50=98.4; metric=MdR=1.0",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=LSMDC; split=standard (1,000 testing); retrieval_direction=text-to-video; setting=EMCL-Net with inverted softmax; metric=R@1=23.9; metric=R@5=42.4; metric=R@10=50.9; metric=MdR=10.0",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=LSMDC; split=standard (1,000 testing); retrieval_direction=text-to-video; setting=EMCL-Net with inverted softmax; metric=R@1=25.9; metric=R@5=46.4; metric=R@10=53.7; metric=MdR=8.0",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=LSMDC; split=standard (1,000 testing); retrieval_direction=video-to-text; setting=EMCL-Net with inverted softmax; metric=R@1=22.6; metric=R@5=41.0; metric=R@10=49.1; metric=MdR=11.0",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": "dataset=LSMDC; split=standard (1,000 testing); retrieval_direction=video-to-text; setting=EMCL-Net with inverted softmax; metric=R@1=26.7; metric=R@5=44.7; metric=R@10=54.4; metric=MdR=8.0",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": "dataset=MSR-VTT; baseline=MMT; setting=EMCL jointly trained with baseline; retrieval_direction=text-to-video; metric=R@1=27.1; metric=R@5=57.6; metric=R@10=70.5; metric=MdR=2.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": "dataset=MSR-VTT; baseline=MMT; setting=EMCL out-of-the-box inference with no extra training; retrieval_direction=text-to-video; metric=R@1=26.2; metric=R@5=57.2; metric=R@10=70.8; metric=MdR=2.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": "dataset=MSR-VTT; baseline=MMT; setting=EMCL jointly trained with baseline; retrieval_direction=video-to-text; metric=R@1=27.8; metric=R@5=59.3; metric=R@10=69.8; metric=MdR=2.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": "dataset=MSR-VTT; baseline=MMT; setting=EMCL out-of-the-box inference with no extra training; retrieval_direction=video-to-text; metric=R@1=27.2; metric=R@5=59.8; metric=R@10=70.4; metric=MdR=2.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": "dataset=MSR-VTT; baseline=CLIP4Clip; setting=EMCL jointly trained with baseline; retrieval_direction=text-to-video; metric=R@1=46.9; metric=R@5=72.5; metric=R@10=81.8; metric=MdR=2.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": "dataset=MSR-VTT; baseline=CLIP4Clip; setting=EMCL out-of-the-box inference with no extra training; retrieval_direction=text-to-video; metric=R@1=44.6; metric=R@5=71.4; metric=R@10=79.5; metric=MdR=2.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": "dataset=MSR-VTT; baseline=CLIP4Clip; setting=EMCL jointly trained with baseline; retrieval_direction=video-to-text; metric=R@1=46.6; metric=R@5=73.3; metric=R@10=82.3; metric=MdR=2.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": "dataset=MSR-VTT; baseline=CLIP4Clip; setting=EMCL out-of-the-box inference with no extra training; retrieval_direction=video-to-text; metric=R@1=45.0; metric=R@5=71.2; metric=R@10=79.2; metric=MdR=2.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": "dataset=MSR-VTT; baseline=DCR; setting=EMCL jointly trained with baseline; retrieval_direction=text-to-video; metric=R@1=48.0; metric=R@5=73.7; metric=R@10=83.0; metric=MdR=2.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": "dataset=MSR-VTT; baseline=DCR; setting=EMCL out-of-the-box inference with no extra training; retrieval_direction=text-to-video; metric=R@1=47.5; metric=R@5=74.9; metric=R@10=83.8; metric=MdR=2.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": "dataset=MSR-VTT; baseline=DCR; setting=EMCL jointly trained with baseline; retrieval_direction=video-to-text; metric=R@1=45.9; metric=R@5=73.5; metric=R@10=83.5; metric=MdR=2.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "generalization_result",
+   "fields": "dataset=MSR-VTT; baseline=DCR; setting=EMCL out-of-the-box inference with no extra training; retrieval_direction=video-to-text; metric=R@1=45.9; metric=R@5=73.6; metric=R@10=83.5; metric=MdR=2.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "task_result",
+   "fields": "task=video_captioning; dataset=MSR-VTT; setting=Base modelcap + EMCL; metric=BLEU-4=45.3; metric=METEOR=30.2; metric=ROUGE-L=63.2; metric=CIDEr=54.6",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "task_result",
+   "fields": "task=video_question_answering; dataset=MSRVTT-QA; setting=Base modelqa + EMCL; metric=Accuracy=45.8",
+   "evidence": "Table 6"
+  }
+ ]
+}

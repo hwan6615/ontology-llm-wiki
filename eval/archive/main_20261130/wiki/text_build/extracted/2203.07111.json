@@ -1,0 +1,322 @@
+{
+ "proposed_method": {
+  "name": "Disentangled Representation",
+  "aliases": [
+   "WTI + CDCR"
+  ]
+ },
+ "entities": [
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports results for Text $\rightarrow$ Video R@1 of 53.3% using WTI + ViT-B/16 + QB-Norm.",
+     "evidence": "Table 4"
+    },
+    {
+     "text": "The training data split used is 1k-A (9,000 videos train, 1,000 test).",
+     "evidence": "Table 4"
+    },
+    {
+     "text": "The paper compares its method against CLIP4Clip on this dataset.",
+     "evidence": "Table 4"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "The paper achieves a Text $\rightarrow$ Video R@1 of 50.0% with WTI + ViT-B/16.",
+     "evidence": "Table 5"
+    },
+    {
+     "text": "The test split used contains 670 videos.",
+     "evidence": "Table 5"
+    },
+    {
+     "text": "CLIP4Clip achieves a Text $\rightarrow$ Video R@1 of 45.2% on this dataset.",
+     "evidence": "Table 5"
+    }
+   ]
+  },
+  {
+   "name": "VATEX",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The best model achieves a Text $\rightarrow$ Video R@1 of 65.7% using WTI + ViT-B/16.",
+     "evidence": "Table 5"
+    },
+    {
+     "text": "The training set size is 25,991 videos.",
+     "evidence": "Table 5"
+    },
+    {
+     "text": "The Video $\rightarrow$ Text R@10 metric reaches 99.5% for the proposed method.",
+     "evidence": "Table 5"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports a Text $\rightarrow$ Video R@1 of 26.5% with WTI + ViT-B/16.",
+     "evidence": "Table 5"
+    },
+    {
+     "text": "The training data consists of 109,673 videos.",
+     "evidence": "Table 5"
+    },
+    {
+     "text": "CLIP4Clip is listed as a baseline with a Text $\rightarrow$ Video R@1 of 22.6%.",
+     "evidence": "Table 5"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves a Text $\rightarrow$ Video R@1 of 46.2% on the val1 split.",
+     "evidence": "Table 5"
+    },
+    {
+     "text": "Descriptions are concatenated for the test split.",
+     "evidence": "Table 5"
+    },
+    {
+     "text": "CLIP4Clip achieves a Text $\rightarrow$ Video R@1 of 41.4% on this dataset.",
+     "evidence": "Table 5"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports a Text $\rightarrow$ Video R@1 of 49.0% using WTI + ViT-B/16.",
+     "evidence": "Table 5"
+    },
+    {
+     "text": "Sentences are concatenated into a single query for the test split.",
+     "evidence": "Table 5"
+    },
+    {
+     "text": "CLIP4Clip achieves a Text $\rightarrow$ Video R@1 of 41.4% on this dataset.",
+     "evidence": "Table 5"
+    }
+   ]
+  },
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The proposed method utilizes a Bi-Encoder architecture initialized from CLIP.",
+     "evidence": "Proposed method"
+    },
+    {
+     "text": "CLIP is used as the training data source for all experiments listed in the tables.",
+     "evidence": "Table 4, Table 5"
+    },
+    {
+     "text": "The paper cites CLIP with reference [35].",
+     "evidence": "Table 4, Table 5"
+    }
+   ]
+  },
+  {
+   "name": "BERT",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The text encoder uses BERT-BASE.",
+     "evidence": "Proposed method"
+    },
+    {
+     "text": "It is part of the Bi-Encoder architecture initialized from CLIP.",
+     "evidence": "Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "ViT",
+   "type": "model",
+   "aliases": [
+    "Vision Transformer"
+   ],
+   "facts": [
+    {
+     "text": "The video encoder uses ViT-based networks.",
+     "evidence": "Proposed method"
+    },
+    {
+     "text": "Specific variants used include ViT-B/16 and ViT-B/32.",
+     "evidence": "Table 4, Table 5"
+    }
+   ]
+  },
+  {
+   "name": "InfoNCE",
+   "type": "method",
+   "aliases": [
+    "Noise-Contrastive Estimation"
+   ],
+   "facts": [
+    {
+     "text": "The CDCR loss is added to the InfoNCE loss during training.",
+     "evidence": "Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Cross-entropy loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper mentions Cross-entropy loss as a standard method.",
+     "evidence": "Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Adam",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper mentions Adam as a standard optimization method.",
+     "evidence": "Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Self-attention",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper mentions Self-attention as a standard method.",
+     "evidence": "Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Multi-head Self-Attention",
+   "type": "method",
+   "aliases": [
+    "MHSA"
+   ],
+   "facts": [
+    {
+     "text": "The paper mentions Multi-head Self-Attention as a standard method.",
+     "evidence": "Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Transformer Encoder",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper mentions Transformer Encoder as a standard method.",
+     "evidence": "Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Contrastive Language-Image Pretraining",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper mentions Contrastive Language-Image Pretraining as a standard method.",
+     "evidence": "Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Weighted Token-wise Interaction",
+   "type": "method",
+   "aliases": [
+    "WTI"
+   ],
+   "facts": [
+    {
+     "text": "WTI is a lightweight module that fully interacts with all sentence tokens and video frame tokens.",
+     "evidence": "Proposed method"
+    },
+    {
+     "text": "It decouples content by adaptively exploiting pair-wise correlations using learned weights for text and video tokens.",
+     "evidence": "Proposed method"
+    },
+    {
+     "text": "The WTI module computes embeddings for text ($e_t$) and video ($e_v$), generates fusion weights using MLPs with SoftMax, normalizes representations, and calculates logits via dot-product followed by max operations over tokens.",
+     "evidence": "Proposed method"
+    }
+   ]
+  },
+  {
+   "name": "Channel DeCorrelation Regularization",
+   "type": "method",
+   "aliases": [
+    "CDCR"
+   ],
+   "facts": [
+    {
+     "text": "CDCR is a regularization term that minimizes redundancy between the components of the compared vectors.",
+     "evidence": "Proposed method"
+    },
+    {
+     "text": "The CDCR loss is added to the InfoNCE loss during training.",
+     "evidence": "Proposed method"
+    },
+    {
+     "text": "CDCR implicitly alleviates an overlooked channel competition and reduces inter-channel redundancy.",
+     "evidence": "Methodology"
+    }
+   ]
+  },
+  {
+   "name": "QB-Norm",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The best model on MSR-VTT uses WTI + ViT-B/16 + QB-Norm.",
+     "evidence": "Table 4"
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper reports R@1 scores for Text $\rightarrow$ Video and Video $\rightarrow$ Text retrieval.",
+     "evidence": "Table 4, Table 5"
+    }
+   ]
+  }
+ ]
+}

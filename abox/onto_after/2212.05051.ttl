@@ -1,0 +1,182 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_221205051 a pwa:Paper ;
+    rdfs:label "VindLU: A Recipe for Effective Video-and-Language Pretraining" ;
+    pwa:proposes "VindLU" ;
+    pwa:reports pwa:r221205051_0,
+        pwa:r221205051_1,
+        pwa:r221205051_10,
+        pwa:r221205051_2,
+        pwa:r221205051_3,
+        pwa:r221205051_4,
+        pwa:r221205051_5,
+        pwa:r221205051_6,
+        pwa:r221205051_7,
+        pwa:r221205051_8,
+        pwa:r221205051_9 .
+
+pwa:r221205051_0 a pwa:Record,
+        pwa:k_methoddefinition ;
+    pwa:evidence "Abstract; Section 1" ;
+    pwa:p_description "A recipe for effective video-and-language pretraining using ViT-B/16 vision encoder, BERT-base text encoder, V2T-MF fusion, VTC+VTM+MLM objectives, trained on 25M corpus (C25M), with 4-frame pretraining and 32-frame inference on ActivityNet." ;
+    pwa:p_name "VindLU" .
+
+pwa:r221205051_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_framesinference 12.0 ;
+    pwa:p_pretrainingframes 4.0 ;
+    pwa:p_pretrainingsource "C25M (25M)" ;
+    pwa:p_r1 46.5 ;
+    pwa:p_r10 79.5 ;
+    pwa:p_r5 70.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_videobackbone "ViT-B/16" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r221205051_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_architecture "TimeSformer" ;
+    pwa:p_dataset "Kinetics-400" ;
+    pwa:p_retrievaldirection "action_recognition" ;
+    pwa:p_split "test" ;
+    pwa:p_top1accuracy 80.1 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r221205051_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_framesinference 12.0 ;
+    pwa:p_pretrainingframes 4.0 ;
+    pwa:p_pretrainingsource "C25M (25M)" ;
+    pwa:p_r1 61.2 ;
+    pwa:p_r10 91.0 ;
+    pwa:p_r5 85.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_videobackbone "ViT-B/16" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r221205051_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ActivityNet-Captions" ;
+    pwa:p_framesinference 32.0 ;
+    pwa:p_pretrainingframes 4.0 ;
+    pwa:p_pretrainingsource "C25M (25M)" ;
+    pwa:p_r1 55.0 ;
+    pwa:p_r10 89.7 ;
+    pwa:p_r5 81.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_videobackbone "ViT-B/16" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r221205051_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "SSv2-Label" ;
+    pwa:p_framesinference 12.0 ;
+    pwa:p_pretrainingframes 4.0 ;
+    pwa:p_pretrainingsource "C17M (17M)" ;
+    pwa:p_r1 53.0 ;
+    pwa:p_r10 86.2 ;
+    pwa:p_r5 80.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r221205051_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "SSv2-Template" ;
+    pwa:p_framesinference 12.0 ;
+    pwa:p_pretrainingframes 4.0 ;
+    pwa:p_pretrainingsource "C17M (17M)" ;
+    pwa:p_r1 83.3 ;
+    pwa:p_r10 100.0 ;
+    pwa:p_r5 99.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r221205051_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "ActivityNet-QA" ;
+    pwa:p_framesinference 32.0 ;
+    pwa:p_pretrainingsource "C25M (25M)" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_top1accuracy 44.7 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r221205051_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "MSRVTT-QA" ;
+    pwa:p_framesinference 32.0 ;
+    pwa:p_pretrainingsource "C25M (25M)" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_top1accuracy 44.6 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r221205051_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "MSRVTT-MC" ;
+    pwa:p_framesinference 32.0 ;
+    pwa:p_pretrainingsource "C25M (25M)" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_top1accuracy 95.5 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r221205051_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "TVQA" ;
+    pwa:p_framesinference 32.0 ;
+    pwa:p_pretrainingsource "C25M (25M)" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_top1accuracy 79.0 ;
+    pwa:warning "\"MdR\" is missing",
+        "\"MnR\" is missing",
+        "\"R@1\" is missing",
+        "\"R@5\" is missing",
+        "\"training_data\" is missing" .
+

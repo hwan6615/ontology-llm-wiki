@@ -1,0 +1,436 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_220307111 a pwa:Paper ;
+    rdfs:label "Disentangled Representation Learning for Text-Video Retrieval" ;
+    pwa:proposes "Disentangled Representation Learning for Text-Video Retrieval" ;
+    pwa:reports pwa:r220307111_0,
+        pwa:r220307111_1,
+        pwa:r220307111_10,
+        pwa:r220307111_11,
+        pwa:r220307111_12,
+        pwa:r220307111_13,
+        pwa:r220307111_14,
+        pwa:r220307111_15,
+        pwa:r220307111_16,
+        pwa:r220307111_17,
+        pwa:r220307111_18,
+        pwa:r220307111_19,
+        pwa:r220307111_2,
+        pwa:r220307111_20,
+        pwa:r220307111_21,
+        pwa:r220307111_22,
+        pwa:r220307111_23,
+        pwa:r220307111_24,
+        pwa:r220307111_25,
+        pwa:r220307111_26,
+        pwa:r220307111_27,
+        pwa:r220307111_28,
+        pwa:r220307111_29,
+        pwa:r220307111_3,
+        pwa:r220307111_30,
+        pwa:r220307111_31,
+        pwa:r220307111_32,
+        pwa:r220307111_33,
+        pwa:r220307111_34,
+        pwa:r220307111_35,
+        pwa:r220307111_36,
+        pwa:r220307111_37,
+        pwa:r220307111_38,
+        pwa:r220307111_4,
+        pwa:r220307111_5,
+        pwa:r220307111_6,
+        pwa:r220307111_7,
+        pwa:r220307111_8,
+        pwa:r220307111_9 .
+
+pwa:r220307111_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=53.3" ;
+    pwa:p_model "Ours+ViT-B/16+QB-Norm" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=50.2" ;
+    pwa:p_model "Ours+ViT-B/16" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=45.2" ;
+    pwa:p_model "CLIP4Clip" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_11 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_metric "R@1=65.7" ;
+    pwa:p_model "Ours+ViT-B/16" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_12 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_metric "R@1=63.5" ;
+    pwa:p_model "Ours" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_13 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_metric "R@1=55.9" ;
+    pwa:p_model "CLIP4Clip" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_14 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=26.5" ;
+    pwa:p_model "Ours+ViT-B/16" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_15 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=24.9" ;
+    pwa:p_model "Ours" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_16 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=22.6" ;
+    pwa:p_model "CLIP4Clip" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_17 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=46.2" ;
+    pwa:p_model "Ours+ViT-B/16" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "val1" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_18 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=44.2" ;
+    pwa:p_model "Ours" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "val1" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_19 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=41.4" ;
+    pwa:p_model "CLIP4Clip" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "val1" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=47.4" ;
+    pwa:p_model "Ours" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_20 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_metric "R@1=49.0" ;
+    pwa:p_model "Ours+ViT-B/16" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_21 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_metric "R@1=47.9" ;
+    pwa:p_model "Ours" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_22 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_metric "R@1=41.4" ;
+    pwa:p_model "CLIP4Clip" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_23 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=56.2" ;
+    pwa:p_model "Ours+ViT-B/16+QB-Norm" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_24 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=48.9" ;
+    pwa:p_model "Ours+ViT-B/16" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_25 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=45.3" ;
+    pwa:p_model "Ours" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_26 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=68.7" ;
+    pwa:p_model "Ours+ViT-B/16" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_27 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=62.3" ;
+    pwa:p_model "Ours" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_28 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=48.4" ;
+    pwa:p_model "CLIP4Clip" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_29 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_metric "R@1=80.1" ;
+    pwa:p_model "Ours+ViT-B/16" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=45.9" ;
+    pwa:p_model "DP+ViT-B/16" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_30 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_metric "R@1=77.0" ;
+    pwa:p_model "Ours" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_31 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_metric "R@1=73.2" ;
+    pwa:p_model "CLIP4Clip" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_32 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=27.0" ;
+    pwa:p_model "Ours+ViT-B/16" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_33 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=24.9" ;
+    pwa:p_model "Ours" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_34 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=45.7" ;
+    pwa:p_model "Ours+ViT-B/16" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "val1" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_35 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=42.2" ;
+    pwa:p_model "Ours" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "val1" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_36 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_metric "R@1=49.9" ;
+    pwa:p_model "Ours+ViT-B/16" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_37 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_metric "R@1=45.4" ;
+    pwa:p_model "Ours" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_38 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_metric "R@1=42.8" ;
+    pwa:p_model "CLIP4Clip" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=47.3" ;
+    pwa:p_model "TI+ViT-B/16" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=48.8" ;
+    pwa:p_model "WTI+ViT-B/16" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=45.9" ;
+    pwa:p_model "DP+ViT-B/16" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=45.9" ;
+    pwa:p_model "DP+ViT-B/16" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=50.0" ;
+    pwa:p_model "Ours+ViT-B/16" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r220307111_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=48.3" ;
+    pwa:p_model "Ours" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:warning "\"training_data\" is missing" .
+

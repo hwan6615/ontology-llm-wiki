@@ -1,0 +1,7 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_211212777 a pwa:Paper ;
+    rdfs:label "Cross Modal Retrieval with Querybank Normalisation" ;
+    pwa:proposes "Querybank Normalisation" .
+

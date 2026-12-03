@@ -1,0 +1,323 @@
+{
+ "proposed_method": {
+  "name": "VLAB",
+  "aliases": [
+   "Video Language pre-training by feature Adapting and Blending"
+  ]
+ },
+ "entities": [
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "VLAB transfers representations from large-scale image-text models like CLIP to video-text tasks.",
+     "evidence": "Summary section"
+    },
+    {
+     "text": "The final model blends features learned in the adapted model and CLIP's image features.",
+     "evidence": "Feature Blending subsection"
+    },
+    {
+     "text": "VLAB_L is constructed by incorporating CLIP-large.",
+     "evidence": "Notes section (Model Sizes)"
+    }
+   ]
+  },
+  {
+   "name": "EVA-CLIP-g",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "VLAB_G replaces CLIP-large with EVA-CLIP-g.",
+     "evidence": "Notes section (Model Sizes)"
+    },
+    {
+     "text": "EVA-CLIP-g has 1.6B parameters in the VLAB_G configuration.",
+     "evidence": "Notes section (Model Sizes)"
+    }
+   ]
+  },
+  {
+   "name": "MSRVTT",
+   "type": "dataset",
+   "aliases": [
+    "Microsoft Research Video to Text"
+   ],
+   "facts": [
+    {
+     "text": "VLAB_L achieves 49.0% accuracy on MSRVTT for video question answering.",
+     "evidence": "Table 1 in Section 4.3"
+    },
+    {
+     "text": "VLAB_L achieves 54.3 BLEU@4 on MSRVTT for video captioning.",
+     "evidence": "Table 2 in Section 4.3"
+    },
+    {
+     "text": "VLAB_L achieves 87.0 (R1+R5+R10) on MSRVTT for text-to-video retrieval.",
+     "evidence": "Table 3 in Section 4.3"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "VLAB_L achieves 59.2% accuracy on MSVD for video question answering.",
+     "evidence": "Table 1 in Section 4.3"
+    },
+    {
+     "text": "VLAB_L achieves 72.5 BLEU@4 on MSVD for video captioning.",
+     "evidence": "Table 2 in Section 4.3"
+    },
+    {
+     "text": "VLAB_L achieves 227.1 (R1+R5+R10) on MSVD for text-to-video retrieval.",
+     "evidence": "Table 3 in Section 4.3"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [
+    "Dialogue for Dense Video Description"
+   ],
+   "facts": [
+    {
+     "text": "VLAB_L achieves 78.2% accuracy on DiDeMo for video question answering.",
+     "evidence": "Table 1 in Section 4.3"
+    },
+    {
+     "text": "VLAB_L achieves 50.3 CIDEr on DiDeMo for video captioning.",
+     "evidence": "Table 2 in Section 4.3"
+    },
+    {
+     "text": "VLAB_L achieves 224.6 (R1+R5+R10) on DiDeMo for text-to-video retrieval.",
+     "evidence": "Table 3 in Section 4.3"
+    }
+   ]
+  },
+  {
+   "name": "CC4M",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The models were trained on CC4M as part of the 26M data points.",
+     "evidence": "Notes section (Training Data Composition)"
+    },
+    {
+     "text": "Default training involved 20 epochs on CC4M.",
+     "evidence": "Notes section (Training Epochs)"
+    }
+   ]
+  },
+  {
+   "name": "CC12M",
+   "type": "dataset",
+   "aliases": [
+    "Conceptual Captions 12 Million"
+   ],
+   "facts": [
+    {
+     "text": "The models were trained on CC12M as part of the 26M data points.",
+     "evidence": "Notes section (Training Data Composition)"
+    },
+    {
+     "text": "Default training involved 20 epochs on CC12M.",
+     "evidence": "Notes section (Training Epochs)"
+    }
+   ]
+  },
+  {
+   "name": "Webvid10M",
+   "type": "dataset",
+   "aliases": [
+    "WebVid-2M"
+   ],
+   "facts": [
+    {
+     "text": "The models were trained on Webvid10M as part of the 26M data points.",
+     "evidence": "Notes section (Training Data Composition)"
+    },
+    {
+     "text": "Default training involved 10 epochs on Webvid10M.",
+     "evidence": "Notes section (Training Epochs)"
+    }
+   ]
+  },
+  {
+   "name": "Video adapter module",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "A video adapter module is inserted into the transformer blocks of the CLIP visual encoder.",
+     "evidence": "Feature Adapting subsection"
+    },
+    {
+     "text": "The adapter processes global frame features using a temporal transformer and spatial patch features using dynamic convolution.",
+     "evidence": "Feature Adapting subsection"
+    },
+    {
+     "text": "The video adapter is inserted into the last four layers of the CLIP vision transformer with 512 channels.",
+     "evidence": "Notes section (Adapter Configuration)"
+    }
+   ]
+  },
+  {
+   "name": "Temporal transformer",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The video adapter uses a temporal transformer to process global frame features.",
+     "evidence": "Feature Adapting subsection"
+    }
+   ]
+  },
+  {
+   "name": "Dynamic convolution",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The video adapter uses dynamic convolution to process spatial patch features.",
+     "evidence": "Feature Adapting subsection"
+    }
+   ]
+  },
+  {
+   "name": "Cross-attention",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Two cross-attention structures are used for fusion in the feature blending strategy.",
+     "evidence": "Feature Blending subsection"
+    },
+    {
+     "text": "The Parallel structure uses two parallel cross-attention layers with learnable weights.",
+     "evidence": "Feature Blending subsection"
+    }
+   ]
+  },
+  {
+   "name": "BLEU@4",
+   "type": "metric",
+   "aliases": [
+    "BLEU-4"
+   ],
+   "facts": [
+    {
+     "text": "VLAB_L achieves 54.3 BLEU@4 on MSRVTT.",
+     "evidence": "Table 2 in Section 4.3"
+    },
+    {
+     "text": "VLAB_L achieves 72.5 BLEU@4 on MSVD.",
+     "evidence": "Table 2 in Section 4.3"
+    }
+   ]
+  },
+  {
+   "name": "METEOR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "VLAB_L achieves 32.7 METEOR on MSRVTT.",
+     "evidence": "Table 2 in Section 4.3"
+    },
+    {
+     "text": "VLAB_L achieves 78.7 METEOR on MSVD.",
+     "evidence": "Table 2 in Section 4.3"
+    }
+   ]
+  },
+  {
+   "name": "ROUGE-L",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "VLAB_L achieves 67.9 ROUGE-L on MSRVTT.",
+     "evidence": "Table 2 in Section 4.3"
+    },
+    {
+     "text": "VLAB_L achieves 50.3 ROUGE-L on MSVD.",
+     "evidence": "Table 2 in Section 4.3"
+    }
+   ]
+  },
+  {
+   "name": "CIDEr",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "VLAB_L achieves 68.0 CIDEr on MSRVTT.",
+     "evidence": "Table 2 in Section 4.3"
+    },
+    {
+     "text": "VLAB_L achieves 86.9 CIDEr on MSVD.",
+     "evidence": "Table 2 in Section 4.3"
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [
+    "Recall at 1",
+    "Recall@1"
+   ],
+   "facts": [
+    {
+     "text": "Results are reported as rank-1/5/10 and their summations for retrieval tasks.",
+     "evidence": "Text-to-Video Retrieval subsection conditions"
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Results are reported as rank-1/5/10 and their summations for retrieval tasks.",
+     "evidence": "Text-to-Video Retrieval subsection conditions"
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Results are reported as rank-1/5/10 and their summations for retrieval tasks.",
+     "evidence": "Text-to-Video Retrieval subsection conditions"
+    }
+   ]
+  },
+  {
+   "name": "Dual Softmax",
+   "type": "method",
+   "aliases": [
+    "Mean pooling"
+   ],
+   "facts": [
+    {
+     "text": "The method uses offline extraction of video and text embeddings via dual softmax approach.",
+     "evidence": "Text-to-Video Retrieval subsection conditions"
+    }
+   ]
+  }
+ ]
+}

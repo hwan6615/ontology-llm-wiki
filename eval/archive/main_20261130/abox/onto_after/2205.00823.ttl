@@ -1,0 +1,427 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_220500823 a pwa:Paper ;
+    rdfs:label "CenterCLIP: Token Clustering for Efficient Text-Video Retrieval" ;
+    pwa:proposes "CenterCLIP" ;
+    pwa:reports pwa:r220500823_0,
+        pwa:r220500823_1,
+        pwa:r220500823_10,
+        pwa:r220500823_11,
+        pwa:r220500823_12,
+        pwa:r220500823_13,
+        pwa:r220500823_14,
+        pwa:r220500823_15,
+        pwa:r220500823_16,
+        pwa:r220500823_17,
+        pwa:r220500823_18,
+        pwa:r220500823_19,
+        pwa:r220500823_2,
+        pwa:r220500823_20,
+        pwa:r220500823_21,
+        pwa:r220500823_22,
+        pwa:r220500823_23,
+        pwa:r220500823_24,
+        pwa:r220500823_25,
+        pwa:r220500823_26,
+        pwa:r220500823_27,
+        pwa:r220500823_28,
+        pwa:r220500823_29,
+        pwa:r220500823_3,
+        pwa:r220500823_30,
+        pwa:r220500823_31,
+        pwa:r220500823_32,
+        pwa:r220500823_33,
+        pwa:r220500823_34,
+        pwa:r220500823_35,
+        pwa:r220500823_36,
+        pwa:r220500823_37,
+        pwa:r220500823_38,
+        pwa:r220500823_39,
+        pwa:r220500823_4,
+        pwa:r220500823_40,
+        pwa:r220500823_41,
+        pwa:r220500823_5,
+        pwa:r220500823_6,
+        pwa:r220500823_7,
+        pwa:r220500823_8,
+        pwa:r220500823_9 .
+
+pwa:r220500823_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=47.6" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "k-medoids++, B6-4,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=47.3" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "k-medoids++, B6-3,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=47.4" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "spectral, B6-4,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_11 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=47.3" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "spectral, B6-3,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_12 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=9.8" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "k-medoids++, B6-4,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_13 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=9.9" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "k-medoids++, B6-3,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_14 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=9.7" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "spectral, B6-4,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_15 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=9.7" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "spectral, B6-3,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_16 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=43.7" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "k-medoids++, B6-4,49" ;
+    pwa:p_trainingdata "training-7K" .
+
+pwa:r220500823_17 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=43.5" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "k-medoids++, B6-3,49" ;
+    pwa:p_trainingdata "training-7K" .
+
+pwa:r220500823_18 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=43.4" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "spectral, B6-4,49" ;
+    pwa:p_trainingdata "training-7K" .
+
+pwa:r220500823_19 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=43.7" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "spectral, B6-3,49" ;
+    pwa:p_trainingdata "training-7K" .
+
+pwa:r220500823_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=47.4" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "spectral, B6-4,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_20 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=16.9" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "k-medoids++, B6-4,49" ;
+    pwa:p_trainingdata "training-7K" .
+
+pwa:r220500823_21 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=17.7" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "k-medoids++, B6-3,49" ;
+    pwa:p_trainingdata "training-7K" .
+
+pwa:r220500823_22 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=15.7" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "spectral, B6-4,49" ;
+    pwa:p_trainingdata "training-7K" .
+
+pwa:r220500823_23 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=16.2" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "spectral, B6-3,49" ;
+    pwa:p_trainingdata "training-7K" .
+
+pwa:r220500823_24 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=43.6" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "k-medoids++, B6-4,49" ;
+    pwa:p_trainingdata "training-9K" .
+
+pwa:r220500823_25 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=44.0" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "k-medoids++, B6-3,49" ;
+    pwa:p_trainingdata "training-9K" .
+
+pwa:r220500823_26 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=43.6" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "spectral, B6-4,49" ;
+    pwa:p_trainingdata "training-9K" .
+
+pwa:r220500823_27 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=44.2" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "spectral, B6-3,49" ;
+    pwa:p_trainingdata "training-9K" .
+
+pwa:r220500823_28 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=15.3" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "k-medoids++, B6-4,49" ;
+    pwa:p_trainingdata "training-9K" .
+
+pwa:r220500823_29 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=15.7" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "k-medoids++, B6-3,49" ;
+    pwa:p_trainingdata "training-9K" .
+
+pwa:r220500823_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=47.3" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "spectral, B6-3,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_30 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=15.4" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "spectral, B6-4,49" ;
+    pwa:p_trainingdata "training-9K" .
+
+pwa:r220500823_31 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_metric "R@1=15.1" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "spectral, B6-3,49" ;
+    pwa:p_trainingdata "training-9K" .
+
+pwa:r220500823_32 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=21.9" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "k-medoids++, B6-6,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_33 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=21.7" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "k-medoids++, B6-4,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_34 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=21.6" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "spectral, B6-6,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_35 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=21.4" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "spectral, B6-4,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_36 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=21.1" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "k-medoids++, B6-6,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_37 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=21.4" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "k-medoids++, B6-4,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_38 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=20.6" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "spectral, B6-6,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_39 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_metric "R@1=19.5" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "spectral, B6-4,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=9.8" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "k-medoids++, B6-4,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_40 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=48.4" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "k-medoids++, B6-4,160" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_41 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=13.8" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "k-medoids++, B6-4,160" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=9.9" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "k-medoids++, B6-3,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=9.7" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "spectral, B6-4,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_metric "R@1=9.7" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "spectral, B6-3,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=47.6" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "k-medoids++, B6-4,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+
+pwa:r220500823_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_metric "R@1=47.3" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "k-medoids++, B6-3,49" ;
+    pwa:p_trainingdata "baseline (CLIP4clip (meanP), ViT-B/32)" .
+

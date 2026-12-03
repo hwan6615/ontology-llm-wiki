@@ -1,0 +1,156 @@
+{
+ "proposed_method": {
+  "name": "COTS",
+  "aliases": [
+   "COllaborative Two-Stream vision-language pre-training model"
+  ]
+ },
+ "records": [
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "CC14M",
+    "setting": "COTS (ours)",
+    "test_split": "Flickr30K (1K) test set",
+    "retrieval_direction": "image-to-text",
+    "metric_R@1": "66.9",
+    "metric_R@5": "88.8",
+    "metric_R@10": "94.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "CC14M",
+    "setting": "COTS (ours)",
+    "test_split": "Flickr30K (1K) test set",
+    "retrieval_direction": "text-to-image",
+    "metric_R@1": "50.5",
+    "metric_R@5": "77.6",
+    "metric_R@10": "86.1"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "CC14M",
+    "setting": "COTS (ours)",
+    "test_split": "MSCOCO (5K) test set",
+    "retrieval_direction": "image-to-text",
+    "metric_R@1": "66.9",
+    "metric_R@5": "88.8",
+    "metric_R@10": "94.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "CC14M",
+    "setting": "COTS (ours)",
+    "test_split": "MSCOCO (5K) test set",
+    "retrieval_direction": "text-to-image",
+    "metric_R@1": "50.5",
+    "metric_R@5": "77.6",
+    "metric_R@10": "86.1"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "CC14M",
+    "setting": "COTS (ours)",
+    "test_split": "MSCOCO (5K) test set",
+    "retrieval_direction": "image-to-text",
+    "metric_R@1": "60.4",
+    "metric_R@5": "84.7",
+    "metric_R@10": "91.7"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "CC14M",
+    "setting": "COTS (ours)",
+    "test_split": "MSCOCO (5K) test set",
+    "retrieval_direction": "text-to-image",
+    "metric_R@1": "43.8",
+    "metric_R@5": "71.6",
+    "metric_R@10": "81.3"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "CC14M",
+    "setting": "COTS (ours)",
+    "test_split": "MSR-VTT 7K split",
+    "retrieval_direction": "text-to-video",
+    "metric_R@1": "29.0",
+    "metric_R@5": "57.0",
+    "metric_R@10": "67.7"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "CC14M",
+    "setting": "COTS (ours)",
+    "test_split": "MSR-VTT 1KA split",
+    "retrieval_direction": "text-to-video",
+    "metric_R@1": "33.1",
+    "metric_R@5": "61.3",
+    "metric_R@10": "72.8"
+   },
+   "evidence": "Table 4"
+  }
+ ],
+ "raw": [
+  {
+   "kind": "result",
+   "fields": "dataset=CC14M; setting=COTS (ours); test_split=Flickr30K (1K) test set; retrieval_direction=image-to-text; metric_R@1=66.9; metric_R@5=88.8; metric_R@10=94.0",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=CC14M; setting=COTS (ours); test_split=Flickr30K (1K) test set; retrieval_direction=text-to-image; metric_R@1=50.5; metric_R@5=77.6; metric_R@10=86.1",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=CC14M; setting=COTS (ours); test_split=MSCOCO (5K) test set; retrieval_direction=image-to-text; metric_R@1=66.9; metric_R@5=88.8; metric_R@10=94.0",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=CC14M; setting=COTS (ours); test_split=MSCOCO (5K) test set; retrieval_direction=text-to-image; metric_R@1=50.5; metric_R@5=77.6; metric_R@10=86.1",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=CC14M; setting=COTS (ours); test_split=MSCOCO (5K) test set; retrieval_direction=image-to-text; metric_R@1=60.4; metric_R@5=84.7; metric_R@10=91.7",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=CC14M; setting=COTS (ours); test_split=MSCOCO (5K) test set; retrieval_direction=text-to-image; metric_R@1=43.8; metric_R@5=71.6; metric_R@10=81.3",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=CC14M; setting=COTS (ours); test_split=MSR-VTT 7K split; retrieval_direction=text-to-video; metric_R@1=29.0; metric_R@5=57.0; metric_R@10=67.7",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=CC14M; setting=COTS (ours); test_split=MSR-VTT 1KA split; retrieval_direction=text-to-video; metric_R@1=33.1; metric_R@5=61.3; metric_R@10=72.8",
+   "evidence": "Table 4"
+  }
+ ]
+}

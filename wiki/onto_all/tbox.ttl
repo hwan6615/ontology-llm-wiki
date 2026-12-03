@@ -1,0 +1,128 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:k_datasetresult a owl:Class ;
+    rdfs:label "dataset_result" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:k_datasetstatistics a owl:Class ;
+    rdfs:label "dataset_statistics" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:k_fact a owl:Class ;
+    rdfs:label "fact" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:k_methoddefinition a owl:Class ;
+    rdfs:label "method_definition" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:k_methodproposal a owl:Class ;
+    rdfs:label "method_proposal" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:k_result a owl:Class ;
+    rdfs:label "result" ;
+    rdfs:subClassOf pwa:Record ;
+    pwa:alias "downstream_result" .
+
+pwa:k_resultrecord a owl:Class ;
+    rdfs:label "result_record" ;
+    rdfs:subClassOf pwa:Record .
+
+pwa:p_aliases a owl:DatatypeProperty ;
+    rdfs:label "aliases" .
+
+pwa:p_backbone a owl:DatatypeProperty ;
+    rdfs:label "backbone" ;
+    pwa:alias "base_model" .
+
+pwa:p_dataset a owl:DatatypeProperty ;
+    rdfs:label "dataset" .
+
+pwa:p_description a owl:DatatypeProperty ;
+    rdfs:label "description" .
+
+pwa:p_direction a owl:DatatypeProperty ;
+    rdfs:label "direction" .
+
+pwa:p_epochsmsrvtt a owl:DatatypeProperty ;
+    rdfs:label "epochs_MSR-VTT" ;
+    pwa:alias "training_epochs_MSR-VTT" .
+
+pwa:p_evidence a owl:DatatypeProperty ;
+    rdfs:label "evidence" .
+
+pwa:p_featurespacedimension a owl:DatatypeProperty ;
+    rdfs:label "feature_space_dimension" ;
+    pwa:alias "embedding_dimension" .
+
+pwa:p_loss a owl:DatatypeProperty ;
+    rdfs:label "loss" .
+
+pwa:p_mdr a owl:DatatypeProperty ;
+    rdfs:label "MdR" ;
+    pwa:alias "MedR",
+        "metric_MdR" .
+
+pwa:p_method a owl:DatatypeProperty ;
+    rdfs:label "method" .
+
+pwa:p_metric a owl:DatatypeProperty ;
+    rdfs:label "metric" .
+
+pwa:p_metricmnr a owl:DatatypeProperty ;
+    rdfs:label "metric_MnR" ;
+    pwa:alias "MnR" .
+
+pwa:p_minibatchsize a owl:DatatypeProperty ;
+    rdfs:label "mini_batch_size" .
+
+pwa:p_name a owl:DatatypeProperty ;
+    rdfs:label "name" ;
+    pwa:alias "method_name" .
+
+pwa:p_optimizer a owl:DatatypeProperty ;
+    rdfs:label "optimizer" .
+
+pwa:p_pretrainingframes a owl:DatatypeProperty ;
+    rdfs:label "pretraining_frames" ;
+    pwa:alias "frames_pretrain" .
+
+pwa:p_r1 a owl:DatatypeProperty ;
+    rdfs:label "R@1" ;
+    pwa:alias "metric_R@1" .
+
+pwa:p_r10 a owl:DatatypeProperty ;
+    rdfs:label "R@10" ;
+    pwa:alias "metric_R@10" .
+
+pwa:p_r5 a owl:DatatypeProperty ;
+    rdfs:label "R@5" ;
+    pwa:alias "metric_R@5" .
+
+pwa:p_retrievaldirection a owl:DatatypeProperty ;
+    rdfs:label "retrieval_direction" .
+
+pwa:p_setting a owl:DatatypeProperty ;
+    rdfs:label "setting" .
+
+pwa:p_split a owl:DatatypeProperty ;
+    rdfs:label "split" .
+
+pwa:p_structure a owl:DatatypeProperty ;
+    rdfs:label "structure" .
+
+pwa:p_task a owl:DatatypeProperty ;
+    rdfs:label "task" .
+
+pwa:p_textbackbone a owl:DatatypeProperty ;
+    rdfs:label "text_backbone" ;
+    pwa:alias "backbone_text" .
+
+pwa:p_trainingdata a owl:DatatypeProperty ;
+    rdfs:label "training_data" .
+
+pwa:Record a owl:Class .
+

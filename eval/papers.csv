@@ -1,0 +1,34 @@
+﻿no,arxiv_id,version,published,title,split,pwc_values,mentions_clip
+1,2102.12443,2,2021-02-24,A Straightforward Framework For Video Retrieval Using CLIP,dev,24,Y
+2,2103.05457,1,2021-03-09,Rudder: A Cross Lingual Video and Text Retrieval Dataset,build,8,N
+3,2103.10699,1,2021-03-19,MDMMT: Multidomain Multimodal Transformer for Video Retrieval,build,15,N
+4,2104.00650,2,2021-04-01,Frozen in Time: A Joint Video and Image Encoder for End-to-End Retrieval,build,15,N
+5,2104.08860,2,2021-04-18,CLIP4Clip: An Empirical Study of CLIP for End to End Video Clip Retrieval,build,24,Y
+6,2106.11097,1,2021-06-21,CLIP2Video: Mastering Video-Text Retrieval via Image CLIP,build,20,Y
+7,2109.04290,3,2021-09-09,Improving Video-Text Retrieval by Multi-Stream Corpus Alignment and Dual Softmax Loss,build,38,Y
+8,2111.05610,1,2021-11-10,"CLIP2TV: Align, Match and Distill for Video-Text Retrieval",build,15,Y
+9,2112.01832,3,2021-12-03,Lightweight Attentional Feature Fusion: A New Baseline for Text-to-Video Retrieval,build,6,N
+10,2112.12777,3,2021-12-23,Cross Modal Retrieval with Querybank Normalisation,build,12,N
+11,2201.04850,2,2022-01-13,Bridging Video-text Retrieval with Multiple Choice Questions,build,8,N
+12,2203.07086,1,2022-03-14,"MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization",dev,10,N
+13,2203.07111,1,2022-03-14,Disentangled Representation Learning for Text-Video Retrieval,build,19,Y
+14,2203.15086,1,2022-03-28,X-Pool: Cross-Modal Language-Video Attention for Text-Video Retrieval,build,20,N
+15,2204.03382,8,2022-04-07,Tencent Text-Video Retrieval: Hierarchical Cross-Modal Interactions with Multi-Level Representations,build,66,N
+16,2204.07441,2,2022-04-15,COTS: Collaborative Two-Stream Vision-Language Pre-Training Model for Cross-Modal Retrieval,build,8,Y
+17,2205.00823,1,2022-05-02,CenterCLIP: Token Clustering for Efficient Text-Video Retrieval,build,30,Y
+18,2205.01917,2,2022-05-04,CoCa: Contrastive Captioners are Image-Text Foundation Models,build,6,Y
+19,2206.12845,1,2022-06-26,RoME: Role-aware Mixture-of-Expert Transformer for Text-to-Video Retrieval,build,4,N
+20,2207.07285,2,2022-07-15,X-CLIP: End-to-End Multi-grained Contrastive Learning for Video-Text Retrieval,build,24,Y
+21,2209.06430,4,2022-09-14,CLIP-ViP: Adapting Pre-trained Image-Text Model to Video-Language Representation Alignment,build,16,Y
+22,2211.11427,1,2022-11-21,Expectation-Maximization Contrastive Learning for Compact Video-and-Language Representations,build,46,Y
+23,2212.00986,2,2022-12-02,Masked Contrastive Pre-Training for Efficient Video-Text Retrieval,dev,4,N
+24,2212.05051,2,2022-12-09,VindLU: A Recipe for Effective Video-and-Language Pretraining,incremental,9,Y
+25,2301.00184,3,2022-12-31,Cap4Video: What Can Auxiliary Captions Do for Text-Video Retrieval?,incremental,20,Y
+26,2301.11116,1,2023-01-26,Revisiting Temporal Modeling for CLIP-based Image-to-Video Knowledge Transferring,incremental,12,Y
+27,2302.09473,2,2023-02-19,Video-Text Retrieval by Supervised Sparse Multi-Grained Learning,incremental,6,N
+28,2303.09867,2,2023-03-17,DiffusionRet: Generative Text-Video Retrieval with Diffusion Model,incremental,69,N
+29,2303.14369,1,2023-03-25,Video-Text as Game Players: Hierarchical Banzhaf Interaction for Cross-Modal Representation Learning,incremental,30,Y
+30,2305.13167,1,2023-05-22,VLAB: Enhancing Video Language Pre-training by Feature Adapting and Blending,incremental,6,Y
+31,2309.10091,1,2023-09-18,Unified Coarse-to-Fine Alignment for Video-Text Retrieval,incremental,9,Y
+32,2309.11082,3,2023-09-20,Dual-Modal Attention-Enhanced Text-Video Retrieval with Triplet Partial Margin Contrastive Learning,incremental,20,N
+33,2309.17093,3,2023-09-29,Prototype-based Aleatoric Uncertainty Quantification for Cross-modal Retrieval,incremental,20,N

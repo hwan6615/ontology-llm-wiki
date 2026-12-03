@@ -1,0 +1,194 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_220307086 a pwa:Paper ;
+    rdfs:label "MDMMT-2: Multidomain Multimodal Transformer for Video Retrieval, One More Step Towards Generalization" ;
+    pwa:proposes "MDMMT-2" ;
+    pwa:reports pwa:r220307086_0,
+        pwa:r220307086_1,
+        pwa:r220307086_2,
+        pwa:r220307086_3,
+        pwa:r220307086_4,
+        pwa:r220307086_5,
+        pwa:r220307086_6,
+        pwa:r220307086_7,
+        pwa:r220307086_8,
+        pwa:r220307086_9 .
+
+pwa:r220307086_0 a pwa:Record,
+        pwa:k_methodproposal ;
+    pwa:evidence "Abstract" ;
+    pwa:p_architectureparts "pre-trained experts, aggregator, text encoder, text embedding projection" ;
+    pwa:p_description "Multidomain Multimodal Transformer for Video Retrieval" ;
+    pwa:p_modalities "fused RGB, motion, and audio" ;
+    pwa:p_name "MDMMT-2" ;
+    pwa:p_trainingprocedure "three-stage (S0, S1, S2)" .
+
+pwa:r220307086_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_aggregatorheads 8.0 ;
+    pwa:p_aggregatorlayers 9.0 ;
+    pwa:p_backbonetext "CLIP ViT-B/32" ;
+    pwa:p_dataset "MSR-VTT-1k-A" ;
+    pwa:p_experts "CLIP ViT-L/14, irCSN152-IG65M, SF" ;
+    pwa:p_metricmdr "2.0±0.0" ;
+    pwa:p_metricmnr "14.1±0.1" ;
+    pwa:p_metricr1 "46.5±0.8" ;
+    pwa:p_metricr10 "83.3±0.2" ;
+    pwa:p_metricr5 "74.3±0.6" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "full(7k) and 1k-A(9k)" ;
+    pwa:p_trainingsplit "original testing protocol (without dual softmax on inference)" ;
+    pwa:p_trainingstages "S0, S1, S2" ;
+    pwa:p_visualextraction "center crop (except MSR-VTT where mean is also reported)" .
+
+pwa:r220307086_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_aggregatorheads 8.0 ;
+    pwa:p_aggregatorlayers 9.0 ;
+    pwa:p_backbonetext "CLIP ViT-B/32" ;
+    pwa:p_dataset "MSR-VTT-1k-A" ;
+    pwa:p_experts "CLIP ViT-L/14, irCSN152-IG65M, SF" ;
+    pwa:p_metricmdr "2.0±0.0" ;
+    pwa:p_metricmnr "13.8±0.3" ;
+    pwa:p_metricr1 "48.5±0.3" ;
+    pwa:p_metricr10 "83.9±0.5" ;
+    pwa:p_metricr5 "75.4±0.3" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "full(7k) and 1k-A(9k)" ;
+    pwa:p_trainingsplit "original testing protocol (without dual softmax on inference)" ;
+    pwa:p_trainingstages "S0, S1, S2" ;
+    pwa:p_visualextraction "mean" .
+
+pwa:r220307086_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 12" ;
+    pwa:p_aggregatorheads 8.0 ;
+    pwa:p_aggregatorlayers 9.0 ;
+    pwa:p_backbonetext "CLIP ViT-B/32" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_experts "CLIP ViT-L/14, irCSN152-IG65M, SF" ;
+    pwa:p_metricmdr "3.0±0.0" ;
+    pwa:p_metricmnr "39.2±0.2" ;
+    pwa:p_metricr1 "33.4±0.1" ;
+    pwa:p_metricr10 "70.5±0.1" ;
+    pwa:p_metricr5 "60.1±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "full clean" ;
+    pwa:p_trainingdata "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7" ;
+    pwa:p_trainingstages "S0, S1, S2" ;
+    pwa:p_visualextraction "center crop" .
+
+pwa:r220307086_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 12" ;
+    pwa:p_aggregatorheads 8.0 ;
+    pwa:p_aggregatorlayers 9.0 ;
+    pwa:p_backbonetext "CLIP ViT-B/32" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_experts "CLIP ViT-L/14, irCSN152-IG65M, SF" ;
+    pwa:p_metricmdr "3.0±0.0" ;
+    pwa:p_metricmnr "37.8±0.3" ;
+    pwa:p_metricr1 "33.7±0.1" ;
+    pwa:p_metricr10 "70.8±0.1" ;
+    pwa:p_metricr5 "60.5±0.0" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "full clean" ;
+    pwa:p_trainingdata "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7" ;
+    pwa:p_trainingstages "S0, S1, S2" ;
+    pwa:p_visualextraction "mean" .
+
+pwa:r220307086_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 12" ;
+    pwa:p_aggregatorheads 8.0 ;
+    pwa:p_aggregatorlayers 9.0 ;
+    pwa:p_backbonetext "CLIP ViT-B/32" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_experts "CLIP ViT-L/14, irCSN152-IG65M, SF" ;
+    pwa:p_metricmdr 3.0 ;
+    pwa:p_metricmnr 38.7 ;
+    pwa:p_metricr1 33.3 ;
+    pwa:p_metricr10 70.2 ;
+    pwa:p_metricr5 59.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "full clean" ;
+    pwa:p_trainingdata "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7" ;
+    pwa:p_trainingstages "S0, S1, S2" ;
+    pwa:p_visualextraction "center crop (trained and tested)" .
+
+pwa:r220307086_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 13" ;
+    pwa:p_aggregatorheads 8.0 ;
+    pwa:p_aggregatorlayers 9.0 ;
+    pwa:p_backbonetext "CLIP ViT-B/32" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_experts "CLIP ViT-L/14, irCSN152-IG65M, SF" ;
+    pwa:p_metricmdr "6.7±0.5" ;
+    pwa:p_metricmnr "48.0±0.5" ;
+    pwa:p_metricr1 "26.9±0.6" ;
+    pwa:p_metricr10 "55.9±0.4" ;
+    pwa:p_metricr5 "46.7±0.5" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_trainingdata "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7" ;
+    pwa:p_trainingstages "S0, S1, S2" .
+
+pwa:r220307086_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 14" ;
+    pwa:p_aggregatorheads 8.0 ;
+    pwa:p_aggregatorlayers 9.0 ;
+    pwa:p_backbonetext "CLIP ViT-B/32" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_experts "CLIP ViT-L/14, irCSN152-IG65M, SF" ;
+    pwa:p_metricmdr "1.0±0.0" ;
+    pwa:p_metricmnr "8.8±0.0" ;
+    pwa:p_metricr1 "56.8±0.2" ;
+    pwa:p_metricr10 "89.2±0.1" ;
+    pwa:p_metricr5 "83.1±0.2" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_trainingdata "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7" ;
+    pwa:p_trainingstages "S0, S1, S2" .
+
+pwa:r220307086_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 15" ;
+    pwa:p_aggregatorheads 8.0 ;
+    pwa:p_aggregatorlayers 9.0 ;
+    pwa:p_backbonetext "CLIP ViT-B/32" ;
+    pwa:p_dataset "YouCook2" ;
+    pwa:p_experts "CLIP ViT-L/14, irCSN152-IG65M, SF" ;
+    pwa:p_metricmdr "3.0±0.0" ;
+    pwa:p_metricmnr "12.7±0.3" ;
+    pwa:p_metricr1 "32.0±0.7" ;
+    pwa:p_metricr10 "74.8±0.2" ;
+    pwa:p_metricr5 "64.0±0.3" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_trainingdata "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7" ;
+    pwa:p_trainingstages "S0, S1, S2" .
+
+pwa:r220307086_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 16" ;
+    pwa:p_aggregatorheads 8.0 ;
+    pwa:p_aggregatorlayers 9.0 ;
+    pwa:p_backbonetext "CLIP ViT-B/32" ;
+    pwa:p_dataset "TGIF" ;
+    pwa:p_experts "CLIP ViT-L/14, irCSN152-IG65M, SF" ;
+    pwa:p_metricmdr "7.0±0.0" ;
+    pwa:p_metricmnr "94.1±0.3" ;
+    pwa:p_metricr1 "25.5±0.1" ;
+    pwa:p_metricr10 "55.7±0.1" ;
+    pwa:p_metricr5 "46.1±0.0" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test" ;
+    pwa:p_trainingdata "combination of text-video (10V) and text-image (3I) datasets with weights from Tab. 7" ;
+    pwa:p_trainingstages "S0, S1, S2" .
+

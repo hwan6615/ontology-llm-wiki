@@ -1,0 +1,118 @@
+{
+ "proposed_method": {
+  "name": "S3MA",
+  "aliases": [
+   "Supervised Shared Sparse Multi-grained Alignment framework"
+  ]
+ },
+ "records": [
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "train-9k/test-1k-A",
+    "base_model": "ViT-B/32",
+    "sparse_space_size": "1024",
+    "clustering": "yes",
+    "initialization": "embedding",
+    "anchor": "text_instruction",
+    "loss_align_sim": "yes",
+    "alpha": "0.02",
+    "beta": "0.01",
+    "direction": "text-to-video",
+    "metric_R@1": "49.1",
+    "metric_R@5": "73.9",
+    "metric_R@10": "82.8",
+    "metric_MdR": "2.0",
+    "metric_MnR": "13.5"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "train-9k/test-1k-A",
+    "base_model": "ViT-B/32",
+    "sparse_space_size": "1024",
+    "clustering": "yes",
+    "initialization": "embedding",
+    "anchor": "text_instruction",
+    "loss_align_sim": "yes",
+    "alpha": "0.02",
+    "beta": "0.01",
+    "direction": "video-to-text",
+    "metric_R@1": "46.9",
+    "metric_R@5": "73.8",
+    "metric_R@10": "82.1",
+    "metric_MdR": "2.0",
+    "metric_MnR": "9.3"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "train/val/test",
+    "base_model": "ViT-B/32",
+    "sparse_space_size": "1024",
+    "clustering": "yes",
+    "initialization": "embedding",
+    "anchor": "text_instruction",
+    "loss_align_sim": "yes",
+    "alpha": "0.02",
+    "beta": "0.01",
+    "direction": "text-to-video",
+    "metric_R@1": "47.3",
+    "metric_R@5": "78.8",
+    "metric_R@10": "85.7",
+    "metric_MnR": "9.3"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "val1",
+    "base_model": "ViT-B/32",
+    "sparse_space_size": "1024",
+    "clustering": "yes",
+    "initialization": "embedding",
+    "anchor": "text_instruction",
+    "loss_align_sim": "yes",
+    "alpha": "0.02",
+    "beta": "0.01",
+    "direction": "text-to-video",
+    "metric_R@1": "45.0",
+    "metric_R@5": "75.5",
+    "metric_R@10": "85.7",
+    "metric_MnR": "6.3"
+   },
+   "evidence": "Table 2"
+  }
+ ],
+ "raw": [
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=train-9k/test-1k-A; base_model=ViT-B/32; sparse_space_size=1024; clustering=yes; initialization=embedding; anchor=text_instruction; loss_align_sim=yes; alpha=0.02; beta=0.01; direction=text-to-video; metric_R@1=49.1; metric_R@5=73.9; metric_R@10=82.8; metric_MdR=2.0; metric_MnR=13.5",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=train-9k/test-1k-A; base_model=ViT-B/32; sparse_space_size=1024; clustering=yes; initialization=embedding; anchor=text_instruction; loss_align_sim=yes; alpha=0.02; beta=0.01; direction=video-to-text; metric_R@1=46.9; metric_R@5=73.8; metric_R@10=82.1; metric_MdR=2.0; metric_MnR=9.3",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; split=train/val/test; base_model=ViT-B/32; sparse_space_size=1024; clustering=yes; initialization=embedding; anchor=text_instruction; loss_align_sim=yes; alpha=0.02; beta=0.01; direction=text-to-video; metric_R@1=47.3; metric_R@5=78.8; metric_R@10=85.7; metric_MnR=9.3",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; split=val1; base_model=ViT-B/32; sparse_space_size=1024; clustering=yes; initialization=embedding; anchor=text_instruction; loss_align_sim=yes; alpha=0.02; beta=0.01; direction=text-to-video; metric_R@1=45.0; metric_R@5=75.5; metric_R@10=85.7; metric_MnR=6.3",
+   "evidence": "Table 2"
+  }
+ ]
+}

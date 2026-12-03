@@ -1,0 +1,116 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_220906430 a pwa:Paper ;
+    rdfs:label "CLIP-ViP: Adapting Pre-trained Image-Text Model to Video-Language Representation Alignment" ;
+    pwa:proposes "CLIP-ViP" ;
+    pwa:reports pwa:r220906430_0,
+        pwa:r220906430_1,
+        pwa:r220906430_2,
+        pwa:r220906430_3,
+        pwa:r220906430_4,
+        pwa:r220906430_5,
+        pwa:r220906430_6,
+        pwa:r220906430_7 .
+
+pwa:r220906430_0 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_lossvariant "L_V<->S,C + L_F<->C" ;
+    pwa:p_metricmean 69.6 ;
+    pwa:p_model "CLIP-ViT-B/32" ;
+    pwa:p_postpretraindata "HD-VILAsub+cap" ;
+    pwa:p_r1 49.6 ;
+    pwa:p_r10 84.8 ;
+    pwa:p_r5 74.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "1K-A" .
+
+pwa:r220906430_1 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_lossvariant "L_V<->S,C + L_F<->C" ;
+    pwa:p_metricmean 69.8 ;
+    pwa:p_model "CLIP-ViT-B/32" ;
+    pwa:p_postpretraindata "HD-VILAsub+cap" ;
+    pwa:p_r1 48.2 ;
+    pwa:p_r10 84.4 ;
+    pwa:p_r5 76.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "paragraph-to-video" .
+
+pwa:r220906430_2 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "ActivityNet Captions" ;
+    pwa:p_lossvariant "L_V<->S,C + L_F<->C" ;
+    pwa:p_metricmean 1.0 ;
+    pwa:p_model "CLIP-ViT-B/32" ;
+    pwa:p_postpretraindata "HD-VILAsub+cap" ;
+    pwa:p_r1 51.1 ;
+    pwa:p_r10 88.3 ;
+    pwa:p_r5 78.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "val1" .
+
+pwa:r220906430_3 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_lossvariant "L_V<->S,C + L_F<->C" ;
+    pwa:p_metricmean 8.0 ;
+    pwa:p_model "CLIP-ViT-B/32" ;
+    pwa:p_postpretraindata "HD-VILAsub+cap" ;
+    pwa:p_r1 25.6 ;
+    pwa:p_r10 54.4 ;
+    pwa:p_r5 45.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "test" .
+
+pwa:r220906430_4 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "HMDB51" ;
+    pwa:p_lossvariant "L_V<->S,C + L_F<->C" ;
+    pwa:p_metricaccuracy 44.8 ;
+    pwa:p_model "CLIP-ViT-B/32" ;
+    pwa:p_postpretraindata "HD-VILAsub+cap" ;
+    pwa:p_retrievaldirection "text-to-video (zero-shot)" ;
+    pwa:p_validationsplit "test" .
+
+pwa:r220906430_5 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "SomethingSomethingV2" ;
+    pwa:p_lossvariant "L_V<->S,C + L_F<->C" ;
+    pwa:p_metricaccuracy 33.0 ;
+    pwa:p_model "CLIP-ViT-B/32" ;
+    pwa:p_postpretraindata "HD-VILAsub+cap" ;
+    pwa:p_retrievaldirection "text-to-video (zero-shot)" ;
+    pwa:p_validationsplit "test" .
+
+pwa:r220906430_6 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "MSR-VTT MC" ;
+    pwa:p_lossvariant "L_V<->S,C + L_F<->C" ;
+    pwa:p_metricaccuracy 90.3 ;
+    pwa:p_model "CLIP-ViT-B/32" ;
+    pwa:p_postpretraindata "HD-VILAsub+cap" ;
+    pwa:p_retrievaldirection "text-to-video (zero-shot)" ;
+    pwa:p_validationsplit "test" .
+
+pwa:r220906430_7 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "LSMDC MC" ;
+    pwa:p_lossvariant "L_V<->S,C + L_F<->C" ;
+    pwa:p_metricaccuracy 67.6 ;
+    pwa:p_model "CLIP-ViT-B/32" ;
+    pwa:p_postpretraindata "HD-VILAsub+cap" ;
+    pwa:p_retrievaldirection "text-to-video (zero-shot)" ;
+    pwa:p_validationsplit "test" .
+

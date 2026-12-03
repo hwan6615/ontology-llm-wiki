@@ -1,0 +1,687 @@
+{
+ "proposed_method": {
+  "name": "Disentangled Representation Learning for Text-Video Retrieval",
+  "aliases": [
+   "WTI",
+   "CDCR"
+  ]
+ },
+ "records": [
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "text-to-video",
+    "model": "Ours+ViT-B/16+QB-Norm",
+    "R@1": "53.3",
+    "MdR": "1.0",
+    "MnR": "1.0"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "text-to-video",
+    "model": "Ours+ViT-B/16",
+    "R@1": "50.2",
+    "MdR": "1.0",
+    "MnR": "1.0"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "text-to-video",
+    "model": "Ours",
+    "R@1": "47.4",
+    "MdR": "2.0",
+    "MnR": "2.0"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "text-to-video",
+    "model": "DP+ViT-B/16",
+    "R@1": "45.9",
+    "MdR": "13.8",
+    "MnR": "13.4"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "text-to-video",
+    "model": "TI+ViT-B/16",
+    "R@1": "47.3",
+    "MdR": "13.7",
+    "MnR": "13.5"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "text-to-video",
+    "model": "WTI+ViT-B/16",
+    "R@1": "48.8",
+    "MdR": "13.5",
+    "MnR": "13.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "text-to-video",
+    "model": "DP+ViT-B/16",
+    "R@1": "45.9",
+    "MdR": "13.8",
+    "MnR": "13.4"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "text-to-video",
+    "model": "DP+ViT-B/16",
+    "R@1": "45.9",
+    "MdR": "13.8",
+    "MnR": "13.4"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "validation",
+    "direction": "text-to-video",
+    "model": "Ours+ViT-B/16",
+    "R@1": "50.0",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "validation",
+    "direction": "text-to-video",
+    "model": "Ours",
+    "R@1": "48.3",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "validation",
+    "direction": "text-to-video",
+    "model": "CLIP4Clip",
+    "R@1": "45.2",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "VATEX",
+    "split": "validation",
+    "direction": "text-to-video",
+    "model": "Ours+ViT-B/16",
+    "R@1": "65.7",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "VATEX",
+    "split": "validation",
+    "direction": "text-to-video",
+    "model": "Ours",
+    "R@1": "63.5",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "VATEX",
+    "split": "validation",
+    "direction": "text-to-video",
+    "model": "CLIP4Clip",
+    "R@1": "55.9",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "split": "validation",
+    "direction": "text-to-video",
+    "model": "Ours+ViT-B/16",
+    "R@1": "26.5",
+    "MdR": "7.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "split": "validation",
+    "direction": "text-to-video",
+    "model": "Ours",
+    "R@1": "24.9",
+    "MdR": "7.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "split": "validation",
+    "direction": "text-to-video",
+    "model": "CLIP4Clip",
+    "R@1": "22.6",
+    "MdR": "11.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "val1",
+    "direction": "text-to-video",
+    "model": "Ours+ViT-B/16",
+    "R@1": "46.2",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "val1",
+    "direction": "text-to-video",
+    "model": "Ours",
+    "R@1": "44.2",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "val1",
+    "direction": "text-to-video",
+    "model": "CLIP4Clip",
+    "R@1": "41.4",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "validation",
+    "direction": "text-to-video",
+    "model": "Ours+ViT-B/16",
+    "R@1": "49.0",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "validation",
+    "direction": "text-to-video",
+    "model": "Ours",
+    "R@1": "47.9",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "validation",
+    "direction": "text-to-video",
+    "model": "CLIP4Clip",
+    "R@1": "41.4",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "video-to-text",
+    "model": "Ours+ViT-B/16+QB-Norm",
+    "R@1": "56.2",
+    "MdR": "1.0",
+    "MnR": "1.0"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "video-to-text",
+    "model": "Ours+ViT-B/16",
+    "R@1": "48.9",
+    "MdR": "2.0",
+    "MnR": "2.0"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "video-to-text",
+    "model": "Ours",
+    "R@1": "45.3",
+    "MdR": "2.0",
+    "MnR": "2.0"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "validation",
+    "direction": "video-to-text",
+    "model": "Ours+ViT-B/16",
+    "R@1": "68.7",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "validation",
+    "direction": "video-to-text",
+    "model": "Ours",
+    "R@1": "62.3",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "validation",
+    "direction": "video-to-text",
+    "model": "CLIP4Clip",
+    "R@1": "48.4",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "VATEX",
+    "split": "validation",
+    "direction": "video-to-text",
+    "model": "Ours+ViT-B/16",
+    "R@1": "80.1",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "VATEX",
+    "split": "validation",
+    "direction": "video-to-text",
+    "model": "Ours",
+    "R@1": "77.0",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "VATEX",
+    "split": "validation",
+    "direction": "video-to-text",
+    "model": "CLIP4Clip",
+    "R@1": "73.2",
+    "MdR": "1.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "split": "validation",
+    "direction": "video-to-text",
+    "model": "Ours+ViT-B/16",
+    "R@1": "27.0",
+    "MdR": "8.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "split": "validation",
+    "direction": "video-to-text",
+    "model": "Ours",
+    "R@1": "24.9",
+    "MdR": "9.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "val1",
+    "direction": "video-to-text",
+    "model": "Ours+ViT-B/16",
+    "R@1": "45.7",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "val1",
+    "direction": "video-to-text",
+    "model": "Ours",
+    "R@1": "42.2",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "validation",
+    "direction": "video-to-text",
+    "model": "Ours+ViT-B/16",
+    "R@1": "49.9",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "validation",
+    "direction": "video-to-text",
+    "model": "Ours",
+    "R@1": "45.4",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "validation",
+    "direction": "video-to-text",
+    "model": "CLIP4Clip",
+    "R@1": "42.8",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 5"
+  }
+ ],
+ "raw": [
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=1k-A; direction=text-to-video; model=Ours+ViT-B/16+QB-Norm; metric=R@1=53.3; metric=MdR=1.0; metric=MnR=1.0",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=1k-A; direction=text-to-video; model=Ours+ViT-B/16; metric=R@1=50.2; metric=MdR=1.0; metric=MnR=1.0",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=1k-A; direction=text-to-video; model=Ours; metric=R@1=47.4; metric=MdR=2.0; metric=MnR=2.0",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=1k-A; direction=text-to-video; model=DP+ViT-B/16; metric=R@1=45.9; metric=MdR=13.8; metric=MnR=13.4",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=1k-A; direction=text-to-video; model=TI+ViT-B/16; metric=R@1=47.3; metric=MdR=13.7; metric=MnR=13.5",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=1k-A; direction=text-to-video; model=WTI+ViT-B/16; metric=R@1=48.8; metric=MdR=13.5; metric=MnR=13.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=1k-A; direction=text-to-video; model=DP+ViT-B/16; metric=R@1=45.9; metric=MdR=13.8; metric=MnR=13.4",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=1k-A; direction=text-to-video; model=DP+ViT-B/16; metric=R@1=45.9; metric=MdR=13.8; metric=MnR=13.4",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; split=validation; direction=text-to-video; model=Ours+ViT-B/16; metric=R@1=50.0; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; split=validation; direction=text-to-video; model=Ours; metric=R@1=48.3; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; split=validation; direction=text-to-video; model=CLIP4Clip; metric=R@1=45.2; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=VATEX; split=validation; direction=text-to-video; model=Ours+ViT-B/16; metric=R@1=65.7; metric=MdR=1.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=VATEX; split=validation; direction=text-to-video; model=Ours; metric=R@1=63.5; metric=MdR=1.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=VATEX; split=validation; direction=text-to-video; model=CLIP4Clip; metric=R@1=55.9; metric=MdR=1.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; split=validation; direction=text-to-video; model=Ours+ViT-B/16; metric=R@1=26.5; metric=MdR=7.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; split=validation; direction=text-to-video; model=Ours; metric=R@1=24.9; metric=MdR=7.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; split=validation; direction=text-to-video; model=CLIP4Clip; metric=R@1=22.6; metric=MdR=11.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; split=val1; direction=text-to-video; model=Ours+ViT-B/16; metric=R@1=46.2; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; split=val1; direction=text-to-video; model=Ours; metric=R@1=44.2; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; split=val1; direction=text-to-video; model=CLIP4Clip; metric=R@1=41.4; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=DiDeMo; split=validation; direction=text-to-video; model=Ours+ViT-B/16; metric=R@1=49.0; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=DiDeMo; split=validation; direction=text-to-video; model=Ours; metric=R@1=47.9; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=DiDeMo; split=validation; direction=text-to-video; model=CLIP4Clip; metric=R@1=41.4; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=1k-A; direction=video-to-text; model=Ours+ViT-B/16+QB-Norm; metric=R@1=56.2; metric=MdR=1.0; metric=MnR=1.0",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=1k-A; direction=video-to-text; model=Ours+ViT-B/16; metric=R@1=48.9; metric=MdR=2.0; metric=MnR=2.0",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; split=1k-A; direction=video-to-text; model=Ours; metric=R@1=45.3; metric=MdR=2.0; metric=MnR=2.0",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; split=validation; direction=video-to-text; model=Ours+ViT-B/16; metric=R@1=68.7; metric=MdR=1.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; split=validation; direction=video-to-text; model=Ours; metric=R@1=62.3; metric=MdR=1.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; split=validation; direction=video-to-text; model=CLIP4Clip; metric=R@1=48.4; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=VATEX; split=validation; direction=video-to-text; model=Ours+ViT-B/16; metric=R@1=80.1; metric=MdR=1.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=VATEX; split=validation; direction=video-to-text; model=Ours; metric=R@1=77.0; metric=MdR=1.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=VATEX; split=validation; direction=video-to-text; model=CLIP4Clip; metric=R@1=73.2; metric=MdR=1.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; split=validation; direction=video-to-text; model=Ours+ViT-B/16; metric=R@1=27.0; metric=MdR=8.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; split=validation; direction=video-to-text; model=Ours; metric=R@1=24.9; metric=MdR=9.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; split=val1; direction=video-to-text; model=Ours+ViT-B/16; metric=R@1=45.7; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; split=val1; direction=video-to-text; model=Ours; metric=R@1=42.2; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=DiDeMo; split=validation; direction=video-to-text; model=Ours+ViT-B/16; metric=R@1=49.9; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=DiDeMo; split=validation; direction=video-to-text; model=Ours; metric=R@1=45.4; metric=MdR=2.0",
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=DiDeMo; split=validation; direction=video-to-text; model=CLIP4Clip; metric=R@1=42.8; metric=MdR=2.0",
+   "evidence": "Table 5"
+  }
+ ]
+}

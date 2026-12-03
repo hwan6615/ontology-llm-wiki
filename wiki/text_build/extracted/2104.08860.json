@@ -1,0 +1,270 @@
+{
+ "proposed_method": {
+  "name": "CLIP4Clip",
+  "aliases": [
+   "(Ours)"
+  ]
+ },
+ "entities": [
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is constructed on top of the pre-trained CLIP (ViT-B/32) backbone.",
+     "evidence": "Proposed method section, first paragraph"
+    },
+    {
+     "text": "The text encoder directly applies the text encoder from CLIP, which is a 12-layer Transformer with 512-wide model and 8 attention heads.",
+     "evidence": "Proposed method section, Text Encoder bullet point"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/32",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The video encoder extracts frames and encodes them using a ViT-B/32 backbone initialized with CLIP's image encoder.",
+     "evidence": "Proposed method section, Video Encoder bullet point"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper investigates whether image features are sufficient for video retrieval using MSR-VTT as one of the evaluation datasets.",
+     "evidence": "Summary section"
+    },
+    {
+     "text": "Extensive experiments demonstrate that CLIP4Clip achieves state-of-the-art results on MSR-VTT.",
+     "evidence": "Summary section"
+    },
+    {
+     "text": "The model is evaluated on MSR-VTT using two splits: 'Training-7K' and 'Training-9K', both sharing the same test set ('test 1k-A').",
+     "evidence": "Notes section, first bullet point"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "The paper refers to MSVC as MSVD in the tables.",
+     "evidence": "Summary section, first paragraph"
+    },
+    {
+     "text": "CLIP4Clip achieves state-of-the-art results on MSVD (referred to as MSVC).",
+     "evidence": "Summary section, first paragraph"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CLIP4Clip achieves state-of-the-art results on LSMDC.",
+     "evidence": "Summary section, first paragraph"
+    },
+    {
+     "text": "The model is trained using datasets including LSMDC (denoted as 'L' in the TrainD column).",
+     "evidence": "Notes section, second bullet point"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CLIP4Clip achieves state-of-the-art results on ActivityNet.",
+     "evidence": "Summary section, first paragraph"
+    },
+    {
+     "text": "The model is trained using ActivityNet (denoted as 'A' in the TrainD column).",
+     "evidence": "Notes section, second bullet point"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CLIP4Clip achieves state-of-the-art results on DiDeMo.",
+     "evidence": "Summary section, first paragraph"
+    },
+    {
+     "text": "The model is trained using DiDeMo (denoted as 'D' in the TrainD column).",
+     "evidence": "Notes section, second bullet point"
+    }
+   ]
+  },
+  {
+   "name": "HowTo100M",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model can be post-pretrained on HowTo100M-380k (a subset of HowTo100M) using MIL-NCE loss.",
+     "evidence": "Notes section, fifth bullet point"
+    },
+    {
+     "text": "HowTo100M is denoted as 'H' in the TrainD column for training data.",
+     "evidence": "Notes section, second bullet point"
+    }
+   ]
+  },
+  {
+   "name": "COCO",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained using COCO Captions (denoted as 'C' in the TrainD column).",
+     "evidence": "Notes section, second bullet point"
+    }
+   ]
+  },
+  {
+   "name": "CC3M",
+   "type": "dataset",
+   "aliases": [
+    "Google Conceptual Captions"
+   ],
+   "facts": [
+    {
+     "text": "The model is trained using CC3M (denoted as part of 'CW' which denotes CC3M plus WebVid-2M).",
+     "evidence": "Notes section, second bullet point"
+    }
+   ]
+  },
+  {
+   "name": "WebVid-2M",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained using WebVid-2M (denoted as part of 'CW' which denotes CC3M plus WebVid-2M).",
+     "evidence": "Notes section, second bullet point"
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Performance is measured using Recall at 1 (R@1), where higher values are better.",
+     "evidence": "Notes section, last bullet point"
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Performance is measured using Recall at 5 (R@5), where higher values are better.",
+     "evidence": "Notes section, last bullet point"
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Performance is measured using Recall at 10 (R@10), where higher values are better.",
+     "evidence": "Notes section, last bullet point"
+    }
+   ]
+  },
+  {
+   "name": "MdR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Performance is measured using Median Rank (MdR), where lower values are better.",
+     "evidence": "Notes section, last bullet point"
+    }
+   ]
+  },
+  {
+   "name": "MnR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Performance is measured using Mean Rank (MnR), where lower values are better.",
+     "evidence": "Notes section, last bullet point"
+    }
+   ]
+  },
+  {
+   "name": "LSTM",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model investigates a Sequential type mechanism using an LSTM to model sequential information before applying mean pooling.",
+     "evidence": "Proposed method section, Similarity Calculator bullet point"
+    }
+   ]
+  },
+  {
+   "name": "Transformer Encoder",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model investigates a Sequential type mechanism using a Transformer Encoder to model sequential information.",
+     "evidence": "Proposed method section, Similarity Calculator bullet point"
+    },
+    {
+     "text": "The model investigates a Tight type mechanism using a Transformer Encoder for multimodal interaction between concatenated video and caption representations.",
+     "evidence": "Proposed method section, Similarity Calculator bullet point"
+    }
+   ]
+  },
+  {
+   "name": "Cosine similarity",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model calculates cosine similarity without new weights in the Parameter-free type (meanP) mechanism.",
+     "evidence": "Proposed method section, Similarity Calculator bullet point"
+    }
+   ]
+  },
+  {
+   "name": "Mean pooling",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model uses mean pooling to aggregate frame features into an 'average frame' in the Parameter-free type mechanism.",
+     "evidence": "Proposed method section, Similarity Calculator bullet point"
+    }
+   ]
+  }
+ ]
+}

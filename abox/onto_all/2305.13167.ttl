@@ -1,0 +1,183 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_230513167 a pwa:Paper ;
+    rdfs:label "VLAB: Enhancing Video Language Pre-training by Feature Adapting and Blending" ;
+    pwa:proposes "VLAB" ;
+    pwa:reports pwa:r230513167_0,
+        pwa:r230513167_1,
+        pwa:r230513167_10,
+        pwa:r230513167_11,
+        pwa:r230513167_12,
+        pwa:r230513167_13,
+        pwa:r230513167_14,
+        pwa:r230513167_15,
+        pwa:r230513167_2,
+        pwa:r230513167_3,
+        pwa:r230513167_4,
+        pwa:r230513167_5,
+        pwa:r230513167_6,
+        pwa:r230513167_7,
+        pwa:r230513167_8,
+        pwa:r230513167_9 .
+
+pwa:r230513167_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_method "VLAB_G" ;
+    pwa:p_metric "accuracy=49.6" ;
+    pwa:p_split "open-ended_VQA" ;
+    pwa:p_task "video_question_answering" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_method "VLAB_G" ;
+    pwa:p_metric "accuracy=61.0" ;
+    pwa:p_split "open-ended_VQA" ;
+    pwa:p_task "video_question_answering" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "DIDEMO" ;
+    pwa:p_method "VLAB_G" ;
+    pwa:p_metric "R1=56.8" ;
+    pwa:p_split "test" ;
+    pwa:p_task "text_video_retrieval" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_11 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_method "VLAB_L" ;
+    pwa:p_metric "B@4=54.3" ;
+    pwa:p_split "test" ;
+    pwa:p_task "video_captioning" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_12 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_method "VLAB_L" ;
+    pwa:p_metric "B@4=72.5" ;
+    pwa:p_split "test" ;
+    pwa:p_task "video_captioning" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_13 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_method "VLAB_L" ;
+    pwa:p_metric "R1=54.9" ;
+    pwa:p_split "test" ;
+    pwa:p_task "text_video_retrieval" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_14 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_method "VLAB_L" ;
+    pwa:p_metric "R1=55.4" ;
+    pwa:p_split "test" ;
+    pwa:p_task "text_video_retrieval" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_15 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "DIDEMO" ;
+    pwa:p_method "VLAB_L" ;
+    pwa:p_metric "R1=55.1" ;
+    pwa:p_split "test" ;
+    pwa:p_task "text_video_retrieval" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "TGIF" ;
+    pwa:p_method "VLAB_G" ;
+    pwa:p_metric "accuracy=79.0" ;
+    pwa:p_split "open-ended_VQA" ;
+    pwa:p_task "video_question_answering" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_method "VLAB_L" ;
+    pwa:p_metric "accuracy=49.0" ;
+    pwa:p_split "open-ended_VQA" ;
+    pwa:p_task "video_question_answering" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_method "VLAB_L" ;
+    pwa:p_metric "accuracy=59.2" ;
+    pwa:p_split "open-ended_VQA" ;
+    pwa:p_task "video_question_answering" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "TGIF" ;
+    pwa:p_method "VLAB_L" ;
+    pwa:p_metric "accuracy=78.2" ;
+    pwa:p_split "open-ended_VQA" ;
+    pwa:p_task "video_question_answering" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_method "VLAB_G" ;
+    pwa:p_metric "B@4=54.6" ;
+    pwa:p_split "test" ;
+    pwa:p_task "video_captioning" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_method "VLAB_G" ;
+    pwa:p_metric "B@4=74.9" ;
+    pwa:p_split "test" ;
+    pwa:p_task "video_captioning" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSRVTT" ;
+    pwa:p_method "VLAB_G" ;
+    pwa:p_metric "R1=55.1" ;
+    pwa:p_split "test" ;
+    pwa:p_task "text_video_retrieval" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+
+pwa:r230513167_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_method "VLAB_G" ;
+    pwa:p_metric "R1=57.5" ;
+    pwa:p_split "test" ;
+    pwa:p_task "text_video_retrieval" ;
+    pwa:p_trainingdata "CC4M+CC12M+Webvid10M" .
+

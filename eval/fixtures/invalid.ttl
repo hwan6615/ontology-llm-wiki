@@ -1,0 +1,22 @@
+# 의도적으로 규칙을 어긴 가상 데이터입니다.
+@prefix pw:   <https://hwan6615.github.io/ontology-llm-wiki/ns#> .
+@prefix ex:   <https://hwan6615.github.io/ontology-llm-wiki/ns/fixture/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# 1) year 범위 위반 + arxivId 형식 위반
+ex:badPaper a pw:Paper ; rdfs:label "Bad Paper" ; pw:year 1999 ; pw:arxivId "abc" .
+
+# 2) 자기 자신 extends
+ex:selfExt a pw:Method ; rdfs:label "SelfExtending" ; pw:extends ex:selfExt .
+
+# 3) 중복 엔티티 (라벨 겹침, Warning)
+ex:dupA a pw:Method ; rdfs:label "DupName" .
+ex:dupB a pw:Method ; skos:altLabel "DupName" ; rdfs:label "DupName Variant" .
+
+# 4) Result: evidence 누락, value 누락, dataset 2개
+ex:d1 a pw:Dataset ; rdfs:label "D1" .
+ex:d2 a pw:Dataset ; rdfs:label "D2" .
+ex:m1 a pw:Metric ; rdfs:label "M1" .
+ex:badRes a pw:Result ; pw:ofMethod ex:dupA ; pw:onDataset ex:d1, ex:d2 ; pw:withMetric ex:m1 .

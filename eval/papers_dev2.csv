@@ -1,0 +1,27 @@
+﻿no,arxiv_id,version,published,title,split,pwc_values
+1,2105.09996,3,2021-05-20,VLM: Task-agnostic Video-Language Model Pre-training for Video Understanding,dev2,4
+2,2108.09980,1,2021-08-23,TACo: Token-aware Cascade Contrastive Learning for Video-Text Alignment,dev2,12
+3,2110.11298,1,2021-10-21,Video and Text Matching with Conditioned Embeddings,dev2,14
+4,2111.10337,2,2021-11-19,Advancing High-Resolution Video-Language Representation with Large-Scale Video Transcriptions,dev2,16
+5,2112.09583,2,2021-12-17,Align and Prompt: Video-and-Language Pre-training with Entity Prompts,dev2,4
+6,2206.03428,1,2022-06-07,Revealing Single Frame Bias for Video-and-Language Learning,dev2,9
+7,2207.07885,3,2022-07-16,Clover: Towards A Unified Video-Language Alignment and Fusion Model,dev2,12
+8,2209.01540,5,2022-09-04,An Empirical Study of End-to-End Video-Language Transformers with Masked Visual Modeling,dev2,9
+9,2209.07526,2,2022-09-15,OmniVL:One Foundation Model for Image-Language and Video-Language Tasks,dev2,6
+10,2211.12402,2,2022-11-22,X$^2$-VLM: All-In-One Pre-trained Model For Vision-Language Tasks,dev2,6
+11,2212.03191,2,2022-12-06,InternVideo: General Video Foundation Models via Generative and Discriminative Learning,dev2,8
+12,2212.04979,3,2022-12-09,VideoCoCa: Video-Text Modeling with Zero-Shot Transfer from Contrastive Captioners,dev2,6
+13,2212.14546,1,2022-12-30,HiTeA: Hierarchical Temporal-Aware Video-Language Pre-training,dev2,12
+14,2302.00402,1,2023-02-01,"mPLUG-2: A Modularized Multi-modal Foundation Model Across Text, Image and Video",dev2,9
+15,2303.05707,2,2023-03-10,MuLTI: Efficient Video-and-Language Understanding with Text-Guided MultiWay-Sampler and Multiple Choice Modeling,dev2,6
+16,2303.13009,1,2023-03-23,MELTR: Meta Loss Transformer for Learning to Fine-tune Video Foundation Models,dev2,22
+17,2303.16058,2,2023-03-28,Unmasked Teacher: Towards Training-Efficient Video Foundation Models,dev2,24
+18,2304.08345,2,2023-04-17,VALOR: Vision-Audio-Language Omni-Perception Pretraining Model and Dataset,dev2,12
+19,2305.18500,2,2023-05-29,VAST: A Vision-Audio-Subtitle-Text Omni-Modality Foundation Model and Dataset,dev2,9
+20,2306.09085,1,2023-06-15,COSA: Concatenated Sample Pretrained Vision-Language Foundation Model,dev2,4
+21,2310.19060,1,2023-10-29,TESTA: Temporal-Spatial Token Aggregation for Long-form Video-Language Understanding,dev2,6
+22,2311.15769,1,2023-11-27,Side4Video: Spatial-Temporal Side Network for Memory-Efficient Image-to-Video Transfer Learning,dev2,5
+23,2312.00347,2,2023-12-01,RTQ: Rethinking Video-language Understanding Based on Image-text Model,dev2,9
+24,2403.13347,2,2024-03-20,vid-TLDR: Training Free Token merging for Light-weight Video Transformer,dev2,24
+25,2403.15377,4,2024-03-22,InternVideo2: Scaling Foundation Models for Multimodal Video Understanding,dev2,8
+26,2412.11959,2,2024-12-16,Gramian Multimodal Representation Learning and Alignment,dev2,12

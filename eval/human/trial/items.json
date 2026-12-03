@@ -1,0 +1,1143 @@
+[
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "Masked Contrastive Pre-Training (2212.00986)"
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2212.00986|",
+  "id": "i1",
+  "text": "Masked Contrastive Pre-Training (2212.00986)",
+  "passages": [
+   {
+    "paper": "2212.00986",
+    "caption": "",
+    "line": "| ClipBERT [28] | \\checkmark | COCO,Visual Genome | 5.6M | 8 | 22.0 | 46.8 | 59.9 | 6.0 |"
+   },
+   {
+    "paper": "2212.00986",
+    "caption": "Table 1: Comparision with SOTA on text-to-video retrieval results for MSR-VTT, 1k-A. E2E: methods operate directly on raw video and text. # Pairs: number of pai",
+    "line": "| ClipBERT [28] | V,T,C | 5.6M | 8 | 21.3 | 49.0 | 63.5 | 20.4 | 48.0 | 60.8 | - | - | - |"
+   },
+   {
+    "paper": "2212.00986",
+    "caption": "",
+    "line": "Video-Text Alignment Video-text alignment aims to pull the paired video and text together in a unified space. Early works [30, 36] use uni-modal pre-trained models, such as video action recognition [17, 50, 31, 54] and image classification [42, 24, 34] to extract multi-granularity features for performance improvement, which leads to a domain/task disconnection [28]. Recently, end-to-end video-language pre-training combining large-scale datasets and pretext tasks has shown great potential. They usually design cross-fusion modules such as masked language modeling (MLM) [44, 43], video text matching (VTM) [28, 61], frame order modeling [30, 59] and masked vision modeling [30, 18]. Despite promi"
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "However, based strictly on the text provided in Excerpt, it lists 'ClipBert' as a baseline."
+  ],
+  "conditions": [
+   "rag"
+  ],
+  "key": "howeverbasedstrictlyonthetextprovidedinexcerptitlistsclipbertasabaseline",
+  "id": "i2",
+  "text": "However, based strictly on the text provided in Excerpt, it lists 'ClipBert' as a baseline.",
+  "passages": []
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "Disentangled Representation Learning for Text-Video Retrieval",
+   "disentangled representation (2203.07111)"
+  ],
+  "conditions": [
+   "rag",
+   "kb"
+  ],
+  "key": "2203.07111|",
+  "id": "i3",
+  "text": "Disentangled Representation Learning for Text-Video Retrieval",
+  "passages": [
+   {
+    "paper": "2203.07111",
+    "caption": "Table 4: Retrieval results on the validation set of MSR-VTT 1K [44].",
+    "line": "| ClipBERT [21] | 22.0 | 46.8 | 59.9 | 6.0 | - | - | - | - |"
+   },
+   {
+    "paper": "2203.07111",
+    "caption": "Table 5: Retrieval results on the validation set of MSVD [43], VATEX [42], LSMDC [39], ActivityNet [10] and DiDeMo [1].",
+    "line": "| ClipBERT [21] | 21.1 | 47.3 | 61.1 | 6.3 | - | - | - | - |"
+   },
+   {
+    "paper": "2203.07111",
+    "caption": "",
+    "line": "For MSR-VTT in Table 4, our model significantly surpasses the ClipBERT [21] by absolute 25.5\\% R@1, reaching 47.4\\% R@1 on MSR-VTT, indicating the benefits and necessity of large scale image-text pre-training for video-text retrieval. We achieve 2.9\\% improvement compared to CLIP4Clip [29], which shows the benefit from token-wise interaction. Our WTI, employing ViT-B/16 and QB-Norm [3], yields a remarkable T2V R@1 53.3\\% ."
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "Spatial-Temporal Auxiliary Network (2301.11116)"
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2301.11116|",
+  "id": "i4",
+  "text": "Spatial-Temporal Auxiliary Network (2301.11116)",
+  "passages": [
+   {
+    "paper": "2301.11116",
+    "caption": "Table 1: Comparisons on MSR-VTT [44]. We train on Training-9K and test on Test-1k-A. * means extra tricks (e.g., DSL [9] and QB-Norm [5]) are utilized during in",
+    "line": "| ClipBERT [21] | 22.0 | 46.8 | 59.9 | 6.0 |"
+   },
+   {
+    "paper": "2301.11116",
+    "caption": "Table 2: Comparisons on DiDemo [1]. We concatenate all captions of a video into a single query. * means extra tricks (e.g., DSL [9] and QB-Norm [5]) are utilize",
+    "line": "| ClipBERT [21] | 20.4 | 48.0 | 60.8 | 6.0 |"
+   },
+   {
+    "paper": "2301.11116",
+    "caption": "",
+    "line": "Image-text pretrained models, e.g., CLIP, have shown impressive general multi-modal knowledge learned from large-scale image-text data pairs, thus attracting increasing attention for their potential to improve visual representation learning in the video domain. In this paper, based on the CLIP model, we revisit temporal modeling in the context of image-to-video knowledge transferring, which is the key point for extending image-text pretrained models to the video domain. We find that current temporal modeling mechanisms are tailored to either high-level semantic-dominant tasks (e.g., retrieval) or low-level visual pattern-dominant tasks (e.g., recognition), and fail to work on the two cases s"
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "Video-Text as Game Players: Hierarchical Banzhaf Interaction for Cross-Modal Representation Learning",
+   "Hierarchical Banzhaf Interaction (2303.14369)"
+  ],
+  "conditions": [
+   "rag",
+   "kb"
+  ],
+  "key": "2303.14369|",
+  "id": "i5",
+  "text": "Video-Text as Game Players: Hierarchical Banzhaf Interaction for Cross-Modal Representation Learning",
+  "passages": [
+   {
+    "paper": "2303.14369",
+    "caption": "",
+    "line": "ActivityNet Captions Methods R@1 \\uparrow R@5 \\uparrow R@10 \\uparrow MdR \\downarrow MnR \\downarrow ClipBERT [28] 21.3 49.0 63.5 6.0 - T2VLAD [52] 23.7 55.5 - 4.0 - MMT [19] 28.7 61.4 - 3.3 16.0 Support-Set [42] 29.2 61.6 - 3.0 - CLIP4Clip [37] 40.5 72.4 83.6 2.0 7.5 TS2-Net [36] 41.0 73.6 84.5 2.0 8.4 EMCL-Net [23] 41.2 72.7 - 2.0 - HBI (Ours) 42.2 73.0 84.6 2.0 6.6 DiDeMo Methods R@1 \\uparrow R@5 \\uparrow R@10 \\uparrow MdR \\downarrow MnR \\downarrow FSE [66] 13.9 36.0 - 11.0 - CE [35] 16.1 41.1 - 8.3 43.7 ClipBERT [28] 20.4 48.0 60.8 6.0 - TT-CE [13] 21.6 48.6 62.9 6.0 - Frozen [3] 34.6 65.0 74.7 3.0 - TS2-Net [36] 41.8 71.6 82.0 2.0 14.8 CLIP4Clip [37] 42.8 68.5 79.2 2.0 18.9 HBI (Ours) 46."
+   },
+   {
+    "paper": "2303.14369",
+    "caption": "",
+    "line": "Contrastive learning-based video-language representation learning approaches, e.g., CLIP, have achieved outstanding performance, which pursue semantic interaction upon pre-defined video-text pairs. To clarify this coarse-grained global interaction and move a step further, we have to encounter challenging shell-breaking interactions for fine-grained cross-modal learning. In this paper, we creatively model video-text as game players with multivariate cooperative game theory to wisely handle the uncertainty during fine-grained semantic interaction with diverse granularity, flexible combination, and vague intensity. Concretely, we propose Hierarchical Banzhaf Interaction (HBI) to value possible "
+   },
+   {
+    "paper": "2303.14369",
+    "caption": "",
+    "line": "Visual-Language Learning. Recently, contrastive learning methods show great success in cross-modal tasks [23, 30, 29], such as text-video retrieval [37, 8] and video-question answering [23, 41]. Text-video retrieval [53, 15, 57] requires the model to map text and video to the same latent space, where the similarity between them can be directly calculated [7, 59, 44]. Video-question answering requires the model to predict an answer using visual information [64, 30, 29]. Due to manually labeling the fine-grained relationships being unavailable, cross-modal contrastive learning cannot capture fine-grained information in a supervised manner. To this end, we model video-text as game players with "
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "COTS (2204.07441)"
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2204.07441|",
+  "id": "i6",
+  "text": "COTS (2204.07441)",
+  "passages": [
+   {
+    "paper": "2204.07441",
+    "caption": "Table 3: Ablation study for our COTS pre-trained on the small CC200K dataset. Zero-shot image-text retrieval results are reported on the MSCOCO (5K) test set.",
+    "line": "| ClipBERT [25] | 5.6M | 22.0 | 46.8 | 59.9 | 6.0 |"
+   },
+   {
+    "paper": "2204.07441",
+    "caption": "",
+    "line": "| COTS (ours) | 5.3M | 88.2 | 98.5 | 99.7 | 75.2 | 93.6 | 96.5 | 66.9 | 88.8 | 94.0 | 50.5 | 77.6 | 86.1 |"
+   },
+   {
+    "paper": "2204.07441",
+    "caption": "",
+    "line": "| COTS (ours) | 15.3M | 90.6 | 98.7 | 99.7 | 76.5 | 93.9 | 96.6 | 69.0 | 90.4 | 94.9 | 52.4 | 79.0 | 86.9 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "The primary papers explicitly comparing against 'ClipBERT' are listed above."
+  ],
+  "conditions": [
+   "rag"
+  ],
+  "key": "theprimarypapersexplicitlycomparingagainstclipbertarelistedabove",
+  "id": "i7",
+  "text": "The primary papers explicitly comparing against 'ClipBERT' are listed above.",
+  "passages": []
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "X-Pool: Cross-Modal Language-Video Attention for Text-Video Retrieval",
+   "X-Pool (2203.15086)"
+  ],
+  "conditions": [
+   "rag",
+   "kb"
+  ],
+  "key": "2203.15086|",
+  "id": "i8",
+  "text": "X-Pool: Cross-Modal Language-Video Attention for Text-Video Retrieval",
+  "passages": [
+   {
+    "paper": "2203.15086",
+    "caption": "Table 1: t2v results on the MSR-VTT-9K dataset.",
+    "line": "| ClipBERT [17] | 22.0 | 46.8 | 59.9 | 6.0 | - |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "Some works have also benefited from pre-training their own models on either large-scale text-video datasets [34, 50, 5] or through text-image pre-training [33, 17]. Among them, ActBERT [50] and ClipBERT [17] are both single stream models that jointly embed text-video pairs through BERT-like architectures for early cross-modal fusion. However, these works do not allow for direct reasoning about the most semantically similar video sub-regions to a given text."
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "Frozen in Time: A Joint Video and Image Encoder for End-to-End Retrieval",
+   "Frozen in Time (2104.00650)"
+  ],
+  "conditions": [
+   "rag",
+   "kb"
+  ],
+  "key": "2104.00650|",
+  "id": "i9",
+  "text": "Frozen in Time: A Joint Video and Image Encoder for End-to-End Retrieval",
+  "passages": [
+   {
+    "paper": "2104.00650",
+    "caption": "Table 4: Comparison to state-of-the-art results on MSR-VTT for text-to-video retrieval, 1k-A split. \\dagger E2E: Works trained on pixels directly, without using",
+    "line": "| ClipBERT [32] | ✓ | - | COCO, VisGenome | 5.6M | 22.0 | 46.8 | 59.9 | 6.0 |"
+   },
+   {
+    "paper": "2104.00650",
+    "caption": "Table 6: Text-to-video retrieval results on the DiDeMo test set. We show results with and without ground truth proposals (GT prop.) as well as with finetuning a",
+    "line": "| ClipBERT [32] | ✓ | 20.4 | 44.5 | 56.7 | 7.0 |"
+   },
+   {
+    "paper": "2104.00650",
+    "caption": "Table 10: Text-to-video retrieval results on the ActivityNet val1k set. R@k: Recall@K. MedR: Median Rank.",
+    "line": "| CLIPBERT | ✓ | | 21.3 | 49.0 | 6.0 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "VindLU (2212.05051)"
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2212.05051|",
+  "id": "i10",
+  "text": "VindLU (2212.05051)",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "| ClipBert[32] | Mean Pooling | BERT | MLM+VTM | COCO+VG | 0.2M | I | 1 | 16 | 16 |"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "Table 3: We investigate the effectiveness of a scaled learning rate rule [22] using averaged downstream accuracy on MSR-VTT, DiDeMo, and ActivityNet-Captions. T",
+    "line": "| ClipBERT [32] | 5.4M | 1 | 32 | 22.0 | 46.8 | 59.9 | 42.9 | 20.4 | 48.0 | 60.8 | 43.1 | 21.3 | 49.0 | 63.5 | 44.6 | 43.5 |"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "Table 5: Comparison with state-of-the-art text-to-video retrieval methods on the temporally-heavy SSv2-Label [31] and SSv2-Template datasets [31]. #PT denotes t",
+    "line": "| ClipBERT [32] | 0.2M | - | 37.4 | 88.2 | - |"
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "Multiple Choice Questions (2201.04850)"
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2201.04850|",
+  "id": "i11",
+  "text": "Multiple Choice Questions (2201.04850)",
+  "passages": [
+   {
+    "paper": "2201.04850",
+    "caption": "Table 1: Experiments of text-to-video retrieval on MSR-VTT test set with 1K videos, where higher R@k and lower MedR (Median Rank) indicate better performance. V",
+    "line": "| ClipBert [22] | 2021 | Raw Videos | COCO, VisGenome | 5.6M | 22.0 | 46.8 | 59.9 | 6.0 |"
+   },
+   {
+    "paper": "2201.04850",
+    "caption": "Table 2: Experiments of text-to-video retrieval on different datasets, where higher R@k and lower MedR (Median Rank) indicate better performance. We show result",
+    "line": "| ClipBert [22] | 20.4 | 48.0 | 60.8 | 6.0 |"
+   },
+   {
+    "paper": "2201.04850",
+    "caption": "Table 3: Experiments of zero-shot text-to-video retrieval on the large-scale HowTo100M, where higher R@k and lower MedR indicate better performance. “Video Num”",
+    "line": "| 10K | ClipBert [22] | 15.8 | 33.6 | 49.8 | 506.0 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "Unified Coarse-to-Fine Alignment for Video-Text Retrieval"
+  ],
+  "conditions": [
+   "rag"
+  ],
+  "key": "2309.10091|",
+  "id": "i12",
+  "text": "Unified Coarse-to-Fine Alignment for Video-Text Retrieval",
+  "passages": [
+   {
+    "paper": "2309.10091",
+    "caption": "Table 9: Video-text retrieval results on ActivityNet.",
+    "line": "| ClipBERT [29] | 20.4 | 48.0 | 60.8 | 6.0 | - | - | - | - | - | - |"
+   },
+   {
+    "paper": "2309.10091",
+    "caption": "",
+    "line": "Video-text Retrieval. Video-text retrieval [64, 33, 14, 61, 55, 32, 10, 1, 66, 9, 56, 39, 13, 48] is a fundamental topic in the vision-language domain and has attracted significant research attention. To retrieve the correct video candidate given the text query, it is crucial to align the features of the related video and text sample together. To this end, early works in video-text retrieval [52, 64, 65] focus on designing fusion mechanisms for the alignment between pre-extracted and frozen video and text features. Later, ClipBERT [29] proposes a sparse sampling strategy on video data to accomplish end-to-end training and apply image-text pretraining for video-text retrieval. Afterward, Bain"
+   },
+   {
+    "paper": "2309.10091",
+    "caption": "",
+    "line": "# Unified Coarse-to-Fine Alignment for Video-Text Retrieval"
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "CLIP4Clip: An Empirical Study of CLIP for End to End Video Clip Retrieval",
+   "CLIP4Clip (2104.08860)"
+  ],
+  "conditions": [
+   "rag",
+   "kb"
+  ],
+  "key": "2104.08860|",
+  "id": "i13",
+  "text": "CLIP4Clip: An Empirical Study of CLIP for End to End Video Clip Retrieval",
+  "passages": [
+   {
+    "paper": "2104.08860",
+    "caption": "",
+    "line": "| ClipBERTl | C+G+M | ✓ | 22.0 | 46.8 | 59.9 | 6 | - |"
+   },
+   {
+    "paper": "2104.08860",
+    "caption": "Table 3: Results of text-to-video retrieval on LSMDC dataset. In the column ‘TrainD’, L, H, and W denote training on LSMDC, HowTo100M Miech et al. (2019), and W",
+    "line": "| ClipBERTf | C+G+A | ✓ | 21.3 | 49.0 | - | 6.0 | - |"
+   },
+   {
+    "paper": "2104.08860",
+    "caption": "Table 4: Results of text-to-video retrieval on ActivityNet dataset. In the column ‘TrainD’, A, H, W, C, and G denote training on ActivityNet, HowTo100M Miech et",
+    "line": "| ClipBERTd† | C+G+D | ✓ | 20.4 | 48.0 | 60.8 | 6.0 | - |"
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "Excerpt compares against a method named 'ClipBert' but the context suggests it might be a different work or a typo, as the other excerpts consistently refer to 'ClipBERT' from specific citations (e.g.,"
+  ],
+  "conditions": [
+   "rag"
+  ],
+  "key": "excerptcomparesagainstamethodnamedclipbertbutthecontextsuggestsitmightbeadifferentworkoratypoastheotherexcerptsconsistentlyrefertoclipbertfromspecificcitationse",
+  "id": "i14",
+  "text": "Excerpt compares against a method named 'ClipBert' but the context suggests it might be a different work or a typo, as the other excerpts consistently refer to 'ClipBERT' from specific citations (e.g.,",
+  "passages": []
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "Cap4Video: What Can Auxiliary Captions Do for Text-Video Retrieval?",
+   "Cap4Video (2301.00184)"
+  ],
+  "conditions": [
+   "rag",
+   "kb"
+  ],
+  "key": "2301.00184|",
+  "id": "i15",
+  "text": "Cap4Video: What Can Auxiliary Captions Do for Text-Video Retrieval?",
+  "passages": [
+   {
+    "paper": "2301.00184",
+    "caption": "Table 3 and Table 4 show the results for the MSVD and VATEX datasets, respectively, where we use ViT-B/16 as our backbone. For MSVD, our Cap4Video achieves a re",
+    "line": "| ClipBERT [19] | 21.1 | 47.3 | 61.1 | 6.3 | - |"
+   },
+   {
+    "paper": "2301.00184",
+    "caption": "Table 1: Results of text-to-video retrieval on the DiDeMo [1].",
+    "line": "| ClipBERT [19] | CVPR’20 | 22.0 | 46.8 | 59.9 | 6.0 | - | - | - | - | - | |"
+   },
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "Text-Video Retrieval aims to retrieve relevant video content based on natural language descriptions. Early studies [10, 21, 37, 6, 39] focused on knowledge transfer from “expert” models and captured intra-modal and cross-modal interactions based on pre-extracted features. However, the performance of these methods is limited since they cannot perform end-to-end optimization. Recently, more methods have involved end-to-end training for text-video retrieval. One typical approach [27, 2, 26] is to first perform large-scale text-video pre-training, then transfer the model to downstream text-video retrieval tasks. With the emergence of pre-trained Vision-Language Models (VLMs), there have been inc"
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "Expectation-Maximization Contrastive Learning for Compact Video-and-Language Representations",
+   "Expectation-Maximization Contrastive Learning (2211.11427)"
+  ],
+  "conditions": [
+   "rag",
+   "kb"
+  ],
+  "key": "2211.11427|",
+  "id": "i16",
+  "text": "Expectation-Maximization Contrastive Learning for Compact Video-and-Language Representations",
+  "passages": [
+   {
+    "paper": "2211.11427",
+    "caption": "Table 6: Comparisons with state-of-the-art methods for video question answering on MSRVTT-QA dataset [69].",
+    "line": "| ClipBERT [28] | 37.4 |"
+   },
+   {
+    "paper": "2211.11427",
+    "caption": "",
+    "line": "# Expectation-Maximization Contrastive Learning for Compact Video-and-Language Representations"
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "Hierarchical Cross-Modal Interaction (2204.03382)"
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2204.03382|",
+  "id": "i17",
+  "text": "Hierarchical Cross-Modal Interaction (2204.03382)",
+  "passages": [
+   {
+    "paper": "2204.03382",
+    "caption": "",
+    "line": "task based on cosine similarities between their feature representations. For example, ClipBERT [18]"
+   },
+   {
+    "paper": "2204.03382",
+    "caption": "",
+    "line": "ClipBERT[18] 22.0 46.8 59.9 6.0 - - - - - -"
+   },
+   {
+    "paper": "2204.03382",
+    "caption": "",
+    "line": "ClipBERT[18] 21.1 47.3 61.1 6.3 - - - - - -"
+   }
+  ]
+ },
+ {
+  "question_id": "h1",
+  "question": "Which papers compare against ClipBERT?",
+  "texts": [
+   "DiffusionRet (2303.09867)"
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2303.09867|",
+  "id": "i18",
+  "text": "DiffusionRet (2303.09867)",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSRVTT dataset. “ \\uparrow ” denotes that higher is better. “ \\downarrow ” denotes that lower is",
+    "line": "| ClipBERT [38] CVPR21 | 21.3 | 49.0 | 63.5 | 133.8 | 6.0 | - | 20.4 | 48.0 | 60.8 | 129.2 | 6.0 | - |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "| DiffusionRet (Ours) | 49.0 | 75.2 | 82.7 | 206.9 | 2.0 | 12.1 | 47.7 | 73.8 | 84.5 | 206.0 | 2.0 | 8.8 |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSRVTT dataset. “ \\uparrow ” denotes that higher is better. “ \\downarrow ” denotes that lower is",
+    "line": "| DiffusionRet (Ours) | 24.4 | 43.1 | 54.3 | 121.8 | 8.0 | 40.7 | 46.6 | 75.9 | 84.1 | 206.6 | 2.0 | 15.7 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "No method reports a higher text-to-video R@1 than X-Pool on the MSR-VTT dataset in the provided excerpts."
+  ],
+  "conditions": [
+   "rag"
+  ],
+  "key": "nomethodreportsahighertexttovideor1thanxpoolonthemsrvttdatasetintheprovidedexcerpts",
+  "id": "i19",
+  "text": "No method reports a higher text-to-video R@1 than X-Pool on the MSR-VTT dataset in the provided excerpts.",
+  "passages": [
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "Cap4Video (2301.00184) with setting 'ViT-B/16' reports an R@1 of 51.4."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2301.00184|51.4",
+  "id": "i20",
+  "text": "Cap4Video (2301.00184) with setting 'ViT-B/16' reports an R@1 of 51.4.",
+  "passages": [
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "Table 3 and Table 4 show the results for the MSVD and VATEX datasets, respectively, where we use ViT-B/16 as our backbone. For MSVD, our Cap4Video achieves a remarkable performance of 51.8% R@1 and outperforms CLIP-based models CLIP4Clip [24] and X-Pool [25] by 6.6% and 4.6% on text-to-video retrieval, respectively. For VATEX, our approach also outperforms the recent state-of-the-art methods and achieves a +7.5% R@1 improvement over TS2-Net [22] for text-to-video retrieval."
+   },
+   {
+    "paper": "2301.00184",
+    "caption": "Table 1: Results of text-to-video retrieval on the DiDeMo [1].",
+    "line": "| Cap4Video | | 51.4 | 75.7 | 83.9 | 1.0 | 12.4 | 49.0 | 75.2 | 85.0 | 2.0 | 8 |"
+   },
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "Most existing text-video retrieval methods focus on cross-modal matching between the visual content of videos and textual query sentences. However, in real-world scenarios, online videos are often accompanied by relevant text information such as titles, tags, and even subtitles, which can be utilized to match textual queries. This insight has motivated us to propose a novel approach to text-video retrieval, where we directly generate associated captions from videos using zero-shot video captioning with knowledge from web-scale pre-trained models (e.g., CLIP and GPT-2). Given the generated captions, a natural question arises: what benefits do they bring to text-video retrieval? To answer this"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "UCoFiA (2309.10091) with setting '' reports an R@1 of 49.4."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2309.10091|49.4",
+  "id": "i21",
+  "text": "UCoFiA (2309.10091) with setting '' reports an R@1 of 49.4.",
+  "passages": [
+   {
+    "paper": "2309.10091",
+    "caption": "",
+    "line": "| UCoFiA | 49.4 | 72.1 | 12.9 | 45.7 | 76.0 | 6.6 | 46.5 | 74.8 | 13.4 | 47.4 | 77.6 | 9.6 | 61.1 | 90.5 | 3.4 |"
+   },
+   {
+    "paper": "2309.10091",
+    "caption": "Table 7: The effect of SK norm of different level similarity scores.",
+    "line": "| UCoFiA(ViT-32) | 49.4 | 72.1 | 83.5 | 2.0 | 12.9 | 47.1 | 74.3 | 83.0 | 2.0 | 11.4 |"
+   },
+   {
+    "paper": "2309.10091",
+    "caption": "Table 11: Text-to-video retrieval results on MSR-VTT dataset under CLIP-ViP backbone model.",
+    "line": "| UCoFiA(ours) | 49.4 | 166 | 13.9 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "Expectation-Maximization Contrastive Learning (2211.11427) with setting 'EMCL-Net (Ours)††' reports an R@1 of 51.6."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2211.11427|51.6",
+  "id": "i22",
+  "text": "Expectation-Maximization Contrastive Learning (2211.11427) with setting 'EMCL-Net (Ours)††' reports an R@1 of 51.6.",
+  "passages": [
+   {
+    "paper": "2211.11427",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSR-VTT [70], ActivityNet [27] and LSMDC [55] datasets. “ \\uparrow ” denotes higher is better. “",
+    "line": "| EMCL-Net (Ours)†† | CLIP (ViT-B/32) | 51.6 | 78.1 | 85.3 | 1.0 | 50.6 | 78.7 | 98.1 | 1.0 | 25.9 | 46.4 | 53.7 | 8.0 |"
+   },
+   {
+    "paper": "2211.11427",
+    "caption": "Table 3: Comparisons to other baseline methods on MSR-VTT dataset [70]. We perform the analysis on the Text->Video task. B is the sample size. D is the dimensio",
+    "line": "| + EMCL (Ours)†† | \\mathcal{O}(BDK) | \\mathcal{O}(DK) | 51.6 |"
+   },
+   {
+    "paper": "2211.11427",
+    "caption": "Table 4: Effect of the Parameter Initialization Strategy in our EMCL. †† denotes employing inverted softmax [13, 4].",
+    "line": "| + EMCL†† | \\surd | 51.6 | 78.1 | 85.3 | 1.0 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "Table 1: t2v results on the MSR-VTT-9K dataset.",
+    "line": "| X-Pool (ours) | 43.9 | 72.5 | 82.3 | 2.0 | 14.6 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "disentangled representation (2203.07111) with setting 'Ours +QB-Norm' reports an R@1 of 53.3."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2203.07111|53.3",
+  "id": "i23",
+  "text": "disentangled representation (2203.07111) with setting 'Ours +QB-Norm' reports an R@1 of 53.3.",
+  "passages": [
+   {
+    "paper": "2203.07111",
+    "caption": "Table 4: Retrieval results on the validation set of MSR-VTT 1K [44].",
+    "line": "| +QB-Norm [3] | 53.3 | 80.3 | 87.6 | 1.0 | 56.2 | 79.9 | 87.4 | 1.0 |"
+   },
+   {
+    "paper": "2203.07111",
+    "caption": "",
+    "line": "We validate the retrieval ability of our approach on multiple text-video retrieval datasets. Our experimental results outperform the state-of-the-art methods under widely used benchmarks, e.g., surpassing CLIP4Clip [29] largely by +2.9\\% , +3.1\\% , +7.9\\% , +2.3\\% , +2.8\\% and +6.5\\% R@1 on the MSR-VTT [44], MSVD [43], VATEX [42], LSMDC [39], AcitivityNet [10], and DiDeMo [1], respectively. Notably, using ViT-B/16 [35] and QB-Norm [3] post processing, our best model can achieve 53.3\\% T2V R@1 and 56.2\\% V2T R@1, surpassing all existing single-model entries."
+   },
+   {
+    "paper": "2203.07111",
+    "caption": "",
+    "line": "For MSR-VTT in Table 4, our model significantly surpasses the ClipBERT [21] by absolute 25.5\\% R@1, reaching 47.4\\% R@1 on MSR-VTT, indicating the benefits and necessity of large scale image-text pre-training for video-text retrieval. We achieve 2.9\\% improvement compared to CLIP4Clip [29], which shows the benefit from token-wise interaction. Our WTI, employing ViT-B/16 and QB-Norm [3], yields a remarkable T2V R@1 53.3\\% ."
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "Table 1: t2v results on the MSR-VTT-9K dataset.",
+    "line": "| X-Pool (ours) | 43.9 | 72.5 | 82.3 | 2.0 | 14.6 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "CLIP-ViP (2209.06430) with setting 'Ours*' reports an R@1 of 57.7."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2209.06430|57.7",
+  "id": "i24",
+  "text": "CLIP-ViP (2209.06430) with setting 'Ours*' reports an R@1 of 57.7.",
+  "passages": [
+   {
+    "paper": "2209.06430",
+    "caption": "Table 6: Ablation study of post-pretrain data. We report text-to-video results of models finetuned on MSR-VTT and DiDeMo. Mean \\uparrow indicates an average of ",
+    "line": "| Ours* | 57.7 | 80.5 | 88.2 | 1.0 | 61.4 | 85.7 | 92.6 | 1.0 |"
+   },
+   {
+    "paper": "2209.06430",
+    "caption": "Table 4: MSR-VTT text-to-video retrieval results of finetuning CLIP by different settings. Mean \\uparrow indicates the average value of Recall@1, 5, and 10. All",
+    "line": "| CLIP-ViP | 46.5 | 72.1 | 82.5 | 67.0 | 40.6 | 70.4 | 79.3 | 63.4 |"
+   },
+   {
+    "paper": "2209.06430",
+    "caption": "Table 8: Comparison with SOTA models in DiDeMo (Anne Hendricks et al., 2017) and LSMDC (Rohrbach et al., 2016) text-to-video retrieval tasks. * denotes using po",
+    "line": "| CLIP-ViP w/o post-pretraining | 41.1 | 26.1 | 89.4 | 63.5 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "Table 1: t2v results on the MSR-VTT-9K dataset.",
+    "line": "| X-Pool (ours) | 43.9 | 72.5 | 82.3 | 2.0 | 14.6 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "While other papers mention different results or datasets, none show a method outperforming X-Pool on MSR-VTT t2v retrieval within the given text excerpts."
+  ],
+  "conditions": [
+   "rag"
+  ],
+  "key": "whileotherpapersmentiondifferentresultsordatasetsnoneshowamethodoutperformingxpoolonmsrvttt2vretrievalwithinthegiventextexcerpts",
+  "id": "i25",
+  "text": "While other papers mention different results or datasets, none show a method outperforming X-Pool on MSR-VTT t2v retrieval within the given text excerpts.",
+  "passages": [
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "Dual-Modal Attention-Enhanced Text-Video Retrieval with Triplet Partial Margin Contrastive Learning (2309.11082) with setting 'Ourswti' reports an R@1 of 49.9."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2309.11082|49.9",
+  "id": "i26",
+  "text": "Dual-Modal Attention-Enhanced Text-Video Retrieval with Triplet Partial Margin Contrastive Learning (2309.11082) with setting 'Ourswti' reports an R@1 of 49.9.",
+  "passages": [
+   {
+    "paper": "2309.11082",
+    "caption": "Table 1. Retrieval results on MSR-VTT-1kA. {\\dagger} denotes that results are obtained by our re-training.",
+    "line": "| Ourswti | 49.9 | 75.8 | 85.5 | 2.0 | 12.5 | 211.2 | 49.6 | 76.3 | 85.0 | 2.0 | 8.5 | 210.9 |"
+   },
+   {
+    "paper": "2309.11082",
+    "caption": "",
+    "line": "# Dual-Modal Attention-Enhanced Text-Video Retrieval with Triplet Partial Margin Contrastive Learning"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "CLIP2TV (2111.05610) with setting '' reports an R@1 of 52.9."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2111.05610|52.9",
+  "id": "i27",
+  "text": "CLIP2TV (2111.05610) with setting '' reports an R@1 of 52.9.",
+  "passages": [
+   {
+    "paper": "2111.05610",
+    "caption": "",
+    "line": "| CLIP2TV | 52.9 | 78.5 | 86.5 | 1.0 | 12.8 | 54.1 | 77.4 | 85.7 | 1.0 | 9.0 |"
+   },
+   {
+    "paper": "2111.05610",
+    "caption": "",
+    "line": "Modern video-text retrieval frameworks basically consist of three parts: video encoder, text encoder and the similarity head. With the success on both visual and textual representation learning, transformer based encoders and fusion methods have also been adopted in the field of video-text retrieval. In this report, we present CLIP2TV, aiming at exploring where the critical elements lie in transformer based methods. To achieve this, We first revisit some recent works on multi-modal learning, then introduce some techniques into video-text retrieval, finally evaluate them through extensive experiments in different configurations. Notably, CLIP2TV achieves 52.9 @R1 on MSR-VTT dataset, outperfor"
+   },
+   {
+    "paper": "2111.05610",
+    "caption": "",
+    "line": "Recent works in video-text retrieval have adopted transformer based methods into both video and text encoders, and the similarity head. In CLIP4Clip [11], CLIP [15] encoders are adopted in both sides. Specifically, ViT [3] is used to encode raw videos and a bert-like transformer is used to encode texts. Various similarity heads are also explored and evaluated in [11], where a sequential transformer has shown the potential to replace the traditional mean-pooling method. Similar in the field of image-text retrieval, ALBEF [8] adopts a heavier similarity head of more layers of transformer to fuse the two modalities at an earlier stage. Besides it, momentum distillation borrowed from self-superv"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "Hierarchical Cross-Modal Interaction (2204.03382) with setting 'Ours+B/16+DSL' reports an R@1 of 55.0."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2204.03382|55.0",
+  "id": "i28",
+  "text": "Hierarchical Cross-Modal Interaction (2204.03382) with setting 'Ours+B/16+DSL' reports an R@1 of 55.0.",
+  "passages": [
+   {
+    "paper": "2204.03382",
+    "caption": "",
+    "line": "Ours+B/16+DSL 55.0 80.4 86.8 1.0 10.3 55.5 78.4 85.8 1.0 7.7"
+   },
+   {
+    "paper": "2204.03382",
+    "caption": "",
+    "line": "e.g., Rank@1 of 55.0%, 58.2%, 29.7%, 52.1%, and 57.3% on MSR-VTT, MSVD,"
+   },
+   {
+    "paper": "2204.03382",
+    "caption": "",
+    "line": "3. HCMI obtains new state-of-the-art Rank@1 retrieval results of 55.0%, 58.2%, 29.7%, 52.1%,"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "Table 1: t2v results on the MSR-VTT-9K dataset.",
+    "line": "| X-Pool (ours) | 43.9 | 72.5 | 82.3 | 2.0 | 14.6 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "disentangled representation (2203.07111) with setting 'Ours +ViT-B/16' reports an R@1 of 50.2."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2203.07111|50.2",
+  "id": "i29",
+  "text": "disentangled representation (2203.07111) with setting 'Ours +ViT-B/16' reports an R@1 of 50.2.",
+  "passages": [
+   {
+    "paper": "2203.07111",
+    "caption": "Table 2: Ablation of Disentangled Representation on the 1K validation set of MSR-VTT [44]. Time shows inference speed for indexing 1 million video documents on ",
+    "line": "| WTI {}_{{+ViT-B/16}} | 48.8 | 76.1 | 84.3 | 13.5 | 50.2 | 76.5 | 84.7 | 12.4 | 565 |"
+   },
+   {
+    "paper": "2203.07111",
+    "caption": "Table 4: Retrieval results on the validation set of MSR-VTT 1K [44].",
+    "line": "| +ViT-B/16 | 50.2 | 76.5 | 84.7 | 1.0 | 48.9 | 76.3 | 85.4 | 2.0 |"
+   },
+   {
+    "paper": "2203.07111",
+    "caption": "",
+    "line": "Cross-modality interaction is a critical component in Text-Video Retrieval (TVR), yet there has been little examination of how different influencing factors for computing interaction affect performance. This paper first studies the interaction paradigm in depth, where we find that its computation can be split into two terms, the interaction contents at different granularity and the matching function to distinguish pairs with the same semantics. We also observe that the single-vector representation and implicit intensive function substantially hinder the optimization. Based on these findings, we propose a disentangled framework to capture a sequential and hierarchical representation. Firstly,"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "Table 1: t2v results on the MSR-VTT-9K dataset.",
+    "line": "| X-Pool (ours) | 43.9 | 72.5 | 82.3 | 2.0 | 14.6 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "S3MA (2302.09473) with setting 'ViT-B/16' reports an R@1 of 49.8."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2302.09473|49.8",
+  "id": "i30",
+  "text": "S3MA (2302.09473) with setting 'ViT-B/16' reports an R@1 of 49.8.",
+  "passages": [
+   {
+    "paper": "2302.09473",
+    "caption": "",
+    "line": "S3MA 49.8 75.1 83.9 2.0 12.2 47.3 76.0 84.3 2.0 8.9"
+   },
+   {
+    "paper": "2302.09473",
+    "caption": "",
+    "line": "2022b), Align&Tell (Wang et al., 2022c), CenterCLIP (Zhao et al., 2022), and X-Pool (Gorti et al.,"
+   },
+   {
+    "paper": "2302.09473",
+    "caption": "",
+    "line": "X-Pool CVPR’22 46.9 72.8 82.2 2.0 14.3 - - - - -"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "CLIP-ViP (2209.06430) with setting 'Ours' reports an R@1 of 50.1."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2209.06430|50.1",
+  "id": "i31",
+  "text": "CLIP-ViP (2209.06430) with setting 'Ours' reports an R@1 of 50.1.",
+  "passages": [
+   {
+    "paper": "2209.06430",
+    "caption": "Table 6: Ablation study of post-pretrain data. We report text-to-video results of models finetuned on MSR-VTT and DiDeMo. Mean \\uparrow indicates an average of ",
+    "line": "| Ours | 50.1 | 74.8 | 84.6 | 1.0 | 51.1 | 78.4 | 88.3 | 1.0 |"
+   },
+   {
+    "paper": "2209.06430",
+    "caption": "Table 4: MSR-VTT text-to-video retrieval results of finetuning CLIP by different settings. Mean \\uparrow indicates the average value of Recall@1, 5, and 10. All",
+    "line": "| CLIP-ViP | 46.5 | 72.1 | 82.5 | 67.0 | 40.6 | 70.4 | 79.3 | 63.4 |"
+   },
+   {
+    "paper": "2209.06430",
+    "caption": "Table 8: Comparison with SOTA models in DiDeMo (Anne Hendricks et al., 2017) and LSMDC (Rohrbach et al., 2016) text-to-video retrieval tasks. * denotes using po",
+    "line": "| CLIP-ViP w/o post-pretraining | 41.1 | 26.1 | 89.4 | 63.5 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "Table 1: t2v results on the MSR-VTT-9K dataset.",
+    "line": "| X-Pool (ours) | 43.9 | 72.5 | 82.3 | 2.0 | 14.6 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "In all tables for MSR-VTT (Tables 1, 2, and Appendix A), X-Pool achieves the highest R@1 score among the listed methods"
+  ],
+  "conditions": [
+   "rag"
+  ],
+  "key": "inalltablesformsrvtttables12andappendixaxpoolachievesthehighestr1scoreamongthelistedmethods",
+  "id": "i32",
+  "text": "In all tables for MSR-VTT (Tables 1, 2, and Appendix A), X-Pool achieves the highest R@1 score among the listed methods",
+  "passages": [
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "X-CLIP (2207.07285) with setting 'ViT-B/16' reports an R@1 of 49.3."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2207.07285|49.3",
+  "id": "i33",
+  "text": "X-CLIP (2207.07285) with setting 'ViT-B/16' reports an R@1 of 49.3.",
+  "passages": [
+   {
+    "paper": "2207.07285",
+    "caption": "Table 1. Retrieval performance comparison to SOTAs on the MSR-VTT dataset.",
+    "line": "| X-CLIP (ViT-B/16) | 49.3 | 75.8 | 84.8 | 2.0 | 12.2 | 48.9 | 76.8 | 84.5 | 2.0 | 8.1 |"
+   },
+   {
+    "paper": "2207.07285",
+    "caption": "Table 14. Retrieval performance comparison between Transformer modeling and the AOSM module. Transf means using a 3-layer Transformer to model multi-grained fea",
+    "line": "| X-CLIP(ViT-B/16) | 49.3 | 75.8 | 12.2 | 48.9 | 76.8 | 8.1 |"
+   },
+   {
+    "paper": "2207.07285",
+    "caption": "",
+    "line": "Video-text retrieval has been a crucial and fundamental task in multi-modal research. The development of video-text retrieval has been considerably promoted by large-scale multi-modal contrastive pre-training, which primarily focuses on coarse-grained or fine-grained contrast. However, cross-grained contrast, which is the contrast between coarse-grained representations and fine-grained representations, has rarely been explored in prior research. Compared with fine-grained or coarse-grained contrasts, cross-grained contrast calculate the correlation between coarse-grained features and each fine-grained feature, and is able to filter out the unnecessary fine-grained features guided by the coar"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h2",
+  "question": "Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?",
+  "texts": [
+   "VLAB (2305.13167) with setting '{VLAB}_{{G}}' reports an R@1 of 55.1."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2305.13167|55.1",
+  "id": "i34",
+  "text": "VLAB (2305.13167) with setting '{VLAB}_{{G}}' reports an R@1 of 55.1.",
+  "passages": [
+   {
+    "paper": "2305.13167",
+    "caption": "Table 3: The results of text-to-video retrieval on MSRVTT, MSVD and DIDEMO. Compared with InternVideo, VLAB achieves comparable performance while using much les",
+    "line": "| {VLAB}_{{L}} | 26 | 54.9 | 78.6 | 87.0 | 220.5 | 55.4 | 82.5 | 89.2 | 227.1 | 55.1 | 81.9 | 87.6 | 224.6 |"
+   },
+   {
+    "paper": "2305.13167",
+    "caption": "Table 3: The results of text-to-video retrieval on MSRVTT, MSVD and DIDEMO. Compared with InternVideo, VLAB achieves comparable performance while using much les",
+    "line": "| {VLAB}_{{G}} | 26 | 55.1 | 78.8 | 87.6 | 221.5 | 57.5 | 83.6 | 89.9 | 231.1 | 56.8 | 81.6 | 88.7 | 227.1 |"
+   },
+   {
+    "paper": "2305.13167",
+    "caption": "Table 1: The results of video question answering on MSRVTT, MSVD and TGIF. VLAB sets new records across all datasets. Throughout the paper, we use bold and unde",
+    "line": "| {VLAB}_{{L}} | 26 | 49.0 | 59.2 | 78.2 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "h3",
+  "question": "What does CenterCLIP build on, and what does it change?",
+  "texts": [
+   "CenterCLIP builds on CLIP or CLIP4Clip (2104.08860)."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "2104.08860|",
+  "id": "i35",
+  "text": "CenterCLIP builds on CLIP or CLIP4Clip (2104.08860).",
+  "passages": [
+   {
+    "paper": "2205.00823",
+    "caption": "",
+    "line": "Recently, large-scale pre-training methods like CLIP have made great progress in multi-modal research such as text-video retrieval. In CLIP, transformers are vital for modeling complex multi-modal relations. However, in the vision transformer of CLIP, the essential visual tokenization process, which produces discrete visual token sequences, generates many homogeneous tokens due to the redundancy nature of consecutive and similar frames in videos. This significantly increases computation costs and hinders the deployment of video retrieval models in web applications. In this paper, to reduce the number of redundant video tokens, we design a multi-segment token clustering algorithm to find the "
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "",
+    "line": "We change the number of input video frames and take experiments with CenterCLIP ( B_{6}-{15},49 ) on ActivityNet. The results are shown in Table 7. The large the number of input frames N_{in} , the more computation costs, and a small number of frames will lead to worse performance. Similar ablations about the input of frames on short video datasets like MSR-VTT can be found in CLIP4clip (Luo et al., 2021). When the number of segments S is fixed, a large number of input frames N_{in} will also increase computation costs of the clustering process as the number of tokens in one temporal segment increases."
+   }
+  ]
+ },
+ {
+  "question_id": "h3",
+  "question": "What does CenterCLIP build on, and what does it change?",
+  "texts": [
+   "It changes the standard CLIP-based baseline by clustering visual tokens from consecutive video frames to reduce computation costs, specifically memory usage and inference speed, while maintaining spatio-temporal relations."
+  ],
+  "conditions": [
+   "kb"
+  ],
+  "key": "itchangesthestandardclipbasedbaselinebyclusteringvisualtokensfromconsecutivevideoframestoreducecomputationcostsspecificallymemoryusageandinferencespeedwhilemain",
+  "id": "i36",
+  "text": "It changes the standard CLIP-based baseline by clustering visual tokens from consecutive video frames to reduce computation costs, specifically memory usage and inference speed, while maintaining spatio-temporal relations.",
+  "passages": [
+   {
+    "paper": "2205.00823",
+    "caption": "",
+    "line": "Recently, large-scale pre-training methods like CLIP have made great progress in multi-modal research such as text-video retrieval. In CLIP, transformers are vital for modeling complex multi-modal relations. However, in the vision transformer of CLIP, the essential visual tokenization process, which produces discrete visual token sequences, generates many homogeneous tokens due to the redundancy nature of consecutive and similar frames in videos. This significantly increases computation costs and hinders the deployment of video retrieval models in web applications. In this paper, to reduce the number of redundant video tokens, we design a multi-segment token clustering algorithm to find the "
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "",
+    "line": "In this work, we propose a multi-segment clustering algorithm to reduce the number of redundant tokens of continuous video frames, and achieve segment-level alignment of video and text representations for text-video retrieval task. Our method, named CenterCLIP as we only reserve center tokens of token clusters and drop non-center tokens, is based on the knowledge of large-scale image-text pairs pre-trained model – CLIP. We take extensive experiments on four common text-video multi-modal datasets: MSR-VTT, MSVD, LSMDC, and ActivityNet. CenterCLIP achieves state-of-the-art performance on all these four datasets and surpass the old SOTA by a large margin. At the same time, CenterCLIP realizes a"
+   }
+  ]
+ }
+]

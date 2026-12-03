@@ -1,0 +1,171 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_230910091 a pwa:Paper ;
+    rdfs:label "Unified Coarse-to-Fine Alignment for Video-Text Retrieval" ;
+    pwa:proposes "UCoFiA" ;
+    pwa:reports pwa:r230910091_0,
+        pwa:r230910091_1,
+        pwa:r230910091_10,
+        pwa:r230910091_11,
+        pwa:r230910091_12,
+        pwa:r230910091_13,
+        pwa:r230910091_2,
+        pwa:r230910091_3,
+        pwa:r230910091_4,
+        pwa:r230910091_5,
+        pwa:r230910091_6,
+        pwa:r230910091_7,
+        pwa:r230910091_8,
+        pwa:r230910091_9 .
+
+pwa:r230910091_0 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mnr 12.9 ;
+    pwa:p_r1 49.4 ;
+    pwa:p_r5 72.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1kA test set" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230910091_1 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r10 83.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1kA test set" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230910091_10 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mnr 9.6 ;
+    pwa:p_r1 47.4 ;
+    pwa:p_r5 77.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test set" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230910091_11 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_mnr 3.4 ;
+    pwa:p_r1 61.1 ;
+    pwa:p_r5 90.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test set" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230910091_12 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 9.8 ;
+    pwa:p_r10 76.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test set" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230910091_13 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_mdr 3.9 ;
+    pwa:p_r10 89.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test set" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230910091_2 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mnr 11.4 ;
+    pwa:p_r1 47.1 ;
+    pwa:p_r5 74.3 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "1kA test set" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230910091_3 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mnr 11.2 ;
+    pwa:p_r1 49.1 ;
+    pwa:p_r5 77.0 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "1kA test set" ;
+    pwa:p_videobackbone "CLIP ViT-16" .
+
+pwa:r230910091_4 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_mnr 6.6 ;
+    pwa:p_r1 45.7 ;
+    pwa:p_r5 76.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "val1" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230910091_5 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r10 86.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "val1" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230910091_6 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_mnr 6.7 ;
+    pwa:p_r1 46.3 ;
+    pwa:p_r5 76.5 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "val1" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230910091_7 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mnr 13.4 ;
+    pwa:p_r1 46.5 ;
+    pwa:p_r5 74.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test set" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230910091_8 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 10" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_r10 84.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "test set" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+
+pwa:r230910091_9 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 10" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_mnr 12.1 ;
+    pwa:p_r1 46.0 ;
+    pwa:p_r5 71.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_split "test set" ;
+    pwa:p_videobackbone "CLIP ViT-B/32" .
+

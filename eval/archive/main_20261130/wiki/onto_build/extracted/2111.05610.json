@@ -1,0 +1,52 @@
+{
+ "proposed_method": {
+  "name": "CLIP2TV",
+  "aliases": []
+ },
+ "records": [
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1K-A",
+    "direction": "text-to-video",
+    "setting": "CLIP2TV w/o DS",
+    "metric": "R@1=48.3"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1K-A",
+    "direction": "text-to-video",
+    "setting": "CLIP2TV",
+    "metric": "R@1=52.9"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "full",
+    "direction": "text-to-video",
+    "setting": "CLIP2TV w/o DS",
+    "metric": "R@1=32.1"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "full",
+    "direction": "text-to-video",
+    "setting": "CLIP2TV",
+    "metric": "R@1=33.1"
+   },
+   "evidence": "Table 2"
+  }
+ ]
+}

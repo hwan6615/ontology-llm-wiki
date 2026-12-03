@@ -1,0 +1,434 @@
+{
+ "proposed_method": {
+  "name": "Spatial-Temporal Auxiliary Network",
+  "aliases": [
+   "STAN"
+  ]
+ },
+ "records": [
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "Test-1k-A",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=46.9"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "Test-1k-A",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=49.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "Test-1k-A",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=54.1"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "Test-1k-A",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "3d-convolution",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=46.6"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDeMo",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=46.2"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDeMo",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=51.3"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDeMo",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "3d-convolution",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=46.5"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDeMo",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "3d-convolution",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=54.6"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "LSMDC",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=23.7"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "LSMDC",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=26.2"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "LSMDC",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "3d-convolution",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=23.1"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "LSMDC",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "3d-convolution",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=29.2"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSVD",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=46.7"
+   },
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSVD",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "3d-convolution",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=47.5"
+   },
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSVD",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=51.5"
+   },
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "Kinetics-400",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "recognition_direction": "video-to-text",
+    "metric": "Top-1 Accuracy=84.2"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "Kinetics-400",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "recognition_direction": "video-to-text",
+    "metric": "Top-1 Accuracy=84.9"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "Kinetics-400",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "3d-convolution",
+    "structure": "branch",
+    "recognition_direction": "video-to-text",
+    "metric": "Top-1 Accuracy=83.1"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "Something-Something-v2",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "recognition_direction": "video-to-text",
+    "metric": "Top-1 Accuracy=67.6"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "Something-Something-v2",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "recognition_direction": "video-to-text",
+    "metric": "Top-1 Accuracy=69.5"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "Something-Something-v2",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "3d-convolution",
+    "structure": "branch",
+    "recognition_direction": "video-to-text",
+    "metric": "Top-1 Accuracy=65.2"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=49.7"
+   },
+   "evidence": "Table 6"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDemo",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=51.4"
+   },
+   "evidence": "Table 6"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "Kinetics-400",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "recognition_direction": "video-to-text",
+    "metric": "Top-1 Accuracy=84.2"
+   },
+   "evidence": "Table 6"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "Something-Something-v2",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "recognition_direction": "video-to-text",
+    "metric": "Top-1 Accuracy=67.6"
+   },
+   "evidence": "Table 6"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=49.0"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "Kinetics-400",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "recognition_direction": "video-to-text",
+    "metric": "Top-1 Accuracy=84.2"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=46.9"
+   },
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "Something-Something-v2",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "recognition_direction": "video-to-text",
+    "metric": "Top-1 Accuracy=65.2"
+   },
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=46.9"
+   },
+   "evidence": "Figure 3"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "Something-Something-v2",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "recognition_direction": "video-to-text",
+    "metric": "Top-1 Accuracy=65.9"
+   },
+   "evidence": "Figure 3"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=46.9"
+   },
+   "evidence": "Table 10"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDemo",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "R@1=46.2"
+   },
+   "evidence": "Table 10"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "Kinetics-400",
+    "backbone": "CLIP-B/16",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "recognition_direction": "video-to-text",
+    "metric": "Top-1 Accuracy=67.6"
+   },
+   "evidence": "Table 10"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "backbone": "CLIP-B/32",
+    "temporal_module": "self-attention",
+    "structure": "branch",
+    "retrieval_direction": "video-to-text",
+    "metric": "Averaged similarity scores of positive pairs=0.50"
+   },
+   "evidence": "Table 11"
+  }
+ ]
+}

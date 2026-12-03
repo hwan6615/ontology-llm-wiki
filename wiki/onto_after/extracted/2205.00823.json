@@ -1,0 +1,850 @@
+{
+ "proposed_method": {
+  "name": "CenterCLIP",
+  "aliases": []
+ },
+ "records": [
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-4,49",
+    "direction": "text-to-video",
+    "R@1": "47.6",
+    "R@5": "77.5",
+    "R@10": "86.0",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-3,49",
+    "direction": "text-to-video",
+    "R@1": "47.3",
+    "R@5": "76.8",
+    "R@10": "85.6",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "spectral, B6-4,49",
+    "direction": "text-to-video",
+    "R@1": "47.4",
+    "R@5": "76.5",
+    "R@10": "85.2",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "spectral, B6-3,49",
+    "direction": "text-to-video",
+    "R@1": "47.3",
+    "R@5": "76.9",
+    "R@10": "86.0",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-4,49",
+    "direction": "video-to-text",
+    "R@1": "9.8",
+    "R@5": "54.2",
+    "R@10": "84.9",
+    "MdR": "1",
+    "MnR": "7.6"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-3,49",
+    "direction": "video-to-text",
+    "R@1": "9.9",
+    "R@5": "57.9",
+    "R@10": "90.5",
+    "MdR": "1",
+    "MnR": "5.2"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "spectral, B6-4,49",
+    "direction": "video-to-text",
+    "R@1": "9.7",
+    "R@5": "62.7",
+    "R@10": "92.8",
+    "MdR": "1",
+    "MnR": "4.1"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "spectral, B6-3,49",
+    "direction": "video-to-text",
+    "R@1": "9.7",
+    "R@5": "63.5",
+    "R@10": "86.4",
+    "MdR": "1",
+    "MnR": "3.8"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-4,49",
+    "direction": "text-to-video",
+    "R@1": "47.6",
+    "R@5": "77.5",
+    "R@10": "86.0",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-3,49",
+    "direction": "text-to-video",
+    "R@1": "47.3",
+    "R@5": "76.8",
+    "R@10": "85.6",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "spectral, B6-4,49",
+    "direction": "text-to-video",
+    "R@1": "47.4",
+    "R@5": "76.5",
+    "R@10": "85.2",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "spectral, B6-3,49",
+    "direction": "text-to-video",
+    "R@1": "47.3",
+    "R@5": "76.9",
+    "R@10": "86.0",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-4,49",
+    "direction": "video-to-text",
+    "R@1": "9.8",
+    "R@5": "54.2",
+    "R@10": "84.9",
+    "MdR": "1",
+    "MnR": "7.6"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-3,49",
+    "direction": "video-to-text",
+    "R@1": "9.9",
+    "R@5": "57.9",
+    "R@10": "90.5",
+    "MdR": "1",
+    "MnR": "5.2"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "spectral, B6-4,49",
+    "direction": "video-to-text",
+    "R@1": "9.7",
+    "R@5": "62.7",
+    "R@10": "92.8",
+    "MdR": "1",
+    "MnR": "4.1"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "spectral, B6-3,49",
+    "direction": "video-to-text",
+    "R@1": "9.7",
+    "R@5": "63.5",
+    "R@10": "86.4",
+    "MdR": "1",
+    "MnR": "3.8"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-7K",
+    "setting": "k-medoids++, B6-4,49",
+    "direction": "text-to-video",
+    "R@1": "43.7",
+    "R@5": "71.3",
+    "R@10": "80.8",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-7K",
+    "setting": "k-medoids++, B6-3,49",
+    "direction": "text-to-video",
+    "R@1": "43.5",
+    "R@5": "68.5",
+    "R@10": "79.7",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-7K",
+    "setting": "spectral, B6-4,49",
+    "direction": "text-to-video",
+    "R@1": "43.4",
+    "R@5": "70.5",
+    "R@10": "79.8",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-7K",
+    "setting": "spectral, B6-3,49",
+    "direction": "text-to-video",
+    "R@1": "43.7",
+    "R@5": "71.3",
+    "R@10": "80.2",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-7K",
+    "setting": "k-medoids++, B6-4,49",
+    "direction": "video-to-text",
+    "R@1": "16.9",
+    "R@5": "41.8",
+    "R@10": "77.9",
+    "MdR": "2",
+    "MnR": "13.3"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-7K",
+    "setting": "k-medoids++, B6-3,49",
+    "direction": "video-to-text",
+    "R@1": "17.7",
+    "R@5": "40.9",
+    "R@10": "78.3",
+    "MdR": "2",
+    "MnR": "13.4"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-7K",
+    "setting": "spectral, B6-4,49",
+    "direction": "video-to-text",
+    "R@1": "15.7",
+    "R@5": "42.1",
+    "R@10": "80.6",
+    "MdR": "2",
+    "MnR": "11.7"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-7K",
+    "setting": "spectral, B6-3,49",
+    "direction": "video-to-text",
+    "R@1": "16.2",
+    "R@5": "43.2",
+    "R@10": "80.4",
+    "MdR": "2",
+    "MnR": "12.3"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-9K",
+    "setting": "k-medoids++, B6-4,49",
+    "direction": "text-to-video",
+    "R@1": "43.6",
+    "R@5": "71.4",
+    "R@10": "81.2",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-9K",
+    "setting": "k-medoids++, B6-3,49",
+    "direction": "text-to-video",
+    "R@1": "44.0",
+    "R@5": "70.7",
+    "R@10": "81.4",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-9K",
+    "setting": "spectral, B6-4,49",
+    "direction": "text-to-video",
+    "R@1": "43.6",
+    "R@5": "71.7",
+    "R@10": "80.6",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-9K",
+    "setting": "spectral, B6-3,49",
+    "direction": "text-to-video",
+    "R@1": "44.2",
+    "R@5": "71.6",
+    "R@10": "82.1",
+    "MdR": "2",
+    "MnR": "2"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-9K",
+    "setting": "k-medoids++, B6-4,49",
+    "direction": "video-to-text",
+    "R@1": "15.3",
+    "R@5": "42.9",
+    "R@10": "70.4",
+    "MdR": "2",
+    "MnR": "10.8"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-9K",
+    "setting": "k-medoids++, B6-3,49",
+    "direction": "video-to-text",
+    "R@1": "15.7",
+    "R@5": "42.9",
+    "R@10": "71.4",
+    "MdR": "2",
+    "MnR": "11.1"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-9K",
+    "setting": "spectral, B6-4,49",
+    "direction": "video-to-text",
+    "R@1": "15.4",
+    "R@5": "43.5",
+    "R@10": "72.1",
+    "MdR": "2",
+    "MnR": "11.1"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "training_data": "training-9K",
+    "setting": "spectral, B6-3,49",
+    "direction": "video-to-text",
+    "R@1": "15.1",
+    "R@5": "42.8",
+    "R@10": "71.7",
+    "MdR": "2",
+    "MnR": "10.9"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-6,49",
+    "direction": "text-to-video",
+    "R@1": "21.9",
+    "R@5": "41.1",
+    "R@10": "50.7",
+    "MdR": "10.0",
+    "MnR": "55.6"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-4,49",
+    "direction": "text-to-video",
+    "R@1": "21.7",
+    "R@5": "39.8",
+    "R@10": "49.8",
+    "MdR": "11.0",
+    "MnR": "54.8"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "spectral, B6-6,49",
+    "direction": "text-to-video",
+    "R@1": "21.6",
+    "R@5": "40.9",
+    "R@10": "49.3",
+    "MdR": "11.0",
+    "MnR": "57.2"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "spectral, B6-4,49",
+    "direction": "text-to-video",
+    "R@1": "21.4",
+    "R@5": "39.7",
+    "R@10": "49.4",
+    "MdR": "11.0",
+    "MnR": "55.9"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-6,49",
+    "direction": "video-to-text",
+    "R@1": "21.1",
+    "R@5": "41.2",
+    "R@10": "50.2",
+    "MdR": "10.0",
+    "MnR": "48.7"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-4,49",
+    "direction": "video-to-text",
+    "R@1": "21.4",
+    "R@5": "40.3",
+    "R@10": "50.8",
+    "MdR": "10.0",
+    "MnR": "48.4"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "spectral, B6-6,49",
+    "direction": "video-to-text",
+    "R@1": "20.6",
+    "R@5": "39.5",
+    "R@10": "48.8",
+    "MdR": "12.0",
+    "MnR": "51.4"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "LSMDC",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "spectral, B6-4,49",
+    "direction": "video-to-text",
+    "R@1": "19.5",
+    "R@5": "39.9",
+    "R@10": "48.0",
+    "MdR": "12.0",
+    "MnR": "50.1"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-4,160",
+    "direction": "text-to-video",
+    "R@1": "48.4",
+    "R@5": "74.4",
+    "R@10": "82.5",
+    "MdR": "2.0",
+    "MnR": "13.7"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "training_data": "baseline (CLIP4clip (meanP), ViT-B/32)",
+    "setting": "k-medoids++, B6-4,160",
+    "direction": "video-to-text",
+    "R@1": "13.8",
+    "R@5": "46.9",
+    "R@10": "73.4",
+    "MdR": "2.0",
+    "MnR": "9.3"
+   },
+   "evidence": "Table 4"
+  }
+ ],
+ "raw": [
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-4,49; direction=text-to-video; metric=R@1=47.6; metric=R@5=77.5; metric=R@10=86.0; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-3,49; direction=text-to-video; metric=R@1=47.3; metric=R@5=76.8; metric=R@10=85.6; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=spectral, B6-4,49; direction=text-to-video; metric=R@1=47.4; metric=R@5=76.5; metric=R@10=85.2; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=spectral, B6-3,49; direction=text-to-video; metric=R@1=47.3; metric=R@5=76.9; metric=R@10=86.0; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-4,49; direction=video-to-text; metric=R@1=9.8; metric=R@5=54.2; metric=R@10=84.9; metric=MdR=1; metric=MnR=7.6",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-3,49; direction=video-to-text; metric=R@1=9.9; metric=R@5=57.9; metric=R@10=90.5; metric=MdR=1; metric=MnR=5.2",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=spectral, B6-4,49; direction=video-to-text; metric=R@1=9.7; metric=R@5=62.7; metric=R@10=92.8; metric=MdR=1; metric=MnR=4.1",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=spectral, B6-3,49; direction=video-to-text; metric=R@1=9.7; metric=R@5=63.5; metric=R@10=86.4; metric=MdR=1; metric=MnR=3.8",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-4,49; direction=text-to-video; metric=R@1=47.6; metric=R@5=77.5; metric=R@10=86.0; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-3,49; direction=text-to-video; metric=R@1=47.3; metric=R@5=76.8; metric=R@10=85.6; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=spectral, B6-4,49; direction=text-to-video; metric=R@1=47.4; metric=R@5=76.5; metric=R@10=85.2; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=spectral, B6-3,49; direction=text-to-video; metric=R@1=47.3; metric=R@5=76.9; metric=R@10=86.0; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-4,49; direction=video-to-text; metric=R@1=9.8; metric=R@5=54.2; metric=R@10=84.9; metric=MdR=1; metric=MnR=7.6",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-3,49; direction=video-to-text; metric=R@1=9.9; metric=R@5=57.9; metric=R@10=90.5; metric=MdR=1; metric=MnR=5.2",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=spectral, B6-4,49; direction=video-to-text; metric=R@1=9.7; metric=R@5=62.7; metric=R@10=92.8; metric=MdR=1; metric=MnR=4.1",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=spectral, B6-3,49; direction=video-to-text; metric=R@1=9.7; metric=R@5=63.5; metric=R@10=86.4; metric=MdR=1; metric=MnR=3.8",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-7K; setting=k-medoids++, B6-4,49; direction=text-to-video; metric=R@1=43.7; metric=R@5=71.3; metric=R@10=80.8; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-7K; setting=k-medoids++, B6-3,49; direction=text-to-video; metric=R@1=43.5; metric=R@5=68.5; metric=R@10=79.7; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-7K; setting=spectral, B6-4,49; direction=text-to-video; metric=R@1=43.4; metric=R@5=70.5; metric=R@10=79.8; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-7K; setting=spectral, B6-3,49; direction=text-to-video; metric=R@1=43.7; metric=R@5=71.3; metric=R@10=80.2; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-7K; setting=k-medoids++, B6-4,49; direction=video-to-text; metric=R@1=16.9; metric=R@5=41.8; metric=R@10=77.9; metric=MdR=2; metric=MnR=13.3",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-7K; setting=k-medoids++, B6-3,49; direction=video-to-text; metric=R@1=17.7; metric=R@5=40.9; metric=R@10=78.3; metric=MdR=2; metric=MnR=13.4",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-7K; setting=spectral, B6-4,49; direction=video-to-text; metric=R@1=15.7; metric=R@5=42.1; metric=R@10=80.6; metric=MdR=2; metric=MnR=11.7",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-7K; setting=spectral, B6-3,49; direction=video-to-text; metric=R@1=16.2; metric=R@5=43.2; metric=R@10=80.4; metric=MdR=2; metric=MnR=12.3",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-9K; setting=k-medoids++, B6-4,49; direction=text-to-video; metric=R@1=43.6; metric=R@5=71.4; metric=R@10=81.2; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-9K; setting=k-medoids++, B6-3,49; direction=text-to-video; metric=R@1=44.0; metric=R@5=70.7; metric=R@10=81.4; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-9K; setting=spectral, B6-4,49; direction=text-to-video; metric=R@1=43.6; metric=R@5=71.7; metric=R@10=80.6; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-9K; setting=spectral, B6-3,49; direction=text-to-video; metric=R@1=44.2; metric=R@5=71.6; metric=R@10=82.1; metric=MdR=2; metric=MnR=2",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-9K; setting=k-medoids++, B6-4,49; direction=video-to-text; metric=R@1=15.3; metric=R@5=42.9; metric=R@10=70.4; metric=MdR=2; metric=MnR=10.8",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-9K; setting=k-medoids++, B6-3,49; direction=video-to-text; metric=R@1=15.7; metric=R@5=42.9; metric=R@10=71.4; metric=MdR=2; metric=MnR=11.1",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-9K; setting=spectral, B6-4,49; direction=video-to-text; metric=R@1=15.4; metric=R@5=43.5; metric=R@10=72.1; metric=MdR=2; metric=MnR=11.1",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; training_data=training-9K; setting=spectral, B6-3,49; direction=video-to-text; metric=R@1=15.1; metric=R@5=42.8; metric=R@10=71.7; metric=MdR=2; metric=MnR=10.9",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-6,49; direction=text-to-video; metric=R@1=21.9; metric=R@5=41.1; metric=R@10=50.7; metric=MdR=10.0; metric=MnR=55.6",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-4,49; direction=text-to-video; metric=R@1=21.7; metric=R@5=39.8; metric=R@10=49.8; metric=MdR=11.0; metric=MnR=54.8",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=spectral, B6-6,49; direction=text-to-video; metric=R@1=21.6; metric=R@5=40.9; metric=R@10=49.3; metric=MdR=11.0; metric=MnR=57.2",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=spectral, B6-4,49; direction=text-to-video; metric=R@1=21.4; metric=R@5=39.7; metric=R@10=49.4; metric=MdR=11.0; metric=MnR=55.9",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-6,49; direction=video-to-text; metric=R@1=21.1; metric=R@5=41.2; metric=R@10=50.2; metric=MdR=10.0; metric=MnR=48.7",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-4,49; direction=video-to-text; metric=R@1=21.4; metric=R@5=40.3; metric=R@10=50.8; metric=MdR=10.0; metric=MnR=48.4",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=spectral, B6-6,49; direction=video-to-text; metric=R@1=20.6; metric=R@5=39.5; metric=R@10=48.8; metric=MdR=12.0; metric=MnR=51.4",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=LSMDC; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=spectral, B6-4,49; direction=video-to-text; metric=R@1=19.5; metric=R@5=39.9; metric=R@10=48.0; metric=MdR=12.0; metric=MnR=50.1",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-4,160; direction=text-to-video; metric=R@1=48.4; metric=R@5=74.4; metric=R@10=82.5; metric=MdR=2.0; metric=MnR=13.7",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=ActivityNet; training_data=baseline (CLIP4clip (meanP), ViT-B/32); setting=k-medoids++, B6-4,160; direction=video-to-text; metric=R@1=13.8; metric=R@5=46.9; metric=R@10=73.4; metric=MdR=2.0; metric=MnR=9.3",
+   "evidence": "Table 4"
+  }
+ ]
+}

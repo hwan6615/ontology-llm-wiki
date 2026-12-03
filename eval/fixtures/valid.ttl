@@ -1,0 +1,17 @@
+# 검증 테스트용 가상 데이터입니다. 실제 논문/수치가 아닙니다.
+@prefix pw:   <https://hwan6615.github.io/ontology-llm-wiki/ns#> .
+@prefix ex:   <https://hwan6615.github.io/ontology-llm-wiki/ns/fixture/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+ex:paperA a pw:Paper ; rdfs:label "Fixture Paper A" ; pw:year 2023 ; pw:arxivId "2301.00001" ;
+    pw:proposes ex:methodA ; pw:reportsResult ex:resA1 .
+ex:methodA a pw:Method ; rdfs:label "FixtureMethodA" ; skos:altLabel "FMA" ;
+    pw:addressesTask ex:taskCap ; pw:uses ex:encoderX ; pw:trainedOn ex:dsA .
+ex:encoderX a pw:Method ; rdfs:label "FixtureEncoderX" .
+ex:taskCap a pw:Task ; rdfs:label "Fixture captioning" .
+ex:dsA a pw:Dataset ; rdfs:label "FixtureDataset" .
+ex:metricM a pw:Metric ; rdfs:label "FixtureScore" ; pw:higherIsBetter true .
+ex:resA1 a pw:Result ; pw:ofMethod ex:methodA ; pw:onDataset ex:dsA ; pw:withMetric ex:metricM ;
+    pw:value "10.5"^^xsd:decimal ; pw:setting "zero-shot" ; pw:evidence "Table 1, row 3 (fixture)" .

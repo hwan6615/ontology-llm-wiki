@@ -1,0 +1,102 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_220612845 a pwa:Paper ;
+    rdfs:label "RoME: Role-aware Mixture-of-Expert Transformer for Text-to-Video Retrieval" ;
+    pwa:proposes "RoME" ;
+    pwa:reports pwa:r220612845_0,
+        pwa:r220612845_1,
+        pwa:r220612845_2,
+        pwa:r220612845_3,
+        pwa:r220612845_4,
+        pwa:r220612845_5 .
+
+pwa:r220612845_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table I" ;
+    pwa:p_dataset "YouCook2" ;
+    pwa:p_medr 53.0 ;
+    pwa:p_r1 6.3 ;
+    pwa:p_r10 25.2 ;
+    pwa:p_r5 16.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:p_visualbackbone "Resnet-152 (ImageNet) + ResNeXt-101 (Kinetics)" ;
+    pwa:p_weightingoption "Weighted Sum on only visual encodings" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220612845_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table II" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 5.0 ;
+    pwa:p_r1 21.1 ;
+    pwa:p_r10 63.1 ;
+    pwa:p_r5 50.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "1k-B" ;
+    pwa:p_visualbackbone "Resnet-152 (ImageNet) + ResNeXt-101 (Kinetics)" ;
+    pwa:p_weightingoption "Weighted Sum on only visual encodings" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220612845_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table II" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 17.0 ;
+    pwa:p_r1 10.7 ;
+    pwa:p_r10 41.2 ;
+    pwa:p_r5 29.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:p_visualbackbone "Resnet-152 (ImageNet) + ResNeXt-101 (Kinetics)" ;
+    pwa:p_weightingoption "Weighted Sum on only visual encodings" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220612845_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table III" ;
+    pwa:p_dataset "YouCook2" ;
+    pwa:p_medr 55.0 ;
+    pwa:p_r1 4.9 ;
+    pwa:p_r10 24.1 ;
+    pwa:p_r5 15.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "validation" ;
+    pwa:p_visualbackbone "Resnet-152 (ImageNet) + ResNeXt-101 (Kinetics)" ;
+    pwa:p_weightingoption "Weighted Sum on only visual encodings" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220612845_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table III" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 4.0 ;
+    pwa:p_r1 27.9 ;
+    pwa:p_r10 73.1 ;
+    pwa:p_r5 58.5 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "1k-B" ;
+    pwa:p_visualbackbone "Resnet-152 (ImageNet) + ResNeXt-101 (Kinetics)" ;
+    pwa:p_weightingoption "Weighted Sum on only visual encodings" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r220612845_5 a pwa:Record,
+        pwa:k_fact ;
+    pwa:evidence "Section IV-A" ;
+    pwa:p_contrastivelossmargin 0.2 ;
+    pwa:p_epochsmsrvtt 50.0 ;
+    pwa:p_epochsyoucook2 100.0 ;
+    pwa:p_graphconvolutionlayers 2.0 ;
+    pwa:p_methodname "RoME" ;
+    pwa:p_minibatchsize 32.0 ;
+    pwa:p_outputdimensiongraph 1024.0 ;
+    pwa:p_trainingdata "Glove embeddings (size 300)" ;
+    pwa:p_videoexpertfeaturedimension 1024.0 .
+

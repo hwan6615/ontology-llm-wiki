@@ -1,0 +1,145 @@
+{
+ "proposed_method": {
+  "name": "VindLU",
+  "aliases": [
+   "VIdeo aND Language Understanding"
+  ]
+ },
+ "records": [
+  {
+   "kind": "method_definition",
+   "fields": {
+    "name": "VindLU",
+    "description": "A recipe for effective video-and-language pretraining using ViT-B/16 vision encoder, BERT-base text encoder, V2T-MF fusion, VTC+VTM+MLM objectives, trained on 25M corpus (C25M), with 4-frame pretraining and 32-frame inference on ActivityNet."
+   },
+   "evidence": "Abstract; Section 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "test",
+    "direction": "text-to-video",
+    "metric": "R@1=46.5%",
+    "pretraining_data": "C25M (25M)",
+    "frames_pretrain": "4",
+    "frames_inference": "12",
+    "model_size": "ViT-B/16"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "test",
+    "direction": "text-to-video",
+    "metric": "R@1=61.2%",
+    "pretraining_data": "C25M (25M)",
+    "frames_pretrain": "4",
+    "frames_inference": "12",
+    "model_size": "ViT-B/16"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet-Captions",
+    "split": "test",
+    "direction": "text-to-video",
+    "metric": "R@1=55.0%",
+    "pretraining_data": "C25M (25M)",
+    "frames_pretrain": "4",
+    "frames_inference": "32",
+    "model_size": "ViT-B/16"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "SSv2-Label",
+    "split": "test",
+    "direction": "text-to-video",
+    "metric": "R@1=53.0%",
+    "pretraining_data": "C17M (17M)",
+    "frames_pretrain": "4",
+    "frames_inference": "12"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "SSv2-Template",
+    "split": "test",
+    "direction": "text-to-video",
+    "metric": "R@1=83.3%",
+    "pretraining_data": "C17M (17M)",
+    "frames_pretrain": "4",
+    "frames_inference": "12"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "ActivityNet-QA",
+    "split": "test",
+    "direction": "text-to-video",
+    "metric": "Top-1_acc=44.7%",
+    "pretraining_data": "C25M (25M)",
+    "frames_inference": "32"
+   },
+   "evidence": "Table 6"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSRVTT-QA",
+    "split": "test",
+    "direction": "text-to-video",
+    "metric": "Top-1_acc=44.6%",
+    "pretraining_data": "C25M (25M)",
+    "frames_inference": "32"
+   },
+   "evidence": "Table 6"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSRVTT-MC",
+    "split": "test",
+    "direction": "text-to-video",
+    "metric": "Top-1_acc=95.5%",
+    "pretraining_data": "C25M (25M)",
+    "frames_inference": "32"
+   },
+   "evidence": "Table 6"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "TVQA",
+    "split": "test",
+    "direction": "text-to-video",
+    "metric": "Top-1_acc=79.0%",
+    "pretraining_data": "C25M (25M)",
+    "frames_inference": "32"
+   },
+   "evidence": "Table 6"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "Kinetics-400",
+    "split": "test",
+    "direction": "action_recognition",
+    "metric": "Top-1_acc=80.1%",
+    "architecture": "TimeSformer"
+   },
+   "evidence": "Table 7"
+  }
+ ]
+}

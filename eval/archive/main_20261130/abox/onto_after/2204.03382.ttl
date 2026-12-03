@@ -1,0 +1,148 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_220403382 a pwa:Paper ;
+    rdfs:label "Tencent Text-Video Retrieval: Hierarchical Cross-Modal Interactions with Multi-Level Representations" ;
+    pwa:proposes "Hierarchical Cross-Modal Interaction" ;
+    pwa:reports pwa:r220403382_0,
+        pwa:r220403382_1,
+        pwa:r220403382_2,
+        pwa:r220403382_3,
+        pwa:r220403382_4,
+        pwa:r220403382_5,
+        pwa:r220403382_6,
+        pwa:r220403382_7,
+        pwa:r220403382_8,
+        pwa:r220403382_9 .
+
+pwa:r220403382_0 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 1.0 ;
+    pwa:p_mnr 10.3 ;
+    pwa:p_modelvariant "Ours+B/16+DSL" ;
+    pwa:p_r1 55.0 ;
+    pwa:p_r10 86.8 ;
+    pwa:p_r5 80.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "standard full split" .
+
+pwa:r220403382_1 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 1.0 ;
+    pwa:p_mnr 7.7 ;
+    pwa:p_modelvariant "Ours+B/16+DSL" ;
+    pwa:p_r1 55.5 ;
+    pwa:p_r10 85.8 ;
+    pwa:p_r5 78.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "standard full split" .
+
+pwa:r220403382_2 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_medr 1.0 ;
+    pwa:p_mnr 7.8 ;
+    pwa:p_modelvariant "Ours+L/14+DSL" ;
+    pwa:p_r1 58.2 ;
+    pwa:p_r10 90.1 ;
+    pwa:p_r5 83.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "standard split" .
+
+pwa:r220403382_3 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_medr 1.0 ;
+    pwa:p_mnr 3.8 ;
+    pwa:p_modelvariant "Ours+L/14+DSL" ;
+    pwa:p_r1 69.1 ;
+    pwa:p_r10 95.0 ;
+    pwa:p_r5 91.5 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "standard split" .
+
+pwa:r220403382_4 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_medr 7.0 ;
+    pwa:p_mnr 56.4 ;
+    pwa:p_modelvariant "Ours+L/14+DSL" ;
+    pwa:p_r1 29.7 ;
+    pwa:p_r10 55.4 ;
+    pwa:p_r5 46.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "standard split" .
+
+pwa:r220403382_5 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_medr 7.0 ;
+    pwa:p_mnr 48.9 ;
+    pwa:p_modelvariant "Ours+L/14+DSL" ;
+    pwa:p_r1 30.1 ;
+    pwa:p_r10 55.7 ;
+    pwa:p_r5 47.5 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "standard split" .
+
+pwa:r220403382_6 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDemo" ;
+    pwa:p_medr 1.0 ;
+    pwa:p_mnr 11.1 ;
+    pwa:p_modelvariant "Ours+B/16+DSL" ;
+    pwa:p_r1 52.1 ;
+    pwa:p_r10 85.7 ;
+    pwa:p_r5 78.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "standard split (concatenated captions)" .
+
+pwa:r220403382_7 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDemo" ;
+    pwa:p_medr 1.0 ;
+    pwa:p_mnr 7.1 ;
+    pwa:p_modelvariant "Ours+B/16+DSL" ;
+    pwa:p_r1 54.8 ;
+    pwa:p_r10 87.2 ;
+    pwa:p_r5 79.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "standard split (concatenated captions)" .
+
+pwa:r220403382_8 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_medr 1.0 ;
+    pwa:p_mnr 4.0 ;
+    pwa:p_modelvariant "Ours+B/16+DSL" ;
+    pwa:p_r1 57.3 ;
+    pwa:p_r10 93.1 ;
+    pwa:p_r5 84.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "standard split (concatenated captions)" .
+
+pwa:r220403382_9 a pwa:Record,
+        pwa:k_resultrecord ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_medr 1.0 ;
+    pwa:p_mnr 3.4 ;
+    pwa:p_modelvariant "Ours+B/16+DSL" ;
+    pwa:p_r1 57.7 ;
+    pwa:p_r10 93.9 ;
+    pwa:p_r5 85.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "standard split (concatenated captions)" .
+

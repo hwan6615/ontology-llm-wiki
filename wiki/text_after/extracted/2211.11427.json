@@ -1,0 +1,256 @@
+{
+ "proposed_method": {
+  "name": "Expectation-Maximization Contrastive Learning",
+  "aliases": [
+   "EMCL"
+  ]
+ },
+ "entities": [
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper evaluates EMCL-Net on the MSR-VTT dataset using a 1k-A split (9,000 videos for training, 1,000 for testing).",
+     "evidence": "Table 1 caption and notes"
+    },
+    {
+     "text": "Results are reported for text-to-video retrieval directions on MSR-VTT.",
+     "evidence": "Table 1 rows for MSR-VTT"
+    },
+    {
+     "text": "The dataset is used for generalization analysis of EMCL equipped with strong contrastive learning baselines.",
+     "evidence": "Table 2 caption"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet Captions",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper evaluates EMCL-Net on the ActivityNet dataset using the 'vall' split (10,009 training, 4,917 testing).",
+     "evidence": "Table 1 caption"
+    },
+    {
+     "text": "Results are reported for both text-to-video and video-to-text retrieval directions on ActivityNet.",
+     "evidence": "Table 1 rows for ActivityNet"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper evaluates EMCL-Net on the LSMDC dataset using a split with 1,000 videos for testing.",
+     "evidence": "Table 1 caption"
+    },
+    {
+     "text": "Results are reported for both text-to-video and video-to-text retrieval directions on LSMDC.",
+     "evidence": "Table 1 rows for LSMDC"
+    }
+   ]
+  },
+  {
+   "name": "InfoNCE",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The compact, low-rank reconstructed features are used for contrastive learning using InfoNCE loss to bridge the modality gap.",
+     "evidence": "Proposed method section"
+    }
+   ]
+  },
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The experiments utilize CLIP (ViT-B/32) equipped with Temporal Transformer as the pre-trained Bi-Encoder.",
+     "evidence": "Notes - Implementation Details"
+    },
+    {
+     "text": "EMCL is incorporated into trained baselines including CLIP4Clip as an out-of-the-box inference module.",
+     "evidence": "Table 2 rows for CLIP4Clip"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/32",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The experiments utilize CLIP (ViT-B/32) equipped with Temporal Transformer as the pre-trained Bi-Encoder.",
+     "evidence": "Notes - Implementation Details"
+    }
+   ]
+  },
+  {
+   "name": "Temporal Transformer",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The experiments utilize CLIP (ViT-B/32) equipped with Temporal Transformer as the pre-trained Bi-Encoder.",
+     "evidence": "Notes - Implementation Details"
+    }
+   ]
+  },
+  {
+   "name": "Adam",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The Adam optimizer is used with a linear warmup.",
+     "evidence": "Notes - Implementation Details"
+    }
+   ]
+  },
+  {
+   "name": "MSRVTT-QA",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper evaluates EMCL on the MSRVTT-QA dataset for video question answering tasks.",
+     "evidence": "Table 6 caption"
+    },
+    {
+     "text": "Results are reported using the target vocabulary for the MSRVTT-QA dataset.",
+     "evidence": "Table 6 caption"
+    }
+   ]
+  },
+  {
+   "name": "PCA",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "PCA is compared as a baseline method with complexity O(D^3) in time and O(D^2) in space.",
+     "evidence": "Table 3"
+    }
+   ]
+  },
+  {
+   "name": "Transformer",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "A Transformer layer is compared as a baseline method with complexity O(B^2D) in time and O(D^2) in space.",
+     "evidence": "Table 3"
+    }
+   ]
+  },
+  {
+   "name": "Sparse Autoencoders",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Sparse Autoencoders are compared as a baseline method with complexity O(BDK) in time and O(DK) in space.",
+     "evidence": "Table 3"
+    }
+   ]
+  },
+  {
+   "name": "BLEU-4",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "BLEU-4 is used as a metric for video captioning tasks on the MSR-VTT dataset.",
+     "evidence": "Table 5"
+    }
+   ]
+  },
+  {
+   "name": "METEOR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "METEOR is used as a metric for video captioning tasks on the MSR-VTT dataset.",
+     "evidence": "Table 5"
+    }
+   ]
+  },
+  {
+   "name": "ROUGE-L",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "ROUGE-L is used as a metric for video captioning tasks on the MSR-VTT dataset.",
+     "evidence": "Table 5"
+    }
+   ]
+  },
+  {
+   "name": "CIDEr",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CIDEr is used as a metric for video captioning tasks on the MSR-VTT dataset.",
+     "evidence": "Table 5"
+    }
+   ]
+  },
+  {
+   "name": "Accuracy",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Accuracy is used as a metric for video question answering tasks on the MSRVTT-QA dataset.",
+     "evidence": "Table 6"
+    }
+   ]
+  },
+  {
+   "name": "ViT",
+   "type": "model",
+   "aliases": [
+    "Vision Transformer"
+   ],
+   "facts": [
+    {
+     "text": "EMCL is integrated as a plug-and-play module that can be used with ViT encoders.",
+     "evidence": "Proposed method - Integration section"
+    }
+   ]
+  },
+  {
+   "name": "Gaussian kernel",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The kernel function used in the Maximum Probability Projection is a Gaussian kernel similar to an attention model.",
+     "evidence": "Proposed method - How it works section"
+    }
+   ]
+  },
+  {
+   "name": "Expectation-Maximization",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method reformulates contrastive learning into an expectation-maximization iteration manner.",
+     "evidence": "Proposed method - Summary section"
+    }
+   ]
+  }
+ ]
+}

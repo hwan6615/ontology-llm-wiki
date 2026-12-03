@@ -1,0 +1,24 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_230917093 a pwa:Paper ;
+    rdfs:label "Prototype-based Aleatoric Uncertainty Quantification for Cross-modal Retrieval" ;
+    pwa:proposes "Prototype-based Aleatoric Uncertainty Quantification" ;
+    pwa:reports pwa:r230917093_0 .
+
+pwa:r230917093_0 a pwa:Record,
+        pwa:k_fact ;
+    pwa:evidence "Section 4.2" ;
+    pwa:p_backbone "CLIP ViT-B/32" ;
+    pwa:p_epochsmsrvtt 5.0 ;
+    pwa:p_featurespacedimension 512.0 ;
+    pwa:p_learningrateotherlayers "1e-4 (video-text)" ;
+    pwa:p_learningratevisualtextualencoder "1e-7 (video-text) or 1e-5 (image-text)" ;
+    pwa:p_method "PAU" ;
+    pwa:p_optimizer "Adam (video-text) or AdamW (image-text)" ;
+    pwa:p_prototypenumberk 8.0 ;
+    pwa:p_trainingepochsdidemo 20.0 ;
+    pwa:p_trainingepochsmscoco 5.0 ;
+    pwa:p_trainingepochsmsvd 3.0 .
+

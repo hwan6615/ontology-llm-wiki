@@ -1,0 +1,187 @@
+{
+ "proposed_method": {
+  "name": "UCoFiA",
+  "aliases": [
+   "Unified Coarse-to-fine Alignment"
+  ]
+ },
+ "records": [
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1kA test set",
+    "retrieval_direction": "text-to-video",
+    "backbone": "CLIP ViT-B/32",
+    "R@1": "49.4",
+    "R@5": "72.1",
+    "MnR": "12.9"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1kA test set",
+    "retrieval_direction": "text-to-video",
+    "backbone": "CLIP ViT-B/32",
+    "R@10": "83.5",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1kA test set",
+    "retrieval_direction": "video-to-text",
+    "backbone": "CLIP ViT-B/32",
+    "R@1": "47.1",
+    "R@5": "74.3",
+    "MnR": "11.4"
+   },
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "1kA test set",
+    "retrieval_direction": "video-to-text",
+    "backbone": "CLIP ViT-16",
+    "R@1": "49.1",
+    "R@5": "77.0",
+    "MnR": "11.2"
+   },
+   "evidence": "Table 8"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "val1",
+    "retrieval_direction": "text-to-video",
+    "backbone": "CLIP ViT-B/32",
+    "R@1": "45.7",
+    "R@5": "76.0",
+    "MnR": "6.6"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "val1",
+    "retrieval_direction": "text-to-video",
+    "backbone": "CLIP ViT-B/32",
+    "R@10": "86.6",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "val1",
+    "retrieval_direction": "video-to-text",
+    "backbone": "CLIP ViT-B/32",
+    "R@1": "46.3",
+    "R@5": "76.5",
+    "MnR": "6.7"
+   },
+   "evidence": "Table 9"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "test set",
+    "retrieval_direction": "text-to-video",
+    "backbone": "CLIP ViT-B/32",
+    "R@1": "46.5",
+    "R@5": "74.8",
+    "MnR": "13.4"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "test set",
+    "retrieval_direction": "text-to-video",
+    "backbone": "CLIP ViT-B/32",
+    "R@10": "84.4",
+    "MdR": "2.0"
+   },
+   "evidence": "Table 10"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "test set",
+    "retrieval_direction": "video-to-text",
+    "backbone": "CLIP ViT-B/32",
+    "R@1": "46.0",
+    "R@5": "71.9",
+    "MnR": "12.1"
+   },
+   "evidence": "Table 10"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "test set",
+    "retrieval_direction": "text-to-video",
+    "backbone": "CLIP ViT-B/32",
+    "R@1": "47.4",
+    "R@5": "77.6",
+    "MnR": "9.6"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "VATEX",
+    "split": "test set",
+    "retrieval_direction": "text-to-video",
+    "backbone": "CLIP ViT-B/32",
+    "R@1": "61.1",
+    "R@5": "90.5",
+    "MnR": "3.4"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "test set",
+    "retrieval_direction": "text-to-video",
+    "backbone": "CLIP ViT-B/32",
+    "R@10": "76.1",
+    "MdR": "9.8"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "VATEX",
+    "split": "test set",
+    "retrieval_direction": "text-to-video",
+    "backbone": "CLIP ViT-B/32",
+    "R@10": "89.2",
+    "MdR": "3.9"
+   },
+   "evidence": "Table 1"
+  }
+ ]
+}

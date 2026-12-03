@@ -1,0 +1,336 @@
+{
+ "proposed_method": {
+  "name": "Masked Contrastive Pre-Training",
+  "aliases": [
+   "MAC"
+  ]
+ },
+ "records": [
+  {
+   "kind": "method_proposal",
+   "fields": {
+    "framework_name": "Masked Contrastive Video-language Pretraining",
+    "short_name": "MAC",
+    "goal": "reduce video representation's spatial and temporal redundancy",
+    "mechanism": "mask sampling mechanism",
+    "paradigm": "masked-then-alignment",
+    "efficiency_gain": "60% FLOPs reduction",
+    "speed_gain": "3x acceleration",
+    "performance": "SOTA on MSR-VTT, DiDeMo, ActivityNet"
+   },
+   "evidence": "Abstract"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "9K training / 1k testing",
+    "retrieval_direction": "text-to-video",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@1",
+    "value": "38.9"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "9K training / 1k testing",
+    "retrieval_direction": "text-to-video",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@5",
+    "value": "63.1"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "9K training / 1k testing",
+    "retrieval_direction": "text-to-video",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@10",
+    "value": "73.9"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "all captions concatenated for paragraph-to-video retrieval",
+    "retrieval_direction": "text-to-video",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4 (or 8 for comparison)",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@1",
+    "value": "36.7"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "all captions concatenated for paragraph-to-video retrieval",
+    "retrieval_direction": "text-to-video",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4 (or 8 for comparison)",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@5",
+    "value": "64.5"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "split": "all captions concatenated for paragraph-to-video retrieval",
+    "retrieval_direction": "text-to-video",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4 (or 8 for comparison)",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@10",
+    "value": "75.3"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "all captions concatenated for paragraph-to-video retrieval",
+    "retrieval_direction": "text-to-video",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4 (or 8 for comparison)",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@1",
+    "value": "30.6"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "all captions concatenated for paragraph-to-video retrieval",
+    "retrieval_direction": "text-to-video",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4 (or 8 for comparison)",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@5",
+    "value": "60.5"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "all captions concatenated for paragraph-to-video retrieval",
+    "retrieval_direction": "text-to-video",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4 (or 8 for comparison)",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@10",
+    "value": "74.7"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "1200 training / 100 validation / 670 testing",
+    "retrieval_direction": "text-to-video",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4 (or 8 for comparison)",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@1",
+    "value": "36.9"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "1200 training / 100 validation / 670 testing",
+    "retrieval_direction": "text-to-video",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4 (or 8 for comparison)",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@5",
+    "value": "65.1"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "1200 training / 100 validation / 670 testing",
+    "retrieval_direction": "text-to-video",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4 (or 8 for comparison)",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@10",
+    "value": "75.7"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "Flickr30k",
+    "split": "29k training / 1k validation / 1k testing",
+    "retrieval_direction": "text-to-image",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4 (image treated as single frame)",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@1",
+    "value": "38.9"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "Flickr30k",
+    "split": "29k training / 1k validation / 1k testing",
+    "retrieval_direction": "text-to-image",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4 (image treated as single frame)",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@5",
+    "value": "63.1"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "dataset_result",
+   "fields": {
+    "dataset": "Flickr30k",
+    "split": "29k training / 1k validation / 1k testing",
+    "retrieval_direction": "text-to-image",
+    "pre_training_dataset": "CC3M, WebVid-2M",
+    "pre_training_pairs": "5.5M image-text + 2.5M video-text",
+    "pre_training_frames": "4 (image treated as single frame)",
+    "masking_ratio_video": "60%",
+    "masking_ratio_text": "15%",
+    "metric": "R@10",
+    "value": "73.9"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "method_component",
+   "fields": {
+    "component_name": "Dual Masking Mechanism",
+    "description": "spatio-temporal sparse sampling for video and text masking",
+    "video_masking_ratio": "60%",
+    "text_masking_ratio": "15%",
+    "video_strategy": "random masking",
+    "text_strategy": "whole word replacement with [MASK]"
+   },
+   "evidence": "Section 3.1"
+  },
+  {
+   "kind": "method_component",
+   "fields": {
+    "component_name": "Dual-stream Encoder",
+    "description": "independent video encoder and text encoder",
+    "video_encoder_architecture": "transformer-based with divided space-time self-attention",
+    "text_encoder_architecture": "DistilBERT",
+    "feature_space_dimension": "256"
+   },
+   "evidence": "Section 3.2"
+  },
+  {
+   "kind": "method_component",
+   "fields": {
+    "component_name": "Contrastive Objective",
+    "description": "infoNCE loss on [CLS] embeddings",
+    "objective": "pull paired video-text together and push unpaired apart",
+    "temperature_hyperparameter": "tau"
+   },
+   "evidence": "Section 3.3"
+  },
+  {
+   "kind": "experiment_result",
+   "fields": {
+    "experiment_type": "pretext_task_comparison",
+    "task_VTC": "R@1=36.4",
+    "task_VTC+MVM": "R@1=34.4",
+    "task_VTC+MLM": "R@1=32.1",
+    "task_VTC+LM": "R@1=27.2"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "experiment_result",
+   "fields": {
+    "experiment_type": "masking_strategy_comparison",
+    "strategy_w/o_masking": "R@1=34.0",
+    "strategy_tube_masking": "R@1=35.7",
+    "strategy_random_masking": "R@1=36.4"
+   },
+   "evidence": "Table 6"
+  },
+  {
+   "kind": "experiment_result",
+   "fields": {
+    "experiment_type": "masking_ratio_modality_comparison",
+    "video_masked_text_unmasked": "R@1=35.8",
+    "video_unmasked_text_masked": "R@1=35.6",
+    "both_modalities_masked": "R@1=36.4"
+   },
+   "evidence": "Table 7"
+  },
+  {
+   "kind": "resource_efficiency",
+   "fields": {
+    "metric": "FLOPs_reduction",
+    "value": "60%"
+   },
+   "evidence": "Section 5.1"
+  }
+ ]
+}

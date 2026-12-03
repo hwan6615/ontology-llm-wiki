@@ -1,0 +1,160 @@
+{
+ "proposed_method": {
+  "name": "Hierarchical Cross-Modal Interaction",
+  "aliases": [
+   "HCMI"
+  ]
+ },
+ "records": [
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "standard full split",
+    "retrieval_direction": "text-to-video",
+    "model_variant": "Ours+B/16+DSL",
+    "metric_R@1": "55.0",
+    "metric_R@5": "80.4",
+    "metric_R@10": "86.8",
+    "metric_MdR": "1.0",
+    "metric_MnR": "10.3"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "split": "standard full split",
+    "retrieval_direction": "video-to-text",
+    "model_variant": "Ours+B/16+DSL",
+    "metric_R@1": "55.5",
+    "metric_R@5": "78.4",
+    "metric_R@10": "85.8",
+    "metric_MdR": "1.0",
+    "metric_MnR": "7.7"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "standard split",
+    "retrieval_direction": "text-to-video",
+    "model_variant": "Ours+L/14+DSL",
+    "metric_R@1": "58.2",
+    "metric_R@5": "83.5",
+    "metric_R@10": "90.1",
+    "metric_MdR": "1.0",
+    "metric_MnR": "7.8"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "MSVD",
+    "split": "standard split",
+    "retrieval_direction": "video-to-text",
+    "model_variant": "Ours+L/14+DSL",
+    "metric_R@1": "69.1",
+    "metric_R@5": "91.5",
+    "metric_R@10": "95.0",
+    "metric_MdR": "1.0",
+    "metric_MnR": "3.8"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "LSMDC",
+    "split": "standard split",
+    "retrieval_direction": "text-to-video",
+    "model_variant": "Ours+L/14+DSL",
+    "metric_R@1": "29.7",
+    "metric_R@5": "46.4",
+    "metric_R@10": "55.4",
+    "metric_MdR": "7.0",
+    "metric_MnR": "56.4"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "LSMDC",
+    "split": "standard split",
+    "retrieval_direction": "video-to-text",
+    "model_variant": "Ours+L/14+DSL",
+    "metric_R@1": "30.1",
+    "metric_R@5": "47.5",
+    "metric_R@10": "55.7",
+    "metric_MdR": "7.0",
+    "metric_MnR": "48.9"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDemo",
+    "split": "standard split (concatenated captions)",
+    "retrieval_direction": "text-to-video",
+    "model_variant": "Ours+B/16+DSL",
+    "metric_R@1": "52.1",
+    "metric_R@5": "78.2",
+    "metric_R@10": "85.7",
+    "metric_MdR": "1.0",
+    "metric_MnR": "11.1"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "DiDemo",
+    "split": "standard split (concatenated captions)",
+    "retrieval_direction": "video-to-text",
+    "model_variant": "Ours+B/16+DSL",
+    "metric_R@1": "54.8",
+    "metric_R@5": "79.9",
+    "metric_R@10": "87.2",
+    "metric_MdR": "1.0",
+    "metric_MnR": "7.1"
+   },
+   "evidence": "Table 5"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "standard split (concatenated captions)",
+    "retrieval_direction": "text-to-video",
+    "model_variant": "Ours+B/16+DSL",
+    "metric_R@1": "57.3",
+    "metric_R@5": "84.8",
+    "metric_R@10": "93.1",
+    "metric_MdR": "1.0",
+    "metric_MnR": "4.0"
+   },
+   "evidence": "Table 6"
+  },
+  {
+   "kind": "result_record",
+   "fields": {
+    "dataset": "ActivityNet",
+    "split": "standard split (concatenated captions)",
+    "retrieval_direction": "video-to-text",
+    "model_variant": "Ours+B/16+DSL",
+    "metric_R@1": "57.7",
+    "metric_R@5": "85.7",
+    "metric_R@10": "93.9",
+    "metric_MdR": "1.0",
+    "metric_MnR": "3.4"
+   },
+   "evidence": "Table 6"
+  }
+ ]
+}

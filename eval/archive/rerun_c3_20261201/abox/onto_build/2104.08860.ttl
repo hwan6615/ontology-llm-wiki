@@ -1,0 +1,676 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_210408860 a pwa:Paper ;
+    rdfs:label "CLIP4Clip: An Empirical Study of CLIP for End to End Video Clip Retrieval" ;
+    pwa:proposes "CLIP4Clip" ;
+    pwa:reports pwa:r210408860_0,
+        pwa:r210408860_1,
+        pwa:r210408860_10,
+        pwa:r210408860_11,
+        pwa:r210408860_12,
+        pwa:r210408860_13,
+        pwa:r210408860_14,
+        pwa:r210408860_15,
+        pwa:r210408860_16,
+        pwa:r210408860_17,
+        pwa:r210408860_18,
+        pwa:r210408860_19,
+        pwa:r210408860_2,
+        pwa:r210408860_20,
+        pwa:r210408860_21,
+        pwa:r210408860_22,
+        pwa:r210408860_23,
+        pwa:r210408860_24,
+        pwa:r210408860_25,
+        pwa:r210408860_26,
+        pwa:r210408860_27,
+        pwa:r210408860_28,
+        pwa:r210408860_29,
+        pwa:r210408860_3,
+        pwa:r210408860_30,
+        pwa:r210408860_31,
+        pwa:r210408860_32,
+        pwa:r210408860_33,
+        pwa:r210408860_34,
+        pwa:r210408860_35,
+        pwa:r210408860_36,
+        pwa:r210408860_37,
+        pwa:r210408860_38,
+        pwa:r210408860_39,
+        pwa:r210408860_4,
+        pwa:r210408860_40,
+        pwa:r210408860_41,
+        pwa:r210408860_42,
+        pwa:r210408860_43,
+        pwa:r210408860_5,
+        pwa:r210408860_6,
+        pwa:r210408860_7,
+        pwa:r210408860_8,
+        pwa:r210408860_9 .
+
+pwa:r210408860_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1(a)" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-meanP" ;
+    pwa:p_mnr 15.7 ;
+    pwa:p_r1 42.1 ;
+    pwa:p_r10 81.4 ;
+    pwa:p_r5 71.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "Training-7K" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1(b)" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-meanP" ;
+    pwa:p_mnr 16.2 ;
+    pwa:p_r1 43.1 ;
+    pwa:p_r10 80.8 ;
+    pwa:p_r5 70.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "Training-9K" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqTransf" ;
+    pwa:p_mnr 10.3 ;
+    pwa:p_r1 45.2 ;
+    pwa:p_r10 84.3 ;
+    pwa:p_r5 75.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_11 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-tightTransf" ;
+    pwa:p_mnr 13.3 ;
+    pwa:p_r1 40.0 ;
+    pwa:p_r10 82.1 ;
+    pwa:p_r5 71.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_12 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 13.0 ;
+    pwa:p_method "(Ours)-meanP" ;
+    pwa:p_mnr 65.3 ;
+    pwa:p_r1 20.7 ;
+    pwa:p_r10 47.2 ;
+    pwa:p_r5 38.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+L" .
+
+pwa:r210408860_13 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 11.0 ;
+    pwa:p_method "(Ours)-seqLSTM" ;
+    pwa:p_mnr 58.0 ;
+    pwa:p_r1 21.6 ;
+    pwa:p_r10 49.8 ;
+    pwa:p_r5 41.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+L" .
+
+pwa:r210408860_14 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 11.0 ;
+    pwa:p_method "(Ours)-seqTransf" ;
+    pwa:p_mnr 61.0 ;
+    pwa:p_r1 22.6 ;
+    pwa:p_r10 49.1 ;
+    pwa:p_r5 41.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+L" .
+
+pwa:r210408860_15 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 13.0 ;
+    pwa:p_method "(Ours)-tightTransf" ;
+    pwa:p_mnr 61.6 ;
+    pwa:p_r1 18.9 ;
+    pwa:p_r10 46.7 ;
+    pwa:p_r5 37.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+L" .
+
+pwa:r210408860_16 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-meanP" ;
+    pwa:p_mnr 7.4 ;
+    pwa:p_r1 40.5 ;
+    pwa:p_r5 72.4 ;
+    pwa:p_r50 98.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+A" .
+
+pwa:r210408860_17 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqLSTM" ;
+    pwa:p_mnr 7.3 ;
+    pwa:p_r1 40.1 ;
+    pwa:p_r5 72.2 ;
+    pwa:p_r50 98.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+A" .
+
+pwa:r210408860_18 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqTransf" ;
+    pwa:p_mnr 7.5 ;
+    pwa:p_r1 40.5 ;
+    pwa:p_r5 72.4 ;
+    pwa:p_r50 98.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+A" .
+
+pwa:r210408860_19 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 6.0 ;
+    pwa:p_method "(Ours)-tightTransf" ;
+    pwa:p_mnr 17.3 ;
+    pwa:p_r1 19.5 ;
+    pwa:p_r5 47.6 ;
+    pwa:p_r50 93.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+A" .
+
+pwa:r210408860_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1(a)" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqLSTM" ;
+    pwa:p_mnr 16.6 ;
+    pwa:p_r1 41.7 ;
+    pwa:p_r10 78.7 ;
+    pwa:p_r5 68.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "Training-7K" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_20 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-meanP" ;
+    pwa:p_mnr 17.5 ;
+    pwa:p_r1 43.4 ;
+    pwa:p_r10 80.6 ;
+    pwa:p_r5 70.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+D" .
+
+pwa:r210408860_21 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqLSTM" ;
+    pwa:p_mnr 17.5 ;
+    pwa:p_r1 43.4 ;
+    pwa:p_r10 80.2 ;
+    pwa:p_r5 69.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+D" .
+
+pwa:r210408860_22 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqTransf" ;
+    pwa:p_mnr 18.9 ;
+    pwa:p_r1 42.8 ;
+    pwa:p_r10 79.2 ;
+    pwa:p_r5 68.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+D" .
+
+pwa:r210408860_23 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 5.0 ;
+    pwa:p_method "(Ours)-tightTransf" ;
+    pwa:p_mnr 27.3 ;
+    pwa:p_r1 25.8 ;
+    pwa:p_r10 66.3 ;
+    pwa:p_r5 52.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+D" .
+
+pwa:r210408860_24 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-meanP" ;
+    pwa:p_mnr 16.2 ;
+    pwa:p_r1 43.1 ;
+    pwa:p_r10 80.8 ;
+    pwa:p_r5 70.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_25 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqLSTM" ;
+    pwa:p_mnr 12.3 ;
+    pwa:p_r1 42.8 ;
+    pwa:p_r10 80.4 ;
+    pwa:p_r5 71.0 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_26 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqTransf" ;
+    pwa:p_mnr 11.6 ;
+    pwa:p_r1 42.7 ;
+    pwa:p_r10 80.6 ;
+    pwa:p_r5 70.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_27 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-tightTransf" ;
+    pwa:p_mnr 13.6 ;
+    pwa:p_r1 40.6 ;
+    pwa:p_r10 79.5 ;
+    pwa:p_r5 69.5 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_28 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_method "(Ours)-meanP" ;
+    pwa:p_mnr 7.6 ;
+    pwa:p_r1 56.6 ;
+    pwa:p_r10 84.3 ;
+    pwa:p_r5 79.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_29 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_method "(Ours)-seqLSTM" ;
+    pwa:p_mnr 14.7 ;
+    pwa:p_r1 52.5 ;
+    pwa:p_r10 78.1 ;
+    pwa:p_r5 74.0 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1(b)" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqLSTM" ;
+    pwa:p_mnr 16.7 ;
+    pwa:p_r1 42.5 ;
+    pwa:p_r10 80.7 ;
+    pwa:p_r5 70.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "Training-9K" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_30 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_method "(Ours)-seqTransf" ;
+    pwa:p_mnr 4.3 ;
+    pwa:p_r1 62.0 ;
+    pwa:p_r10 92.6 ;
+    pwa:p_r5 87.3 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_31 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_method "(Ours)-tightTransf" ;
+    pwa:p_mnr 6.0 ;
+    pwa:p_r1 54.3 ;
+    pwa:p_r10 91.0 ;
+    pwa:p_r5 85.3 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_32 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 13.0 ;
+    pwa:p_method "(Ours)-meanP" ;
+    pwa:p_mnr 56.7 ;
+    pwa:p_r1 20.6 ;
+    pwa:p_r10 47.5 ;
+    pwa:p_r5 39.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+L" .
+
+pwa:r210408860_33 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 11.0 ;
+    pwa:p_method "(Ours)-seqLSTM" ;
+    pwa:p_mnr 53.9 ;
+    pwa:p_r1 20.9 ;
+    pwa:p_r10 49.1 ;
+    pwa:p_r5 40.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+L" .
+
+pwa:r210408860_34 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 12.0 ;
+    pwa:p_method "(Ours)-seqTransf" ;
+    pwa:p_mnr 54.2 ;
+    pwa:p_r1 20.8 ;
+    pwa:p_r10 48.6 ;
+    pwa:p_r5 39.0 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+L" .
+
+pwa:r210408860_35 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A3" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 15.0 ;
+    pwa:p_method "(Ours)-tightTransf" ;
+    pwa:p_mnr 65.3 ;
+    pwa:p_r1 17.4 ;
+    pwa:p_r10 45.0 ;
+    pwa:p_r5 36.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+L" .
+
+pwa:r210408860_36 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A4" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-meanP" ;
+    pwa:p_mnr 6.6 ;
+    pwa:p_r1 42.5 ;
+    pwa:p_r10 85.8 ;
+    pwa:p_r5 74.1 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+A" .
+
+pwa:r210408860_37 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A4" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqLSTM" ;
+    pwa:p_mnr 6.7 ;
+    pwa:p_r1 42.6 ;
+    pwa:p_r10 85.6 ;
+    pwa:p_r5 73.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+A" .
+
+pwa:r210408860_38 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A4" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqTransf" ;
+    pwa:p_mnr 6.7 ;
+    pwa:p_r1 41.4 ;
+    pwa:p_r10 85.3 ;
+    pwa:p_r5 73.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+A" .
+
+pwa:r210408860_39 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A4" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 6.0 ;
+    pwa:p_method "(Ours)-tightTransf" ;
+    pwa:p_mnr 16.3 ;
+    pwa:p_r1 18.9 ;
+    pwa:p_r10 65.8 ;
+    pwa:p_r5 49.6 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+A" .
+
+pwa:r210408860_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1(a)" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqTransf" ;
+    pwa:p_mnr 16.2 ;
+    pwa:p_r1 42.0 ;
+    pwa:p_r10 78.7 ;
+    pwa:p_r5 68.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "Training-7K" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_40 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-meanP" ;
+    pwa:p_mnr 11.6 ;
+    pwa:p_r1 42.5 ;
+    pwa:p_r10 80.2 ;
+    pwa:p_r5 70.6 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+D" .
+
+pwa:r210408860_41 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqLSTM" ;
+    pwa:p_mnr 11.8 ;
+    pwa:p_r1 42.4 ;
+    pwa:p_r10 79.2 ;
+    pwa:p_r5 69.2 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+D" .
+
+pwa:r210408860_42 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqTransf" ;
+    pwa:p_mnr 12.4 ;
+    pwa:p_r1 41.4 ;
+    pwa:p_r10 79.1 ;
+    pwa:p_r5 68.2 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+D" .
+
+pwa:r210408860_43 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table A5" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 5.0 ;
+    pwa:p_method "(Ours)-tightTransf" ;
+    pwa:p_mnr 22.4 ;
+    pwa:p_r1 21.5 ;
+    pwa:p_r10 64.8 ;
+    pwa:p_r5 51.1 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "W+D" .
+
+pwa:r210408860_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1(b)" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqTransf" ;
+    pwa:p_mnr 15.3 ;
+    pwa:p_r1 44.5 ;
+    pwa:p_r10 81.6 ;
+    pwa:p_r5 71.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "Training-9K" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1(a)" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-tightTransf" ;
+    pwa:p_mnr 17.2 ;
+    pwa:p_r1 37.8 ;
+    pwa:p_r10 78.4 ;
+    pwa:p_r5 68.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "Training-7K" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1(b)" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-tightTransf" ;
+    pwa:p_mnr 13.4 ;
+    pwa:p_r1 40.2 ;
+    pwa:p_r10 80.5 ;
+    pwa:p_r5 71.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "Training-9K" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-meanP" ;
+    pwa:p_mnr 10.0 ;
+    pwa:p_r1 46.2 ;
+    pwa:p_r10 84.6 ;
+    pwa:p_r5 76.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+M" .
+
+pwa:r210408860_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_e2e "true" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_method "(Ours)-seqLSTM" ;
+    pwa:p_mnr 10.2 ;
+    pwa:p_r1 46.2 ;
+    pwa:p_r10 84.5 ;
+    pwa:p_r5 75.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "W+M" .
+

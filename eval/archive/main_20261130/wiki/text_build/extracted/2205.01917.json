@@ -1,0 +1,269 @@
+{
+ "proposed_method": {
+  "name": "Contrastive Captioners",
+  "aliases": [
+   "CoCa"
+  ]
+ },
+ "entities": [
+  {
+   "name": "Vision Transformer",
+   "type": "model",
+   "aliases": [
+    "ViT"
+   ],
+   "facts": [
+    {
+     "text": "CoCa utilizes a modified encoder-decoder architecture where the image encoder defaults to Vision Transformer.",
+     "evidence": "Section 3.2 (implied by 'default Vision Transformer' in text and Table 1 context)"
+    },
+    {
+     "text": "The largest CoCa model uses a ViT-giant setup with 1B parameters in the image encoder.",
+     "evidence": "Table 1"
+    }
+   ]
+  },
+  {
+   "name": "JFT-3B",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa is pretrained from scratch on JFT-3B (with label names as paired texts).",
+     "evidence": "Section 4.1"
+    },
+    {
+     "text": "The pretraining treats all labels simply as text when using JFT-3B.",
+     "evidence": "Section 4.1"
+    }
+   ]
+  },
+  {
+   "name": "ALIGN",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa is pretrained on ALIGN datasets alongside JFT-3B.",
+     "evidence": "Section 4.1"
+    }
+   ]
+  },
+  {
+   "name": "Flickr30K",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa variants are evaluated on Flickr30K (1K test set) for zero-shot image-text retrieval.",
+     "evidence": "Table 3"
+    }
+   ]
+  },
+  {
+   "name": "MSCOCO",
+   "type": "dataset",
+   "aliases": [
+    "COCO",
+    "MSCoCo"
+   ],
+   "facts": [
+    {
+     "text": "CoCa variants are evaluated on MSCOCO (5K test set) for zero-shot image-text retrieval.",
+     "evidence": "Table 3"
+    },
+    {
+     "text": "CoCa is evaluated on MSCOCO (Karpathy-test) for image captioning metrics B@4 and CIDEr.",
+     "evidence": "Table 7"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa (subset) is evaluated on MSR-VTT Full for zero-shot video-text retrieval.",
+     "evidence": "Table 5"
+    }
+   ]
+  },
+  {
+   "name": "VQA",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa is evaluated on VQA (test-dev) for multimodal understanding.",
+     "evidence": "Table 6"
+    }
+   ]
+  },
+  {
+   "name": "SNLI-VE",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa is evaluated on SNLI-VE (test-std) for multimodal understanding.",
+     "evidence": "Table 6"
+    }
+   ]
+  },
+  {
+   "name": "NLVR2",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa is evaluated on NLVR2 (dev) and NLVR2 (test-p) for multimodal understanding.",
+     "evidence": "Table 6"
+    }
+   ]
+  },
+  {
+   "name": "NoCaps",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa is evaluated on NoCaps (Validation) and NoCaps (Test) for image captioning CIDEr metrics.",
+     "evidence": "Table 7"
+    }
+   ]
+  },
+  {
+   "name": "ImageNet",
+   "type": "dataset",
+   "aliases": [
+    "ImageNet-21k"
+   ],
+   "facts": [
+    {
+     "text": "CoCa (frozen) and CoCa (finetuned) are evaluated on ImageNet for visual recognition tasks.",
+     "evidence": "Table 2"
+    },
+    {
+     "text": "CoCa variants are evaluated on ImageNet-A, ImageNet-R, ImageNet-V2, and ImageNet-Sketch for zero-shot image classification.",
+     "evidence": "Table 4"
+    }
+   ]
+  },
+  {
+   "name": "Kinetics-400",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa (frozen) and CoCa (finetuned) are evaluated on Kinetics-400 for visual recognition tasks.",
+     "evidence": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "Kinetics-600",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa (frozen) and CoCa (finetuned) are evaluated on Kinetics-600 for visual recognition tasks.",
+     "evidence": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "Kinetics-700",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa (frozen) and CoCa (finetuned) are evaluated on Kinetics-700 for visual recognition tasks.",
+     "evidence": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "Moments-in-Time",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa (frozen) and CoCa (finetuned) are evaluated on Moments-in-Time for visual recognition tasks.",
+     "evidence": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "ObjectNet",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa variants are evaluated on ObjectNet for zero-shot image classification.",
+     "evidence": "Table 4"
+    }
+   ]
+  },
+  {
+   "name": "Contrastive loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa is pretrained using a weighted sum of contrastive loss and captioning loss.",
+     "evidence": "Section 3.1 (implied by formula L_CoCa)"
+    },
+    {
+     "text": "The default weight for contrastive loss ($\\lambda_{{Con}}$) is 1.0.",
+     "evidence": "Section 4.1"
+    }
+   ]
+  },
+  {
+   "name": "Captioning loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa is pretrained using a weighted sum of contrastive loss and captioning loss.",
+     "evidence": "Section 3.1 (implied by formula L_CoCa)"
+    },
+    {
+     "text": "The default weight for captioning loss ($\\lambda_{{Cap}}$) is 2.0.",
+     "evidence": "Section 4.1"
+    }
+   ]
+  },
+  {
+   "name": "Cross-attention",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa omits cross-attention in the first half of the decoder layers ($n_{uni}$) to encode unimodal text representations.",
+     "evidence": "Section 3.2"
+    },
+    {
+     "text": "The remaining decoder layers ($n_{multi}$) cascade and cross-attend to the image encoder for multimodal representations.",
+     "evidence": "Section 3.2"
+    }
+   ]
+  },
+  {
+   "name": "Attentional pooling",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CoCa adopts task-specific attentional pooling to customize visual representations for global vs. fine-grained features.",
+     "evidence": "Section 3.2"
+    },
+    {
+     "text": "Attentional poolers use $n_{query}=256$ for generative loss and $n_{query}=1$ for contrastive loss during pretraining.",
+     "evidence": "Section 3.2"
+    }
+   ]
+  }
+ ]
+}

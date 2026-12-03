@@ -1,0 +1,288 @@
+{
+ "proposed_method": {
+  "name": "Lightweight Attentional Feature Fusion",
+  "aliases": [
+   "LAFF",
+   "Attention-free",
+   "LAFF-ml"
+  ]
+ },
+ "entities": [
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper uses the MV-test3k split (6,513 train / 497 val / 2,990 test) for evaluation.",
+     "evidence": "Table 4"
+    },
+    {
+     "text": "LAFF achieves an mAP of 0.358 on the MV-test3k split using all features (bow, w2v, gru, clip, bert).",
+     "evidence": "Table 4"
+    },
+    {
+     "text": "The paper also reports results on the MV-test1k split (9k train / 1k test) with an mAP of 0.358.",
+     "evidence": "Table 7"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "LAFF is evaluated on the official MSVD split.",
+     "evidence": "Table 7"
+    },
+    {
+     "text": "The method achieves an mAP of 0.358 on MSVD using all features (clip-ft, bow, w2v, gru).",
+     "evidence": "Table 7"
+    }
+   ]
+  },
+  {
+   "name": "TGIF",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "LAFF is evaluated on the official TGIF split.",
+     "evidence": "Table 7"
+    },
+    {
+     "text": "The method achieves an mAP of 0.358 on TGIF using all features (clip-ft, bow, w2v, gru).",
+     "evidence": "Table 7"
+    }
+   ]
+  },
+  {
+   "name": "VATEX",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "LAFF is evaluated on the split used in HGR [10].",
+     "evidence": "Table 7"
+    },
+    {
+     "text": "The method achieves an mAP of 0.358 on VATEX using all features (clip-ft, bow, w2v, gru).",
+     "evidence": "Table 7"
+    }
+   ]
+  },
+  {
+   "name": "TRECVID AVS 2016-2020",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "LAFF is evaluated on IACC.3 (TV16/TV17/TV18) and V3C1 (TV19/TV20).",
+     "evidence": "Table 8"
+    },
+    {
+     "text": "The method achieves a mean infAP of 0.218 on TRECVID AVS datasets.",
+     "evidence": "Table 8"
+    }
+   ]
+  },
+  {
+   "name": "Multi-head Self-Attention",
+   "type": "method",
+   "aliases": [
+    "MHSA"
+   ],
+   "facts": [
+    {
+     "text": "LAFF is proposed as an alternative to computationally heavy Multi-head Self-Attention (MHSA).",
+     "evidence": "Summary"
+    },
+    {
+     "text": "The paper notes that MHSA tends to over-emphasize related yet weak features due to its group effect.",
+     "evidence": "Notes"
+    },
+    {
+     "text": "LAFF has fewer trainable parameters than Multi-head Self-Attention (MHSA).",
+     "evidence": "Notes"
+    }
+   ]
+  },
+  {
+   "name": "Cosine similarity",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Features are transformed to a common dimension to ensure compatibility for cosine similarity calculation.",
+     "evidence": "How it works (Step 1)"
+    },
+    {
+     "text": "The final similarity is computed using cosine similarity across latent common spaces.",
+     "evidence": "How it works (Step 4)"
+    }
+   ]
+  },
+  {
+   "name": "Triplet",
+   "type": "method",
+   "aliases": [
+    "triplet loss"
+   ],
+   "facts": [
+    {
+     "text": "The network is trained using a triplet ranking loss.",
+     "evidence": "Notes (Loss Function)"
+    },
+    {
+     "text": "The margin alpha in the triplet ranking loss is set to 0.2.",
+     "evidence": "Notes (Implementation Details)"
+    }
+   ]
+  },
+  {
+   "name": "Hard Negative",
+   "type": "method",
+   "aliases": [
+    "HN"
+   ],
+   "facts": [
+    {
+     "text": "The network is trained using a triplet ranking loss with hard-negative mining.",
+     "evidence": "Notes (Loss Function)"
+    }
+   ]
+  },
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "CLIP features are used as one of the input features (clip-ft) for LAFF.",
+     "evidence": "Table 4, Table 7"
+    },
+    {
+     "text": "CLIP is ranked as the top text feature with a weight of 64.3% on the MV-test3k test set.",
+     "evidence": "Notes (Interpretability)"
+    }
+   ]
+  },
+  {
+   "name": "BERT",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "BERT features are used as one of the input features for LAFF.",
+     "evidence": "Table 4, Table 7"
+    },
+    {
+     "text": "BERT is ranked as the lowest text feature with a weight of 4.0% on the MV-test3k test set.",
+     "evidence": "Notes (Interpretability)"
+    }
+   ]
+  },
+  {
+   "name": "LSTM",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "GRU features are used as input, which is a variant of LSTM.",
+     "evidence": "Table 4, Table 7"
+    }
+   ]
+  },
+  {
+   "name": "Transformer Encoder",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper mentions using features from models like CLIP and BERT which utilize transformer encoders.",
+     "evidence": "Table 4, Table 7"
+    }
+   ]
+  },
+  {
+   "name": "Cross-entropy loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper mentions that the combined loss strategy yields better results than a single loss function, implying comparison with standard losses like cross-entropy.",
+     "evidence": "Notes (Loss Function)"
+    }
+   ]
+  },
+  {
+   "name": "Adam",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper states the model uses SGD with RMSProp optimizer, not Adam.",
+     "evidence": "Notes (Implementation Details)"
+    }
+   ]
+  },
+  {
+   "name": "Rudder",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper does not mention Rudder.",
+     "evidence": "N/A"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper does not mention DiDeMo.",
+     "evidence": "N/A"
+    }
+   ]
+  },
+  {
+   "name": "Charades-STA",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper does not mention Charades-STA.",
+     "evidence": "N/A"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper does not mention LSMDC.",
+     "evidence": "N/A"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper does not mention ActivityNet.",
+     "evidence": "N/A"
+    }
+   ]
+  }
+ ]
+}

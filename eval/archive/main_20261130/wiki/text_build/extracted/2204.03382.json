@@ -1,0 +1,278 @@
+{
+ "proposed_method": {
+  "name": "Hierarchical Cross-Modal Interaction",
+  "aliases": [
+   "HCMI"
+  ]
+ },
+ "entities": [
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method leverages pre-trained CLIP encoders for both visual and text modalities.",
+     "evidence": "Summary section"
+    },
+    {
+     "text": "The basic visual and text encoders adopt pre-trained weights from CLIP (ViT-B/16 and ViT-L/14).",
+     "evidence": "Notes section"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/32",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper lists ViT-B/32 as an existing model entity, though the results table specifically uses ViT-B/16 and ViT-L/14 variants.",
+     "evidence": "Existing pages list"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/16",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method reports results for a backbone size denoted as B/16, which corresponds to ViT-B/16.",
+     "evidence": "Notes section"
+    },
+    {
+     "text": "Results on MSR-VTT, DiDemo, and ActivityNet are reported using the Ours+B/16+DSL setting.",
+     "evidence": "Results table"
+    }
+   ]
+  },
+  {
+   "name": "ViT-L/14",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method reports results for a backbone size denoted as L/14, which corresponds to ViT-L/14.",
+     "evidence": "Notes section"
+    },
+    {
+     "text": "Results on MSVD and LSMDC are reported using the Ours+L/14+DSL setting.",
+     "evidence": "Results table"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves a Rank@1 of 55.0% for Text-to-Video retrieval on MSR-VTT.",
+     "evidence": "Results table"
+    },
+    {
+     "text": "The method achieves a Rank@1 of 55.5% for Video-to-Text retrieval on MSR-VTT.",
+     "evidence": "Results table"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "The method achieves a Rank@1 of 58.2% for Text-to-Video retrieval on MSVD.",
+     "evidence": "Results table"
+    },
+    {
+     "text": "The method achieves a Rank@1 of 69.1% for Video-to-Text retrieval on MSVD.",
+     "evidence": "Results table"
+    }
+   ]
+  },
+  {
+   "name": "LSMDC",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves a Rank@1 of 29.7% for Text-to-Video retrieval on LSMDC.",
+     "evidence": "Results table"
+    },
+    {
+     "text": "The method achieves a Rank@1 of 30.1% for Video-to-Text retrieval on LSMDC.",
+     "evidence": "Results table"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves a Rank@1 of 52.1% for Text-to-Video retrieval on DiDemo.",
+     "evidence": "Results table"
+    },
+    {
+     "text": "The method achieves a Rank@1 of 54.8% for Video-to-Text retrieval on DiDemo.",
+     "evidence": "Results table"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The method achieves a Rank@1 of 57.3% for Text-to-Video retrieval on ActivityNet.",
+     "evidence": "Results table"
+    },
+    {
+     "text": "The method achieves a Rank@1 of 57.7% for Video-to-Text retrieval on ActivityNet.",
+     "evidence": "Results table"
+    }
+   ]
+  },
+  {
+   "name": "Triplet",
+   "type": "method",
+   "aliases": [
+    "triplet loss"
+   ],
+   "facts": [
+    {
+     "text": "HCMI applies a triplet loss ($L_{hsm}$) focusing on the hardest text sample for a given video and vice versa.",
+     "evidence": "Proposed method section"
+    },
+    {
+     "text": "The final objective function combines the hierarchical cross-modal interaction loss and the marginal sample enhancement loss: $L = L_{hci} + \\lambda L_{hsm}$.",
+     "evidence": "Proposed method section"
+    }
+   ]
+  },
+  {
+   "name": "Self-attention",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "HCMI uses self-attention to aggregate semantically related frames into clip representations.",
+     "evidence": "Proposed method section"
+    },
+    {
+     "text": "HCMI uses self-attention to aggregate semantically related words into phrase embeddings automatically.",
+     "evidence": "Proposed method section"
+    }
+   ]
+  },
+  {
+   "name": "Cross-entropy loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper lists Cross-entropy loss as an existing method entity, though the specific loss functions used are $L_{hci}$ and $L_{hsm}$.",
+     "evidence": "Existing pages list"
+    }
+   ]
+  },
+  {
+   "name": "Dual Softmax Loss",
+   "type": "method",
+   "aliases": [
+    "Mean pooling"
+   ],
+   "facts": [
+    {
+     "text": "The DSL strategy (Dual Softmax Loss) is used during inference as a post-processing operation.",
+     "evidence": "Notes section"
+    }
+   ]
+  },
+  {
+   "name": "Rank@1",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The results table reports Rank@1 values for all datasets and retrieval directions.",
+     "evidence": "Results table"
+    }
+   ]
+  },
+  {
+   "name": "Temporal Transformer",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "A 4-layer temporal transformer is added to the visual encoder.",
+     "evidence": "Notes section"
+    }
+   ]
+  },
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The basic visual and text encoders adopt pre-trained weights from CLIP (ViT-B/16 and ViT-L/14).",
+     "evidence": "Notes section"
+    }
+   ]
+  },
+  {
+   "name": "ViT",
+   "type": "model",
+   "aliases": [
+    "Vision Transformer"
+   ],
+   "facts": [
+    {
+     "text": "The paper lists ViT as an existing model entity, with aliases including Vision Transformer.",
+     "evidence": "Existing pages list"
+    }
+   ]
+  },
+  {
+   "name": "Adam",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper lists Adam as an existing method entity, though specific usage details are not in the summary.",
+     "evidence": "Existing pages list"
+    }
+   ]
+  },
+  {
+   "name": "Transformer Encoder",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper lists Transformer Encoder as an existing method entity.",
+     "evidence": "Existing pages list"
+    }
+   ]
+  },
+  {
+   "name": "Cosine similarity",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The paper lists Cosine similarity as an existing method entity.",
+     "evidence": "Existing pages list"
+    }
+   ]
+  }
+ ]
+}

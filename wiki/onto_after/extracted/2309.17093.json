@@ -1,0 +1,634 @@
+{
+ "proposed_method": {
+  "name": "Prototype-based Aleatoric Uncertainty Quantification",
+  "aliases": [
+   "PAU"
+  ]
+ },
+ "records": [
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "setting": "baseline",
+    "direction": "text-to-video",
+    "R@1": "45.6",
+    "R@5": "72.9",
+    "R@10": "81.5",
+    "MdR": "2.0",
+    "MnR": "14.5"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "setting": "baseline",
+    "direction": "video-to-text",
+    "R@1": "45.2",
+    "R@5": "71.6",
+    "R@10": "81.5",
+    "MdR": "2.0",
+    "MnR": "10.9"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "setting": "ours",
+    "direction": "text-to-video",
+    "R@1": "48.5",
+    "R@5": "72.7",
+    "R@10": "82.5",
+    "MdR": "2.0",
+    "MnR": "14.0"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSR-VTT",
+    "setting": "ours",
+    "direction": "video-to-text",
+    "R@1": "48.3",
+    "R@5": "73.0",
+    "R@10": "83.2",
+    "MdR": "2.0",
+    "MnR": "9.7"
+   },
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "setting": "baseline",
+    "direction": "text-to-video",
+    "R@1": "46.3",
+    "R@5": "76.8",
+    "R@10": "84.9",
+    "MdR": "2.0",
+    "MnR": "10.0"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "setting": "baseline",
+    "direction": "video-to-text",
+    "R@1": "60.1",
+    "R@5": "82.8",
+    "R@10": "87.3",
+    "MdR": "1.0",
+    "MnR": "7.5"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "setting": "ours",
+    "direction": "text-to-video",
+    "R@1": "47.3",
+    "R@5": "77.4",
+    "R@10": "85.5",
+    "MdR": "2.0",
+    "MnR": "9.6"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MSVD",
+    "setting": "ours",
+    "direction": "video-to-text",
+    "R@1": "68.9",
+    "R@5": "93.1",
+    "R@10": "97.1",
+    "MdR": "1.0",
+    "MnR": "2.4"
+   },
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "setting": "baseline",
+    "direction": "text-to-video",
+    "R@1": "47.0",
+    "R@5": "76.0",
+    "R@10": "86.1",
+    "MdR": "2.0",
+    "MnR": "10.7"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "setting": "baseline",
+    "direction": "video-to-text",
+    "R@1": "46.9",
+    "R@5": "74.4",
+    "R@10": "84.2",
+    "MdR": "2.0",
+    "MnR": "8.4"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "setting": "ours",
+    "direction": "text-to-video",
+    "R@1": "48.6",
+    "R@5": "76.0",
+    "R@10": "84.5",
+    "MdR": "2.0",
+    "MnR": "12.9"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "DiDeMo",
+    "setting": "ours",
+    "direction": "video-to-text",
+    "R@1": "48.1",
+    "R@5": "74.2",
+    "R@10": "85.7",
+    "MdR": "2.0",
+    "MnR": "9.8"
+   },
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "baseline",
+    "split": "1K",
+    "direction": "image-to-text",
+    "R@1": "80.1",
+    "R@5": "95.7",
+    "R@10": "98.2"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "baseline",
+    "split": "1K",
+    "direction": "text-to-image",
+    "R@1": "67.1",
+    "R@5": "91.4",
+    "R@10": "96.6"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "baseline",
+    "split": "5K",
+    "direction": "image-to-text",
+    "R@1": "62.9",
+    "R@5": "84.9",
+    "R@10": "91.6"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "baseline",
+    "split": "5K",
+    "direction": "text-to-image",
+    "R@1": "46.5",
+    "R@5": "73.8",
+    "R@10": "82.9"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "split": "1K",
+    "direction": "image-to-text",
+    "R@1": "80.4",
+    "R@5": "96.2",
+    "R@10": "98.5"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "split": "1K",
+    "direction": "text-to-image",
+    "R@1": "67.7",
+    "R@5": "91.8",
+    "R@10": "96.6"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "split": "5K",
+    "direction": "image-to-text",
+    "R@1": "63.6",
+    "R@5": "85.2",
+    "R@10": "92.2"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "split": "5K",
+    "direction": "text-to-image",
+    "R@1": "46.8",
+    "R@5": "74.4",
+    "R@10": "83.7"
+   },
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "noise_ratio": "0%",
+    "split": "1K",
+    "direction": "image-to-text",
+    "R@1": "80.4",
+    "R@5": "96.2",
+    "R@10": "98.5"
+   },
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "noise_ratio": "0%",
+    "split": "1K",
+    "direction": "text-to-image",
+    "R@1": "67.7",
+    "R@5": "91.8",
+    "R@10": "96.6"
+   },
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "noise_ratio": "0%",
+    "split": "5K",
+    "direction": "image-to-text",
+    "R@1": "63.6",
+    "R@5": "85.2",
+    "R@10": "92.2"
+   },
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "noise_ratio": "0%",
+    "split": "5K",
+    "direction": "text-to-image",
+    "R@1": "46.8",
+    "R@5": "74.4",
+    "R@10": "83.7"
+   },
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "noise_ratio": "20%",
+    "split": "1K",
+    "direction": "image-to-text",
+    "R@1": "78.2",
+    "R@5": "95.2",
+    "R@10": "98.1"
+   },
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "noise_ratio": "20%",
+    "split": "1K",
+    "direction": "text-to-image",
+    "R@1": "64.5",
+    "R@5": "90.0",
+    "R@10": "95.4"
+   },
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "noise_ratio": "20%",
+    "split": "5K",
+    "direction": "image-to-text",
+    "R@1": "59.3",
+    "R@5": "82.9",
+    "R@10": "90.4"
+   },
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "noise_ratio": "20%",
+    "split": "5K",
+    "direction": "text-to-image",
+    "R@1": "44.2",
+    "R@5": "71.3",
+    "R@10": "81.3"
+   },
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "noise_ratio": "50%",
+    "split": "1K",
+    "direction": "image-to-text",
+    "R@1": "76.4",
+    "R@5": "94.1",
+    "R@10": "97.6"
+   },
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "noise_ratio": "50%",
+    "split": "1K",
+    "direction": "text-to-image",
+    "R@1": "62.3",
+    "R@5": "88.5",
+    "R@10": "94.6"
+   },
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "noise_ratio": "50%",
+    "split": "5K",
+    "direction": "image-to-text",
+    "R@1": "57.3",
+    "R@5": "81.5",
+    "R@10": "88.8"
+   },
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": {
+    "dataset": "MS-COCO",
+    "setting": "ours",
+    "noise_ratio": "50%",
+    "split": "5K",
+    "direction": "text-to-image",
+    "R@1": "41.9",
+    "R@5": "69.4",
+    "R@10": "79.6"
+   },
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "fact",
+   "fields": {
+    "method": "PAU",
+    "backbone": "CLIP ViT-B/32",
+    "embedding_dimension": "512",
+    "optimizer": "Adam (video-text) or AdamW (image-text)",
+    "learning_rate_visual_textual_encoder": "1e-7 (video-text) or 1e-5 (image-text)",
+    "learning_rate_other_layers": "1e-4 (video-text)",
+    "training_epochs_MSR-VTT": "5",
+    "training_epochs_MSVD": "3",
+    "training_epochs_DiDeMo": "20",
+    "training_epochs_MS-COCO": "5",
+    "prototype_number_K": "8"
+   },
+   "evidence": "Section 4.2"
+  }
+ ],
+ "raw": [
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; setting=baseline; direction=text-to-video; metric=R@1=45.6; metric=R@5=72.9; metric=R@10=81.5; metric=MdR=2.0; metric=MnR=14.5",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; setting=baseline; direction=video-to-text; metric=R@1=45.2; metric=R@5=71.6; metric=R@10=81.5; metric=MdR=2.0; metric=MnR=10.9",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; setting=ours; direction=text-to-video; metric=R@1=48.5; metric=R@5=72.7; metric=R@10=82.5; metric=MdR=2.0; metric=MnR=14.0",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSR-VTT; setting=ours; direction=video-to-text; metric=R@1=48.3; metric=R@5=73.0; metric=R@10=83.2; metric=MdR=2.0; metric=MnR=9.7",
+   "evidence": "Table 1"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; setting=baseline; direction=text-to-video; metric=R@1=46.3; metric=R@5=76.8; metric=R@10=84.9; metric=MdR=2.0; metric=MnR=10.0",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; setting=baseline; direction=video-to-text; metric=R@1=60.1; metric=R@5=82.8; metric=R@10=87.3; metric=MdR=1.0; metric=MnR=7.5",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; setting=ours; direction=text-to-video; metric=R@1=47.3; metric=R@5=77.4; metric=R@10=85.5; metric=MdR=2.0; metric=MnR=9.6",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MSVD; setting=ours; direction=video-to-text; metric=R@1=68.9; metric=R@5=93.1; metric=R@10=97.1; metric=MdR=1.0; metric=MnR=2.4",
+   "evidence": "Table 2"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=DiDeMo; setting=baseline; direction=text-to-video; metric=R@1=47.0; metric=R@5=76.0; metric=R@10=86.1; metric=MdR=2.0; metric=MnR=10.7",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=DiDeMo; setting=baseline; direction=video-to-text; metric=R@1=46.9; metric=R@5=74.4; metric=R@10=84.2; metric=MdR=2.0; metric=MnR=8.4",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=DiDeMo; setting=ours; direction=text-to-video; metric=R@1=48.6; metric=R@5=76.0; metric=R@10=84.5; metric=MdR=2.0; metric=MnR=12.9",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=DiDeMo; setting=ours; direction=video-to-text; metric=R@1=48.1; metric=R@5=74.2; metric=R@10=85.7; metric=MdR=2.0; metric=MnR=9.8",
+   "evidence": "Table 3"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=baseline; split=1K; direction=image-to-text; metric=R@1=80.1; metric=R@5=95.7; metric=R@10=98.2",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=baseline; split=1K; direction=text-to-image; metric=R@1=67.1; metric=R@5=91.4; metric=R@10=96.6",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=baseline; split=5K; direction=image-to-text; metric=R@1=62.9; metric=R@5=84.9; metric=R@10=91.6",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=baseline; split=5K; direction=text-to-image; metric=R@1=46.5; metric=R@5=73.8; metric=R@10=82.9",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; split=1K; direction=image-to-text; metric=R@1=80.4; metric=R@5=96.2; metric=R@10=98.5",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; split=1K; direction=text-to-image; metric=R@1=67.7; metric=R@5=91.8; metric=R@10=96.6",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; split=5K; direction=image-to-text; metric=R@1=63.6; metric=R@5=85.2; metric=R@10=92.2",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; split=5K; direction=text-to-image; metric=R@1=46.8; metric=R@5=74.4; metric=R@10=83.7",
+   "evidence": "Table 4"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; noise_ratio=0%; split=1K; direction=image-to-text; metric=R@1=80.4; metric=R@5=96.2; metric=R@10=98.5",
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; noise_ratio=0%; split=1K; direction=text-to-image; metric=R@1=67.7; metric=R@5=91.8; metric=R@10=96.6",
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; noise_ratio=0%; split=5K; direction=image-to-text; metric=R@1=63.6; metric=R@5=85.2; metric=R@10=92.2",
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; noise_ratio=0%; split=5K; direction=text-to-image; metric=R@1=46.8; metric=R@5=74.4; metric=R@10=83.7",
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; noise_ratio=20%; split=1K; direction=image-to-text; metric=R@1=78.2; metric=R@5=95.2; metric=R@10=98.1",
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; noise_ratio=20%; split=1K; direction=text-to-image; metric=R@1=64.5; metric=R@5=90.0; metric=R@10=95.4",
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; noise_ratio=20%; split=5K; direction=image-to-text; metric=R@1=59.3; metric=R@5=82.9; metric=R@10=90.4",
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; noise_ratio=20%; split=5K; direction=text-to-image; metric=R@1=44.2; metric=R@5=71.3; metric=R@10=81.3",
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; noise_ratio=50%; split=1K; direction=image-to-text; metric=R@1=76.4; metric=R@5=94.1; metric=R@10=97.6",
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; noise_ratio=50%; split=1K; direction=text-to-image; metric=R@1=62.3; metric=R@5=88.5; metric=R@10=94.6",
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; noise_ratio=50%; split=5K; direction=image-to-text; metric=R@1=57.3; metric=R@5=81.5; metric=R@10=88.8",
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "result",
+   "fields": "dataset=MS-COCO; setting=ours; noise_ratio=50%; split=5K; direction=text-to-image; metric=R@1=41.9; metric=R@5=69.4; metric=R@10=79.6",
+   "evidence": "Table 11"
+  },
+  {
+   "kind": "fact",
+   "fields": "method=PAU; backbone=CLIP ViT-B/32; embedding_dimension=512; optimizer=Adam (video-text) or AdamW (image-text); learning_rate_visual_textual_encoder=1e-7 (video-text) or 1e-5 (image-text); learning_rate_other_layers=1e-4 (video-text); training_epochs_MSR-VTT=5; training_epochs_MSVD=3; training_epochs_DiDeMo=20; training_epochs_MS-COCO=5; prototype_number_K=8",
+   "evidence": "Section 4.2"
+  }
+ ]
+}

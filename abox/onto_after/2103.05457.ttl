@@ -1,0 +1,314 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_210305457 a pwa:Paper ;
+    rdfs:label "Rudder: A Cross Lingual Video and Text Retrieval Dataset" ;
+    pwa:proposes "Partial Order Contrastive Loss" ;
+    pwa:reports pwa:r210305457_0,
+        pwa:r210305457_1,
+        pwa:r210305457_10,
+        pwa:r210305457_11,
+        pwa:r210305457_12,
+        pwa:r210305457_13,
+        pwa:r210305457_14,
+        pwa:r210305457_15,
+        pwa:r210305457_16,
+        pwa:r210305457_17,
+        pwa:r210305457_18,
+        pwa:r210305457_19,
+        pwa:r210305457_2,
+        pwa:r210305457_20,
+        pwa:r210305457_21,
+        pwa:r210305457_22,
+        pwa:r210305457_3,
+        pwa:r210305457_4,
+        pwa:r210305457_5,
+        pwa:r210305457_6,
+        pwa:r210305457_7,
+        pwa:r210305457_8,
+        pwa:r210305457_9 .
+
+pwa:r210305457_0 a pwa:Record,
+        pwa:k_datasetstatistics ;
+    pwa:evidence "Section 4" ;
+    pwa:p_averagevideolength "8_seconds" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_languages "Marathi, Hindi, English, Tamil, Telugu, Kannada, Malayalam" ;
+    pwa:p_testsplit 819.0 ;
+    pwa:p_totalvideos 3272.0 ;
+    pwa:p_trainsplit 2287.0 ;
+    pwa:p_validationsplit 166.0 .
+
+pwa:r210305457_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO (heuristically annotated partial samples)" ;
+    pwa:p_mdr 97.67 ;
+    pwa:p_mnr 181.71 ;
+    pwa:p_r1 3.01 ;
+    pwa:p_r10 15.91 ;
+    pwa:p_r5 10.70 ;
+    pwa:p_r50 36.39 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "manually annotated Rudder dataset" .
+
+pwa:r210305457_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO(tam)" ;
+    pwa:p_mdr 32.83 ;
+    pwa:p_mnr 50.57 ;
+    pwa:p_r5 19.68 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "Tamil audio and captions (same language)" .
+
+pwa:r210305457_11 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO(tel)" ;
+    pwa:p_mdr 52.83 ;
+    pwa:p_mnr 83.99 ;
+    pwa:p_r5 11.93 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "Telugu audio and captions (same language)" .
+
+pwa:r210305457_12 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO(tel)" ;
+    pwa:p_mdr 51.67 ;
+    pwa:p_mnr 81.58 ;
+    pwa:p_r5 12.57 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "Telugu audio and captions (same language)" .
+
+pwa:r210305457_13 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO(tam)" ;
+    pwa:p_mdr 46.67 ;
+    pwa:p_mnr 56.38 ;
+    pwa:p_r5 9.56 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "Tamil audio and Marathi captions (different languages)" .
+
+pwa:r210305457_14 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO(tam)" ;
+    pwa:p_mdr 43.67 ;
+    pwa:p_mnr 54.07 ;
+    pwa:p_r5 9.56 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "Tamil audio and Marathi captions (different languages)" .
+
+pwa:r210305457_15 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO(tel)" ;
+    pwa:p_mdr 35.00 ;
+    pwa:p_mnr 68.09 ;
+    pwa:p_r5 17.85 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "Telugu audio and Marathi captions (different languages)" .
+
+pwa:r210305457_16 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO(tel)" ;
+    pwa:p_mdr 40.17 ;
+    pwa:p_mnr 70.81 ;
+    pwa:p_r5 14.03 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "Telugu audio and Marathi captions (different languages)" .
+
+pwa:r210305457_17 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_loss "PO" ;
+    pwa:p_mdr 33.3 ;
+    pwa:p_mnr 161.29 ;
+    pwa:p_r1 6.2 ;
+    pwa:p_r10 28.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "1 caption per video" .
+
+pwa:r210305457_18 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_loss "PO" ;
+    pwa:p_mdr 14.7 ;
+    pwa:p_mnr 74.1 ;
+    pwa:p_r1 11.2 ;
+    pwa:p_r10 43.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "1 caption per video" .
+
+pwa:r210305457_19 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_loss "PO" ;
+    pwa:p_mdr 77.0 ;
+    pwa:p_mnr 162.3 ;
+    pwa:p_r1 3.6 ;
+    pwa:p_r10 15.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "all available data" .
+
+pwa:r210305457_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO (manually annotated partial samples)" ;
+    pwa:p_mdr 66.00 ;
+    pwa:p_mnr 153.14 ;
+    pwa:p_r1 4.48 ;
+    pwa:p_r10 20.02 ;
+    pwa:p_r5 13.47 ;
+    pwa:p_r50 44.28 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "manually annotated Rudder dataset" .
+
+pwa:r210305457_20 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_loss "PO" ;
+    pwa:p_mdr 83.0 ;
+    pwa:p_mnr 164.6 ;
+    pwa:p_r1 3.2 ;
+    pwa:p_r10 14.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "all available data" .
+
+pwa:r210305457_21 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 10" ;
+    pwa:p_dataset "Charades-STA" ;
+    pwa:p_loss "PO" ;
+    pwa:p_mdr 8.0 ;
+    pwa:p_mnr 40.2 ;
+    pwa:p_r1 16.3 ;
+    pwa:p_r10 56.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "all available data" .
+
+pwa:r210305457_22 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 10" ;
+    pwa:p_dataset "Charades-STA" ;
+    pwa:p_loss "PO" ;
+    pwa:p_mdr 8.0 ;
+    pwa:p_mnr 39.6 ;
+    pwa:p_r1 15.0 ;
+    pwa:p_r10 54.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "all available data" .
+
+pwa:r210305457_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO (heuristically annotated partial samples)" ;
+    pwa:p_mdr 93.33 ;
+    pwa:p_mnr 180.06 ;
+    pwa:p_r1 3.13 ;
+    pwa:p_r10 16.32 ;
+    pwa:p_r5 10.50 ;
+    pwa:p_r50 38.34 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "manually annotated Rudder dataset" .
+
+pwa:r210305457_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO (manually annotated partial samples)" ;
+    pwa:p_mdr 73.00 ;
+    pwa:p_mnr 151.63 ;
+    pwa:p_r1 3.87 ;
+    pwa:p_r10 19.09 ;
+    pwa:p_r5 12.13 ;
+    pwa:p_r50 42.49 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "manually annotated Rudder dataset" .
+
+pwa:r210305457_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO" ;
+    pwa:p_mdr 97.67 ;
+    pwa:p_mnr 181.71 ;
+    pwa:p_r1 3.01 ;
+    pwa:p_r10 15.91 ;
+    pwa:p_r5 10.70 ;
+    pwa:p_r50 36.39 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "heuristically annotated Rudder dataset" .
+
+pwa:r210305457_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO" ;
+    pwa:p_mdr 93.33 ;
+    pwa:p_mnr 180.06 ;
+    pwa:p_r1 3.13 ;
+    pwa:p_r10 16.32 ;
+    pwa:p_r5 10.50 ;
+    pwa:p_r50 38.34 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "heuristically annotated Rudder dataset" .
+
+pwa:r210305457_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO" ;
+    pwa:p_mdr 31.00 ;
+    pwa:p_mnr 45.74 ;
+    pwa:p_r1 4.12 ;
+    pwa:p_r10 29.42 ;
+    pwa:p_r5 17.49 ;
+    pwa:p_r50 61.93 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "multi-lingual Rudder (audio from all 4 languages)" .
+
+pwa:r210305457_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO" ;
+    pwa:p_mdr 27.83 ;
+    pwa:p_mnr 42.09 ;
+    pwa:p_r1 5.97 ;
+    pwa:p_r10 26.95 ;
+    pwa:p_r5 16.46 ;
+    pwa:p_r50 68.93 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_trainingdata "multi-lingual Rudder (audio from all 4 languages)" .
+
+pwa:r210305457_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 6" ;
+    pwa:p_dataset "Rudder" ;
+    pwa:p_loss "PO(tam)" ;
+    pwa:p_mdr 28.5 ;
+    pwa:p_mnr 53.74 ;
+    pwa:p_r5 17.62 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_trainingdata "Tamil audio and captions (same language)" .
+

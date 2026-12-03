@@ -1,0 +1,31 @@
+no,arxiv_id,year,short_name,title,type,split,gold
+1,2111.09734,2021,ClipCap,ClipCap: CLIP Prefix for Image Captioning,supervised baseline,build,
+2,2111.14447,2021,ZeroCap,ZeroCap: Zero-Shot Image-to-Text Generation for Visual-Semantic Arithmetic,training-free,build,
+3,2205.02655,2022,MAGIC,Language Models Can See: Plugging Visual Controls in Text Generation,training-free,build,
+4,2203.02053,2022,Mind the Gap,Mind the Gap: Understanding the Modality Gap in Multi-modal Contrastive Representation Learning,analysis,build,
+5,2209.15323,2022,SmallCap,SmallCap: Lightweight Image Captioning Prompted with Retrieval Augmentation,retrieval-augmented,build,
+6,2211.00575,2022,CapDec,Text-Only Training for Image Captioning using Noise-Injected CLIP,text-only/zero-shot,build,Y
+7,2211.07275,2022,Anchor-augmented,Zero-shot Image Captioning by Anchor-augmented Vision-Language Space Alignment,text-only/zero-shot,build,
+8,2303.03032,2023,DeCap,DeCap: Decoding CLIP Latents for Zero-Shot Captioning via Text-Only Training,text-only/zero-shot,build,Y
+9,2303.02437,2023,ConZIC,ConZIC: Controllable Zero-shot Image Captioning by Sampling-Based Polishing,training-free,build,Y
+10,2304.13273,2023,Knight,From Association to Generation: Text-only Captioning by Unsupervised Cross-modal Mapping,text-only/zero-shot,build,Y
+11,2307.16525,2023,ViECap,Transferable Decoding with Visual Entities for Zero-Shot Image Captioning,text-only/zero-shot,build,Y
+12,2308.12045,2023,CgT-GAN,CgT-GAN: CLIP-guided Text GAN for Image Captioning,text-only/zero-shot,build,
+13,2311.15879,2023,EVCap,EVCap: Retrieval-Augmented Image Captioning with External Visual-Name Memory for Open-World Comprehension,retrieval-augmented,build,
+14,2312.08865,2023,SynTIC,Improving Cross-modal Alignment with Synthetic Pairs for Text-only Image Captioning,text-only/zero-shot,build,Y
+15,2401.02347,2024,MacCap,Mining Fine-Grained Image-Text Alignment for Zero-Shot Captioning via Text-Only Training,text-only/zero-shot,build,Y
+16,2403.03715,2024,MeaCap,MeaCap: Memory-Augmented Zero-shot Image Captioning,text-only/zero-shot,build,Y
+17,2405.18258,2024,ToCa,Text-only Synthesis for Image Captioning,text-only/zero-shot,build,Y
+18,2405.13127,2024,RA-Arch,Towards Retrieval-Augmented Architectures for Image Captioning,retrieval-augmented,build,
+19,2405.18570,2024,Contrastive Gap,It's Not a Modality Gap: Characterizing and Addressing the Contrastive Gap,analysis,build,
+20,2409.18046,2024,IFCap,IFCap: Image-like Retrieval and Frequency-based Entity Filtering for Zero-shot Captioning,text-only/zero-shot,build,Y
+21,2412.19289,2024,ViPCap,ViPCap: Retrieval Text-Based Visual Prompts for Lightweight Image Captioning,retrieval-augmented,incremental,
+22,2412.01115,2024,DIR,DIR: Retrieval-Augmented Image Captioning with Comprehensive Understanding,retrieval-augmented,incremental,
+23,2412.07909,2024,Gap Dynamics,Explaining and Mitigating the Modality Gap in Contrastive Multimodal Learning,analysis,incremental,
+24,2501.00437,2025,PCM-Net,Unleashing Text-to-Image Diffusion Prior for Zero-Shot Image Captioning,text-only/zero-shot,incremental,
+25,2504.15199,2025,MILS cost,Zero-Shot But at What Cost? Unveiling the Hidden Overhead of MILS's LLM-CLIP Framework for Image Captioning,analysis,incremental,
+26,2508.07318,2025,RORPCap,RORPCap: Retrieval-based Objects and Relations Prompt for Image Captioning,retrieval-augmented,incremental,
+27,2510.02898,2025,Patch-ioner,One Patch to Caption Them All: A Unified Zero-Shot Captioning Framework,text-only/zero-shot,incremental,
+28,2511.08909,2025,NES,Negative Entity Suppression for Zero-Shot Captioning with Synthetic Images,text-only/zero-shot,incremental,
+29,2512.04309,2025,TOMCap,Text-Only Training for Image Captioning with Retrieval Augmentation and Modality Gap Correction,text-only/zero-shot,incremental,
+30,,,(reserved),빈 슬롯: 직접 고른 논문 또는 후보 2602.23588(제목/내용 미확인),,incremental,

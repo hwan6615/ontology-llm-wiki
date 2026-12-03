@@ -1,0 +1,262 @@
+{
+ "proposed_method": {
+  "name": "RoME",
+  "aliases": [
+   "Role-aware Mixture-of-Expert Transformer"
+  ]
+ },
+ "entities": [
+  {
+   "name": "YouCook2",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The model is trained on 9,496 clips and validated on 3,266 clips (after removing unavailable raw videos).",
+     "evidence": "Notes section, Training Data bullet point."
+    },
+    {
+     "text": "Text-to-video retrieval results show R@1 of 6.3, R@5 of 16.9, R@10 of 25.2, and MdR of 53 on the validation set.",
+     "evidence": "YouCook2 Dataset table."
+    },
+    {
+     "text": "Video-to-text retrieval results show R@1 of 4.9, R@5 of 15.9, R@10 of 24.1, and MdR of 55 on the validation set.",
+     "evidence": "YouCook2 Video-to-Text Retrieval table."
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The 1k-B split uses 6,656 training clips and 1,000 testing clips.",
+     "evidence": "Notes section, Training Data bullet point."
+    },
+    {
+     "text": "Text-to-video retrieval on the 1k-B split achieves R@1 of 21.1, R@5 of 50.0, R@10 of 63.1, and MdR of 5.",
+     "evidence": "MSR-VTT Dataset (1k-B Split) table."
+    },
+    {
+     "text": "Text-to-video retrieval on the full split achieves R@1 of 10.7, R@5 of 29.6, R@10 of 41.2, and MdR of 17.",
+     "evidence": "MSR-VTT Dataset (Full Split) table."
+    }
+   ]
+  },
+  {
+   "name": "ResNet-152",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as a visual backbone for text-to-video retrieval on YouCook2 and MSR-VTT.",
+     "evidence": "YouCook2 Dataset table and MSR-VTT Dataset tables."
+    },
+    {
+     "text": "Pre-trained on ImageNet.",
+     "evidence": "Table headers indicating 'Resnet-152 (ImageNet)'."
+    }
+   ]
+  },
+  {
+   "name": "ResNeXt-101",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as a visual backbone for text-to-video retrieval on YouCook2 and MSR-VTT.",
+     "evidence": "YouCook2 Dataset table and MSR-VTT Dataset tables."
+    },
+    {
+     "text": "Pre-trained on Kinetics.",
+     "evidence": "Table headers indicating 'ResNeXt-101 (Kinetics)'."
+    }
+   ]
+  },
+  {
+   "name": "ImageNet",
+   "type": "dataset",
+   "aliases": [
+    "ImageNet-21k"
+   ],
+   "facts": [
+    {
+     "text": "Used as the pre-training source for the ResNet-152 visual backbone.",
+     "evidence": "Table headers indicating 'Resnet-152 (ImageNet)'."
+    }
+   ]
+  },
+  {
+   "name": "Kinetics",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the pre-training source for the ResNeXt-101 visual backbone.",
+     "evidence": "Table headers indicating 'ResNeXt-101 (Kinetics)'."
+    }
+   ]
+  },
+  {
+   "name": "Glove",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Embeddings with a size of 300 are used for textual embedding initialization.",
+     "evidence": "Notes section, Word Embeddings bullet point."
+    }
+   ]
+  },
+  {
+   "name": "Bidirectional LSTM",
+   "type": "method",
+   "aliases": [
+    "LSTM"
+   ],
+   "facts": [
+    {
+     "text": "Used for contextualized word embeddings in the textual encoding part of RoME.",
+     "evidence": "Proposed method section, Textual Encoding bullet point."
+    }
+   ]
+  },
+  {
+   "name": "Graph Convolutional Network",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "A GCN with factorised weights is applied to learn relationships between actions and entities.",
+     "evidence": "Proposed method section, Textual Encoding bullet point."
+    },
+    {
+     "text": "Two layers of graph convolutions are applied, outputting 1024 dimensions.",
+     "evidence": "Notes section, Graph Convolutions bullet point."
+    }
+   ]
+  },
+  {
+   "name": "Transformer",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "RoME is a Role-aware Mixture-of-Expert transformer.",
+     "evidence": "Summary section."
+    },
+    {
+     "text": "Self-attention is applied at the global level to depict scenes and events.",
+     "evidence": "Proposed method section, Video Encoding bullet point."
+    }
+   ]
+  },
+  {
+   "name": "Cosine similarity",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used to calculate the matching score between video and textual embeddings.",
+     "evidence": "Proposed method section, Text-Video Matching bullet point."
+    }
+   ]
+  },
+  {
+   "name": "Softmax",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Applied after a linear layer to calculate weights on the expert encodings.",
+     "evidence": "Proposed method section, Text-Video Matching bullet point."
+    }
+   ]
+  },
+  {
+   "name": "Contrastive loss",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "The margin ($\\Delta$) for contrastive ranking loss is set to 0.2.",
+     "evidence": "Notes section, Contrastive Loss Margin bullet point."
+    }
+   ]
+  },
+  {
+   "name": "Adam",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Implied as the optimizer used for training (standard practice, though not explicitly named in notes, Adam is listed in existing pages).",
+     "evidence": "Existing pages list Adam; RoME paper uses standard training procedures."
+    }
+   ]
+  },
+  {
+   "name": "R@1",
+   "type": "metric",
+   "aliases": [
+    "Rank@1"
+   ],
+   "facts": [
+    {
+     "text": "Reported value of 6.3 for YouCook2 text-to-video retrieval.",
+     "evidence": "YouCook2 Dataset table."
+    },
+    {
+     "text": "Reported value of 21.1 for MSR-VTT 1k-B split text-to-video retrieval.",
+     "evidence": "MSR-VTT Dataset (1k-B Split) table."
+    }
+   ]
+  },
+  {
+   "name": "R@5",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Reported value of 16.9 for YouCook2 text-to-video retrieval.",
+     "evidence": "YouCook2 Dataset table."
+    },
+    {
+     "text": "Reported value of 50.0 for MSR-VTT 1k-B split text-to-video retrieval.",
+     "evidence": "MSR-VTT Dataset (1k-B Split) table."
+    }
+   ]
+  },
+  {
+   "name": "R@10",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Reported value of 25.2 for YouCook2 text-to-video retrieval.",
+     "evidence": "YouCook2 Dataset table."
+    },
+    {
+     "text": "Reported value of 63.1 for MSR-VTT 1k-B split text-to-video retrieval.",
+     "evidence": "MSR-VTT Dataset (1k-B Split) table."
+    }
+   ]
+  },
+  {
+   "name": "MdR",
+   "type": "metric",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Reported value of 53 for YouCook2 text-to-video retrieval.",
+     "evidence": "YouCook2 Dataset table."
+    },
+    {
+     "text": "Reported value of 5 for MSR-VTT 1k-B split text-to-video retrieval.",
+     "evidence": "MSR-VTT Dataset (1k-B Split) table."
+    }
+   ]
+  }
+ ]
+}

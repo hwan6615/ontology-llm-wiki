@@ -1,0 +1,7 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pwa:paper_230209473 a pwa:Paper ;
+    rdfs:label "Video-Text Retrieval by Supervised Sparse Multi-Grained Learning" ;
+    pwa:proposes "S3MA" .
+

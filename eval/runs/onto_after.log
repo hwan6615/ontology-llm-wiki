@@ -1,0 +1,26 @@
+{"at": "2212.05051", "event": "mapped", "what": "fields", "name": "pretraining_data", "into": "pretraining_source"}
+{"at": "2212.05051", "event": "mapped", "what": "fields", "name": "frames_pretrain", "into": "pretraining_frames"}
+{"at": "2212.05051", "event": "mapped", "what": "fields", "name": "model_size", "into": "video_backbone"}
+{"at": "2212.05051", "event": "mapped", "what": "fields", "name": "Top-1_acc", "into": "top-1 accuracy"}
+{"at": "2212.05051", "event": "promoted", "what": "kinds", "name": "method_definition"}
+{"at": "2212.05051", "event": "promoted", "what": "fields", "name": "pretraining_source"}
+{"at": "2212.05051", "event": "promoted", "what": "fields", "name": "pretraining_frames"}
+{"at": "2212.05051", "event": "promoted", "what": "fields", "name": "top-1 accuracy"}
+{"at": "2212.05051", "event": "promoted", "what": "fields", "name": "architecture"}
+{"at": "2301.11116", "event": "mapped", "what": "fields", "name": "recognition_direction", "into": "retrieval_direction"}
+{"at": "2301.11116", "event": "mapping_rejected", "what": "fields", "name": "Top-5 Accuracy", "into": "accuracy"}
+{"at": "2301.11116", "event": "promoted", "what": "fields", "name": "structure"}
+{"at": "2302.09473", "event": "mapped", "what": "fields", "name": "base_model", "into": "model"}
+{"at": "2305.13167", "event": "promoted", "what": "fields", "name": "B@4"}
+{"at": "2309.11082", "event": "mapping_rejected", "what": "fields", "name": "MeanR", "into": "MdR"}
+{"at": "2309.11082", "event": "promoted", "what": "fields", "name": "Rsum"}
+{"at": "2309.17093", "event": "mapped", "what": "fields", "name": "embedding_dimension", "into": "output_dimension_graph"}
+{"at": "2309.17093", "event": "mapped", "what": "fields", "name": "learning_rate_visual_textual_encoder", "into": "learning_rate_initial"}
+{"at": "2309.17093", "event": "mapped", "what": "fields", "name": "learning_rate_other_layers", "into": "learning_rate_initial"}
+{"at": "2309.17093", "event": "mapped", "what": "fields", "name": "training_epochs_MSR-VTT", "into": "epochs_MSR-VTT"}
+{"at": "2309.17093", "event": "mapping_rejected", "what": "fields", "name": "learning_rate_other_layers", "into": "learning_rate_initial"}
+{"at": "2309.17093", "event": "promoted", "what": "kinds", "name": "fact"}
+{"at": "2309.17093", "event": "promoted", "what": "fields", "name": "output_dimension_graph"}
+{"at": "2309.17093", "event": "promoted", "what": "fields", "name": "optimizer"}
+{"at": "2309.17093", "event": "promoted", "what": "fields", "name": "learning_rate_initial"}
+{"at": "2309.17093", "event": "promoted", "what": "fields", "name": "epochs_MSR-VTT"}

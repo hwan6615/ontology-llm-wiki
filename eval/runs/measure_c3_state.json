@@ -1,0 +1,30 @@
+{
+ "config": {
+  "code": "63cff122fe436939",
+  "questions": "b5e07b27ab6c1832",
+  "papers": "a5d899b3862c9b86",
+  "parsed": "5e390cc7133d1f70",
+  "models": {
+   "bge-m3:latest": "790764642607",
+   "qwen3.5:9b": "56671c2ab938"
+  }
+ },
+ "started": [
+  "onto_ingest_build",
+  "onto_build",
+  "onto_build_strict",
+  "onto_ingest_after",
+  "onto_after",
+  "onto_after_strict"
+ ],
+ "done": [
+  "onto_ingest_build",
+  "onto_build",
+  "onto_build_strict",
+  "onto_ingest_after",
+  "onto_after",
+  "onto_after_strict"
+ ],
+ "failed": [],
+ "skipped": []
+}

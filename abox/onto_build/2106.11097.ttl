@@ -1,0 +1,660 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_210611097 a pwa:Paper ;
+    rdfs:label "CLIP2Video: Mastering Video-Text Retrieval via Image CLIP" ;
+    pwa:proposes "CLIP2Video" ;
+    pwa:reports pwa:r210611097_0,
+        pwa:r210611097_1,
+        pwa:r210611097_10,
+        pwa:r210611097_11,
+        pwa:r210611097_12,
+        pwa:r210611097_13,
+        pwa:r210611097_14,
+        pwa:r210611097_15,
+        pwa:r210611097_16,
+        pwa:r210611097_17,
+        pwa:r210611097_18,
+        pwa:r210611097_19,
+        pwa:r210611097_2,
+        pwa:r210611097_20,
+        pwa:r210611097_21,
+        pwa:r210611097_22,
+        pwa:r210611097_23,
+        pwa:r210611097_24,
+        pwa:r210611097_25,
+        pwa:r210611097_26,
+        pwa:r210611097_27,
+        pwa:r210611097_28,
+        pwa:r210611097_29,
+        pwa:r210611097_3,
+        pwa:r210611097_30,
+        pwa:r210611097_31,
+        pwa:r210611097_32,
+        pwa:r210611097_33,
+        pwa:r210611097_34,
+        pwa:r210611097_35,
+        pwa:r210611097_36,
+        pwa:r210611097_37,
+        pwa:r210611097_38,
+        pwa:r210611097_39,
+        pwa:r210611097_4,
+        pwa:r210611097_40,
+        pwa:r210611097_41,
+        pwa:r210611097_42,
+        pwa:r210611097_43,
+        pwa:r210611097_5,
+        pwa:r210611097_6,
+        pwa:r210611097_7,
+        pwa:r210611097_8,
+        pwa:r210611097_9 .
+
+pwa:r210611097_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.6 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 45.6 ;
+    pwa:p_r10 81.7 ;
+    pwa:p_r5 72.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.2 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 43.5 ;
+    pwa:p_r10 82.1 ;
+    pwa:p_r5 72.3 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 13.7 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 44.6 ;
+    pwa:p_r10 82.0 ;
+    pwa:p_r5 72.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TDB+TAB-Transformer" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_11 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 9.8 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 42.3 ;
+    pwa:p_r10 82.9 ;
+    pwa:p_r5 71.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TDB+TAB-Transformer" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_12 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.2 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 44.1 ;
+    pwa:p_r10 82.2 ;
+    pwa:p_r5 72.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TDB+TAB-Temporal" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_13 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.2 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 43.1 ;
+    pwa:p_r10 82.1 ;
+    pwa:p_r5 71.4 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TDB+TAB-Temporal" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_14 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 15.1 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 45.1 ;
+    pwa:p_r10 80.9 ;
+    pwa:p_r5 72.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TDB+TAB-Base" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_15 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.0 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 42.4 ;
+    pwa:p_r10 81.9 ;
+    pwa:p_r5 70.8 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TDB+TAB-Base" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_16 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.6 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 45.1 ;
+    pwa:p_r10 80.7 ;
+    pwa:p_r5 72.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TDB" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_17 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.8 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 41.9 ;
+    pwa:p_r10 80.3 ;
+    pwa:p_r5 71.1 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TDB" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_18 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 15.6 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 44.3 ;
+    pwa:p_r10 82.1 ;
+    pwa:p_r5 71.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TDB-All" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_19 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 11.9 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 41.8 ;
+    pwa:p_r10 80.8 ;
+    pwa:p_r5 69.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TDB-All" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 4.0 ;
+    pwa:p_mnr 45.5 ;
+    pwa:p_protocol "full" ;
+    pwa:p_r1 29.8 ;
+    pwa:p_r10 66.2 ;
+    pwa:p_r5 55.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_20 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.6 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 44.7 ;
+    pwa:p_r10 80.9 ;
+    pwa:p_r5 70.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TDB-MLP" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_21 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 11.3 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 42.7 ;
+    pwa:p_r10 81.4 ;
+    pwa:p_r5 70.8 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TDB-MLP" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_22 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 15.7 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 44.2 ;
+    pwa:p_r10 80.7 ;
+    pwa:p_r5 70.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TDB-Sub" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_23 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 11.7 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 41.9 ;
+    pwa:p_r10 80.6 ;
+    pwa:p_r5 70.1 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TDB-Sub" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_24 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 15.3 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 44.5 ;
+    pwa:p_r10 81.6 ;
+    pwa:p_r5 71.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "Temporal-Transformer" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_25 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 11.6 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 42.7 ;
+    pwa:p_r10 80.6 ;
+    pwa:p_r5 70.9 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "Temporal-Transformer" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_26 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 16.2 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 43.1 ;
+    pwa:p_r10 80.8 ;
+    pwa:p_r5 70.4 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "Mean-Pooling" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_27 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 12.4 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 43.1 ;
+    pwa:p_r10 81.2 ;
+    pwa:p_r5 70.5 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "Mean-Pooling" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_28 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 15.1 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 44.1 ;
+    pwa:p_r10 81.3 ;
+    pwa:p_r5 72.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TAB-center=7" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_29 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.4 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 42.3 ;
+    pwa:p_r10 82.0 ;
+    pwa:p_r5 71.2 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TAB-center=7" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 5.3 ;
+    pwa:p_protocol "full" ;
+    pwa:p_r1 54.6 ;
+    pwa:p_r10 90.8 ;
+    pwa:p_r5 82.1 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_30 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.4 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 44.6 ;
+    pwa:p_r10 81.3 ;
+    pwa:p_r5 71.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TAB-center=6" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_31 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.2 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 44.7 ;
+    pwa:p_r10 82.5 ;
+    pwa:p_r5 72.8 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TAB-center=6" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_32 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 13.7 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 44.6 ;
+    pwa:p_r10 82.2 ;
+    pwa:p_r5 72.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TAB-center=4" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_33 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.3 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 43.7 ;
+    pwa:p_r10 82.8 ;
+    pwa:p_r5 72.5 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TAB-center=4" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_34 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.1 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 43.7 ;
+    pwa:p_r10 81.7 ;
+    pwa:p_r5 72.2 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TAB-weight=0.7" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_35 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.4 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 41.8 ;
+    pwa:p_r10 82.4 ;
+    pwa:p_r5 70.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TAB-weight=0.7" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_36 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.4 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 44.9 ;
+    pwa:p_r10 82.7 ;
+    pwa:p_r5 72.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TAB-weight=0.6" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_37 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.3 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 43.3 ;
+    pwa:p_r10 81.9 ;
+    pwa:p_r5 72.6 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TAB-weight=0.6" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_38 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.4 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 44.1 ;
+    pwa:p_r10 82.5 ;
+    pwa:p_r5 72.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TAB-weight=0.4" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_39 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.1 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 43.7 ;
+    pwa:p_r10 81.2 ;
+    pwa:p_r5 72.8 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TAB-weight=0.4" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 9.6 ;
+    pwa:p_protocol "test-split-with-multiple-captions" ;
+    pwa:p_r1 47.0 ;
+    pwa:p_r10 85.9 ;
+    pwa:p_r5 76.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_40 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 9.6 ;
+    pwa:p_protocol "test-split-with-multiple-captions" ;
+    pwa:p_r1 47.0 ;
+    pwa:p_r10 85.9 ;
+    pwa:p_r5 76.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TDB+TAB-TDB" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_41 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 4.3 ;
+    pwa:p_protocol "test-split-with-multiple-captions" ;
+    pwa:p_r1 58.7 ;
+    pwa:p_r10 91.6 ;
+    pwa:p_r5 85.6 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TDB+TAB-TDB" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_42 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 3.6 ;
+    pwa:p_protocol "validation-protocol" ;
+    pwa:p_r1 57.3 ;
+    pwa:p_r10 95.5 ;
+    pwa:p_r5 90.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TDB+TAB-TDB" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_43 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 1.5 ;
+    pwa:p_protocol "validation-protocol" ;
+    pwa:p_r1 76.0 ;
+    pwa:p_r10 99.9 ;
+    pwa:p_r5 97.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TDB+TAB-TDB" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 4.3 ;
+    pwa:p_protocol "test-split-with-multiple-captions" ;
+    pwa:p_r1 58.7 ;
+    pwa:p_r10 91.6 ;
+    pwa:p_r5 85.6 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 3.6 ;
+    pwa:p_protocol "validation-protocol" ;
+    pwa:p_r1 57.3 ;
+    pwa:p_r10 95.5 ;
+    pwa:p_r5 90.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "VATEX" ;
+    pwa:p_mdr 1.0 ;
+    pwa:p_mnr 1.5 ;
+    pwa:p_protocol "validation-protocol" ;
+    pwa:p_r1 76.0 ;
+    pwa:p_r10 99.9 ;
+    pwa:p_r5 97.7 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 14.6 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 45.6 ;
+    pwa:p_r10 81.7 ;
+    pwa:p_r5 72.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_setting "TDB+TAB-TDB" ;
+    pwa:warning "\"training_data\" is missing" .
+
+pwa:r210611097_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_mdr 2.0 ;
+    pwa:p_mnr 10.2 ;
+    pwa:p_protocol "1k-A" ;
+    pwa:p_r1 43.3 ;
+    pwa:p_r10 82.1 ;
+    pwa:p_r5 72.3 ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_setting "TDB+TAB-TDB" ;
+    pwa:warning "\"training_data\" is missing" .
+

@@ -1,0 +1,43 @@
+{"at": "2103.10699", "event": "mapped", "what": "fields", "name": "split", "into": "validation_split"}
+{"at": "2103.10699", "event": "promoted", "what": "kinds", "name": "result"}
+{"at": "2103.10699", "event": "promoted", "what": "fields", "name": "dataset"}
+{"at": "2103.10699", "event": "promoted", "what": "fields", "name": "validation_split"}
+{"at": "2103.10699", "event": "promoted", "what": "fields", "name": "training_data"}
+{"at": "2103.10699", "event": "promoted", "what": "fields", "name": "retrieval_direction"}
+{"at": "2103.10699", "event": "promoted", "what": "fields", "name": "metric"}
+{"at": "2104.00650", "event": "promoted", "what": "kinds", "name": "dataset_statistics"}
+{"at": "2104.08860", "event": "mapped", "what": "fields", "name": "direction", "into": "retrieval_direction"}
+{"at": "2104.08860", "event": "mapped", "what": "fields", "name": "train_data", "into": "training_data"}
+{"at": "2104.08860", "event": "mapped", "what": "fields", "name": "MdR", "into": "MedR"}
+{"at": "2104.08860", "event": "promoted", "what": "fields", "name": "R@1"}
+{"at": "2104.08860", "event": "promoted", "what": "fields", "name": "R@5"}
+{"at": "2104.08860", "event": "promoted", "what": "fields", "name": "R@10"}
+{"at": "2104.08860", "event": "promoted", "what": "fields", "name": "MedR"}
+{"at": "2106.11097", "event": "promoted", "what": "fields", "name": "MnR"}
+{"at": "2111.05610", "event": "promoted", "what": "fields", "name": "setting"}
+{"at": "2112.01832", "event": "promoted", "what": "fields", "name": "loss"}
+{"at": "2112.01832", "event": "promoted", "what": "fields", "name": "method"}
+{"at": "2112.12777", "event": "mapping_rejected", "what": "fields", "name": "R@2", "into": "R@1"}
+{"at": "2112.12777", "event": "mapping_rejected", "what": "fields", "name": "R@4", "into": "R@1"}
+{"at": "2112.12777", "event": "mapping_rejected", "what": "fields", "name": "R@8", "into": "R@1"}
+{"at": "2112.12777", "event": "mapping_rejected", "what": "fields", "name": "R@100", "into": "R@10"}
+{"at": "2112.12777", "event": "mapping_rejected", "what": "fields", "name": "R@1000", "into": "R@10"}
+{"at": "2112.12777", "event": "promoted", "what": "fields", "name": "model"}
+{"at": "2201.04850", "event": "mapped", "what": "fields", "name": "module", "into": "model"}
+{"at": "2201.04850", "event": "mapping_rejected", "what": "fields", "name": "structure", "into": "method"}
+{"at": "2201.04850", "event": "promoted", "what": "kinds", "name": "dataset_result"}
+{"at": "2203.15086", "event": "promoted", "what": "fields", "name": "#frames"}
+{"at": "2204.03382", "event": "mapped", "what": "fields", "name": "metric_R@1", "into": "R@1"}
+{"at": "2204.03382", "event": "mapped", "what": "fields", "name": "metric_R@5", "into": "R@5"}
+{"at": "2204.03382", "event": "mapped", "what": "fields", "name": "metric_R@10", "into": "R@10"}
+{"at": "2204.03382", "event": "mapped", "what": "fields", "name": "metric_MdR", "into": "MedR"}
+{"at": "2204.03382", "event": "mapped", "what": "fields", "name": "metric_MnR", "into": "MnR"}
+{"at": "2204.03382", "event": "promoted", "what": "kinds", "name": "result_record"}
+{"at": "2204.07441", "event": "promoted", "what": "fields", "name": "test_split"}
+{"at": "2205.01917", "event": "promoted", "what": "fields", "name": "name"}
+{"at": "2205.01917", "event": "promoted", "what": "fields", "name": "aliases"}
+{"at": "2205.01917", "event": "promoted", "what": "fields", "name": "description"}
+{"at": "2206.12845", "event": "promoted", "what": "fields", "name": "mini_batch_size"}
+{"at": "2211.11427", "event": "promoted", "what": "kinds", "name": "method_proposal"}
+{"at": "2211.11427", "event": "promoted", "what": "fields", "name": "evidence"}
+{"at": "2211.11427", "event": "promoted", "what": "fields", "name": "task"}

@@ -1,0 +1,735 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_211212777 a pwa:Paper ;
+    rdfs:label "Cross Modal Retrieval with Querybank Normalisation" ;
+    pwa:proposes "Querybank Normalisation" ;
+    pwa:reports pwa:r211212777_0,
+        pwa:r211212777_1,
+        pwa:r211212777_10,
+        pwa:r211212777_11,
+        pwa:r211212777_12,
+        pwa:r211212777_13,
+        pwa:r211212777_14,
+        pwa:r211212777_15,
+        pwa:r211212777_16,
+        pwa:r211212777_17,
+        pwa:r211212777_18,
+        pwa:r211212777_19,
+        pwa:r211212777_2,
+        pwa:r211212777_20,
+        pwa:r211212777_21,
+        pwa:r211212777_22,
+        pwa:r211212777_23,
+        pwa:r211212777_24,
+        pwa:r211212777_25,
+        pwa:r211212777_26,
+        pwa:r211212777_27,
+        pwa:r211212777_28,
+        pwa:r211212777_29,
+        pwa:r211212777_3,
+        pwa:r211212777_30,
+        pwa:r211212777_31,
+        pwa:r211212777_32,
+        pwa:r211212777_33,
+        pwa:r211212777_34,
+        pwa:r211212777_35,
+        pwa:r211212777_36,
+        pwa:r211212777_37,
+        pwa:r211212777_4,
+        pwa:r211212777_5,
+        pwa:r211212777_6,
+        pwa:r211212777_7,
+        pwa:r211212777_8,
+        pwa:r211212777_9 .
+
+pwa:r211212777_0 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 2.0 ;
+    pwa:p_model "CLIP2Video" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 45.6 ;
+    pwa:p_r10 81.7 ;
+    pwa:p_r5 72.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_1 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 4" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 2.0 ;
+    pwa:p_model "CLIP2Video" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 47.2 ;
+    pwa:p_r10 83.0 ;
+    pwa:p_r5 73.0 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "1k-A" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_10 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 12" ;
+    pwa:p_dataset "Stanford Online Products" ;
+    pwa:p_model "RDML" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 77.8 ;
+    pwa:p_r10 89.5 ;
+    pwa:p_r100 95.4 ;
+    pwa:p_r1000 98.4 ;
+    pwa:p_retrievaldirection "image-to-image" ;
+    pwa:p_validationsplit "test" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_11 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 12" ;
+    pwa:p_dataset "Stanford Online Products" ;
+    pwa:p_model "RDML" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 78.1 ;
+    pwa:p_r10 89.8 ;
+    pwa:p_r100 95.6 ;
+    pwa:p_r1000 98.5 ;
+    pwa:p_retrievaldirection "image-to-image" ;
+    pwa:p_validationsplit "test" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_12 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "8.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "DIS" ;
+    pwa:p_querybanksize "60k" ;
+    pwa:p_querybanksource "training_set" ;
+    pwa:p_r1 "17.3±0.0" ;
+    pwa:p_r10 "54.9±0.0" ;
+    pwa:p_r5 "42.1±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_13 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "8.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "DIS" ;
+    pwa:p_querybanksize "60k" ;
+    pwa:p_querybanksource "test_set" ;
+    pwa:p_r1 "17.5±0.0" ;
+    pwa:p_r10 "55.1±0.0" ;
+    pwa:p_r5 "42.4±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_14 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "9.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "DIS" ;
+    pwa:p_querybanksize "10k" ;
+    pwa:p_querybanksource "val_set" ;
+    pwa:p_r1 "16.6±0.1" ;
+    pwa:p_r10 "53.7±0.1" ;
+    pwa:p_r5 "40.8±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_15 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "10.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_querybanksource "no_querybank" ;
+    pwa:p_r1 "14.9±0.1" ;
+    pwa:p_r10 "51.5±0.1" ;
+    pwa:p_r5 "38.3±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_16 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "10.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "GC" ;
+    pwa:p_querybanksource "training_set" ;
+    pwa:p_r1 "15.8±0.0" ;
+    pwa:p_r10 "51.8±0.0" ;
+    pwa:p_r5 "39.1±0.0" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_17 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "8.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "CSLS" ;
+    pwa:p_querybanksource "training_set" ;
+    pwa:p_r1 "16.8±0.1" ;
+    pwa:p_r10 "54.4±0.1" ;
+    pwa:p_r5 "41.5±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_18 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "8.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "IS" ;
+    pwa:p_querybanksource "training_set" ;
+    pwa:p_r1 "17.1±0.1" ;
+    pwa:p_r10 "54.7±0.1" ;
+    pwa:p_r5 "41.9±0.2" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_19 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "8.6±0.5" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "DIS" ;
+    pwa:p_querybanksource "training_set" ;
+    pwa:p_r1 "17.0±0.1" ;
+    pwa:p_r10 "54.1±0.1" ;
+    pwa:p_r5 "41.3±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_2 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 1.0 ;
+    pwa:p_model "CLIP2Video" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 57.4 ;
+    pwa:p_r10 93.6 ;
+    pwa:p_r5 87.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_20 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_medr "9.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "DIS" ;
+    pwa:p_querybanksource "training_set (MSVD)" ;
+    pwa:p_r1 "16.7±0.1" ;
+    pwa:p_r10 "54.0±0.0" ;
+    pwa:p_r5 "41.1±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_21 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_medr "10.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "DIS" ;
+    pwa:p_querybanksource "training_set (LSMDC)" ;
+    pwa:p_r1 "14.9±0.1" ;
+    pwa:p_r10 "51.2±0.1" ;
+    pwa:p_r5 "38.3±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_22 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "10.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "DIS" ;
+    pwa:p_querybanksource "training_set (adversarial)" ;
+    pwa:p_r1 "14.9±0.1" ;
+    pwa:p_r10 "51.5±0.1" ;
+    pwa:p_r5 "38.3±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_23 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "9.4±0.7" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "DIS" ;
+    pwa:p_querybanksource "training_set" ;
+    pwa:p_r1 "15.8±1.1" ;
+    pwa:p_r10 "52.7±1.6" ;
+    pwa:p_r5 "39.7±1.7" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_24 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_medr "13.7±0.5" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 "17.2±0.4" ;
+    pwa:p_r10 "46.3±0.3" ;
+    pwa:p_r5 "36.5±0.6" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_25 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 7" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_medr "12.7±0.5" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 "17.8±0.4" ;
+    pwa:p_r10 "47.6±0.6" ;
+    pwa:p_r5 "37.7±0.5" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_26 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_medr "9.8±1.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 "14.4±0.5" ;
+    pwa:p_r10 "50.9±1.6" ;
+    pwa:p_r5 "37.7±1.7" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_27 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "LSMDC" ;
+    pwa:p_medr "10.3±1.7" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 "15.1±1.6" ;
+    pwa:p_r10 "51.2±2.8" ;
+    pwa:p_r5 "38.3±2.4" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_28 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "VaTeX" ;
+    pwa:p_medr "1.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 "53.2±0.2" ;
+    pwa:p_r10 "93.3±0.0" ;
+    pwa:p_r5 "87.4±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_29 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "VaTeX" ;
+    pwa:p_medr "1.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 "54.8±0.1" ;
+    pwa:p_r10 "93.8±0.1" ;
+    pwa:p_r5 "88.2±0.1" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_3 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 8" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr 1.0 ;
+    pwa:p_model "CLIP2Video" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 58.8 ;
+    pwa:p_r10 93.8 ;
+    pwa:p_r5 88.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_30 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "QuerYD" ;
+    pwa:p_medr "11.3±0.6" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 "14.4±0.5" ;
+    pwa:p_r10 "48.3±1.4" ;
+    pwa:p_r5 "37.6±1.2" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_31 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 9" ;
+    pwa:p_dataset "QuerYD" ;
+    pwa:p_medr "10.3±1.7" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 "15.1±1.6" ;
+    pwa:p_r10 "51.2±2.8" ;
+    pwa:p_r5 "38.3±2.4" ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_32 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 13" ;
+    pwa:p_dataset "AudioCaps" ;
+    pwa:p_medr "4.7±0.5" ;
+    pwa:p_model "AR-CE" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 "23.1±0.6" ;
+    pwa:p_r10 "70.7±0.6" ;
+    pwa:p_r5 "55.1±0.7" ;
+    pwa:p_retrievaldirection "text-to-audio" ;
+    pwa:p_validationsplit "test" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_33 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 13" ;
+    pwa:p_dataset "AudioCaps" ;
+    pwa:p_medr "4.0±0.0" ;
+    pwa:p_model "AR-CE" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 "23.9±0.2" ;
+    pwa:p_r10 "71.6±0.4" ;
+    pwa:p_r5 "57.1±0.3" ;
+    pwa:p_retrievaldirection "text-to-audio" ;
+    pwa:p_validationsplit "test" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_34 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 21" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "5.0±0.0" ;
+    pwa:p_model "CE+" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 "22.7±0.5" ;
+    pwa:p_r10 "66.3±0.2" ;
+    pwa:p_r5 "52.6±0.6" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_35 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 21" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "4.0±0.0" ;
+    pwa:p_model "CE+" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 "28.6±0.4" ;
+    pwa:p_r10 "71.4±0.5" ;
+    pwa:p_r5 "58.9±0.5" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_36 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 21" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "4.7±0.5" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 "24.6±0.3" ;
+    pwa:p_r10 "67.5±0.5" ;
+    pwa:p_r5 "54.1±0.3" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_37 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 21" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_medr "3.0±0.0" ;
+    pwa:p_model "TT-CE+" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 "30.1±0.4" ;
+    pwa:p_r10 "73.2±0.4" ;
+    pwa:p_r5 "61.4±0.4" ;
+    pwa:p_retrievaldirection "video-to-text" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"MedR\" must be a plain number",
+        "\"R@1\" must be a plain number",
+        "\"R@10\" must be a plain number",
+        "\"R@5\" must be a plain number",
+        "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_4 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_medr 2.0 ;
+    pwa:p_model "CLIP2Video" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 47.0 ;
+    pwa:p_r10 85.9 ;
+    pwa:p_r5 76.8 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_5 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 5" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_medr 2.0 ;
+    pwa:p_model "CLIP2Video" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 47.6 ;
+    pwa:p_r10 86.1 ;
+    pwa:p_r5 77.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_validationsplit "full" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_6 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 10" ;
+    pwa:p_dataset "MSCoCo" ;
+    pwa:p_model "RDML" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 64.4 ;
+    pwa:p_r2 75.3 ;
+    pwa:p_r4 83.4 ;
+    pwa:p_r8 90.0 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_validationsplit "5k" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_7 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 10" ;
+    pwa:p_dataset "MSCoCo" ;
+    pwa:p_model "RDML" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 64.8 ;
+    pwa:p_r2 75.6 ;
+    pwa:p_r4 84.0 ;
+    pwa:p_r8 90.4 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_validationsplit "5k" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_8 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "CUB-200-2011" ;
+    pwa:p_model "RDML" ;
+    pwa:p_normalisation "None" ;
+    pwa:p_r1 77.8 ;
+    pwa:p_r10 89.5 ;
+    pwa:p_r100 95.4 ;
+    pwa:p_r1000 98.4 ;
+    pwa:p_retrievaldirection "image-to-image" ;
+    pwa:p_validationsplit "test" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+
+pwa:r211212777_9 a pwa:Record,
+        pwa:k_result ;
+    pwa:evidence "Table 11" ;
+    pwa:p_dataset "CUB-200-2011" ;
+    pwa:p_model "RDML" ;
+    pwa:p_normalisation "QB-Norm (DIS)" ;
+    pwa:p_r1 78.1 ;
+    pwa:p_r10 89.8 ;
+    pwa:p_r100 95.6 ;
+    pwa:p_r1000 98.5 ;
+    pwa:p_retrievaldirection "image-to-image" ;
+    pwa:p_validationsplit "test" ;
+    pwa:warning "\"metric\" is missing",
+        "\"training_data\" is missing" .
+

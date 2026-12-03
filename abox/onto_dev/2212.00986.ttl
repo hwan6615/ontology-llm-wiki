@@ -1,0 +1,298 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_221200986 a pwa:Paper ;
+    rdfs:label "Masked Contrastive Pre-Training for Efficient Video-Text Retrieval" ;
+    pwa:proposes "Masked Contrastive Pre-Training" ;
+    pwa:reports pwa:r221200986_0,
+        pwa:r221200986_1,
+        pwa:r221200986_10,
+        pwa:r221200986_11,
+        pwa:r221200986_12,
+        pwa:r221200986_13,
+        pwa:r221200986_14,
+        pwa:r221200986_15,
+        pwa:r221200986_16,
+        pwa:r221200986_17,
+        pwa:r221200986_18,
+        pwa:r221200986_19,
+        pwa:r221200986_2,
+        pwa:r221200986_20,
+        pwa:r221200986_21,
+        pwa:r221200986_22,
+        pwa:r221200986_3,
+        pwa:r221200986_4,
+        pwa:r221200986_5,
+        pwa:r221200986_6,
+        pwa:r221200986_7,
+        pwa:r221200986_8,
+        pwa:r221200986_9 .
+
+pwa:r221200986_0 a pwa:Record,
+        pwa:k_methodproposal ;
+    pwa:evidence "Abstract" ;
+    pwa:p_efficiencygain "60% FLOPs reduction" ;
+    pwa:p_frameworkname "Masked Contrastive Video-language Pretraining" ;
+    pwa:p_goal "reduce video representation's spatial and temporal redundancy" ;
+    pwa:p_mechanism "mask sampling mechanism" ;
+    pwa:p_paradigm "masked-then-alignment" ;
+    pwa:p_performance "SOTA on MSR-VTT, DiDeMo, ActivityNet" ;
+    pwa:p_shortname "MAC" ;
+    pwa:p_speedgain "3x acceleration" .
+
+pwa:r221200986_1 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes 4.0 ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r1 38.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "9K training / 1k testing" .
+
+pwa:r221200986_10 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes "4 (or 8 for comparison)" ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r1 36.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1200 training / 100 validation / 670 testing" .
+
+pwa:r221200986_11 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes "4 (or 8 for comparison)" ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r5 65.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1200 training / 100 validation / 670 testing" .
+
+pwa:r221200986_12 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "MSVD" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes "4 (or 8 for comparison)" ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r10 75.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "1200 training / 100 validation / 670 testing" .
+
+pwa:r221200986_13 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "Flickr30k" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes "4 (image treated as single frame)" ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r1 38.9 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_split "29k training / 1k validation / 1k testing" .
+
+pwa:r221200986_14 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "Flickr30k" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes "4 (image treated as single frame)" ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r5 63.1 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_split "29k training / 1k validation / 1k testing" .
+
+pwa:r221200986_15 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 3" ;
+    pwa:p_dataset "Flickr30k" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes "4 (image treated as single frame)" ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r10 73.9 ;
+    pwa:p_retrievaldirection "text-to-image" ;
+    pwa:p_split "29k training / 1k validation / 1k testing" .
+
+pwa:r221200986_16 a pwa:Record,
+        pwa:k_methodcomponent ;
+    pwa:evidence "Section 3.1" ;
+    pwa:p_componentname "Dual Masking Mechanism" ;
+    pwa:p_description "spatio-temporal sparse sampling for video and text masking" ;
+    pwa:p_textmaskingratio 15.0 ;
+    pwa:p_textstrategy "whole word replacement with [MASK]" ;
+    pwa:p_videomaskingratio 60.0 ;
+    pwa:p_videostrategy "random masking" .
+
+pwa:r221200986_17 a pwa:Record,
+        pwa:k_methodcomponent ;
+    pwa:evidence "Section 3.2" ;
+    pwa:p_backbonetext "transformer-based with divided space-time self-attention" ;
+    pwa:p_componentname "Dual-stream Encoder" ;
+    pwa:p_description "independent video encoder and text encoder" ;
+    pwa:p_featurespacedimension 256.0 ;
+    pwa:p_textencoderarchitecture "DistilBERT" .
+
+pwa:r221200986_18 a pwa:Record,
+        pwa:k_methodcomponent ;
+    pwa:evidence "Section 3.3" ;
+    pwa:p_componentname "Contrastive Objective" ;
+    pwa:p_description "infoNCE loss on [CLS] embeddings" ;
+    pwa:p_objective "pull paired video-text together and push unpaired apart" ;
+    pwa:p_temperaturehyperparameter "tau" .
+
+pwa:r221200986_19 a pwa:Record,
+        pwa:k_experimentresult ;
+    pwa:evidence "Table 5" ;
+    pwa:p_experimenttype "pretext_task_comparison" ;
+    pwa:p_taskvtc "R@1=36.4" ;
+    pwa:p_taskvtclm "R@1=27.2" ;
+    pwa:p_taskvtcmlm "R@1=32.1" ;
+    pwa:p_taskvtcmvm "R@1=34.4" .
+
+pwa:r221200986_2 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes 4.0 ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r5 63.1 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "9K training / 1k testing" .
+
+pwa:r221200986_20 a pwa:Record,
+        pwa:k_experimentresult ;
+    pwa:evidence "Table 6" ;
+    pwa:p_experimenttype "masking_strategy_comparison" ;
+    pwa:p_strategyrandommasking "R@1=36.4" ;
+    pwa:p_strategytubemasking "R@1=35.7" ;
+    pwa:p_strategywomasking "R@1=34.0" .
+
+pwa:r221200986_21 a pwa:Record,
+        pwa:k_experimentresult ;
+    pwa:evidence "Table 7" ;
+    pwa:p_bothmodalitiesmasked "R@1=36.4" ;
+    pwa:p_experimenttype "masking_ratio_modality_comparison" ;
+    pwa:p_videomaskedtextunmasked "R@1=35.8" ;
+    pwa:p_videounmaskedtextmasked "R@1=35.6" .
+
+pwa:r221200986_22 a pwa:Record,
+        pwa:k_resourceefficiency ;
+    pwa:evidence "Section 5.1" ;
+    pwa:p_flopsreduction 60.0 ;
+    pwa:p_pretrainingdatasize "5.5M image-text pairs + 2.5M video-text pairs" ;
+    pwa:p_pretrainingspeedup "3x" ;
+    pwa:p_pretrainingtime "15 hours on 32 Tesla V100 GPUs" .
+
+pwa:r221200986_3 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 1" ;
+    pwa:p_dataset "MSR-VTT" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes 4.0 ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r10 73.9 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "9K training / 1k testing" .
+
+pwa:r221200986_4 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes "4 (or 8 for comparison)" ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r1 36.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "all captions concatenated for paragraph-to-video retrieval" .
+
+pwa:r221200986_5 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes "4 (or 8 for comparison)" ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r5 64.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "all captions concatenated for paragraph-to-video retrieval" .
+
+pwa:r221200986_6 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "DiDeMo" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes "4 (or 8 for comparison)" ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r10 75.3 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "all captions concatenated for paragraph-to-video retrieval" .
+
+pwa:r221200986_7 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes "4 (or 8 for comparison)" ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r1 30.6 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "all captions concatenated for paragraph-to-video retrieval" .
+
+pwa:r221200986_8 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes "4 (or 8 for comparison)" ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r5 60.5 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "all captions concatenated for paragraph-to-video retrieval" .
+
+pwa:r221200986_9 a pwa:Record,
+        pwa:k_datasetresult ;
+    pwa:evidence "Table 2" ;
+    pwa:p_dataset "ActivityNet" ;
+    pwa:p_maskingratiotext 15.0 ;
+    pwa:p_maskingratiovideo 60.0 ;
+    pwa:p_pretrainingdataset "CC3M, WebVid-2M" ;
+    pwa:p_pretrainingframes "4 (or 8 for comparison)" ;
+    pwa:p_pretrainingpairs "5.5M image-text + 2.5M video-text" ;
+    pwa:p_r10 74.7 ;
+    pwa:p_retrievaldirection "text-to-video" ;
+    pwa:p_split "all captions concatenated for paragraph-to-video retrieval" .
+

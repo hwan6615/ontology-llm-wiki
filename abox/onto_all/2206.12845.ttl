@@ -1,0 +1,22 @@
+@prefix pwa: <https://hwan6615.github.io/ontology-llm-wiki/auto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pwa:paper_220612845 a pwa:Paper ;
+    rdfs:label "RoME: Role-aware Mixture-of-Expert Transformer for Text-to-Video Retrieval" ;
+    pwa:proposes "RoME" ;
+    pwa:reports pwa:r220612845_0 .
+
+pwa:r220612845_0 a pwa:Record,
+        pwa:k_fact ;
+    pwa:evidence "Section IV-A" ;
+    pwa:p_contrastivelossmargin 0.2 ;
+    pwa:p_epochsmsrvtt 50.0 ;
+    pwa:p_epochsyoucook2 100.0 ;
+    pwa:p_graphconvolutionlayers 2.0 ;
+    pwa:p_minibatchsize 32.0 ;
+    pwa:p_name "RoME" ;
+    pwa:p_outputdimensiongraph 1024.0 ;
+    pwa:p_trainingdata "Glove embeddings (size 300)" ;
+    pwa:p_videoexpertfeaturedimension 1024.0 .
+

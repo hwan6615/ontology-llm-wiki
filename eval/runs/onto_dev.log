@@ -1,0 +1,19 @@
+{"at": "2203.07086", "event": "promoted", "what": "kinds", "name": "method_proposal"}
+{"at": "2203.07086", "event": "promoted", "what": "kinds", "name": "result"}
+{"at": "2203.07086", "event": "promoted", "what": "fields", "name": "description"}
+{"at": "2203.07086", "event": "promoted", "what": "fields", "name": "dataset"}
+{"at": "2203.07086", "event": "promoted", "what": "fields", "name": "split"}
+{"at": "2203.07086", "event": "promoted", "what": "fields", "name": "training_data"}
+{"at": "2212.00986", "event": "mapping_rejected", "what": "fields", "name": "pre_training_dataset", "into": "dataset"}
+{"at": "2212.00986", "event": "mapped", "what": "fields", "name": "video_encoder_architecture", "into": "backbone_text"}
+{"at": "2212.00986", "event": "mapped", "what": "fields", "name": "text_encoder_architecture", "into": "backbone_text"}
+{"at": "2212.00986", "event": "mapping_rejected", "what": "fields", "name": "task_VTC", "into": "R@1"}
+{"at": "2212.00986", "event": "mapping_rejected", "what": "fields", "name": "task_VTC+MVM", "into": "R@1"}
+{"at": "2212.00986", "event": "mapping_rejected", "what": "fields", "name": "task_VTC+MLM", "into": "R@1"}
+{"at": "2212.00986", "event": "mapping_rejected", "what": "fields", "name": "task_VTC+LM", "into": "R@1"}
+{"at": "2212.00986", "event": "mapping_rejected", "what": "fields", "name": "text_encoder_architecture", "into": "backbone_text"}
+{"at": "2212.00986", "event": "promoted", "what": "fields", "name": "retrieval_direction"}
+{"at": "2212.00986", "event": "promoted", "what": "fields", "name": "R@1"}
+{"at": "2212.00986", "event": "promoted", "what": "fields", "name": "R@5"}
+{"at": "2212.00986", "event": "promoted", "what": "fields", "name": "R@10"}
+{"at": "2212.00986", "event": "promoted", "what": "fields", "name": "backbone_text"}

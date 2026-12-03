@@ -1,0 +1,288 @@
+{
+ "proposed_method": {
+  "name": "Dual-Modal Attention-Enhanced Text-Video Retrieval with Triplet Partial Margin Contrastive Learning",
+  "aliases": []
+ },
+ "entities": [
+  {
+   "name": "CLIP",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as a backbone to extract sentence-level and word-level textual features, and frame-level and patch-level visual features.",
+     "evidence": "Section 3.1 (Feature Representation)"
+    },
+    {
+     "text": "Features are extracted from CLIP for both textual and visual modalities before being processed by the attention modules.",
+     "evidence": "Section 3.1 (Feature Representation)"
+    }
+   ]
+  },
+  {
+   "name": "InfoNCE",
+   "type": "method",
+   "aliases": [
+    "Noise-Contrastive Estimation"
+   ],
+   "facts": [
+    {
+     "text": "The paper introduces a variant called Negative-aware InfoNCE (NegNCE) loss.",
+     "evidence": "Section 3.1 (NegNCE Loss)"
+    },
+    {
+     "text": "NegNCE identifies hard negative pairs by calculating a marginal similarity score and penalizes them more heavily than standard InfoNCE.",
+     "evidence": "Section 3.1 (NegNCE Loss)"
+    }
+   ]
+  },
+  {
+   "name": "Token-wise Interaction",
+   "type": "method",
+   "aliases": [
+    "WTI"
+   ],
+   "facts": [
+    {
+     "text": "Used to calculate the final similarity score by combining original cross-modal similarity with attention matrices.",
+     "evidence": "Section 3.1 (Attention-Enhanced Similarity)"
+    },
+    {
+     "text": "The paper reports results for variants using Token-wise Interaction (TI) and Weighted Token-wise Interaction (WTI).",
+     "evidence": "Notes section"
+    }
+   ]
+  },
+  {
+   "name": "Weighted Token-wise Interaction",
+   "type": "method",
+   "aliases": [
+    "WTI"
+   ],
+   "facts": [
+    {
+     "text": "An alternative method to TI used for calculating the final similarity score.",
+     "evidence": "Section 3.1 (Attention-Enhanced Similarity)"
+    },
+    {
+     "text": "The paper reports results for variants using Weighted Token-wise Interaction (WTI).",
+     "evidence": "Notes section"
+    }
+   ]
+  },
+  {
+   "name": "Inverted Softmax",
+   "type": "method",
+   "aliases": [
+    "IS"
+   ],
+   "facts": [
+    {
+     "text": "Used as post-processing in Appendix B.1 to further improve performance on all datasets.",
+     "evidence": "Notes section"
+    }
+   ]
+  },
+  {
+   "name": "MSR-VTT",
+   "type": "dataset",
+   "aliases": [
+    "Microsoft Research Video to Text"
+   ],
+   "facts": [
+    {
+     "text": "Evaluated on the 1K-A test split using 9K videos for training.",
+     "evidence": "Table 1"
+    },
+    {
+     "text": "The paper reports R@1, R@5, R@10, MdR, MeanR, and rsum metrics on this dataset.",
+     "evidence": "Table 1"
+    }
+   ]
+  },
+  {
+   "name": "MSVD",
+   "type": "dataset",
+   "aliases": [
+    "MSVC"
+   ],
+   "facts": [
+    {
+     "text": "Evaluated on the Test split using 1,200 videos for training.",
+     "evidence": "Table 2"
+    },
+    {
+     "text": "The paper reports R@1, R@5, R@10, MdR, MeanR, and rsum metrics on this dataset.",
+     "evidence": "Table 2"
+    }
+   ]
+  },
+  {
+   "name": "DiDeMo",
+   "type": "dataset",
+   "aliases": [
+    "Dialogue for Dense Video Description"
+   ],
+   "facts": [
+    {
+     "text": "Evaluated on the Test split using 10k videos for training.",
+     "evidence": "Table 3"
+    },
+    {
+     "text": "The paper reports R@1, R@5, R@10, MdR, MeanR, and rsum metrics on this dataset.",
+     "evidence": "Table 3"
+    }
+   ]
+  },
+  {
+   "name": "ActivityNet",
+   "type": "dataset",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Evaluated on the val1 split using 20k videos for training.",
+     "evidence": "Table 4"
+    },
+    {
+     "text": "The paper reports R@1, R@5, R@10, MdR, MeanR, and rsum metrics on this dataset.",
+     "evidence": "Table 4"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/32",
+   "type": "model",
+   "aliases": [
+    "Mean"
+   ],
+   "facts": [
+    {
+     "text": "Used as the backbone model for experiments on MSR-VTT, MSVD, DiDeMo, and ActivityNet.",
+     "evidence": "Tables 1-4"
+    },
+    {
+     "text": "Achieves R@1 of 46.9 on MSR-VTT-1kA Text-to-Video retrieval.",
+     "evidence": "Table 1"
+    }
+   ]
+  },
+  {
+   "name": "ViT-B/16",
+   "type": "model",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the backbone model for experiments on MSR-VTT-1kA.",
+     "evidence": "Table 1"
+    },
+    {
+     "text": "Achieves R@1 of 49.9 on MSR-VTT-1kA Text-to-Video retrieval.",
+     "evidence": "Table 1"
+    }
+   ]
+  },
+  {
+   "name": "Adam",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used as the optimizer for training with a cosine schedule learning rate decay.",
+     "evidence": "Notes section"
+    },
+    {
+     "text": "Learning rates were set to 1e-7 for encoders and 1e-4 for other modules using Adam.",
+     "evidence": "Notes section"
+    }
+   ]
+  },
+  {
+   "name": "Cosine schedule",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used for learning rate decay during training.",
+     "evidence": "Notes section"
+    }
+   ]
+  },
+  {
+   "name": "Noun-Verb heuristic",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Part-of-Speech (PoS) tags including nouns and verbs are used to compute weight vectors for textual attention.",
+     "evidence": "Section 3.1 (Textual Attention)"
+    }
+   ]
+  },
+  {
+   "name": "Cosine similarity",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used to compute self-frame similarity for selecting the top-2 most similar frames via Visual Attention Matrix.",
+     "evidence": "Section 3.1 (Visual Attention)"
+    }
+   ]
+  },
+  {
+   "name": "MLP",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used in the Cross-Modal Token Weight Predictor to predict weights for textual tokens and visual patches.",
+     "evidence": "Section 3.2 (Cross-Modal Token Weight Predictor)"
+    }
+   ]
+  },
+  {
+   "name": "Softmax",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Used in the Cross-Modal Token Weight Predictor alongside MLPs to predict weights.",
+     "evidence": "Section 3.2 (Cross-Modal Token Weight Predictor)"
+    }
+   ]
+  },
+  {
+   "name": "Gaussian kernel",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Not explicitly mentioned in the provided text, but implied by 'cosine similarity' usage; however, strictly adhering to the text, this entity is not directly stated as used.",
+     "evidence": "N/A"
+    }
+   ]
+  },
+  {
+   "name": "Expectation-Maximization",
+   "type": "method",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Not explicitly mentioned in the provided text.",
+     "evidence": "N/A"
+    }
+   ]
+  },
+  {
+   "name": "RTX3090",
+   "type": "entity",
+   "aliases": [],
+   "facts": [
+    {
+     "text": "Not explicitly mentioned in the provided text (only V100 GPUs are listed).",
+     "evidence": "N/A"
+    }
+   ]
+  }
+ ]
+}
