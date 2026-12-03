@@ -31,6 +31,28 @@ class ItemsTest(unittest.TestCase):
         # 인용이 하나면 나누지 않습니다
         self.assertEqual(human_eval.items_of("It uses A, B, and C for training [1]."), ["It uses A, B, and C for training."])
 
+    def test_name_list_with_citations_at_the_end(self):
+        answer = ("Cap4Video compares against the following baselines: Frozen in Time, CLIP4Clip, Querybank "
+                  "Normalisation, CE, and Zero-shot Video Captioning [1][2][3][4][5]")
+        self.assertEqual(human_eval.items_of(answer), ["Frozen in Time", "CLIP4Clip", "Querybank Normalisation", "CE",
+                                                       "Zero-shot Video Captioning"])
+        # 짧은 나열(3개 이하)이나 긴 원소가 있는 설명 문장은 나누지 않습니다
+        self.assertEqual(len(human_eval.items_of("It has three parts: A encoder, B decoder, and C head [1].")), 1)
+        self.assertEqual(len(human_eval.items_of("not comparable: as reported (27 rows, best 41.4), zero-shot "
+                                                 "(1 rows, best 16.6) [8].")), 1)   # 괄호 안 쉼표
+        self.assertEqual(len(human_eval.items_of(
+            "It uses captions for: augmenting the training pairs with new text, fusion, ranking, and pooling [1]")), 1)
+
+    def test_code_blocks_are_not_items(self):
+        # 실제 블록은 kb_ask가 만든 것을 씁니다(형식이 바뀌어도 테스트가 따라가게)
+        import kb_ask
+        rows = [{"method": "A", "split": "1k-A", "R@1": 43.4, "evidence": "1111.11111 Table 1",
+                 "role": "the asked method (reference)"}]
+        answer = kb_ask.with_reference("* **VLAB** (2305.13167): 50.0 [2]\n\nSources\n[2] VLAB", rows, "R@1")
+        answer = kb_ask.flag_unsupported(answer, {}, {"2": '{"method": "VLAB", "R@1": 49.0}'})
+        self.assertEqual(answer.count("added by code"), 2)   # 기준값 블록과 근거 점검 블록
+        self.assertEqual(human_eval.items_of(answer), ["VLAB (2305.13167): 50.0"])
+
     def test_do_not_know(self):
         self.assertEqual(human_eval.items_of("I do not know based on the given material."), [])
         self.assertEqual(human_eval.items_of(None), [])

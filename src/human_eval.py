@@ -103,9 +103,13 @@ def clean(text: str) -> str:
     return re.sub(r"\*\*|__", "", text).strip(" -*")
 
 
+CODE_BLOCK = re.compile(r"\n\n[^\n]*\(added by code[^\n]*(?:\n- [^\n]*)*")
+
+
 def items_of(answer: str) -> list:
-    """목록 답은 목록 항목, 서술은 문장이 항목입니다. 도입 문장(콜론으로 끝남)과 모른다는 답은 제외합니다."""
-    body = (answer or "").split("\n\nSources\n")[0].strip()
+    """목록 답은 목록 항목, 서술은 문장이 항목입니다. 도입 문장(콜론으로 끝남)과 모른다는 답은 제외합니다.
+    코드가 붙인 블록(기준값, 근거 점검)은 모델이 답한 것이 아니라 항목에서 뺍니다."""
+    body = CODE_BLOCK.sub("", (answer or "").split("\n\nSources\n")[0]).strip()
     if not body or (re.search(r"do not know|don't know", body, re.I) and len(body) < 300):
         return []
     parts = []
@@ -126,10 +130,23 @@ def inline_list(sentence: str) -> list:
     """'... against HERO: A (id) [1], B (id) [2], and C [3].'처럼 한 문장에 쓴 목록은 원소마다 항목으로 나눕니다.
     인용이 두 개 이상이고 인용 뒤가 쉼표나 and로 이어질 때만 나눕니다."""
     if len(re.findall(CITE, sentence)) < 2 or not re.search(CITE + r"\s*(,|and\s)", sentence):
-        return [sentence]
+        return name_list(sentence) or [sentence]
     body = sentence.split(": ", 1)[1] if ": " in sentence.split("[")[0] else sentence
     pieces = re.split(r"(?<=\])\s*,\s*(?:and\s+)?|(?<=\])\s+and\s+", body)
     return [p.strip().rstrip(".") for p in pieces if re.search(r"[A-Za-z]{2}", p)]
+
+
+def name_list(sentence: str) -> list:
+    """'... the following baselines: A, B, C, and D [1][2][3][4]'처럼 콜론 뒤에 이름만 쉼표로 이은 목록(인용은 끝에 몰림).
+    원소가 4개 이상이고 모두 4단어 이하일 때만 나눕니다. 설명 문장의 짧은 나열은 그대로 둡니다. 아니면 []."""
+    if ": " not in sentence:
+        return []
+    body = re.sub(r"(\s*" + CITE + r")+\s*\.?\s*$", "", sentence.split(": ", 1)[1]).rstrip(". ")
+    pieces = [p.strip() for p in re.split(r",\s*(?:and\s+)?|\s+and\s+", body) if p.strip()]
+    # 괄호 안의 쉼표에서 자르면 안 됩니다('as reported (27 rows, best 41.4)'). 원소마다 괄호 짝이 맞아야 합니다.
+    if len(pieces) < 4 or any(len(p.split()) > 4 or p.count("(") != p.count(")") for p in pieces):
+        return []
+    return pieces
 
 
 def head_of(text: str) -> str:
@@ -373,6 +390,27 @@ def choose_subset(every: int) -> None:
     print(rule, picked, dict(Counter(q["type"] for q in questions if q["id"] in picked)))
 
 
+def derive(source: str, every: int, remainder: int) -> None:
+    """다른 묶음의 질문 중 번호를 every로 나눈 나머지가 remainder인 것으로 새 묶음을 만듭니다.
+    그 묶음에 이미 있는 KB 답은 kb_before 조건으로 가져옵니다(개선 전 시스템의 답)."""
+    origin = OUT / source
+    questions = [q for q in read_jsonl(origin / "questions.jsonl") if int(q["id"][1:]) % every == remainder]
+    ids = {q["id"] for q in questions}
+    DIR.mkdir(parents=True, exist_ok=True)
+    if (DIR / "answers.jsonl").exists() or (DIR / "judgments.jsonl").exists():
+        raise SystemExit(f"{DIR}에 이미 답이나 판정이 있습니다")
+    (DIR / "questions.jsonl").write_text("".join(json.dumps(q, ensure_ascii=False) + "\n" for q in questions),
+                                         encoding="utf-8", newline="\n")
+    before = [{**a, "condition": "kb_before"} for a in read_jsonl(origin / "answers.jsonl")
+              if a["id"] in ids and a["condition"] == "kb"]
+    (DIR / "answers.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in before),
+                                       encoding="utf-8", newline="\n")
+    rule = {"source": source, "rule": f"질문 번호를 {every}로 나눈 나머지가 {remainder}",
+            "questions": [q["id"] for q in questions], "kb_before_answers": len(before)}
+    (DIR / "origin.json").write_text(json.dumps(rule, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(rule, dict(Counter(q["type"] for q in questions)))
+
+
 def code_judgments() -> dict:
     path = DIR / "code_judgments.json"
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"judged": {}, "check": []}
@@ -514,6 +552,40 @@ load();
 
 
 # ---------- 집계 ----------
+def interval(items: list, verdict: dict, a: str, b: str, rounds: int = 10000) -> dict:
+    """질문 단위 bootstrap으로 두 조건의 정밀도, 재현율 차이(a - b)의 95% 구간. 재현율의 분모는 뽑은 질문들의 맞음 합집합."""
+    by_q = defaultdict(list)
+    for i in items:
+        by_q[i["question_id"]].append(i)
+    qids = sorted(by_q)
+
+    def scores(sample):
+        out = {}
+        pooled = [i for q in sample for i in by_q[q] if verdict[i["id"]] == "correct"]
+        for c in (a, b):
+            mine = [i for q in sample for i in by_q[q] if c in i["conditions"]]
+            right = sum(verdict[i["id"]] == "correct" for i in mine)
+            decided = right + sum(verdict[i["id"]] == "wrong" for i in mine)
+            out[c] = (right / decided if decided else None, right / len(pooled) if pooled else None)
+        return out
+    rng = random.Random(0)
+    diffs = {"precision": [], "recall": []}
+    for _ in range(rounds):
+        s = scores([rng.choice(qids) for _ in qids])
+        for n, name in enumerate(("precision", "recall")):
+            if s[a][n] is not None and s[b][n] is not None:
+                diffs[name].append(s[a][n] - s[b][n])
+    whole = scores(qids)
+    out = {}
+    for n, name in enumerate(("precision", "recall")):
+        d = sorted(diffs[name])
+        point = whole[a][n] - whole[b][n] if whole[a][n] is not None and whole[b][n] is not None else None
+        out[name] = {"difference": round(point, 3) if point is not None else None,
+                     "low": round(d[int(0.025 * len(d))], 3) if d else None,
+                     "high": round(d[int(0.975 * len(d)) - 1], 3) if d else None, "rounds": len(d)}
+    return out
+
+
 def report() -> None:
     chosen = chosen_questions()
     items = [i for i in json.loads((DIR / "items.json").read_text(encoding="utf-8")) if i["question_id"] in chosen]
@@ -547,7 +619,8 @@ def report() -> None:
                 "questions_without_items": sum(not any(i["question_id"] == q and condition in i["conditions"]
                                                        for i in subset) for q in {i["question_id"] for i in subset})}
 
-    for condition in ("kb", "rag"):
+    conditions = [c for c in ("kb", "rag", "kb_before") if any(a["condition"] == c for a in answers)]
+    for condition in conditions:
         result["conditions"][condition] = {
             **summary(counted, condition),
             "meta_excluded": sum(condition in i["conditions"] and verdict[i["id"]] == "meta" for i in items),
@@ -555,7 +628,9 @@ def report() -> None:
             "failed_answers": sum(a["condition"] == condition and not a.get("answer") for a in answers)}
     for kind in sorted(set(types.values())):
         subset = [i for i in counted if types.get(i["question_id"]) == kind]
-        result["by_type"][kind] = {c: summary(subset, c) for c in ("kb", "rag")}
+        result["by_type"][kind] = {c: summary(subset, c) for c in conditions}
+    result["intervals"] = {f"{a} - {b}": interval(counted, verdict, a, b)
+                           for a, b in (("kb", "rag"), ("kb", "kb_before")) if a in conditions and b in conditions}
     seconds = defaultdict(list)
     for i in items:
         if i["id"] in done:
@@ -572,9 +647,12 @@ def report() -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("step", choices=["answer", "items", "code", "subset", "serve", "report"])
+    parser.add_argument("step", choices=["answer", "items", "code", "subset", "derive", "serve", "report"])
     parser.add_argument("--every", type=int, default=3, help="subset: 질문 번호를 이 수로 나눈 나머지가 1인 질문")
-    parser.add_argument("--set", default="main", choices=["trial", "main"], help="질문 묶음 폴더 eval/human/<set>")
+    parser.add_argument("--remainder", type=int, default=2, help="derive: 나머지가 이 값인 질문")
+    parser.add_argument("--source", default="main", help="derive: 질문과 kb_before 답을 가져올 묶음")
+    parser.add_argument("--set", default="main", choices=["trial", "main", "round2"],
+                        help="질문 묶음 폴더 eval/human/<set>")
     parser.add_argument("--port", type=int, default=8766)
     args = parser.parse_args()
     global DIR
@@ -587,6 +665,8 @@ def main() -> None:
         code_judge()
     elif args.step == "subset":
         choose_subset(args.every)
+    elif args.step == "derive":
+        derive(args.source, args.every, args.remainder)
     elif args.step == "serve":
         print(f"http://127.0.0.1:{args.port}  (Ctrl+C로 끝냅니다)", flush=True)
         ThreadingHTTPServer(("127.0.0.1", args.port), Handler).serve_forever()

@@ -158,6 +158,22 @@
    "judge_seconds": 92.3
   }
  },
+ "intervals": {
+  "kb - rag": {
+   "precision": {
+    "difference": 0.103,
+    "low": -0.113,
+    "high": 0.313,
+    "rounds": 9999
+   },
+   "recall": {
+    "difference": 0.473,
+    "low": 0.25,
+    "high": 0.697,
+    "rounds": 10000
+   }
+  }
+ },
  "judge_seconds_total": 1464.1,
  "judge_seconds_per_item": 14.8
 }

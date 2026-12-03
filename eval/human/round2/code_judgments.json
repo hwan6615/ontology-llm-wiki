@@ -1,0 +1,181 @@
+{
+ "judged": {
+  "i1": {
+   "verdict": "correct",
+   "reason": "2203.07111의 표에 HERO 행이 있음",
+   "line": "| HERO [23] | 16.8 | 43.4 | 57.7 | - | - | - | - | - |"
+  },
+  "i3": {
+   "verdict": "correct",
+   "reason": "2212.00986의 표에 HERO 행이 있음",
+   "line": "| HERO [30] | | HowTo100M | 120M | 32 | 16.8 | 43.4 | 53.7 | - |"
+  },
+  "i5": {
+   "verdict": "correct",
+   "reason": "2201.04850의 표에 HERO 행이 있음",
+   "line": "| HERO [23] | 2021 | SlowFast | TV and HowTo100M | 120M | 16.8 | 43.4 | 57.7 | - |"
+  },
+  "i6": {
+   "verdict": "correct",
+   "reason": "2204.07441의 표에 HERO 행이 있음",
+   "line": "| HERO [27] | > 100M | 16.8 | 43.4 | 57.7 | - |"
+  },
+  "i10": {
+   "verdict": "correct",
+   "reason": "2104.00650의 표에 HERO 행이 있음",
+   "line": "| HERO [34] | \\checkmark | ImageNet, Kinetics | HowTo100M | 136M | 16.8 | 43.4 | 57.7 | - |"
+  },
+  "i11": {
+   "verdict": "correct",
+   "reason": "2205.00823의 표에 JSFusion 행이 있음",
+   "line": "| JSFusion (Yu et al., 2018) | - | - | 10.2 | 31.2 | 43.2 | 13 | - | - | - | - | - | - |"
+  },
+  "i14": {
+   "verdict": "correct",
+   "reason": "2103.10699의 표에 JSFusion 행이 있음",
+   "line": "| JSFusion [40] | 10.2 | 31.2 | 43.2 | — | 13 |"
+  },
+  "i15": {
+   "verdict": "correct",
+   "reason": "2207.07285의 표에 JSFusion 행이 있음",
+   "line": "| JSFusion (Yu et al., 2018) | 9.1 | 21.2 | - | 12.3 | 28.6 | - |"
+  },
+  "i18": {
+   "verdict": "correct",
+   "reason": "2203.07086의 표에 JSFusion 행이 있음",
+   "line": "| JSFusion [49] | 10.2 | 31.2 | 43.2 | — | 13.0 |"
+  },
+  "i19": {
+   "verdict": "correct",
+   "reason": "2203.15086의 표에 JSFusion 행이 있음",
+   "line": "| JSFusion [47] | 12.3 | 28.6 | 38.9 | 20.0 | - |"
+  },
+  "i20": {
+   "verdict": "correct",
+   "reason": "2106.11097의 표에 JSFusion 행이 있음",
+   "line": "| JSFusion [40] | 1k-A | 10.2 | 31.2 | 43.2 | 13.0 | - | - | - | - | - | - |"
+  },
+  "i21": {
+   "verdict": "correct",
+   "reason": "2211.11427의 표에 JSFusion 행이 있음",
+   "line": "| JSFusion [75] | - | 10.2 | 31.2 | 43.2 | 13.0 | - | - | - | - | 9.1 | 21.2 | 34.1 | 36.0 |"
+  },
+  "i23": {
+   "verdict": "correct",
+   "reason": "2204.07441의 표에 JSFusion 행이 있음",
+   "line": "| JSFusion [51] | - | 10.2 | 31.2 | 43.2 | 13.0 |"
+  },
+  "i24": {
+   "verdict": "correct",
+   "reason": "2104.00650의 표에 JSFusion 행이 있음",
+   "line": "| JSFusion [75] | \\checkmark | - | - | - | 10.2 | 31.2 | 43.2 | 13.0 |"
+  },
+  "i25": {
+   "verdict": "correct",
+   "reason": "2102.12443의 표에 JSFusion 행이 있음",
+   "line": "| JSFusion [19] | M | 1k-A | 10.2 | 31.2 | 43.2 | 13 | - | - | - | - |"
+  },
+  "i27": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 X-Pool 행이 있음",
+   "line": "| X-Pool [13] | CVPR’22 | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 | - | - | - | - | - |"
+  },
+  "i28": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 HunYuan 행이 있음",
+   "line": "| HunYuan [28] | 45.0 | 75.6 | 83.4 | 2.0 | 12.0 |"
+  },
+  "i31": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 SUPPORT 행이 있음",
+   "line": "| SUPPORT [29] | 28.4 | 60.0 | 72.9 | 4.0 | - |"
+  },
+  "i34": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 CLIP4Clip 행이 있음",
+   "line": "| CLIP4Clip [24] | 42.8 | 68.5 | 79.2 | 2.0 | 18.9 |"
+  },
+  "i36": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 TS2-Net 행이 있음",
+   "line": "| TS2-Net [22] | 41.8 | 71.6 | 82.0 | 2.0 | 14.8 |"
+  },
+  "i39": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 CLIP 행이 있음",
+   "line": "| CLIP [30] | 37.0 | 64.1 | 73.8 | 3.0 | - |"
+  },
+  "i40": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 CAMoE 행이 있음",
+   "line": "| CAMoE [7] | arXiv’21 | 44.6 | 72.6 | 81.8 | 2.0 | 13.3 | 45.1 | 72.4 | 83.1 | 2.0 | 10.0 |"
+  },
+  "i41": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 MMT 행이 있음",
+   "line": "| MMT [10] | ECCV’20 | 26.6 | 57.1 | 69.6 | 4.0 | - | 27.0 | 57.5 | 69.7 | 3.7 | 21.3 |"
+  },
+  "i42": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 CE 행이 있음",
+   "line": "| CE [21] | 15.6 | 40.9 | - | 8.2 | - |"
+  },
+  "i43": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 CLIP2Video 행이 있음",
+   "line": "| CLIP2Video [9] | arXiv’21 | 45.6 | 72.6 | 81.7 | 2.0 | 14.6 | 43.5 | 72.3 | 82.1 | 2.0 | 10.2 |"
+  },
+  "i50": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 CLIP2TV 행이 있음",
+   "line": "| CLIP2TV [11] | arXiv’21 | 48.3 | 74.6 | 82.8 | 2.0 | 14.9 | 46.5 | 75.4 | 84.9 | 2.0 | 10.2 |"
+  },
+  "i54": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 ClipBERT 행이 있음",
+   "line": "| ClipBERT [19] | 21.1 | 47.3 | 61.1 | 6.3 | - |"
+  },
+  "i55": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 CenterCLIP 행이 있음",
+   "line": "| CenterCLIP [48] | SIGIR’22 | 44.2 | 71.6 | 82.1 | 2.0 | 15.1 | 42.8 | 71.7 | 82.2 | 2.0 | 10.9 |"
+  },
+  "i57": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 TMVM 행이 있음",
+   "line": "| TMVM [20] | 36.5 | 64.9 | 75.4 | 3.0 | - |"
+  },
+  "i58": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 T2VLAD 행이 있음",
+   "line": "| T2VLAD [39] | CVPR’21 | 29.5 | 59.0 | 70.1 | 4.0 | - | 31.8 | 60.0 | 71.1 | 3.0 | |"
+  },
+  "i61": {
+   "verdict": "correct",
+   "reason": "2301.00184의 표에 HGR 행이 있음",
+   "line": "| HGR [6] | 35.1 | 73.5 | 83.5 | 2.0 | - |"
+  }
+ },
+ "check": [
+  "i3",
+  "i5",
+  "i10",
+  "i14",
+  "i18",
+  "i19",
+  "i21",
+  "i23",
+  "i24",
+  "i27",
+  "i28",
+  "i34",
+  "i39",
+  "i41",
+  "i42",
+  "i43",
+  "i54",
+  "i55",
+  "i57",
+  "i58"
+ ]
+}
