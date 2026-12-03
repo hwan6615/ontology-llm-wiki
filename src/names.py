@@ -70,6 +70,9 @@ def title_of(blocks: list) -> str:
         # 저자-연도 형식은 제목 칸에 학회가 붙어 있어(Title. In BMVC) 첫 마침표 뒤를 버립니다.
         return clean(re.split(r"\.\s", blocks[1].rstrip(". "), maxsplit=1)[0])
     text = blocks[0] if blocks else ""
+    quoted = re.search(r"“([^”]{10,300})”", text)
+    if quoted:  # IEEE 형식 'A. Author, “Title,” in Proceedings ...'. 따옴표 안이 제목입니다.
+        return clean(quoted.group(1).rstrip(" ,."))
     if ": " in text:  # 'Authors: Title. In: ...'
         return clean(re.split(r"\.\s", text.split(": ", 1)[1], maxsplit=1)[0])
     parts = re.split(r"\.\s", text)  # 'Authors. Title. Venue'
@@ -123,14 +126,33 @@ def citations(name: str, source: str) -> list:
     return []
 
 
+CITED_TAIL = re.compile(r"\s*\(([^()]{3,80}?(?:19|20)\d{2}[a-z]?)\)\s*$")
+NUMBERED_TAIL = re.compile(r"\s*\[([\d,\s]+)\]\s*$")
+
+
+def split_cited(name: str) -> tuple:
+    """모델이 이름에 인용을 붙여 옮긴 경우. 'CLIP4Clip (Luo et al., 2021)' -> ('CLIP4Clip', ['luo2021']),
+    'CLIP4Clip [76]' -> ('CLIP4Clip', ['76']). 수치 출처 표시(†, *)도 이름에서 뗍니다. 인용이 없으면 (name, [])."""
+    found = CITED_TAIL.search(name)
+    cites = [k for k in (author_year(p) for p in found.group(1).split(";")) if k] if found else []
+    if not cites:
+        found = NUMBERED_TAIL.search(name)
+        cites = [n.strip() for n in found.group(1).split(",") if n.strip()] if found else []
+    if not cites:
+        return name, []
+    return name[:found.start()].strip().rstrip("†‡*§¶ ").strip() or name, cites
+
+
 def link(name: str, source: str, bib: dict) -> dict:
-    """{'cites': [...], 'title': 참고문헌 제목 또는 None}"""
-    nums = citations(name, source)
+    """{'cites': [...], 'title': 참고문헌 제목 또는 None, 'base': 인용을 뗀 이름}"""
+    base, inline = split_cited(name)
+    nums = inline or citations(name, source)
+    name = base
     titles = [bib[n] for n in nums if n in bib]
     # 번호가 여럿이면 이름이 제목에 낱말로 들어 있을 때만 고릅니다(ViT가 ViViT에 걸리지 않게).
     word = re.compile(r"(?<![a-z0-9])" + re.escape(name.lower()) + r"(?![a-z0-9])")
     picked = titles if len(titles) == 1 else [t for t in titles if word.search(t.lower())]
-    return {"cites": nums, "title": picked[0] if len(picked) == 1 else None}
+    return {"cites": nums, "title": picked[0] if len(picked) == 1 else None, "base": base}
 
 
 def title_key(title: str) -> str:

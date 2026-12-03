@@ -83,5 +83,31 @@ class ResultGraphTest(unittest.TestCase):
         self.assertEqual(kb_graph.svg(None), "")
 
 
+class OverviewTest(unittest.TestCase):
+    KB = {"papers": {"2101.00001": {"method": "paper:2101.00001"}, "2201.00002": {"method": "paper:2201.00002"},
+                     "2301.00003": {"method": "paper:2301.00003", "title": "Third"}},
+          "methods": {"paper:2101.00001": {"label": "A<1>"}, "paper:2201.00002": {"label": "B"}},
+          "edges": [
+              {"from": "paper:2201.00002", "to": "paper:2101.00001", "relation": "compared_with"},
+              {"from": "paper:2201.00002", "to": "paper:2101.00001", "relation": "compared_with"},  # 같은 쌍
+              {"from": "paper:2301.00003", "to": "paper:2101.00001", "relation": "compared_with"},
+              {"from": "paper:2301.00003", "to": "paper:2201.00002", "relation": "compared_with",
+               "warning": "no citation"},                                                       # 인용 없는 행
+              {"from": "paper:2301.00003", "to": "paper:2201.00002", "relation": "builds_on"},    # 다른 관계
+              {"from": "paper:2301.00003", "to": "ref:x", "relation": "compared_with"}]}          # 코퍼스 밖
+
+    def test_edges(self):
+        self.assertEqual(kb_graph.overview_edges(self.KB),
+                         [("2201.00002", "2101.00001"), ("2301.00003", "2101.00001")])
+
+    def test_svg(self):
+        out = kb_graph.overview_svg(self.KB)
+        self.assertEqual(out.count('class="arc"'), 2)
+        self.assertIn("A&lt;1&gt;", out)
+        self.assertIn("Third", out)                   # 방법 라벨이 없으면 제목
+        self.assertIn("2101.00001 (2)", out)          # 비교 대상이 된 수
+        self.assertEqual([t for t in ("2021", "2022", "2023") if f">{t}<" in out], ["2021", "2022", "2023"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -139,3 +139,76 @@ def svg(graph) -> str:
                        f'<text x="{tx}" y="{y + 4:.1f}" text-anchor="{anchor}">{text}</text></g>')
     out.append("</svg>")
     return "\n".join(out)
+
+
+# ---------- README용 개요 그림: 코퍼스 논문 사이의 비교 관계 ----------
+O_STEP, O_TOP, O_X, O_LABEL = 22, 56, 330, 40
+
+
+def overview_edges(kb: dict) -> list:
+    """코퍼스 논문의 방법끼리 이어진 비교 관계 (비교한 논문, 비교 대상 논문). 같은 쌍은 한 번만.
+    인용 없는 행(경고)은 논문 자신의 변형일 수 있어 뺍니다. 답에서 빼는 것과 같은 규칙입니다."""
+    papers = set(kb["papers"])
+    pairs = []
+    for e in kb["edges"]:
+        a, b = e["from"].removeprefix("paper:"), e["to"].removeprefix("paper:")
+        if (e["relation"] == "compared_with" and not e.get("warning") and a != b
+                and e["from"].startswith("paper:") and e["to"].startswith("paper:") and a in papers and b in papers):
+            pairs.append((a, b))
+    return sorted(dict.fromkeys(pairs))
+
+
+def overview_svg(kb: dict) -> str:
+    """세로 호 그림. 논문을 위에서 아래로 arXiv 번호(시간) 순으로 놓고, 비교 관계를 오른쪽 호로 잇습니다.
+    노드 크기는 다른 코퍼스 논문이 비교 대상으로 삼은 수입니다. README에서 <img>로 보이도록 글꼴과 색을 SVG 안에 둡니다."""
+    order = sorted(kb["papers"])
+    y = {p: O_TOP + i * O_STEP for i, p in enumerate(order)}
+    pairs = overview_edges(kb)
+    used = {}
+    for _, b in pairs:
+        used[b] = used.get(b, 0) + 1
+    reach = max((abs(y[a] - y[b]) / 2 for a, b in pairs), default=0)
+    width, height = int(O_X + reach + 30), O_TOP + len(order) * O_STEP + 10
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" '
+           f'font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">',
+           "<style>.pid{fill:#888;font-size:10px}.arc{fill:none;stroke:#0b57d0;stroke-opacity:.35;stroke-width:1.2}"
+           ".n{fill:#0b57d0;stroke:#fff;stroke-width:1}.yr{fill:#999;font-size:11px;font-weight:600}</style>",
+           f'<rect width="{width}" height="{height}" fill="#fff"/>',
+           f'<text x="10" y="20" font-weight="600" fill="#222">Comparisons between the {len(order)} papers '
+           f'({len(pairs)} pairs, extracted by the pipeline)</text>',
+           '<text x="10" y="38" fill="#666" font-size="11">Each arc: one paper reports the other as a baseline '
+           '(papers in arXiv order). Node size: how many papers compare against it.</text>']
+    for a, b in pairs:  # 아래(나중 논문)에서 위(먼저 논문)로, 오른쪽으로 부푼 반원
+        top, bottom = sorted((y[a], y[b]))
+        r = (bottom - top) / 2
+        out.append(f'<path class="arc" d="M{O_X} {bottom} A{r:.0f} {r:.0f} 0 0 0 {O_X} {top}">'
+                   f'<title>{escape(a)} compared with {escape(b)}</title></path>')
+    year = None
+    for p in order:
+        if p[:2] != year:  # arXiv 번호 앞 두 자리가 연도입니다
+            year = p[:2]
+            out.append(f'<text x="10" y="{y[p] + 4}" class="yr">20{escape(year)}</text>')
+        m = kb["methods"].get(kb["papers"][p].get("method", ""), {})
+        label = m.get("label") or kb["papers"][p].get("title", p)
+        label = label if len(label) <= O_LABEL else label[:O_LABEL - 1] + "…"
+        count = used.get(p, 0)
+        r = 3 + 1.6 * count ** 0.5
+        out.append(f'<text x="{O_X - 12 - r:.0f}" y="{y[p] + 4}" text-anchor="end" fill="#222">{escape(label)} '
+                   f'<tspan class="pid">{escape(p)}{f" ({count})" if count else ""}</tspan></text>'
+                   f'<circle class="n" cx="{O_X}" cy="{y[p]}" r="{r:.1f}"><title>{escape(p)}: compared against by '
+                   f'{count} papers</title></circle>')
+    out.append("</svg>")
+    return "\n".join(out)
+
+
+def main() -> None:
+    import json
+    from kb_ask import KB
+    target = KB.parent / "docs" / "kb_overview.svg"
+    kb = json.loads((KB / "kb.json").read_text(encoding="utf-8"))
+    target.write_text(overview_svg(kb) + "\n", encoding="utf-8", newline="\n")
+    print(f"{target}  ({len(overview_edges(kb))} pairs)")
+
+
+if __name__ == "__main__":
+    main()

@@ -207,15 +207,25 @@ def build(papers: list) -> None:
     # 같은 논문의 같은 이름은 한 번만, 데이터셋 이름이 비교 방법에 섞인 것은 제외합니다.
     dataset_keys = {names.key(r["dataset"]) for e in loaded.values() for r in e["data"]["results"]}
     dataset_keys |= {"msrvtt", "msvd", "lsmdc", "didemo", "activitynet", "vatex", "youcook2"}
-    mentions, seen = [], set()
+    mentions, seen = [], {}
     for a, e in loaded.items():
         for s in ("builds_on", "compared_with"):
             for r in e["data"][s]:
-                k = names.key(r["name"])
-                if not k or (a, s, k) in seen or any(k.startswith(d) for d in dataset_keys if d):
+                # 이름에 붙은 저자-연도 인용은 떼고 잇습니다(CLIP4Clip (Luo et al., 2021)). 논문의 표기는 근거로 남깁니다.
+                name = r.get("base") or r["name"]
+                k = names.key(name)
+                if not k or any(k.startswith(d) for d in dataset_keys if d):
                     continue
-                seen.add((a, s, k))
-                mentions.append({"paper": a, "section": s, **r})
+                mention = {"paper": a, "section": s, **r, "name": name, "written": r["name"]}
+                if (a, s, k) in seen:
+                    # 같은 이름이 두 번이면 앞의 것을 두되, 앞의 것에 인용이 없고 뒤의 것에 있으면 바꿉니다
+                    # (2103.05457의 MM과 MM (Liu et al., 2019)).
+                    i = seen[(a, s, k)]
+                    if not mentions[i].get("cites") and mention.get("cites"):
+                        mentions[i] = mention
+                    continue
+                seen[(a, s, k)] = len(mentions)
+                mentions.append(mention)
     # 다른 문헌을 가리키는 데 쓰인 이름(2203.07086의 CLIP [39])은 이름만으로 코퍼스 논문에 잇지 않습니다.
     for m in mentions:
         if m.get("title") and not any(names.same_title(names.title_key(m["title"]), c) for c in corpus["titles"]):
@@ -243,7 +253,7 @@ def build(papers: list) -> None:
         if mid == f'paper:{mention["paper"]}':
             continue  # 자기 방법을 비교 대상으로 적은 것
         edges.append({"from": f'paper:{mention["paper"]}', "relation": mention["section"], "to": mid,
-                      "name_in_paper": mention["name"], "paper": mention["paper"],
+                      "name_in_paper": mention["written"], "paper": mention["paper"],
                       "evidence": (f'sentence: "{mention["evidence"]}"' if mention.get("evidence")
                                    else mention.get("where", "")),
                       "cites": mention.get("cites", [])})

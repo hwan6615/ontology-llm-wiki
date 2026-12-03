@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 668 792" width="668" height="792" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">
+<style>.pid{fill:#888;font-size:10px}.arc{fill:none;stroke:#0b57d0;stroke-opacity:.35;stroke-width:1.2}.n{fill:#0b57d0;stroke:#fff;stroke-width:1}.yr{fill:#999;font-size:11px;font-weight:600}</style>
+<rect width="668" height="792" fill="#fff"/>
+<text x="10" y="20" font-weight="600" fill="#222">Comparisons between the 33 papers (115 pairs, extracted by the pipeline)</text>
+<text x="10" y="38" fill="#666" font-size="11">Each arc: one paper reports the other as a baseline (papers in arXiv order). Node size: how many papers compare against it.</text>
+<path class="arc" d="M330 100 A22 22 0 0 0 330 56"><title>2103.10699 compared with 2102.12443</title></path>
+<path class="arc" d="M330 144 A44 44 0 0 0 330 56"><title>2104.08860 compared with 2102.12443</title></path>
+<path class="arc" d="M330 144 A22 22 0 0 0 330 100"><title>2104.08860 compared with 2103.10699</title></path>
+<path class="arc" d="M330 144 A11 11 0 0 0 330 122"><title>2104.08860 compared with 2104.00650</title></path>
+<path class="arc" d="M330 166 A55 55 0 0 0 330 56"><title>2106.11097 compared with 2102.12443</title></path>
+<path class="arc" d="M330 166 A33 33 0 0 0 330 100"><title>2106.11097 compared with 2103.10699</title></path>
+<path class="arc" d="M330 166 A22 22 0 0 0 330 122"><title>2106.11097 compared with 2104.00650</title></path>
+<path class="arc" d="M330 166 A11 11 0 0 0 330 144"><title>2106.11097 compared with 2104.08860</title></path>
+<path class="arc" d="M330 188 A44 44 0 0 0 330 100"><title>2109.04290 compared with 2103.10699</title></path>
+<path class="arc" d="M330 188 A33 33 0 0 0 330 122"><title>2109.04290 compared with 2104.00650</title></path>
+<path class="arc" d="M330 188 A22 22 0 0 0 330 144"><title>2109.04290 compared with 2104.08860</title></path>
+<path class="arc" d="M330 210 A55 55 0 0 0 330 100"><title>2111.05610 compared with 2103.10699</title></path>
+<path class="arc" d="M330 210 A44 44 0 0 0 330 122"><title>2111.05610 compared with 2104.00650</title></path>
+<path class="arc" d="M330 210 A33 33 0 0 0 330 144"><title>2111.05610 compared with 2104.08860</title></path>
+<path class="arc" d="M330 210 A22 22 0 0 0 330 166"><title>2111.05610 compared with 2106.11097</title></path>
+<path class="arc" d="M330 210 A11 11 0 0 0 330 188"><title>2111.05610 compared with 2109.04290</title></path>
+<path class="arc" d="M330 232 A33 33 0 0 0 330 166"><title>2112.01832 compared with 2106.11097</title></path>
+<path class="arc" d="M330 254 A66 66 0 0 0 330 122"><title>2112.12777 compared with 2104.00650</title></path>
+<path class="arc" d="M330 254 A55 55 0 0 0 330 144"><title>2112.12777 compared with 2104.08860</title></path>
+<path class="arc" d="M330 254 A44 44 0 0 0 330 166"><title>2112.12777 compared with 2106.11097</title></path>
+<path class="arc" d="M330 276 A77 77 0 0 0 330 122"><title>2201.04850 compared with 2104.00650</title></path>
+<path class="arc" d="M330 298 A121 121 0 0 0 330 56"><title>2203.07086 compared with 2102.12443</title></path>
+<path class="arc" d="M330 298 A99 99 0 0 0 330 100"><title>2203.07086 compared with 2103.10699</title></path>
+<path class="arc" d="M330 298 A77 77 0 0 0 330 144"><title>2203.07086 compared with 2104.08860</title></path>
+<path class="arc" d="M330 298 A66 66 0 0 0 330 166"><title>2203.07086 compared with 2106.11097</title></path>
+<path class="arc" d="M330 298 A55 55 0 0 0 330 188"><title>2203.07086 compared with 2109.04290</title></path>
+<path class="arc" d="M330 298 A44 44 0 0 0 330 210"><title>2203.07086 compared with 2111.05610</title></path>
+<path class="arc" d="M330 298 A22 22 0 0 0 330 254"><title>2203.07086 compared with 2112.12777</title></path>
+<path class="arc" d="M330 320 A99 99 0 0 0 330 122"><title>2203.07111 compared with 2104.00650</title></path>
+<path class="arc" d="M330 320 A88 88 0 0 0 330 144"><title>2203.07111 compared with 2104.08860</title></path>
+<path class="arc" d="M330 342 A143 143 0 0 0 330 56"><title>2203.15086 compared with 2102.12443</title></path>
+<path class="arc" d="M330 342 A121 121 0 0 0 330 100"><title>2203.15086 compared with 2103.10699</title></path>
+<path class="arc" d="M330 342 A110 110 0 0 0 330 122"><title>2203.15086 compared with 2104.00650</title></path>
+<path class="arc" d="M330 342 A99 99 0 0 0 330 144"><title>2203.15086 compared with 2104.08860</title></path>
+<path class="arc" d="M330 364 A132 132 0 0 0 330 100"><title>2204.03382 compared with 2103.10699</title></path>
+<path class="arc" d="M330 364 A121 121 0 0 0 330 122"><title>2204.03382 compared with 2104.00650</title></path>
+<path class="arc" d="M330 364 A110 110 0 0 0 330 144"><title>2204.03382 compared with 2104.08860</title></path>
+<path class="arc" d="M330 364 A99 99 0 0 0 330 166"><title>2204.03382 compared with 2106.11097</title></path>
+<path class="arc" d="M330 364 A88 88 0 0 0 330 188"><title>2204.03382 compared with 2109.04290</title></path>
+<path class="arc" d="M330 364 A77 77 0 0 0 330 210"><title>2204.03382 compared with 2111.05610</title></path>
+<path class="arc" d="M330 364 A33 33 0 0 0 330 298"><title>2204.03382 compared with 2203.07086</title></path>
+<path class="arc" d="M330 364 A22 22 0 0 0 330 320"><title>2204.03382 compared with 2203.07111</title></path>
+<path class="arc" d="M330 386 A132 132 0 0 0 330 122"><title>2204.07441 compared with 2104.00650</title></path>
+<path class="arc" d="M330 408 A143 143 0 0 0 330 122"><title>2205.00823 compared with 2104.00650</title></path>
+<path class="arc" d="M330 408 A132 132 0 0 0 330 144"><title>2205.00823 compared with 2104.08860</title></path>
+<path class="arc" d="M330 474 A209 209 0 0 0 330 56"><title>2207.07285 compared with 2102.12443</title></path>
+<path class="arc" d="M330 474 A187 187 0 0 0 330 100"><title>2207.07285 compared with 2103.10699</title></path>
+<path class="arc" d="M330 474 A176 176 0 0 0 330 122"><title>2207.07285 compared with 2104.00650</title></path>
+<path class="arc" d="M330 474 A165 165 0 0 0 330 144"><title>2207.07285 compared with 2104.08860</title></path>
+<path class="arc" d="M330 496 A187 187 0 0 0 330 122"><title>2209.06430 compared with 2104.00650</title></path>
+<path class="arc" d="M330 496 A176 176 0 0 0 330 144"><title>2209.06430 compared with 2104.08860</title></path>
+<path class="arc" d="M330 496 A165 165 0 0 0 330 166"><title>2209.06430 compared with 2106.11097</title></path>
+<path class="arc" d="M330 496 A154 154 0 0 0 330 188"><title>2209.06430 compared with 2109.04290</title></path>
+<path class="arc" d="M330 496 A143 143 0 0 0 330 210"><title>2209.06430 compared with 2111.05610</title></path>
+<path class="arc" d="M330 496 A110 110 0 0 0 330 276"><title>2209.06430 compared with 2201.04850</title></path>
+<path class="arc" d="M330 496 A88 88 0 0 0 330 320"><title>2209.06430 compared with 2203.07111</title></path>
+<path class="arc" d="M330 496 A77 77 0 0 0 330 342"><title>2209.06430 compared with 2203.15086</title></path>
+<path class="arc" d="M330 496 A44 44 0 0 0 330 408"><title>2209.06430 compared with 2205.00823</title></path>
+<path class="arc" d="M330 518 A187 187 0 0 0 330 144"><title>2211.11427 compared with 2104.08860</title></path>
+<path class="arc" d="M330 518 A99 99 0 0 0 330 320"><title>2211.11427 compared with 2203.07111</title></path>
+<path class="arc" d="M330 540 A209 209 0 0 0 330 122"><title>2212.00986 compared with 2104.00650</title></path>
+<path class="arc" d="M330 540 A132 132 0 0 0 330 276"><title>2212.00986 compared with 2201.04850</title></path>
+<path class="arc" d="M330 562 A220 220 0 0 0 330 122"><title>2212.05051 compared with 2104.00650</title></path>
+<path class="arc" d="M330 562 A209 209 0 0 0 330 144"><title>2212.05051 compared with 2104.08860</title></path>
+<path class="arc" d="M330 562 A33 33 0 0 0 330 496"><title>2212.05051 compared with 2209.06430</title></path>
+<path class="arc" d="M330 584 A231 231 0 0 0 330 122"><title>2301.00184 compared with 2104.00650</title></path>
+<path class="arc" d="M330 584 A220 220 0 0 0 330 144"><title>2301.00184 compared with 2104.08860</title></path>
+<path class="arc" d="M330 584 A209 209 0 0 0 330 166"><title>2301.00184 compared with 2106.11097</title></path>
+<path class="arc" d="M330 584 A198 198 0 0 0 330 188"><title>2301.00184 compared with 2109.04290</title></path>
+<path class="arc" d="M330 584 A187 187 0 0 0 330 210"><title>2301.00184 compared with 2111.05610</title></path>
+<path class="arc" d="M330 584 A165 165 0 0 0 330 254"><title>2301.00184 compared with 2112.12777</title></path>
+<path class="arc" d="M330 584 A154 154 0 0 0 330 276"><title>2301.00184 compared with 2201.04850</title></path>
+<path class="arc" d="M330 584 A132 132 0 0 0 330 320"><title>2301.00184 compared with 2203.07111</title></path>
+<path class="arc" d="M330 584 A121 121 0 0 0 330 342"><title>2301.00184 compared with 2203.15086</title></path>
+<path class="arc" d="M330 584 A88 88 0 0 0 330 408"><title>2301.00184 compared with 2205.00823</title></path>
+<path class="arc" d="M330 606 A242 242 0 0 0 330 122"><title>2301.11116 compared with 2104.00650</title></path>
+<path class="arc" d="M330 606 A231 231 0 0 0 330 144"><title>2301.11116 compared with 2104.08860</title></path>
+<path class="arc" d="M330 606 A220 220 0 0 0 330 166"><title>2301.11116 compared with 2106.11097</title></path>
+<path class="arc" d="M330 606 A209 209 0 0 0 330 188"><title>2301.11116 compared with 2109.04290</title></path>
+<path class="arc" d="M330 606 A198 198 0 0 0 330 210"><title>2301.11116 compared with 2111.05610</title></path>
+<path class="arc" d="M330 606 A165 165 0 0 0 330 276"><title>2301.11116 compared with 2201.04850</title></path>
+<path class="arc" d="M330 606 A143 143 0 0 0 330 320"><title>2301.11116 compared with 2203.07111</title></path>
+<path class="arc" d="M330 606 A99 99 0 0 0 330 408"><title>2301.11116 compared with 2205.00823</title></path>
+<path class="arc" d="M330 628 A242 242 0 0 0 330 144"><title>2302.09473 compared with 2104.08860</title></path>
+<path class="arc" d="M330 628 A143 143 0 0 0 330 342"><title>2302.09473 compared with 2203.15086</title></path>
+<path class="arc" d="M330 628 A110 110 0 0 0 330 408"><title>2302.09473 compared with 2205.00823</title></path>
+<path class="arc" d="M330 628 A77 77 0 0 0 330 474"><title>2302.09473 compared with 2207.07285</title></path>
+<path class="arc" d="M330 650 A264 264 0 0 0 330 122"><title>2303.09867 compared with 2104.00650</title></path>
+<path class="arc" d="M330 650 A253 253 0 0 0 330 144"><title>2303.09867 compared with 2104.08860</title></path>
+<path class="arc" d="M330 650 A154 154 0 0 0 330 342"><title>2303.09867 compared with 2203.15086</title></path>
+<path class="arc" d="M330 650 A66 66 0 0 0 330 518"><title>2303.09867 compared with 2211.11427</title></path>
+<path class="arc" d="M330 672 A11 11 0 0 0 330 650"><title>2303.09867 compared with 2303.14369</title></path>
+<path class="arc" d="M330 672 A275 275 0 0 0 330 122"><title>2303.14369 compared with 2104.00650</title></path>
+<path class="arc" d="M330 672 A264 264 0 0 0 330 144"><title>2303.14369 compared with 2104.08860</title></path>
+<path class="arc" d="M330 672 A165 165 0 0 0 330 342"><title>2303.14369 compared with 2203.15086</title></path>
+<path class="arc" d="M330 672 A77 77 0 0 0 330 518"><title>2303.14369 compared with 2211.11427</title></path>
+<path class="arc" d="M330 694 A110 110 0 0 0 330 474"><title>2305.13167 compared with 2207.07285</title></path>
+<path class="arc" d="M330 694 A66 66 0 0 0 330 562"><title>2305.13167 compared with 2212.05051</title></path>
+<path class="arc" d="M330 716 A297 297 0 0 0 330 122"><title>2309.10091 compared with 2104.00650</title></path>
+<path class="arc" d="M330 716 A286 286 0 0 0 330 144"><title>2309.10091 compared with 2104.08860</title></path>
+<path class="arc" d="M330 716 A264 264 0 0 0 330 188"><title>2309.10091 compared with 2109.04290</title></path>
+<path class="arc" d="M330 716 A187 187 0 0 0 330 342"><title>2309.10091 compared with 2203.15086</title></path>
+<path class="arc" d="M330 716 A121 121 0 0 0 330 474"><title>2309.10091 compared with 2207.07285</title></path>
+<path class="arc" d="M330 716 A77 77 0 0 0 330 562"><title>2309.10091 compared with 2212.05051</title></path>
+<path class="arc" d="M330 738 A297 297 0 0 0 330 144"><title>2309.11082 compared with 2104.08860</title></path>
+<path class="arc" d="M330 738 A264 264 0 0 0 330 210"><title>2309.11082 compared with 2111.05610</title></path>
+<path class="arc" d="M330 738 A209 209 0 0 0 330 320"><title>2309.11082 compared with 2203.07111</title></path>
+<path class="arc" d="M330 738 A198 198 0 0 0 330 342"><title>2309.11082 compared with 2203.15086</title></path>
+<path class="arc" d="M330 738 A165 165 0 0 0 330 408"><title>2309.11082 compared with 2205.00823</title></path>
+<path class="arc" d="M330 738 A132 132 0 0 0 330 474"><title>2309.11082 compared with 2207.07285</title></path>
+<path class="arc" d="M330 760 A308 308 0 0 0 330 144"><title>2309.17093 compared with 2104.08860</title></path>
+<path class="arc" d="M330 760 A297 297 0 0 0 330 166"><title>2309.17093 compared with 2106.11097</title></path>
+<path class="arc" d="M330 760 A275 275 0 0 0 330 210"><title>2309.17093 compared with 2111.05610</title></path>
+<path class="arc" d="M330 760 A209 209 0 0 0 330 342"><title>2309.17093 compared with 2203.15086</title></path>
+<path class="arc" d="M330 760 A176 176 0 0 0 330 408"><title>2309.17093 compared with 2205.00823</title></path>
+<text x="10" y="60" class="yr">2021</text>
+<text x="311" y="60" text-anchor="end" fill="#222">CLIP <tspan class="pid">2102.12443 (6)</tspan></text><circle class="n" cx="330" cy="56" r="6.9"><title>2102.12443: compared against by 6 papers</title></circle>
+<text x="315" y="82" text-anchor="end" fill="#222">Partial Order Contrastive Loss <tspan class="pid">2103.05457</tspan></text><circle class="n" cx="330" cy="78" r="3.0"><title>2103.05457: compared against by 0 papers</title></circle>
+<text x="310" y="104" text-anchor="end" fill="#222">MDMMT <tspan class="pid">2103.10699 (8)</tspan></text><circle class="n" cx="330" cy="100" r="7.5"><title>2103.10699: compared against by 8 papers</title></circle>
+<text x="308" y="126" text-anchor="end" fill="#222">Frozen in Time <tspan class="pid">2104.00650 (20)</tspan></text><circle class="n" cx="330" cy="122" r="10.2"><title>2104.00650: compared against by 20 papers</title></circle>
+<text x="308" y="148" text-anchor="end" fill="#222">CLIP4Clip <tspan class="pid">2104.08860 (21)</tspan></text><circle class="n" cx="330" cy="144" r="10.3"><title>2104.08860: compared against by 21 papers</title></circle>
+<text x="310" y="170" text-anchor="end" fill="#222">CLIP2Video <tspan class="pid">2106.11097 (9)</tspan></text><circle class="n" cx="330" cy="166" r="7.8"><title>2106.11097: compared against by 9 papers</title></circle>
+<text x="311" y="192" text-anchor="end" fill="#222">CAMoE <tspan class="pid">2109.04290 (7)</tspan></text><circle class="n" cx="330" cy="188" r="7.2"><title>2109.04290: compared against by 7 papers</title></circle>
+<text x="311" y="214" text-anchor="end" fill="#222">CLIP2TV <tspan class="pid">2111.05610 (7)</tspan></text><circle class="n" cx="330" cy="210" r="7.2"><title>2111.05610: compared against by 7 papers</title></circle>
+<text x="315" y="236" text-anchor="end" fill="#222">LAFF <tspan class="pid">2112.01832</tspan></text><circle class="n" cx="330" cy="232" r="3.0"><title>2112.01832: compared against by 0 papers</title></circle>
+<text x="313" y="258" text-anchor="end" fill="#222">Querybank Normalisation <tspan class="pid">2112.12777 (2)</tspan></text><circle class="n" cx="330" cy="254" r="5.3"><title>2112.12777: compared against by 2 papers</title></circle>
+<text x="10" y="280" class="yr">2022</text>
+<text x="312" y="280" text-anchor="end" fill="#222">Multiple Choice Questions <tspan class="pid">2201.04850 (4)</tspan></text><circle class="n" cx="330" cy="276" r="6.2"><title>2201.04850: compared against by 4 papers</title></circle>
+<text x="313" y="302" text-anchor="end" fill="#222">MDMMT-2 <tspan class="pid">2203.07086 (1)</tspan></text><circle class="n" cx="330" cy="298" r="4.6"><title>2203.07086: compared against by 1 papers</title></circle>
+<text x="311" y="324" text-anchor="end" fill="#222">disentangled representation <tspan class="pid">2203.07111 (6)</tspan></text><circle class="n" cx="330" cy="320" r="6.9"><title>2203.07111: compared against by 6 papers</title></circle>
+<text x="310" y="346" text-anchor="end" fill="#222">X-Pool <tspan class="pid">2203.15086 (8)</tspan></text><circle class="n" cx="330" cy="342" r="7.5"><title>2203.15086: compared against by 8 papers</title></circle>
+<text x="315" y="368" text-anchor="end" fill="#222">Hierarchical Cross-Modal Interaction <tspan class="pid">2204.03382</tspan></text><circle class="n" cx="330" cy="364" r="3.0"><title>2204.03382: compared against by 0 papers</title></circle>
+<text x="315" y="390" text-anchor="end" fill="#222">COTS <tspan class="pid">2204.07441</tspan></text><circle class="n" cx="330" cy="386" r="3.0"><title>2204.07441: compared against by 0 papers</title></circle>
+<text x="311" y="412" text-anchor="end" fill="#222">CenterCLIP <tspan class="pid">2205.00823 (6)</tspan></text><circle class="n" cx="330" cy="408" r="6.9"><title>2205.00823: compared against by 6 papers</title></circle>
+<text x="315" y="434" text-anchor="end" fill="#222">Contrastive Captioners <tspan class="pid">2205.01917</tspan></text><circle class="n" cx="330" cy="430" r="3.0"><title>2205.01917: compared against by 0 papers</title></circle>
+<text x="315" y="456" text-anchor="end" fill="#222">RoME <tspan class="pid">2206.12845</tspan></text><circle class="n" cx="330" cy="452" r="3.0"><title>2206.12845: compared against by 0 papers</title></circle>
+<text x="312" y="478" text-anchor="end" fill="#222">X-CLIP <tspan class="pid">2207.07285 (4)</tspan></text><circle class="n" cx="330" cy="474" r="6.2"><title>2207.07285: compared against by 4 papers</title></circle>
+<text x="313" y="500" text-anchor="end" fill="#222">CLIP-ViP <tspan class="pid">2209.06430 (1)</tspan></text><circle class="n" cx="330" cy="496" r="4.6"><title>2209.06430: compared against by 1 papers</title></circle>
+<text x="313" y="522" text-anchor="end" fill="#222">Expectation-Maximization Contrastive Le… <tspan class="pid">2211.11427 (2)</tspan></text><circle class="n" cx="330" cy="518" r="5.3"><title>2211.11427: compared against by 2 papers</title></circle>
+<text x="315" y="544" text-anchor="end" fill="#222">Masked Contrastive Pre-Training <tspan class="pid">2212.00986</tspan></text><circle class="n" cx="330" cy="540" r="3.0"><title>2212.00986: compared against by 0 papers</title></circle>
+<text x="313" y="566" text-anchor="end" fill="#222">VindLU <tspan class="pid">2212.05051 (2)</tspan></text><circle class="n" cx="330" cy="562" r="5.3"><title>2212.05051: compared against by 2 papers</title></circle>
+<text x="10" y="588" class="yr">2023</text>
+<text x="315" y="588" text-anchor="end" fill="#222">Cap4Video <tspan class="pid">2301.00184</tspan></text><circle class="n" cx="330" cy="584" r="3.0"><title>2301.00184: compared against by 0 papers</title></circle>
+<text x="315" y="610" text-anchor="end" fill="#222">Spatial-Temporal Auxiliary Network <tspan class="pid">2301.11116</tspan></text><circle class="n" cx="330" cy="606" r="3.0"><title>2301.11116: compared against by 0 papers</title></circle>
+<text x="315" y="632" text-anchor="end" fill="#222">S3MA <tspan class="pid">2302.09473</tspan></text><circle class="n" cx="330" cy="628" r="3.0"><title>2302.09473: compared against by 0 papers</title></circle>
+<text x="315" y="654" text-anchor="end" fill="#222">DiffusionRet <tspan class="pid">2303.09867</tspan></text><circle class="n" cx="330" cy="650" r="3.0"><title>2303.09867: compared against by 0 papers</title></circle>
+<text x="313" y="676" text-anchor="end" fill="#222">Hierarchical Banzhaf Interaction <tspan class="pid">2303.14369 (1)</tspan></text><circle class="n" cx="330" cy="672" r="4.6"><title>2303.14369: compared against by 1 papers</title></circle>
+<text x="315" y="698" text-anchor="end" fill="#222">VLAB <tspan class="pid">2305.13167</tspan></text><circle class="n" cx="330" cy="694" r="3.0"><title>2305.13167: compared against by 0 papers</title></circle>
+<text x="315" y="720" text-anchor="end" fill="#222">UCoFiA <tspan class="pid">2309.10091</tspan></text><circle class="n" cx="330" cy="716" r="3.0"><title>2309.10091: compared against by 0 papers</title></circle>
+<text x="315" y="742" text-anchor="end" fill="#222">Dual-Modal Attention-Enhanced Text-Vide… <tspan class="pid">2309.11082</tspan></text><circle class="n" cx="330" cy="738" r="3.0"><title>2309.11082: compared against by 0 papers</title></circle>
+<text x="315" y="764" text-anchor="end" fill="#222">Prototype-based Aleatoric Uncertainty Q… <tspan class="pid">2309.17093</tspan></text><circle class="n" cx="330" cy="760" r="3.0"><title>2309.17093: compared against by 0 papers</title></circle>
+</svg>

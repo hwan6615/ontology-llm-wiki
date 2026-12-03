@@ -21,6 +21,25 @@ class NamesTest(unittest.TestCase):
         self.assertEqual(names.citations("ClipBERT", source), ["28"])
         self.assertEqual(names.citations("BERT", source), ["11"])  # ClipBERT [28]에 걸리지 않음
 
+    def test_author_year_citation_in_the_name(self):
+        # CLIP-ViP는 표에 이름과 저자-연도 인용을 함께 적고, 모델이 그대로 옮겼습니다
+        self.assertEqual(names.split_cited("CLIP4Clip (Luo et al., 2021)"), ("CLIP4Clip", ["luo2021"]))
+        self.assertEqual(names.split_cited("DRL† (Wang et al., 2022b)"), ("DRL", ["wang2022b"]))
+        self.assertEqual(names.split_cited("CLIP4Clip [76]"), ("CLIP4Clip", ["76"]))   # QB-Norm의 번호 인용
+        self.assertEqual(names.split_cited("TT-CE+[27]"), ("TT-CE+", ["27"]))
+        self.assertEqual(names.split_cited("PO(M)"), ("PO(M)", []))
+        self.assertEqual(names.split_cited("UniVL (FT-Joint)"), ("UniVL (FT-Joint)", []))
+        linked = names.link("CLIP4Clip (Luo et al., 2021)", "", {"luo2021": "CLIP4Clip: An empirical study"})
+        self.assertEqual((linked["base"], linked["cites"], linked["title"]),
+                         ("CLIP4Clip", ["luo2021"], "CLIP4Clip: An empirical study"))
+
+    def test_ieee_title_in_quotes(self):
+        block = ("Y. Ma, G. Xu, X. Sun, M. Yan, J. Zhang, and R. Ji, “X-clip: End-to-end multi-grained contrastive "
+                 "learning for video-text retrieval,” in Proceedings of the 30th ACM International Conference on "
+                 "Multimedia, 2022, pp. 638–647.")
+        self.assertEqual(names.title_of([block]),
+                         "X-clip: End-to-end multi-grained contrastive learning for video-text retrieval")
+
     def test_several_numbers_need_the_name_as_a_word(self):
         bib = {"15": "An image is worth 16x16 words", "2": "Vivit: A video vision transformer"}
         self.assertIsNone(names.link("ViT", "ViT [15, 2]", bib)["title"])
