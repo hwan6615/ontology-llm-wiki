@@ -1,0 +1,265 @@
+{
+ "questions": 19,
+ "overall": {
+  "pool_items": 244,
+  "pool_papers": 220,
+  "conditions": {
+   "kb": {
+    "recall_by_item": 0.5246,
+    "recall_by_paper": 0.5364,
+    "found_papers": 118
+   },
+   "rag": {
+    "recall_by_item": 0.2664,
+    "recall_by_paper": 0.2955,
+    "found_papers": 65
+   },
+   "wiki": {
+    "recall_by_item": 0.373,
+    "recall_by_paper": 0.4045,
+    "found_papers": 89
+   }
+  },
+  "intervals": {
+   "kb - rag": {
+    "by_item": {
+     "difference": 0.2582,
+     "low": 0.1338,
+     "high": 0.376,
+     "rounds": 10000
+    },
+    "by_paper": {
+     "difference": 0.2409,
+     "low": 0.1169,
+     "high": 0.3681,
+     "rounds": 10000
+    }
+   },
+   "kb - wiki": {
+    "by_item": {
+     "difference": 0.1516,
+     "low": -0.0195,
+     "high": 0.366,
+     "rounds": 10000
+    },
+    "by_paper": {
+     "difference": 0.1318,
+     "low": -0.0407,
+     "high": 0.3659,
+     "rounds": 10000
+    }
+   },
+   "wiki - rag": {
+    "by_item": {
+     "difference": 0.1066,
+     "low": -0.0591,
+     "high": 0.2442,
+     "rounds": 10000
+    },
+    "by_paper": {
+     "difference": 0.1091,
+     "low": -0.0721,
+     "high": 0.2569,
+     "rounds": 10000
+    }
+   }
+  }
+ },
+ "by_type": {
+  "comparison": {
+   "pool_items": 79,
+   "pool_papers": 55,
+   "conditions": {
+    "kb": {
+     "recall_by_item": 0.5316,
+     "recall_by_paper": 0.5818,
+     "found_papers": 32
+    },
+    "rag": {
+     "recall_by_item": 0.1646,
+     "recall_by_paper": 0.2364,
+     "found_papers": 13
+    },
+    "wiki": {
+     "recall_by_item": 0.3291,
+     "recall_by_paper": 0.4364,
+     "found_papers": 24
+    }
+   },
+   "intervals": {
+    "kb - rag": {
+     "by_item": {
+      "difference": 0.3671,
+      "low": 0.1429,
+      "high": 0.4648,
+      "rounds": 10000
+     },
+     "by_paper": {
+      "difference": 0.3455,
+      "low": 0.0976,
+      "high": 0.48,
+      "rounds": 10000
+     }
+    },
+    "kb - wiki": {
+     "by_item": {
+      "difference": 0.2025,
+      "low": -0.125,
+      "high": 0.4,
+      "rounds": 10000
+     },
+     "by_paper": {
+      "difference": 0.1455,
+      "low": -0.1887,
+      "high": 0.375,
+      "rounds": 10000
+     }
+    },
+    "wiki - rag": {
+     "by_item": {
+      "difference": 0.1646,
+      "low": -0.0244,
+      "high": 0.386,
+      "rounds": 10000
+     },
+     "by_paper": {
+      "difference": 0.2,
+      "low": -0.0364,
+      "high": 0.4545,
+      "rounds": 10000
+     }
+    }
+   }
+  },
+  "explanation": {
+   "pool_items": 84,
+   "pool_papers": 84,
+   "conditions": {
+    "kb": {
+     "recall_by_item": 0.3333,
+     "recall_by_paper": 0.3333,
+     "found_papers": 28
+    },
+    "rag": {
+     "recall_by_item": 0.3095,
+     "recall_by_paper": 0.3095,
+     "found_papers": 26
+    },
+    "wiki": {
+     "recall_by_item": 0.4167,
+     "recall_by_paper": 0.4167,
+     "found_papers": 35
+    }
+   },
+   "intervals": {
+    "kb - rag": {
+     "by_item": {
+      "difference": 0.0238,
+      "low": -0.1084,
+      "high": 0.1594,
+      "rounds": 10000
+     },
+     "by_paper": {
+      "difference": 0.0238,
+      "low": -0.1084,
+      "high": 0.1594,
+      "rounds": 10000
+     }
+    },
+    "kb - wiki": {
+     "by_item": {
+      "difference": -0.0833,
+      "low": -0.2289,
+      "high": 0.1111,
+      "rounds": 10000
+     },
+     "by_paper": {
+      "difference": -0.0833,
+      "low": -0.2289,
+      "high": 0.1111,
+      "rounds": 10000
+     }
+    },
+    "wiki - rag": {
+     "by_item": {
+      "difference": 0.1071,
+      "low": 0.0519,
+      "high": 0.1647,
+      "rounds": 10000
+     },
+     "by_paper": {
+      "difference": 0.1071,
+      "low": 0.0519,
+      "high": 0.1647,
+      "rounds": 10000
+     }
+    }
+   }
+  },
+  "relation": {
+   "pool_items": 81,
+   "pool_papers": 81,
+   "conditions": {
+    "kb": {
+     "recall_by_item": 0.716,
+     "recall_by_paper": 0.716,
+     "found_papers": 58
+    },
+    "rag": {
+     "recall_by_item": 0.321,
+     "recall_by_paper": 0.321,
+     "found_papers": 26
+    },
+    "wiki": {
+     "recall_by_item": 0.3704,
+     "recall_by_paper": 0.3704,
+     "found_papers": 30
+    }
+   },
+   "intervals": {
+    "kb - rag": {
+     "by_item": {
+      "difference": 0.3951,
+      "low": 0.2821,
+      "high": 0.625,
+      "rounds": 10000
+     },
+     "by_paper": {
+      "difference": 0.3951,
+      "low": 0.2821,
+      "high": 0.625,
+      "rounds": 10000
+     }
+    },
+    "kb - wiki": {
+     "by_item": {
+      "difference": 0.3457,
+      "low": -0.013,
+      "high": 0.9808,
+      "rounds": 10000
+     },
+     "by_paper": {
+      "difference": 0.3457,
+      "low": -0.013,
+      "high": 0.9808,
+      "rounds": 10000
+     }
+    },
+    "wiki - rag": {
+     "by_item": {
+      "difference": 0.0494,
+      "low": -0.5357,
+      "high": 0.3571,
+      "rounds": 10000
+     },
+     "by_paper": {
+      "difference": 0.0494,
+      "low": -0.5357,
+      "high": 0.3571,
+      "rounds": 10000
+     }
+    }
+   }
+  }
+ }
+}

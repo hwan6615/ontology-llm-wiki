@@ -155,11 +155,8 @@ def check() -> dict:
     return verdicts
 
 
-def combined(accepted: dict) -> dict:
-    """위키를 더한 집계를 첫 판정 10문제와 두 번째 판정 9문제(m08 제외)로 합쳐 다시 냅니다(질문이 모자라 구간이 넓어서).
-    질문 번호는 두 묶음이 겹치지 않아 질문 단위 bootstrap을 그대로 쓸 수 있습니다. 유형별(관계, 비교, 설명)도 따로 냅니다.
-    이 합치기는 결과를 본 뒤에 더한 분석입니다(docs/PLAN.md)."""
-    only = ("kb", "rag", "wiki")
+def pooled_items(accepted: dict, only=("kb", "rag", "wiki")) -> tuple:
+    """두 판정 묶음(첫 판정 10문제, 두 번째 9문제 m08 제외)의 항목, 판정, 질문 유형을 합쳐 돌려줍니다."""
     items, verdict, types, owner = [], {}, {}, {}
     for s in SETS:
         h.DIR = h.OUT / s
@@ -173,8 +170,18 @@ def combined(accepted: dict) -> dict:
             # 질문 번호가 두 묶음에서 겹치면 질문 단위 bootstrap이 두 질문을 하나로 셉니다
             assert owner.setdefault(i["question_id"], s) == s, f"question {i['question_id']} is in two sets"
             if v != "meta":
-                items.append({"id": key, "question_id": i["question_id"], "conditions": i["conditions"]})
+                items.append({"id": key, "question_id": i["question_id"], "conditions": i["conditions"],
+                              "key": i["key"]})
                 verdict[key] = v
+    return items, verdict, types
+
+
+def combined(accepted: dict) -> dict:
+    """위키를 더한 집계를 첫 판정 10문제와 두 번째 판정 9문제(m08 제외)로 합쳐 다시 냅니다(질문이 모자라 구간이 넓어서).
+    질문 번호는 두 묶음이 겹치지 않아 질문 단위 bootstrap을 그대로 쓸 수 있습니다. 유형별(관계, 비교, 설명)도 따로 냅니다.
+    이 합치기는 결과를 본 뒤에 더한 분석입니다(docs/PLAN.md)."""
+    only = ("kb", "rag", "wiki")
+    items, verdict, types = pooled_items(accepted, only)
 
     def summary(subset):
         pool = [i for i in subset if verdict[i["id"]] == "correct"]

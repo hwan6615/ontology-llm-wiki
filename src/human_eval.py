@@ -645,7 +645,7 @@ load();
 
 
 # ---------- 집계 ----------
-def interval(items: list, verdict: dict, a: str, b: str, rounds: int = 10000) -> dict:
+def interval(items: list, verdict: dict, a: str, b: str, rounds: int = 10000, digits: int = 3) -> dict:
     """질문 단위 bootstrap으로 두 조건의 정밀도, 재현율 차이(a - b)의 95% 구간. 재현율의 분모는 뽑은 질문들의 맞음 합집합."""
     by_q = defaultdict(list)
     for i in items:
@@ -673,9 +673,9 @@ def interval(items: list, verdict: dict, a: str, b: str, rounds: int = 10000) ->
     for n, name in enumerate(("precision", "recall")):
         d = sorted(diffs[name])
         point = whole[a][n] - whole[b][n] if whole[a][n] is not None and whole[b][n] is not None else None
-        out[name] = {"difference": round(point, 3) if point is not None else None,
-                     "low": round(d[int(0.025 * len(d))], 3) if d else None,
-                     "high": round(d[int(0.975 * len(d)) - 1], 3) if d else None, "rounds": len(d)}
+        out[name] = {"difference": round(point, digits) if point is not None else None,
+                     "low": round(d[int(0.025 * len(d))], digits) if d else None,
+                     "high": round(d[int(0.975 * len(d)) - 1], digits) if d else None, "rounds": len(d)}
     return out
 
 
