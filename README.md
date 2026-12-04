@@ -223,7 +223,7 @@ python src/errors.py
 - raw/ : 원문 (커밋하지 않음)
 
 ## 데이터 출처
-논문 선정과 평가 정답에는 Papers with Code 아카이브 [pwc-archive/evaluation-tables](https://huggingface.co/datasets/pwc-archive/evaluation-tables) (cc-by-sa-4.0)를 사용합니다. 논문 제목과 메타데이터는 arXiv에서 가져옵니다. 이 데이터에서 만든 eval/questions.jsonl은 같은 cc-by-sa-4.0을 따릅니다. 논문 원문은 레포에 넣지 않습니다.
+논문 선정과 평가 정답에는 Papers with Code 아카이브 [pwc-archive/evaluation-tables](https://huggingface.co/datasets/pwc-archive/evaluation-tables) (cc-by-sa-4.0)를 사용합니다. 논문 제목과 메타데이터는 arXiv에서 가져옵니다. 이 데이터에서 만든 eval/questions.jsonl은 같은 cc-by-sa-4.0을 따릅니다. 논문 원문은 레포에 넣지 않습니다. 다만 판정을 다시 확인할 수 있도록 eval/human과 eval/llm_judge에는 33편에서 가져온 짧은 발췌(본문 문장과 표)가 들어 있습니다. 발췌의 저작권은 각 논문의 저자에게 있고, 저자나 권리자가 요청하면 삭제합니다.
 
 ## 라이선스
 코드는 MIT 라이선스(LICENSE)입니다. Papers with Code 데이터에서 만든 파일은 cc-by-sa-4.0을 따릅니다.
