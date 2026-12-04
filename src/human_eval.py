@@ -273,6 +273,23 @@ def targets_of(kb, question: str) -> list:
     return list(dict.fromkeys(a for a in found if len(a) >= 3))
 
 
+def lines_with_captions(source: str) -> list:
+    """원문의 (줄, 그 줄이 속한 표의 제목). 표 제목이 표 앞인지 뒤인지는 논문마다 달라 rag.attach_captions가 문서별로 정합니다.
+    예전에는 제목을 '직전의 Table 줄'로 보아, 제목이 표 아래에 있는 논문(QB-Norm 등)은 표마다 앞 표의 제목이 붙었습니다."""
+    source = re.sub(r"^TABLE(?=\s*[\dIVX]+\b)", "Table", source, flags=re.M)  # IEEE 형식(tables.py와 같은 처리)
+    pairs = []
+    headings = iter([line for line in source.split("\n") if line.startswith("#") and line.strip()])
+    for kind, content in rag.attach_captions(rag.blocks(source)):
+        if kind != "table":
+            # rag.blocks는 제목 줄의 #을 떼므로, 화면에 보이던 원래 줄(# 제목)로 되돌립니다
+            pairs.append((next(headings) if kind == "heading" else content, ""))
+            continue
+        lines = content.split("\n")
+        caption = lines[0][:160] if not lines[0].startswith("|") else ""
+        pairs += [(line, caption) for line in lines[1 if caption else 0:]]
+    return pairs
+
+
 def passages(kb, question: str, text: str, kind: str) -> list:
     """조건과 관계없이 같은 방식으로 원문 대목을 고릅니다: 질문의 방법 이름, 항목의 이름과 수치, 낱말 겹침.
     항목의 논문에서 3줄, 질문에 나온 방법의 논문에서 2줄까지 고릅니다."""
@@ -298,10 +315,8 @@ def passages(kb, question: str, text: str, kind: str) -> list:
         path = PARSED / f"{paper}.md"
         if not path.exists():
             continue
-        caption, scored = "", []
-        for line in path.read_text(encoding="utf-8").split("\n"):
-            if re.match(r"Table\s*\.?\s*[\dIVX]+", line):
-                caption = line[:160]
+        scored = []
+        for line, caption in lines_with_captions(path.read_text(encoding="utf-8")):
             if not line.strip() or len(line) > 2000:
                 continue
             low = line.lower()

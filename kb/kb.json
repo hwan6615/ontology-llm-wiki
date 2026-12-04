@@ -11221,28 +11221,15 @@
   {
    "method": "paper:2112.12777",
    "paper": "2112.12777",
-   "dataset": "LSMDC",
-   "dataset_key": "lsmdc",
-   "split": "",
-   "setting": "TT-CE+ (+QB-Norm)",
-   "direction": "text-to-video",
-   "R@1": "27",
-   "R@5": "60.6",
-   "R@10": "96.8",
-   "table": "Table 18"
-  },
-  {
-   "method": "paper:2112.12777",
-   "paper": "2112.12777",
-   "dataset": "LSMDC",
-   "dataset_key": "lsmdc",
+   "dataset": "ActivityNet",
+   "dataset_key": "activitynet",
    "split": "",
    "setting": "CLIP4Clip (+QB-Norm)",
    "direction": "text-to-video",
    "R@1": "41.4",
    "R@5": "71.4",
-   "R@10": "97.6",
-   "table": "Table 18"
+   "table": "Table 19",
+   "warning": "table relabeled by code: the model wrote Table 18 (LSMDC), the values are in Table 19 (ActivityNet); R@10 removed: the table has no R@10 column there (the model read 97.6)"
   },
   {
    "method": "paper:2112.12777",
@@ -14686,8 +14673,21 @@
   }
  ],
  "datasets": {
-  "ssv2label": [
-   "SSv2-Label"
+  "tgif": [
+   "TGIF"
+  ],
+  "lsmdc": [
+   "LSMDC",
+   "LSMDC Retrieval"
+  ],
+  "vatex": [
+   "VATEX",
+   "VaTeX"
+  ],
+  "mscoco": [
+   "MSCOCO",
+   "MS-COCO",
+   "MSCOCO (5K)"
   ],
   "activitynet": [
    "ActivityNet",
@@ -14695,59 +14695,6 @@
    "ActivityNet-Captions",
    "ActivityNet Captions",
    "ActivityNet Captions Retrieval"
-  ],
-  "mscoco": [
-   "MSCOCO",
-   "MS-COCO",
-   "MSCOCO (5K)"
-  ],
-  "mvtest1k": [
-   "MV-test1k"
-  ],
-  "msvd": [
-   "MSVD",
-   "MSVD(10s)"
-  ],
-  "msrvttdidemo": [
-   "MSRVTT->DiDeMo"
-  ],
-  "rudder": [
-   "Rudder"
-  ],
-  "howto100m": [
-   "HowTo100M"
-  ],
-  "lsmdc": [
-   "LSMDC",
-   "LSMDC Retrieval"
-  ],
-  "mvtest3k": [
-   "MV-test3k"
-  ],
-  "didemo": [
-   "DiDemo",
-   "DIDEMO",
-   "DiDeMo",
-   "DiDeMo(28s)",
-   "DiDeMo Retrieval"
-  ],
-  "flickr30k": [
-   "Flickr30K",
-   "Flickr30k",
-   "Flickr30K (1K)"
-  ],
-  "msrvttlsmdc": [
-   "MSRVTT->LSMDC"
-  ],
-  "msrvttactivitynetcaptions": [
-   "MSRVTT->ActivityNet Captions"
-  ],
-  "ssv2template": [
-   "SSv2-Template"
-  ],
-  "vatex": [
-   "VATEX",
-   "VaTeX"
   ],
   "msrvtt": [
    "MSRVTT",
@@ -14758,17 +14705,57 @@
    "MSR-VTT full split",
    "MSR-VTT 1k-A split"
   ],
-  "queryd": [
-   "QuerYD"
+  "msrvttactivitynetcaptions": [
+   "MSRVTT->ActivityNet Captions"
+  ],
+  "ssv2label": [
+   "SSv2-Label"
+  ],
+  "mvtest3k": [
+   "MV-test3k"
   ],
   "youcook2": [
    "YouCook2"
   ],
+  "msvd": [
+   "MSVD",
+   "MSVD(10s)"
+  ],
+  "rudder": [
+   "Rudder"
+  ],
+  "howto100m": [
+   "HowTo100M"
+  ],
+  "mvtest1k": [
+   "MV-test1k"
+  ],
+  "queryd": [
+   "QuerYD"
+  ],
+  "msrvttlsmdc": [
+   "MSRVTT->LSMDC"
+  ],
+  "msrvttdidemo": [
+   "MSRVTT->DiDeMo"
+  ],
+  "didemo": [
+   "DiDemo",
+   "DiDeMo",
+   "DIDEMO",
+   "DiDeMo(28s)",
+   "DiDeMo Retrieval"
+  ],
+  "ssv2template": [
+   "SSv2-Template"
+  ],
+  "flickr30k": [
+   "Flickr30K",
+   "Flickr30k",
+   "Flickr30K (1K)"
+  ],
   "audiocaps": [
    "AudioCaps"
-  ],
-  "tgif": [
-   "TGIF"
   ]
  }
 }

@@ -85,5 +85,32 @@ class CodeJudgeTest(unittest.TestCase):
         self.assertFalse(human_eval.bare("MMT achieves 26.6", "MMT"))
 
 
+class CaptionTest(unittest.TestCase):
+    # 제목이 표 아래에 있는 논문(QB-Norm): 아래 표의 제목은 Table 19입니다
+    BELOW = ("# Paper\n\n| Model | R@1 | R@5 |\n| A | 21.3 | 40.0 |\n\nTable 18: LSMDC: Comparison.\n\n"
+             "| Model | R@1 | R@5 |\n| B | 41.4 | 71.4 |\n\nTable 19: ActivityNet: Comparison.\n")
+    # 제목이 표 위에 있는 논문
+    ABOVE = ("# Paper\n\nTable 1: First results.\n\n| Model | R@1 |\n| A | 1.1 |\n\n"
+             "TABLE II: Second results.\n\n| Model | R@1 |\n| B | 2.2 |\n")
+
+    def captions(self, source):
+        return {line: cap for line, cap in human_eval.lines_with_captions(source) if line.startswith("| ") and "R@" not in line}
+
+    def test_caption_below_table_belongs_to_the_table_above(self):
+        got = self.captions(self.BELOW)
+        self.assertTrue(got["| A | 21.3 | 40.0 |"].startswith("Table 18: LSMDC"))
+        self.assertTrue(got["| B | 41.4 | 71.4 |"].startswith("Table 19: ActivityNet"))
+
+    def test_caption_above_table_and_roman_uppercase(self):
+        got = self.captions(self.ABOVE)
+        self.assertTrue(got["| A | 1.1 |"].startswith("Table 1:"))
+        self.assertTrue(got["| B | 2.2 |"].startswith("Table II:"))
+
+    def test_text_lines_keep_heading_marks_and_have_no_caption(self):
+        pairs = human_eval.lines_with_captions(self.ABOVE)
+        self.assertEqual(pairs[0], ("# Paper", ""))
+        self.assertTrue(all(cap == "" for line, cap in pairs if not line.startswith("|")))
+
+
 if __name__ == "__main__":
     unittest.main()

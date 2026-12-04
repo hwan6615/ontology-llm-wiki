@@ -62,6 +62,52 @@ class ColumnCheckTest(unittest.TestCase):
         self.assertEqual(column_problem({"R@1": "44.5", "R@5": "71.4", "R@10": "2"}, rows), ("R@10 differs", 81.6))
         self.assertIsNone(column_problem({"R@1": "10.0", "R@5": "20.0", "R@10": "30.0"}, rows))  # 같은 행 없음
 
+# QB-Norm(2112.12777)에서 줄인 것: 표 제목이 표 아래에 있어(Table 18: LSMDC가 위쪽 표의 제목),
+# 모델이 아래 표(R@50, 제목은 Table 19: ActivityNet)의 값을 LSMDC 표 18의 것으로 적었습니다.
+CAPTION_BELOW = """| Model | R@1 | R@5 | R@10 | MdR |
+| CLIP4Clip [76] | 21.3 | 40.0 | 49.5 | 11.0 |
+| CLIP4Clip (+QB-Norm) | 22.4 | 40.1 | 49.5 | 11.0 |
+
+Table 18: LSMDC: Comparison to state of the art methods.
+
+| Model | R@1 | R@5 | R@50 | MdR |
+| CLIP4Clip [76] | 40.5 | 72.4 | 98.1 | 2.0 |
+| CLIP4Clip (+QB-Norm) | 41.4 | 71.4 | 97.6 | 2.0 |
+
+Table 19: ActivityNet: Comparison to state of the art methods.
+
+| Model | R@1 | R@5 | R@10 | MdR |
+| Ours | 30.0 | 50.0 | 60.0 | 3.0 |
+| CLIP4Clip (+QB-Norm) | 41.4 | 71.4 | 97.6 | 2.0 |
+
+Table 20: MSVD: Comparison to state of the art methods.
+"""
+
+
+class MovedTableTest(unittest.TestCase):
+    def setUp(self):
+        self.found = tables.tables(CAPTION_BELOW)
+
+    def test_values_in_another_table_are_moved(self):
+        moved = kb_build.moved_table(self.found[:2], "18", {"R@1": "41.4", "R@5": "71.4", "R@10": "97.6"})
+        self.assertEqual(moved["number"], "19")
+        self.assertEqual(kb_build.caption_dataset(moved["caption"]), "ActivityNet")
+
+    def test_correct_table_is_left_alone(self):
+        self.assertIsNone(kb_build.moved_table(self.found, "19", {"R@1": "41.4", "R@5": "71.4", "R@10": "97.6"}))
+        self.assertIsNone(kb_build.moved_table(self.found, "18", {"R@1": "22.4", "R@5": "40.1", "R@10": "49.5"}))
+
+    def test_ambiguous_or_missing_is_left_alone(self):
+        # 값이 두 표(19, 20)에 있으면 어느 표인지 모르므로 건드리지 않습니다
+        self.assertIsNone(kb_build.moved_table(self.found, "18", {"R@1": "41.4", "R@5": "71.4"}))
+        self.assertIsNone(kb_build.moved_table(self.found, "18", {"R@1": "99.9", "R@5": "88.8"}))  # 어느 표에도 없음
+        self.assertIsNone(kb_build.moved_table(self.found, "18", {"R@1": "41.4"}))  # R@5가 없으면 판단하지 않음
+
+    def test_caption_dataset(self):
+        self.assertEqual(kb_build.caption_dataset("Table II: We compare on MSR-VTT. More"), "We compare on MSR-VTT")
+        self.assertEqual(kb_build.caption_dataset("not a caption"), "")
+
+
 class ComparisonFilterTest(unittest.TestCase):
     def edge(self, name, to, table, cites=(), paper="1111.11111"):
         return {"from": f"paper:{paper}", "relation": "compared_with", "to": to, "name_in_paper": name,

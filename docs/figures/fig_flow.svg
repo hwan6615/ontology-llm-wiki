@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-label="연구 질문의 흐름: 자동 온톨로지 비교, 방향 전환, 관계와 비교 질문 평가">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/></marker></defs>
+<rect width="1000" height="520" fill="#ffffff"/>
+<text x="20" y="30" font-size="17" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">연구 질문과 흐름: 무엇을 확인했고 어떻게 바뀌었나</text>
+<rect x="20" y="56" width="300" height="395" rx="8" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.5"/>
+<rect x="20" y="56" width="300" height="34" rx="8" fill="#f1f3f4" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="34" y="79" font-size="14" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">1. 처음 질문</text>
+<text x="34" y="118" font-size="12" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">질문</text>
+<text x="34" y="138" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">스키마(T-box)까지 시스템이</text>
+<text x="34" y="156" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">스스로 만들면 무엇이 달라지나?</text>
+<text x="34" y="190" font-size="12" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">방법</text>
+<text x="34" y="210" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">세 조건을 같은 모델, 같은 논문으로 비교</text>
+<text x="34" y="228" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">조건 1. 일반 RAG</text>
+<text x="34" y="246" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">조건 2. 위키 (스키마를 텍스트 규칙으로)</text>
+<text x="34" y="264" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">조건 3. 위키 + 자동 온톨로지</text>
+<text x="34" y="282" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">질문: 수치 조회 470개 (정답은 공개 데이터)</text>
+<text x="34" y="340" font-size="12" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">결과</text>
+<rect x="30" y="350" width="280" height="68" rx="6" fill="#fef7e0" stroke="#fef7e0" stroke-width="0"/>
+<text x="38" y="372" font-size="12" fill="#202124" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">정확도 37.4 / 46.8 / 46.0%</text>
+<text x="38" y="390" font-size="12" fill="#202124" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">조건 사이 차이의 95% 구간이</text>
+<text x="38" y="408" font-size="12" fill="#202124" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">모두 0을 포함: 우열 미확정</text>
+<path d="M320 250 L350 250" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="350" y="56" width="300" height="395" rx="8" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.5"/>
+<rect x="350" y="56" width="300" height="34" rx="8" fill="#f1f3f4" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="364" y="79" font-size="14" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">2. 방향 전환 (2026-12-03)</text>
+<text x="364" y="118" font-size="12" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">질문</text>
+<text x="364" y="138" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">단일 수치 조회로는 온톨로지의</text>
+<text x="364" y="156" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">쓸모가 보이지 않는다</text>
+<text x="364" y="190" font-size="12" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">방법</text>
+<text x="364" y="210" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">관계, 비교 질문에 답하는</text>
+<text x="364" y="228" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">서비스형 검색 시스템으로 전환</text>
+<text x="364" y="246" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">스키마는 작은 고정 스키마를 코드에 두고</text>
+<text x="364" y="264" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">모델은 사실(A-box)만 채움</text>
+<text x="364" y="340" font-size="12" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">결과</text>
+<rect x="360" y="350" width="280" height="68" rx="6" fill="#fef7e0" stroke="#fef7e0" stroke-width="0"/>
+<text x="368" y="372" font-size="12" fill="#202124" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">이 시스템은 T-box를 자동 생성하지</text>
+<text x="368" y="390" font-size="12" fill="#202124" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">않습니다 (자동 생성은 1단계의</text>
+<text x="368" y="408" font-size="12" fill="#202124" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">조건 3에서 시도했습니다)</text>
+<path d="M650 250 L680 250" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="680" y="56" width="300" height="395" rx="8" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.5"/>
+<rect x="680" y="56" width="300" height="34" rx="8" fill="#f1f3f4" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="694" y="79" font-size="14" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">3. 새 질문과 평가</text>
+<text x="694" y="118" font-size="12" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">질문</text>
+<text x="694" y="138" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">그래프와 코드 점검이 있으면</text>
+<text x="694" y="156" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">관계, 비교 질문에서 나아지나?</text>
+<text x="694" y="190" font-size="12" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">방법</text>
+<text x="694" y="210" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">질문 19개를 항목 단위로 판정</text>
+<text x="694" y="228" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">(조건 이름을 가린 LLM 판정자,</text>
+<text x="694" y="246" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">사람 판정은 예비 결과)</text>
+<text x="694" y="264" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">검색 시스템 / 위키만 / 일반 RAG</text>
+<text x="694" y="340" font-size="12" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">결과</text>
+<rect x="690" y="350" width="280" height="86" rx="6" fill="#fef7e0" stroke="#fef7e0" stroke-width="0"/>
+<text x="698" y="372" font-size="12" fill="#202124" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">정밀도 0.98 / 0.81 / 0.76</text>
+<text x="698" y="390" font-size="12" fill="#202124" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">재현율 0.53 / 0.37 / 0.27</text>
+<text x="698" y="408" font-size="12" fill="#202124" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">위키만과의 정밀도 차이는 확인됨,</text>
+<text x="698" y="426" font-size="12" fill="#202124" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">재현율 차이는 구간이 0을 포함</text>
+<text x="20" y="485" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">각 단계의 숫자와 한계는 아래 결과 절과 docs/PLAN.md에 있습니다. 판정 질문이 19개뿐이라 방향으로 읽어야 합니다.</text>
+</svg>

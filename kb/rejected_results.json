@@ -1114,5 +1114,17 @@
   "R@5": "",
   "R@10": "",
   "problem": "no metric or dataset"
+ },
+ {
+  "paper": "2112.12777",
+  "where": "Table 19",
+  "dataset": "ActivityNet",
+  "split": "",
+  "direction": "text-to-video",
+  "setting": "TT-CE+ (+QB-Norm)",
+  "R@1": "27",
+  "R@5": "60.6",
+  "R@10": "96.8",
+  "problem": "duplicate of a row already read from the correct table"
  }
 ]

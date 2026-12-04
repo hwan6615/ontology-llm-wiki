@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="전체 구조: 논문을 넣을 때 지식 그래프와 위키를 만들고, 질문할 때 둘을 함께 읽어 근거와 함께 답한다">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/></marker></defs>
+<rect width="960" height="600" fill="#ffffff"/>
+<text x="20" y="30" font-size="17" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">전체 구조: 만들 때와 물을 때</text>
+<rect x="20" y="43" width="16" height="14" rx="3" fill="#e8f0fe" stroke="#0b57d0" stroke-width="1.5"/>
+<text x="42" y="54" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">모델 호출</text>
+<rect x="170" y="43" width="16" height="14" rx="3" fill="#e6f4ea" stroke="#137333" stroke-width="1.5"/>
+<text x="192" y="54" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">코드(모델 아님)</text>
+<rect x="320" y="43" width="16" height="14" rx="3" fill="#fef7e0" stroke="#b06000" stroke-width="1.5"/>
+<text x="342" y="54" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">저장되는 결과물</text>
+<rect x="12" y="70" width="936" height="262" rx="10" fill="#fafafa" stroke="#dadce0" stroke-width="1"/>
+<text x="28" y="94" font-size="14" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">① 만들기: 논문을 넣을 때 (사람이 승인하거나 고치지 않습니다)</text>
+<rect x="28" y="166" width="140" height="76" rx="8" fill="#fef7e0" stroke="#b06000" stroke-width="1.5"/>
+<text x="98.0" y="190.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">논문 33편</text>
+<text x="98.0" y="205.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">원문을 md로 변환</text>
+<text x="98.0" y="223.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">(arXiv HTML 우선)</text>
+<rect x="225" y="110" width="190" height="76" rx="8" fill="#e8f0fe" stroke="#0b57d0" stroke-width="1.5"/>
+<text x="320.0" y="134.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">모델, 논문당 1회</text>
+<text x="320.0" y="149.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">사실을 JSON으로 추출</text>
+<text x="320.0" y="167.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">(방법, 관계, 결과 수치)</text>
+<rect x="455" y="110" width="190" height="76" rx="8" fill="#e6f4ea" stroke="#137333" stroke-width="1.5"/>
+<text x="550.0" y="134.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">코드</text>
+<text x="550.0" y="149.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">이름 잇기, 표 읽기</text>
+<text x="550.0" y="167.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">수치가 원문에 있는지 점검</text>
+<rect x="685" y="110" width="250" height="76" rx="8" fill="#fef7e0" stroke="#b06000" stroke-width="1.5"/>
+<text x="810.0" y="134.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">지식 그래프 (kb/graph.ttl)</text>
+<text x="810.0" y="149.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">Paper, Method, Dataset, Result</text>
+<text x="810.0" y="167.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">스키마는 코드에 고정, 사실만 채움</text>
+<rect x="225" y="242" width="190" height="76" rx="8" fill="#e8f0fe" stroke="#0b57d0" stroke-width="1.5"/>
+<text x="320.0" y="266.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">모델, 논문당 여러 번</text>
+<text x="320.0" y="281.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">논문별 페이지 작성</text>
+<text x="320.0" y="299.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">이름별 항목 추출</text>
+<rect x="455" y="242" width="190" height="76" rx="8" fill="#e6f4ea" stroke="#137333" stroke-width="1.5"/>
+<text x="550.0" y="266.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">코드</text>
+<text x="550.0" y="281.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">항목을 이름별 페이지에</text>
+<text x="550.0" y="299.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">모아 저장</text>
+<rect x="685" y="242" width="250" height="76" rx="8" fill="#fef7e0" stroke="#b06000" stroke-width="1.5"/>
+<text x="810.0" y="266.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">위키 (wiki/text_all/)</text>
+<text x="810.0" y="281.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">papers 33, entities 193</text>
+<text x="810.0" y="299.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">index.md, SCHEMA.md(규칙 6개)</text>
+<text x="450" y="214" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">위키는 지식 그래프와 따로, 원문을 직접 읽고 만듭니다</text>
+<path d="M168 190 L196 190 L196 148 L225 148" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M168 218 L196 218 L196 280 L225 280" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M415 148 L455 148" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M645 148 L685 148" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M415 280 L455 280" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M645 280 L685 280" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="12" y="350" width="936" height="240" rx="10" fill="#fafafa" stroke="#dadce0" stroke-width="1"/>
+<text x="28" y="374" font-size="14" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">② 묻기: 질문할 때 (질문 하나에 모델 2번, 10초에서 40초)</text>
+<rect x="28" y="392" width="125" height="104" rx="8" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="90.5" y="421.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">질문</text>
+<text x="90.5" y="436.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">Which papers</text>
+<text x="90.5" y="454.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">compare against</text>
+<text x="90.5" y="472.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">HERO?</text>
+<rect x="175" y="392" width="150" height="104" rx="8" fill="#e8f0fe" stroke="#0b57d0" stroke-width="1.5"/>
+<text x="250.0" y="421.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">모델</text>
+<text x="250.0" y="436.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">어떤 질의를 쓸지</text>
+<text x="250.0" y="454.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">고름 (그래프 조회</text>
+<text x="250.0" y="472.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">도구 선택)</text>
+<rect x="347" y="392" width="190" height="104" rx="8" fill="#e6f4ea" stroke="#137333" stroke-width="1.5"/>
+<text x="442.0" y="421.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">코드</text>
+<text x="442.0" y="436.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">SPARQL로 그래프 조회,</text>
+<text x="442.0" y="454.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">관련 논문 3편 이하의</text>
+<text x="442.0" y="472.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">위키 페이지를 붙임</text>
+<rect x="559" y="392" width="150" height="104" rx="8" fill="#e8f0fe" stroke="#0b57d0" stroke-width="1.5"/>
+<text x="634.0" y="421.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">모델</text>
+<text x="634.0" y="436.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">답을 씀. 근거는</text>
+<text x="634.0" y="454.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">행 번호로만</text>
+<text x="634.0" y="472.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">표시</text>
+<rect x="731" y="392" width="201" height="104" rx="8" fill="#e6f4ea" stroke="#137333" stroke-width="1.5"/>
+<text x="831.5" y="421.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">코드</text>
+<text x="831.5" y="436.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">번호에 논문 id와 표 번호를</text>
+<text x="831.5" y="454.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">붙이고, 수치와 이름이</text>
+<text x="831.5" y="472.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">행에 없으면 경고 표시</text>
+<path d="M153 444.0 L175 444.0" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M325 444.0 L347 444.0" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M537 444.0 L559 444.0" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M709 444.0 L731 444.0" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="731" y="520" width="201" height="56" rx="8" fill="#fef7e0" stroke="#b06000" stroke-width="1.5"/>
+<text x="831.5" y="543.5" font-size="13" fill="#202124" font-weight="bold" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">답 + 출처</text>
+<text x="831.5" y="558.5" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="middle" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">논문 id, 표 번호, 원문 행</text>
+<path d="M831 496 L831 520" fill="none" stroke="#5f6368" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="28" y="540" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">2단계는 ①에서 저장한 지식 그래프와 위키를 읽습니다.</text>
+<text x="28" y="560" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">모델이 쓴 답이라도 근거와 수치는 코드가 원문 행과 맞춰 봅니다.</text>
+</svg>

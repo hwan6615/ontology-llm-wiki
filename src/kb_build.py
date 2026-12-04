@@ -160,6 +160,29 @@ def row_problem(values: list, rows: list):
     return "metrics are not adjacent in one row of the paper"
 
 
+def moved_table(found: list, claimed, values: dict):
+    """모델이 적은 표 번호의 표에 값이 없고, 같은 논문의 다른 표 한 곳에만 있으면 그 표를 돌려줍니다. 아니면 None.
+
+    표 제목이 표 아래에 있는 논문(QB-Norm)에서 모델이 제목을 표 위의 것으로 읽어, ActivityNet 표(표 19)의 값을
+    LSMDC 표 18의 것으로 적었습니다. R@1과 R@5가 연달아 있는 행이 있는 표를 원문의 표에서 찾아 대조합니다
+    (머리 해석에 기대지 않고 칸의 숫자만 봅니다). 표가 둘 이상이거나 적은 표에도 있으면 판단하지 않습니다.
+    found: tables.tables(source)의 표 목록."""
+    if not values.get("R@1") or not values.get("R@5"):
+        return None
+    r1, r5 = float(values["R@1"]), float(values["R@5"])
+    holding = [t for t in found if t["number"] and any(
+        tables.value(a) == r1 and tables.value(b) == r5 for row in t["rows"] for a, b in zip(row, row[1:]))]
+    if not holding or any(t["number"] == claimed for t in holding):
+        return None
+    return holding[0] if len({t["number"] for t in holding}) == 1 else None
+
+
+def caption_dataset(caption: str) -> str:
+    """'Table 19: ActivityNet: Comparison to state of the art methods.' -> 'ActivityNet'"""
+    found = re.match(r"Table\s*\.?\s*[\dIVX]+\s*[:.]\s*([^:.]+)", caption or "")
+    return found.group(1).strip() if found else ""
+
+
 def dataset_key(name: str) -> str:
     """괄호 안은 길이나 설정이라 떼어 냅니다. DiDeMo(28s) -> didemo"""
     return names.key(re.sub(r"\(.*?\)", "", name))
@@ -262,10 +285,11 @@ def build(papers: list) -> None:
     methods = {k: m for k, m in methods.items() if m["paper"] or k in used}  # 제외한 행만 가리키던 대상은 지웁니다
     results, rejected = [], []
     raw_keys = {dataset_key(r["dataset"]) for e in loaded.values() for r in e["data"]["results"]} - {""}
-    read_cache, warned = {}, {}
+    read_cache, warned, relabeled = {}, {}, []
     for arxiv, e in loaded.items():
         source = (PARSED / f"{arxiv}.md").read_text(encoding="utf-8")
         rows = line_numbers(source)
+        found_tables = tables.tables(source)
         for r in e["data"]["results"]:
             values = {m: r[m] for m in METRICS if re.fullmatch(r"\d+(\.\d+)?", r[m])}
             k = canonical_dataset(dataset_key(r["dataset"]), raw_keys)
@@ -276,24 +300,51 @@ def build(papers: list) -> None:
             if problem:  # 틀린 값으로 답하는 것보다 모르는 편이 낫습니다
                 rejected.append({"paper": arxiv, **r, "problem": problem})
                 continue
+            # 모델이 적은 표 번호의 표에 값이 없고 다른 표 한 곳에만 있으면 표 번호와 데이터셋을 그 표의 것으로 바로잡습니다.
+            warning, claimed_number = None, re.search(r"([\dIVX]+)", r["where"] or "")
+            moved = moved_table(found_tables, claimed_number.group(1) if claimed_number else None, values)
+            if moved:
+                name = caption_dataset(moved["caption"])
+                if not dataset_key(name) or dataset_key(name) not in raw_keys | {"msrvtt", "msvd", "lsmdc", "didemo",
+                                                                                  "activitynet", "vatex"}:
+                    rejected.append({"paper": arxiv, **r, "problem": f"values are in Table {moved['number']}, not in "
+                                     f"the claimed {r['where']}, and its dataset name is unclear"})
+                    continue
+                warning = (f'table relabeled by code: the model wrote {r["where"]} ({r["dataset"]}), the values are '
+                           f'in Table {moved["number"]} ({name})')
+                r = {**r, "where": f'Table {moved["number"]}', "dataset": name}
+                k = canonical_dataset(dataset_key(name), raw_keys)
             # R@10을 코드 표 읽기와 대조합니다. 머리에 R@10이 없으면(R@50) 비우고, 다르면 경고만 붙입니다.
-            warning = None
+            notes = [warning] if warning else []
             number = re.search(r"([\dIVX]+)", r["where"] or "")
             if number:
                 if (arxiv, number.group(1)) not in read_cache:
                     read_cache[(arxiv, number.group(1))] = tables.read(source, number.group(1), raw_keys)
                 column = column_problem(values, read_cache[(arxiv, number.group(1))])
                 if column and column[0] == "no R@10 column":
-                    warning = f'R@10 removed: the table has no R@10 column there (the model read {values.pop("R@10")})'
+                    notes.append(f'R@10 removed: the table has no R@10 column there (the model read {values.pop("R@10")})')
                 elif column:
-                    warning = f'R@10 may be misread: the code table reader reads {column[1]:g}'
+                    notes.append(f'R@10 may be misread: the code table reader reads {column[1]:g}')
                 if column:
                     warned[column[0]] = warned.get(column[0], 0) + 1
-            results.append({"method": f"paper:{arxiv}", "paper": arxiv, "dataset": r["dataset"].strip(),
-                            "dataset_key": k, "split": r["split"].strip(), "setting": r.get("setting", "").strip(),
-                            "direction": direction_of(r["direction"]), **values, "table": r["where"].strip(),
-                            **({"warning": warning} if warning else {})})
-    print(f"R@10 column check: {warned or 'no problem'}")
+            row = {"method": f"paper:{arxiv}", "paper": arxiv, "dataset": r["dataset"].strip(),
+                   "dataset_key": k, "split": r["split"].strip(), "setting": r.get("setting", "").strip(),
+                   "direction": direction_of(r["direction"]), **values, "table": r["where"].strip(),
+                   **({"warning": "; ".join(notes)} if notes else {})}
+            results.append(row)
+            if moved:
+                relabeled.append((row, r))
+    # 바로잡은 행이 올바른 표의 행과 같은 값이면(QB-Norm의 TT-CE+ 행이 표 18과 19에 모두 있음) 중복이라 뺍니다.
+    for row, r in relabeled:
+        same = [x for x in results if x is not row and x["paper"] == row["paper"] and x["dataset_key"] == row["dataset_key"]
+                and x["direction"] == row["direction"] and x.get("R@1") == row.get("R@1") and x.get("R@5") == row.get("R@5")
+                and names.key(x["setting"]) == names.key(row["setting"])]
+        if same:
+            results.remove(row)
+            rejected.append({"paper": row["paper"], **r, "problem": "duplicate of a row already read from the correct table"})
+    print(f"R@10 column check: {warned or 'no problem'}; table relabeled by code: "
+          f"{sum(any(x is row for x in results) for row, _ in relabeled)} kept, "
+          f"{sum(not any(x is row for x in results) for row, _ in relabeled)} dropped as duplicates")
 
     results += from_table_reader(loaded, rejected, methods, results, raw_keys)
     kb = {"papers": {a: {"title": by_id[a]["title"], "method": f"paper:{a}"} for a in loaded},
