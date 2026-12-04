@@ -1,0 +1,170 @@
+{
+ "m13": {
+  "question": "Which methods report a higher text-to-video R@1 than CLIP4Clip on DiDeMo?",
+  "pool_papers": [
+   "2203.07111",
+   "2204.03382",
+   "2207.07285",
+   "2209.06430",
+   "2212.05051",
+   "2301.00184",
+   "2303.09867",
+   "2303.14369",
+   "2305.13167",
+   "2309.10091",
+   "2309.17093"
+  ],
+  "old": [
+   "2203.07111",
+   "2204.03382",
+   "2207.07285",
+   "2209.06430",
+   "2212.05051",
+   "2301.00184",
+   "2303.14369",
+   "2305.13167",
+   "2309.17093"
+  ],
+  "new": [
+   "2203.07111",
+   "2204.03382",
+   "2207.07285",
+   "2209.06430",
+   "2212.05051",
+   "2301.00184",
+   "2303.09867",
+   "2303.14369",
+   "2305.13167",
+   "2309.10091",
+   "2309.17093"
+  ],
+  "old_listed": 9,
+  "new_listed": 12,
+  "plan": {
+   "tool": "higher_than",
+   "method": "CLIP4Clip",
+   "other_method": null,
+   "dataset": "DiDeMo",
+   "metric": "R@1",
+   "direction": "text-to-video"
+  }
+ },
+ "m14": {
+  "question": "Which methods report a higher text-to-video R@1 than CLIP2Video on MSVD?",
+  "pool_papers": [
+   "2109.04290",
+   "2112.12777",
+   "2203.07086",
+   "2203.07111",
+   "2203.15086",
+   "2204.03382",
+   "2207.07285",
+   "2301.00184",
+   "2305.13167"
+  ],
+  "old": [
+   "2109.04290",
+   "2112.12777",
+   "2203.07086",
+   "2203.07111",
+   "2204.03382",
+   "2207.07285",
+   "2301.00184",
+   "2305.13167"
+  ],
+  "new": [
+   "2109.04290",
+   "2112.12777",
+   "2203.07086",
+   "2203.07111",
+   "2203.15086",
+   "2204.03382",
+   "2207.07285",
+   "2301.00184",
+   "2305.13167"
+  ],
+  "old_listed": 8,
+  "new_listed": 12,
+  "plan": {
+   "tool": "higher_than",
+   "method": "CLIP2Video",
+   "other_method": null,
+   "dataset": "MSVD",
+   "metric": "R@1",
+   "direction": "text-to-video"
+  }
+ },
+ "m19": {
+  "question": "Does CLIP2TV or X-Pool report a higher text-to-video R@1 on MSR-VTT?",
+  "pool_papers": [
+   "2111.05610"
+  ],
+  "old": [],
+  "new": [],
+  "old_listed": 0,
+  "new_listed": 0,
+  "plan": {
+   "tool": "results",
+   "method": "CLIP2TV",
+   "other_method": "X-Pool",
+   "dataset": "MSRVTT",
+   "metric": "R@1",
+   "direction": "text-to-video"
+  }
+ },
+ "m20": {
+  "question": "How does Cap4Video compare with CLIP4Clip on MSR-VTT text-to-video R@1?",
+  "pool_papers": [
+   "2301.00184"
+  ],
+  "old": [],
+  "new": [],
+  "old_listed": 0,
+  "new_listed": 0,
+  "plan": {
+   "tool": "results",
+   "method": "Cap4Video",
+   "other_method": "CLIP4Clip",
+   "dataset": "MSRVTT",
+   "metric": "R@1",
+   "direction": "text-to-video"
+  }
+ },
+ "m22": {
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "pool_papers": [
+   "2109.04290",
+   "2204.03382",
+   "2207.07285",
+   "2209.06430",
+   "2211.11427",
+   "2212.05051",
+   "2302.09473",
+   "2303.09867",
+   "2309.10091",
+   "2309.11082"
+  ],
+  "old": [
+   "2204.03382",
+   "2207.07285",
+   "2209.06430",
+   "2211.11427",
+   "2212.05051",
+   "2302.09473",
+   "2303.09867",
+   "2309.10091",
+   "2309.11082"
+  ],
+  "new": [],
+  "old_listed": 10,
+  "new_listed": 0,
+  "plan": {
+   "tool": "higher_than",
+   "method": "CenterCLIP",
+   "other_method": null,
+   "dataset": "ActivityNet",
+   "metric": "R@1",
+   "direction": "text-to-video"
+  }
+ }
+}

@@ -132,6 +132,80 @@ class HigherThanTest(unittest.TestCase):
         self.assertIn("cannot tell", notes[0])
 
 
+class OnePerPaperTest(unittest.TestCase):
+    def test_keeps_the_highest_row_of_each_paper_and_split(self):
+        rows = [{"method": "V 25M", "paper": "v", "R@1": 61.0, "split_group": "test"},
+                {"method": "V 17M", "paper": "v", "R@1": 59.0, "split_group": "test"},
+                {"method": "V zero-shot", "paper": "v", "R@1": 58.0, "split_group": "zero-shot"},  # 다른 분할 묶음은 둠
+                {"method": "C", "paper": "c", "R@1": 50.0, "split_group": "test"}]
+        kept, dropped = kb_ask.one_per_paper(rows)
+        self.assertEqual([r["method"] for r in kept], ["V 25M", "V zero-shot", "C"])
+        self.assertEqual(dropped, 1)
+
+    def test_higher_than_lists_each_paper_once_and_says_how_many_were_left_out(self):
+        rows = [{"method": "V 25M", "paper": "v", "R@1": 61.0, "split_group": "t"},
+                {"method": "V 17M", "paper": "v", "R@1": 59.0, "split_group": "t"},
+                {"method": "C", "paper": "c", "R@1": 50.0, "split_group": "t"},
+                {"method": "A", "paper": "a", "R@1": 40.0, "split_group": "t"}]
+        notes = []
+        out = kb_ask.higher_than(rows, ["a"], "R@1", notes)
+        self.assertEqual([r["method"] for r in out], ["A", "V 25M", "C"])
+        self.assertEqual(out[0]["role"], "the asked method (reference)")  # 기준 행은 그대로
+        self.assertTrue(any("1 more rows" in n for n in notes))
+
+
+class PairKB:
+    """A, B 둘 다 결과가 있고 E는 결과가 없는 방법."""
+    kb = {"methods": {"a": {"paper": "1111.11111"}, "b": {"paper": "2222.22222"}, "e": {"paper": "5555.55555"}}}
+
+    def method(self, name):
+        return {"A": "a", "B": "b", "E": "e"}.get(name)
+
+    def dataset(self, name):
+        return "d" if name else None
+
+    def label(self, mid):
+        return mid.upper()
+
+    def results(self, method=None, dataset=None, direction=None):
+        rows = {"a": [{"method": "A", "paper": "1111.11111", "R@1": 40.0}],
+                "b": [{"method": "B", "paper": "2222.22222", "R@1": 45.0}, {"method": "B", "paper": "2222.22222", "R@1": 44.0}]}
+        return rows.get(method, [])
+
+
+class PairwiseTest(unittest.TestCase):
+    def plan(self, tool="results", other="B"):
+        return {"tool": tool, "method": "A", "other_method": other, "dataset": "d", "metric": "R@1",
+                "direction": "text-to-video"}
+
+    def test_both_methods_rows_and_their_papers_are_given(self):
+        rows, papers, notes = kb_ask.run(PairKB(), self.plan())
+        self.assertEqual([(r["method"], r["role"]) for r in rows],
+                         [("A", "the first asked method"), ("B", "the second asked method"),
+                          ("B", "the second asked method")])
+        self.assertEqual(papers, ["1111.11111", "2222.22222"])
+        self.assertTrue(any("same" in n and "split" in n for n in notes))
+
+    def test_a_planner_that_chose_higher_than_still_gets_both_methods(self):
+        rows, _, _ = kb_ask.run(PairKB(), self.plan(tool="higher_than"))
+        self.assertEqual({r["method"] for r in rows}, {"A", "B"})
+
+    def test_unknown_second_method_and_method_without_results_are_noted(self):
+        rows, _, notes = kb_ask.run(PairKB(), self.plan(other="Z"))
+        self.assertIn('method "Z" is not in the knowledge base', notes)
+        self.assertEqual({r["method"] for r in rows}, {"A"})  # 한 방법만 있으면 원래대로 그 방법의 결과
+        rows, _, notes = kb_ask.run(PairKB(), self.plan(other="E"))
+        self.assertTrue(any("no text-to-video R@1 result of E" in n for n in notes))
+        self.assertEqual({r["method"] for r in rows}, {"A"})
+
+    def test_relation_tools_ignore_the_second_method(self):
+        class Rel(PairKB):
+            def edges(self, method, relation):
+                return [], []
+        rows, _, _ = kb_ask.run(Rel(), self.plan(tool="baselines_of_method"))
+        self.assertEqual(rows, [])
+
+
 class SplitGroupTest(unittest.TestCase):
     def test_msrvtt(self):
         g = lambda split, name="MSR-VTT", setting="": kb_ask.split_group("msrvtt", split, name, setting)

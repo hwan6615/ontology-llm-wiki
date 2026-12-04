@@ -1,0 +1,5 @@
+How does X-CLIP compare with X-Pool on LSMDC text-to-video R@1?
+Does DRL or X-Pool report a higher text-to-video R@1 on MSVD?
+How does CLIP2Video compare with X-CLIP on MSR-VTT text-to-video R@1?
+Which methods report a higher text-to-video R@1 than X-Pool on MSR-VTT?
+Which methods report a higher text-to-video R@1 than X-CLIP on LSMDC?

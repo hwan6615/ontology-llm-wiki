@@ -22,7 +22,8 @@ from download_papers import ROOT
 
 WIKI = ROOT / "wiki" / "text_all"
 TOOLS = {
-    "results": "the reported results of a method, optionally on one dataset",
+    "results": ("the reported results of a method, optionally on one dataset; also for a question that compares two "
+                "named methods (give the second method as other_method)"),
     "higher_than": "methods whose reported result on a dataset is higher than a given method's",
     "best": "methods ranked by a metric on a dataset",
     # 관계는 방향마다 따로 둡니다. 두 방향을 함께 주면 답이 한 목록으로 섞었습니다.
@@ -201,16 +202,30 @@ def plan(kb: KnowledgeBase, question: str) -> dict:
     schema = {"type": "object", "properties": {
         "tool": {"type": "string", "enum": list(TOOLS)},
         "method": {"type": ["string", "null"]},
+        "other_method": {"type": ["string", "null"]},
         "dataset": {"type": ["string", "null"]},
         "metric": {"type": "string", "enum": list(METRICS)},
         "direction": {"type": "string", "enum": ["text-to-video", "video-to-text"]}},
-        "required": ["tool", "method", "dataset", "metric", "direction"]}
+        "required": ["tool", "method", "other_method", "dataset", "metric", "direction"]}
     tools = "\n".join(f"- {name}: {text}" for name, text in TOOLS.items())
     datasets = ", ".join(labels[0] for labels in kb.kb["datasets"].values())
     user = (f"# Tools\n{tools}\n\n# Datasets in the knowledge base\n{datasets}\n\n# Question\n{question}\n\n"
             "Give the tool, the method name and dataset as written in the question (null if none), "
+            "a second method name only if the question compares two named methods (other_method, otherwise null), "
             "the metric (R@1 if not stated) and the retrieval direction (text-to-video if not stated).")
     return json.loads(llm.chat(PLAN_SYSTEM, user, schema=schema, num_predict=256)["text"])
+
+
+def one_per_paper(rows: list) -> tuple:
+    """같은 논문, 같은 분할 묶음의 행이 여럿이면 먼저 나온(가장 높은) 행만 둡니다. (남긴 행, 뺀 행 수).
+    VindLU의 설정 네 개가 15행 상한의 자리를 차지해 다른 논문이 밀리던 것을 막습니다."""
+    kept, seen = [], set()
+    for r in rows:
+        key = (r["paper"], r.get("split_group"))
+        if key not in seen:
+            seen.add(key)
+            kept.append(r)
+    return kept, len(rows) - len(kept)
 
 
 def higher_than(rows: list, own: list, metric: str, notes: list) -> list:
@@ -244,9 +259,13 @@ def higher_than(rows: list, own: list, metric: str, notes: list) -> list:
                 higher.append({**r, "role": f"higher than the reference value {top:g}, but the split may differ"})
         else:
             skipped += 1
+    higher, dropped = one_per_paper(higher)
     ref = max(mine, key=lambda r: r[metric])
     where = ", ".join(f'{k} "{ref[k]}"' for k in ("split", "setting") if ref.get(k))
     notes.append(f'reference value: {ref["method"]} {metric} {ref[metric]:g}' + (f" ({where})" if where else ""))
+    if dropped:
+        notes.append(f"{dropped} more rows are other settings of papers already listed on the same split; only the "
+                     f"highest row of each paper is shown")
     if skipped:
         notes.append(f"{skipped} rows on other test splits are not compared because the asked method has no result "
                      f"on those splits")
@@ -263,6 +282,27 @@ def run(kb: KnowledgeBase, p: dict) -> tuple:
         notes.append(f'dataset "{p["dataset"]}" is not in the knowledge base')
     tool, metric, direction = p["tool"], p["metric"], p["direction"]
     own = [kb.kb["methods"][mid]["paper"]] if mid and kb.kb["methods"][mid]["paper"] else []
+    other = kb.method(p.get("other_method"))
+    if p.get("other_method") and not other:
+        notes.append(f'method "{p["other_method"]}" is not in the knowledge base')
+    if other and other == mid:
+        other = None
+    if other and tool not in RELATIONS:
+        # 두 방법을 비교하는 질문: 두 방법의 결과를 함께 줍니다(한쪽만 주면 답이 다른 쪽은 없다고 했습니다).
+        rows = []
+        for who, m in (("the first asked method", mid), ("the second asked method", other)):
+            if not m:
+                continue
+            mine = [{**r, "role": who} for r in kb.results(m, dataset, direction) if r.get(metric) is not None]
+            if not mine:
+                notes.append(f'the knowledge base has no {direction} {metric} result of {kb.label(m)}'
+                             + (" on that dataset" if dataset else ""))
+            rows += mine
+        notes.append("two methods were asked: compare their rows only where the test split (split_group) is the "
+                     "same; values from different splits or zero-shot are not directly comparable")
+        own += [kb.kb["methods"][other]["paper"]] if kb.kb["methods"][other]["paper"] else []
+        papers = list(dict.fromkeys(own + [r["paper"] for r in rows if r.get("paper")]))[:3]
+        return rows[:15], papers, notes
     if tool == "results":
         rows = kb.results(mid, dataset) if (mid or dataset) else []
     elif tool in ("higher_than", "best"):
