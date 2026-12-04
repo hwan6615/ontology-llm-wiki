@@ -68,6 +68,121 @@
      }
     },
     "not_judged": 0
+   },
+   "with_wiki": {
+    "conditions": {
+     "kb": {
+      "items": 66,
+      "correct": 64,
+      "wrong": 2,
+      "precision": 0.97,
+      "recall": 0.577
+     },
+     "rag": {
+      "items": 32,
+      "correct": 21,
+      "wrong": 10,
+      "unsure": 1,
+      "precision": 0.677,
+      "recall": 0.189
+     },
+     "wiki": {
+      "items": 52,
+      "correct": 37,
+      "wrong": 15,
+      "precision": 0.712,
+      "recall": 0.333
+     }
+    },
+    "by_type": {
+     "comparison": {
+      "kb": [
+       0.944,
+       0.586
+      ],
+      "rag": [
+       0.583,
+       0.121
+      ],
+      "wiki": [
+       0.559,
+       0.328
+      ]
+     },
+     "explanation": {
+      "kb": [
+       1.0,
+       0.393
+      ],
+      "rag": [
+       1.0,
+       0.321
+      ],
+      "wiki": [
+       1.0,
+       0.393
+      ]
+     },
+     "relation": {
+      "kb": [
+       1.0,
+       0.76
+      ],
+      "rag": [
+       0.5,
+       0.2
+      ],
+      "wiki": [
+       1.0,
+       0.28
+      ]
+     }
+    },
+    "intervals": {
+     "kb - rag": {
+      "precision": {
+       "difference": 0.292,
+       "low": 0.083,
+       "high": 0.609,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.387,
+       "low": 0.202,
+       "high": 0.56,
+       "rounds": 10000
+      }
+     },
+     "kb - wiki": {
+      "precision": {
+       "difference": 0.258,
+       "low": 0.077,
+       "high": 0.446,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.243,
+       "low": -0.026,
+       "high": 0.538,
+       "rounds": 10000
+      }
+     },
+     "wiki - rag": {
+      "precision": {
+       "difference": 0.034,
+       "low": -0.239,
+       "high": 0.386,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.144,
+       "low": -0.062,
+       "high": 0.348,
+       "rounds": 10000
+      }
+     }
+    },
+    "not_judged": 0
    }
   },
   "round2": {
@@ -272,6 +387,304 @@
      }
     },
     "not_judged": 0
+   },
+   "with_wiki": {
+    "conditions": {
+     "kb": {
+      "items": 86,
+      "correct": 83,
+      "wrong": 3,
+      "precision": 0.965,
+      "recall": 0.522
+     },
+     "rag": {
+      "items": 74,
+      "correct": 59,
+      "wrong": 15,
+      "precision": 0.797,
+      "recall": 0.371
+     },
+     "kb_before": {
+      "items": 101,
+      "correct": 86,
+      "wrong": 14,
+      "unsure": 1,
+      "precision": 0.86,
+      "recall": 0.541
+     },
+     "wiki": {
+      "items": 63,
+      "correct": 54,
+      "wrong": 6,
+      "unsure": 2,
+      "precision": 0.9,
+      "recall": 0.34
+     }
+    },
+    "by_type": {
+     "comparison": {
+      "kb": [
+       0.889,
+       0.308
+      ],
+      "rag": [
+       0.667,
+       0.231
+      ],
+      "kb_before": [
+       0.867,
+       0.5
+      ],
+      "wiki": [
+       0.636,
+       0.269
+      ]
+     },
+     "explanation": {
+      "kb": [
+       1.0,
+       0.304
+      ],
+      "rag": [
+       1.0,
+       0.304
+      ],
+      "kb_before": [
+       1.0,
+       0.304
+      ],
+      "wiki": [
+       1.0,
+       0.429
+      ]
+     },
+     "relation": {
+      "kb": [
+       0.967,
+       0.753
+      ],
+      "rag": [
+       0.75,
+       0.468
+      ],
+      "kb_before": [
+       0.824,
+       0.727
+      ],
+      "wiki": [
+       0.92,
+       0.299
+      ]
+     }
+    },
+    "intervals": {
+     "kb - rag": {
+      "precision": {
+       "difference": 0.168,
+       "low": 0.077,
+       "high": 0.259,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.151,
+       "low": 0.0,
+       "high": 0.255,
+       "rounds": 10000
+      }
+     },
+     "kb - kb_before": {
+      "precision": {
+       "difference": 0.105,
+       "low": 0.0,
+       "high": 0.214,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": -0.019,
+       "low": -0.096,
+       "high": 0.026,
+       "rounds": 10000
+      }
+     },
+     "kb - wiki": {
+      "precision": {
+       "difference": 0.065,
+       "low": -0.018,
+       "high": 0.195,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.182,
+       "low": -0.079,
+       "high": 0.521,
+       "rounds": 10000
+      }
+     },
+     "wiki - rag": {
+      "precision": {
+       "difference": 0.103,
+       "low": -0.049,
+       "high": 0.206,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": -0.031,
+       "low": -0.356,
+       "high": 0.203,
+       "rounds": 10000
+      }
+     }
+    },
+    "not_judged": 1
+   },
+   "as_human_with_wiki": {
+    "conditions": {
+     "kb": {
+      "items": 65,
+      "correct": 64,
+      "wrong": 1,
+      "precision": 0.985,
+      "recall": 0.464
+     },
+     "rag": {
+      "items": 55,
+      "correct": 44,
+      "wrong": 11,
+      "precision": 0.8,
+      "recall": 0.319
+     },
+     "kb_before": {
+      "items": 70,
+      "correct": 67,
+      "wrong": 2,
+      "unsure": 1,
+      "precision": 0.971,
+      "recall": 0.486
+     },
+     "wiki": {
+      "items": 63,
+      "correct": 54,
+      "wrong": 6,
+      "unsure": 2,
+      "precision": 0.9,
+      "recall": 0.391
+     }
+    },
+    "by_type": {
+     "comparison": {
+      "kb": [
+       0.889,
+       0.308
+      ],
+      "rag": [
+       0.667,
+       0.231
+      ],
+      "kb_before": [
+       0.867,
+       0.5
+      ],
+      "wiki": [
+       0.636,
+       0.269
+      ]
+     },
+     "explanation": {
+      "kb": [
+       1.0,
+       0.304
+      ],
+      "rag": [
+       1.0,
+       0.304
+      ],
+      "kb_before": [
+       1.0,
+       0.304
+      ],
+      "wiki": [
+       1.0,
+       0.429
+      ]
+     },
+     "relation": {
+      "kb": [
+       1.0,
+       0.696
+      ],
+      "rag": [
+       0.724,
+       0.375
+      ],
+      "kb_before": [
+       1.0,
+       0.661
+      ],
+      "wiki": [
+       0.92,
+       0.411
+      ]
+     }
+    },
+    "intervals": {
+     "kb - rag": {
+      "precision": {
+       "difference": 0.185,
+       "low": 0.061,
+       "high": 0.29,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.145,
+       "low": -0.026,
+       "high": 0.264,
+       "rounds": 10000
+      }
+     },
+     "kb - kb_before": {
+      "precision": {
+       "difference": 0.014,
+       "low": 0.0,
+       "high": 0.059,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": -0.022,
+       "low": -0.11,
+       "high": 0.029,
+       "rounds": 10000
+      }
+     },
+     "kb - wiki": {
+      "precision": {
+       "difference": 0.085,
+       "low": 0.006,
+       "high": 0.205,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.072,
+       "low": -0.128,
+       "high": 0.373,
+       "rounds": 10000
+      }
+     },
+     "wiki - rag": {
+      "precision": {
+       "difference": 0.1,
+       "low": -0.059,
+       "high": 0.218,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.072,
+       "low": -0.209,
+       "high": 0.246,
+       "rounds": 10000
+      }
+     }
+    },
+    "not_judged": 1
    }
   }
  },
@@ -316,6 +729,288 @@
    },
    "human_llm_agreement": 0.489,
    "compared": 141
+  }
+ },
+ "combined_with_wiki": {
+  "questions": 19,
+  "overall": {
+   "kb": {
+    "items": 131,
+    "correct": 128,
+    "wrong": 3,
+    "precision": 0.977,
+    "recall": 0.525
+   },
+   "rag": {
+    "items": 87,
+    "correct": 65,
+    "wrong": 21,
+    "precision": 0.756,
+    "recall": 0.266
+   },
+   "wiki": {
+    "items": 115,
+    "correct": 91,
+    "wrong": 21,
+    "precision": 0.812,
+    "recall": 0.373
+   }
+  },
+  "intervals": {
+   "kb - rag": {
+    "precision": {
+     "difference": 0.221,
+     "low": 0.115,
+     "high": 0.351,
+     "rounds": 10000
+    },
+    "recall": {
+     "difference": 0.258,
+     "low": 0.134,
+     "high": 0.376,
+     "rounds": 10000
+    }
+   },
+   "kb - wiki": {
+    "precision": {
+     "difference": 0.165,
+     "low": 0.072,
+     "high": 0.295,
+     "rounds": 10000
+    },
+    "recall": {
+     "difference": 0.152,
+     "low": -0.019,
+     "high": 0.366,
+     "rounds": 10000
+    }
+   },
+   "wiki - rag": {
+    "precision": {
+     "difference": 0.057,
+     "low": -0.099,
+     "high": 0.2,
+     "rounds": 10000
+    },
+    "recall": {
+     "difference": 0.107,
+     "low": -0.059,
+     "high": 0.244,
+     "rounds": 10000
+    }
+   }
+  },
+  "by_type": {
+   "comparison": {
+    "questions": 7,
+    "conditions": {
+     "kb": {
+      "items": 45,
+      "correct": 42,
+      "wrong": 3,
+      "precision": 0.933,
+      "recall": 0.532
+     },
+     "rag": {
+      "items": 22,
+      "correct": 13,
+      "wrong": 8,
+      "precision": 0.619,
+      "recall": 0.165
+     },
+     "wiki": {
+      "items": 46,
+      "correct": 26,
+      "wrong": 19,
+      "precision": 0.578,
+      "recall": 0.329
+     }
+    },
+    "intervals": {
+     "kb - rag": {
+      "precision": {
+       "difference": 0.314,
+       "low": 0.111,
+       "high": 0.615,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.367,
+       "low": 0.143,
+       "high": 0.465,
+       "rounds": 10000
+      }
+     },
+     "kb - wiki": {
+      "precision": {
+       "difference": 0.356,
+       "low": 0.2,
+       "high": 0.515,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.203,
+       "low": -0.125,
+       "high": 0.4,
+       "rounds": 10000
+      }
+     },
+     "wiki - rag": {
+      "precision": {
+       "difference": -0.041,
+       "low": -0.351,
+       "high": 0.327,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.165,
+       "low": -0.024,
+       "high": 0.386,
+       "rounds": 10000
+      }
+     }
+    }
+   },
+   "explanation": {
+    "questions": 5,
+    "conditions": {
+     "kb": {
+      "items": 28,
+      "correct": 28,
+      "wrong": 0,
+      "precision": 1.0,
+      "recall": 0.333
+     },
+     "rag": {
+      "items": 26,
+      "correct": 26,
+      "wrong": 0,
+      "precision": 1.0,
+      "recall": 0.31
+     },
+     "wiki": {
+      "items": 35,
+      "correct": 35,
+      "wrong": 0,
+      "precision": 1.0,
+      "recall": 0.417
+     }
+    },
+    "intervals": {
+     "kb - rag": {
+      "precision": {
+       "difference": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.024,
+       "low": -0.108,
+       "high": 0.159,
+       "rounds": 10000
+      }
+     },
+     "kb - wiki": {
+      "precision": {
+       "difference": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": -0.083,
+       "low": -0.229,
+       "high": 0.111,
+       "rounds": 10000
+      }
+     },
+     "wiki - rag": {
+      "precision": {
+       "difference": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.107,
+       "low": 0.052,
+       "high": 0.165,
+       "rounds": 10000
+      }
+     }
+    }
+   },
+   "relation": {
+    "questions": 7,
+    "conditions": {
+     "kb": {
+      "items": 58,
+      "correct": 58,
+      "wrong": 0,
+      "precision": 1.0,
+      "recall": 0.716
+     },
+     "rag": {
+      "items": 39,
+      "correct": 26,
+      "wrong": 13,
+      "precision": 0.667,
+      "recall": 0.321
+     },
+     "wiki": {
+      "items": 34,
+      "correct": 30,
+      "wrong": 2,
+      "precision": 0.938,
+      "recall": 0.37
+     }
+    },
+    "intervals": {
+     "kb - rag": {
+      "precision": {
+       "difference": 0.333,
+       "low": 0.211,
+       "high": 0.562,
+       "rounds": 10000
+      },
+      "recall": {
+       "difference": 0.395,
+       "low": 0.282,
+       "high": 0.625,
+       "rounds": 10000
+      }
+     },
+     "kb - wiki": {
+      "precision": {
+       "difference": 0.062,
+       "low": 0.0,
+       "high": 0.08,
+       "rounds": 9064
+      },
+      "recall": {
+       "difference": 0.346,
+       "low": -0.013,
+       "high": 0.981,
+       "rounds": 10000
+      }
+     },
+     "wiki - rag": {
+      "precision": {
+       "difference": 0.271,
+       "low": 0.152,
+       "high": 0.545,
+       "rounds": 9064
+      },
+      "recall": {
+       "difference": 0.049,
+       "low": -0.536,
+       "high": 0.357,
+       "rounds": 10000
+      }
+     }
+    }
+   }
   }
  }
 }

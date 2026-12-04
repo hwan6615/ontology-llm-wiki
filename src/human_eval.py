@@ -25,6 +25,7 @@ import llm
 import names
 import rag
 import tables
+import wiki_ask
 from download_papers import ROOT, read_papers
 from wiki import PARSED
 
@@ -92,6 +93,83 @@ def answer_all(questions: list) -> None:
                                        "plan": result["plan"], "notes": result["notes"]})
             except (RuntimeError, ValueError, KeyError) as error:
                 write(q, "kb", began, {"answer": None, "error": str(error)[:300]})
+
+
+def scope_questions() -> list:
+    """이 묶음에서 판정에 쓰는 질문(round2는 origin.json의 10개, 그 밖에는 subset.json의 질문)."""
+    origin = DIR / "origin.json"
+    ids = set(json.loads(origin.read_text(encoding="utf-8"))["questions"]) if origin.exists() else chosen_questions()
+    return [q for q in read_jsonl(DIR / "questions.jsonl") if q["id"] in ids]
+
+
+def answer_wiki() -> None:
+    """위키만 쓰는 조건(src/wiki_ask.py)의 답. kb, rag의 답(answers.jsonl)이 바뀌지 않게 answers_wiki.jsonl에 따로 씁니다."""
+    out = DIR / "answers_wiki.jsonl"
+    done = {r["id"] for r in read_jsonl(out) if r.get("answer")}
+    kept = [r for r in read_jsonl(out) if r["id"] in done]
+    out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in kept), encoding="utf-8", newline="\n")
+    todo = [q for q in scope_questions() if q["id"] not in done]
+    with out.open("a", encoding="utf-8", newline="\n") as f:
+        for q in todo:
+            began = time.time()
+            try:
+                result = wiki_ask.ask(q["question"])
+                row = {"answer": result["answer"], "citations": result["citations"], "pages": result["pages"],
+                       "chosen": result["chosen"], "fallback": result["fallback"]}
+            except (RuntimeError, ValueError, KeyError) as error:
+                row = {"answer": None, "error": str(error)[:300]}
+            row = {"id": q["id"], "condition": "wiki", "question": q["question"], **row,
+                   "seconds": round(time.time() - began, 1), "total": len(todo)}
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+            f.flush()
+            print(f'{q["id"]} wiki {row["seconds"]}s {str(row.get("answer"))[:120]!r}', flush=True)
+
+
+def extend_items() -> None:
+    """위키만 쓰는 조건의 답을 기존 항목(items.json)에 더합니다. 기존 항목의 번호와 글은 바꾸지 않습니다.
+    같은 항목(item_key가 같음)이면 그 항목의 조건에 wiki를 더하고, 새 항목이면 번호를 이어서 붙입니다.
+    새로 만든 항목은 added_by가 wiki입니다. 이미 있는 판정은 그대로 유효합니다."""
+    kb = kb_ask.KnowledgeBase()
+    types = {q["id"]: q["type"] for q in read_jsonl(DIR / "questions.jsonl")}
+    # 다시 실행해도 같은 결과가 되도록 처음 항목(kb, rag, kb_before)을 items_base.json에 보관하고 거기서 시작합니다.
+    base = DIR / "items_base.json"
+    if not base.exists():
+        base.write_text((DIR / "items.json").read_text(encoding="utf-8"), encoding="utf-8")
+    items = json.loads(base.read_text(encoding="utf-8"))
+    by_key = {(i["question_id"], i["key"]): i for i in items}
+    number = max((int(i["id"][1:]) for i in items), default=0)
+    rng = random.Random(0)
+    parts_total, joined, merged_new, added = 0, 0, 0, []
+    for row in read_jsonl(DIR / "answers_wiki.jsonl"):
+        parts = items_of(row.get("answer"))
+        parts_total += len(parts)
+        for text in parts:
+            key = (row["id"], item_key(kb, text))
+            if key in by_key:
+                item = by_key[key]
+                if item.get("added_by") == "wiki":
+                    merged_new += 1
+                else:
+                    joined += 1
+                if "wiki" not in item["conditions"]:
+                    item["conditions"].append("wiki")
+                item["texts"].append(text)
+            else:
+                item = {"question_id": row["id"], "question": row["question"], "texts": [text],
+                        "conditions": ["wiki"], "key": key[1], "added_by": "wiki"}
+                by_key[key] = item
+                added.append(item)
+    rng.shuffle(added)
+    for item in added:
+        number += 1
+        item["id"] = f"i{number}"
+        item["text"] = max(item["texts"], key=len)
+        item["passages"] = passages(kb, item["question"], item["text"], types[item["question_id"]])
+    (DIR / "items.json").write_text(json.dumps(items + added, ensure_ascii=False, indent=1), encoding="utf-8")
+    # 말없이 버리는 것이 없는지: 답에서 나눈 항목 수 = 기존 항목에 합친 수 + 새 항목에 합친 수 + 새 항목 수
+    print(f"wiki answer items: {parts_total} = joined an existing item {joined} + joined a new item {merged_new} + "
+          f"new items {len(added)}; items now {len(items) + len(added)} (before {len(items)})")
+    assert parts_total == joined + merged_new + len(added)
 
 
 # ---------- 항목 ----------
@@ -586,12 +664,17 @@ def interval(items: list, verdict: dict, a: str, b: str, rounds: int = 10000) ->
     return out
 
 
-def report(done: dict = None, target=None, chosen: set = None, quiet: bool = False) -> dict:
-    """조건별 집계. done을 주면 사람의 판정 대신 그 판정({item: {'verdict'}})을 씁니다(LLM 판정, src/llm_judge.py)."""
+def report(done: dict = None, target=None, chosen: set = None, quiet: bool = False, only: tuple = None) -> dict:
+    """조건별 집계. done을 주면 사람의 판정 대신 그 판정({item: {'verdict'}})을 씁니다(LLM 판정, src/llm_judge.py).
+    only를 주면 그 조건들의 답만 셉니다: 재현율의 분모(맞음의 합집합)도 그 조건 중 하나라도 낸 항목만으로 만들어,
+    조건을 더하기 전의 집계가 같은 값으로 다시 나옵니다."""
     chosen = chosen or chosen_questions()
     items = [i for i in json.loads((DIR / "items.json").read_text(encoding="utf-8")) if i["question_id"] in chosen]
+    if only:
+        items = [i for i in items if set(only) & set(i["conditions"])]
     done = judgments() if done is None else done
-    answers = [a for a in read_jsonl(DIR / "answers.jsonl") if a["id"] in chosen]
+    answers = [a for a in read_jsonl(DIR / "answers.jsonl") + read_jsonl(DIR / "answers_wiki.jsonl")
+               if a["id"] in chosen]
     types = {q["id"]: q["type"] for q in read_jsonl(DIR / "questions.jsonl")}
     code = code_judgments()
     # 사람의 판정이 있으면 그것을, 없으면 코드 판정을 씁니다. 표본에서 둘이 어긋난 것은 따로 셉니다.
@@ -620,7 +703,7 @@ def report(done: dict = None, target=None, chosen: set = None, quiet: bool = Fal
                 "questions_without_items": sum(not any(i["question_id"] == q and condition in i["conditions"]
                                                        for i in subset) for q in {i["question_id"] for i in subset})}
 
-    conditions = [c for c in ("kb", "rag", "kb_before") if any(a["condition"] == c for a in answers)]
+    conditions = [c for c in only or ("kb", "rag", "kb_before") if any(a["condition"] == c for a in answers)]
     for condition in conditions:
         result["conditions"][condition] = {
             **summary(counted, condition),
@@ -631,7 +714,8 @@ def report(done: dict = None, target=None, chosen: set = None, quiet: bool = Fal
         subset = [i for i in counted if types.get(i["question_id"]) == kind]
         result["by_type"][kind] = {c: summary(subset, c) for c in conditions}
     result["intervals"] = {f"{a} - {b}": interval(counted, verdict, a, b)
-                           for a, b in (("kb", "rag"), ("kb", "kb_before")) if a in conditions and b in conditions}
+                           for a, b in (("kb", "rag"), ("kb", "kb_before"), ("kb", "wiki"), ("wiki", "rag"))
+                           if a in conditions and b in conditions}
     seconds = defaultdict(list)
     for i in items:
         if i["id"] in done:
@@ -650,7 +734,8 @@ def report(done: dict = None, target=None, chosen: set = None, quiet: bool = Fal
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("step", choices=["answer", "items", "code", "subset", "derive", "serve", "report"])
+    parser.add_argument("step", choices=["answer", "wiki", "items", "extend", "code", "subset", "derive", "serve",
+                                         "report"])
     parser.add_argument("--every", type=int, default=3, help="subset: 질문 번호를 이 수로 나눈 나머지가 1인 질문")
     parser.add_argument("--remainder", type=int, default=2, help="derive: 나머지가 이 값인 질문")
     parser.add_argument("--source", default="main", help="derive: 질문과 kb_before 답을 가져올 묶음")
@@ -662,8 +747,12 @@ def main() -> None:
     DIR = OUT / args.set
     if args.step == "answer":
         answer_all(read_jsonl(DIR / "questions.jsonl"))
+    elif args.step == "wiki":
+        answer_wiki()
     elif args.step == "items":
         build_items()
+    elif args.step == "extend":
+        extend_items()
     elif args.step == "code":
         code_judge()
     elif args.step == "subset":

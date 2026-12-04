@@ -3691,10 +3691,13 @@
   "question_id": "m10",
   "question": "What does DiffusionRet build on?",
   "texts": [
-   "DiffusionRet builds on diffusion model, Vit, and CLIP."
+   "DiffusionRet builds on diffusion model, Vit, and CLIP.",
+   "DiffusionRet builds on the concept of modeling the correlation between text queries and video candidates as their joint probability distribution.",
+   "DiffusionRet uses DDIM sampling strategy by default to speed up the sampling process."
   ],
   "conditions": [
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2303.09867|",
   "id": "i140",
@@ -5135,10 +5138,12 @@
   "question_id": "m13",
   "question": "Which methods report a higher text-to-video R@1 than CLIP4Clip on DiDeMo?",
   "texts": [
-   "X-CLIP"
+   "X-CLIP",
+   "X-CLIP: Explicitly stated to outperform all variants of CLIP4Clip on the five evaluated datasets, which includes DiDeMo."
   ],
   "conditions": [
-   "rag"
+   "rag",
+   "wiki"
   ],
   "key": "2207.07285|",
   "id": "i192",
@@ -7009,10 +7014,12 @@
   "question_id": "m22",
   "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
   "texts": [
-   "Hierarchical Cross-Modal Interaction (2204.03382) with setting 'Ours+B/16+DSL' reports 57.3"
+   "Hierarchical Cross-Modal Interaction (2204.03382) with setting 'Ours+B/16+DSL' reports 57.3",
+   "HCMI (Ours+B/16+DSL): 57.3%"
   ],
   "conditions": [
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2204.03382|57.3",
   "id": "i262",
@@ -8747,11 +8754,13 @@
   "question": "What is the main idea of Expectation-Maximization Contrastive Learning?",
   "texts": [
    "The main idea of Expectation-Maximization Contrastive Learning (EMCL) is to reformulate contrastive learning into an expectation-maximization iteration manner to learn a low-rank and compact latent feature space that bridges the modality gap between visual and textual representations.",
-   "The main idea of Expectation-Maximization Contrastive Learning (EMCL) is to learn compact video-and-language representations by finding a low-rank latent feature space using the Expectation-Maximization algorithm."
+   "The main idea of Expectation-Maximization Contrastive Learning (EMCL) is to learn compact video-and-language representations by finding a low-rank latent feature space using the Expectation-Maximization algorithm.",
+   "Expectation-Maximization Contrastive Learning (EMCL) reformulates contrastive learning into an expectation-maximization iteration manner to learn a low-rank and compact latent feature space."
   ],
   "conditions": [
    "rag",
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2211.11427|",
   "id": "i332",
@@ -9370,6 +9379,1454 @@
     "paper": "2104.00650",
     "caption": "",
     "line": "In this paper we take a step towards unifying these two tracks, by proposing a dual encoder architecture which utilises the flexibility of a transformer visual encoder to train from images-with-captions, from video clips-with-captions, or from both (Fig. ). We do this by treating images as a special case of videos that are ‘frozen in time’. Using a transformer-based architecture allows us to train with variable-length sequences, treating an image as if it was a single frame video, unlike in standard 3D CNNs [8, 23, 71] where to train on images jointly with videos one must incur the cost of actually generating a static video. Furthermore, unlike many recent methods [43, 38, 21] for video-text"
+   }
+  ]
+ },
+ {
+  "question_id": "m13",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP4Clip on DiDeMo?",
+  "texts": [
+   "DiffusionRet: Reports 46.7% R@1 on DiDeMo, which is higher than the ~42.5% reported for CLIP4Clip in W1 and ~43.8% in W3."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2303.09867|42.5,43.8,46.7",
+  "added_by": "wiki",
+  "id": "i358",
+  "text": "DiffusionRet: Reports 46.7% R@1 on DiDeMo, which is higher than the ~42.5% reported for CLIP4Clip in W1 and ~43.8% in W3.",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "Table 4: Evaluation of the Inference costs with a single RTX3090 GPU. We report the R@1 metric for the text-to-video task and repeat the experiment three times ",
+    "line": "| CLIP4Clip [54]‡ Neurocomputing22 | 43.8 | 70.6 | 81.4 | 2.0 | 31.8 | 57.0 | 66.1 | 4.0 | 15.3 | 31.3 | 40.5 | 21.0 |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "Table 5: Text-to-video retrieval performance in out-domain retrieval settings. “A->B” indicates that “A” is the source domain and “B” is the target domain. “‡” ",
+    "line": "| CLIP4Clip [54]‡ Neurocomputing22 | 43.8 | 70.6 | 81.4 | 195.8 | 2.0 | 29.1 | 58.3 | 72.1 | 159.5 | 4.0 |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "Current text-video retrieval methods are mainly evaluated on the same dataset. To further evaluate the generalization to unseen data, we conduct out-domain retrieval [13]: we first pre-train a model on one dataset (the “source”) and then measure its performance on another dataset (the “target”) that is unseen in the training. As shown in Tab. 5, we compare the proposed DiffusionRet with other baselines (i.e., CLIP4Clip [54] and EMCL-Net [31]) in out-domain retrieval settings. We find that the discriminant approaches fail to migrate the performance of in-domain retrieval to out-of-domain retrieval well. For example, the performance of EMCL-Net is significantly higher than that of CLIP4Clip in"
+   },
+   {
+    "paper": "2104.08860",
+    "caption": "",
+    "line": "| (Ours)-seqLSTM | W+M | ✓ | 42.5 | 70.8 | 80.7 | 2 | 16.7 |"
+   },
+   {
+    "paper": "2104.08860",
+    "caption": "Table 2: Results of text-to-video retrieval on MSVD dataset. In the column ‘TrainD’, M, H, and W denote training on MSVD, HowTo100M Miech et al. (2019), and WIT",
+    "line": "| (Ours)-tightTransf | W+L | ✓ | 18.9 | 37.8 | 46.7 | 13.0 | 61.6 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "EMCL-Net"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2211.11427|",
+  "added_by": "wiki",
+  "id": "i359",
+  "text": "EMCL-Net",
+  "passages": [
+   {
+    "paper": "2211.11427",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSR-VTT [70], ActivityNet [27] and LSMDC [55] datasets. “ \\uparrow ” denotes higher is better. “",
+    "line": "| EMCL-Net (Ours) | CLIP (ViT-B/32) | 46.8 | 73.1 | 83.1 | 2.0 | 41.2 | 72.7 | 98.1 | 2.0 | 23.9 | 42.4 | 50.9 | 10.0 |"
+   },
+   {
+    "paper": "2211.11427",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSR-VTT [70], ActivityNet [27] and LSMDC [55] datasets. “ \\uparrow ” denotes higher is better. “",
+    "line": "| EMCL-Net (Ours)†† | CLIP (ViT-B/32) | 51.6 | 78.1 | 85.3 | 1.0 | 50.6 | 78.7 | 98.1 | 1.0 | 25.9 | 46.4 | 53.7 | 8.0 |"
+   },
+   {
+    "paper": "2211.11427",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSR-VTT [70], ActivityNet [27] and LSMDC [55] datasets. “ \\uparrow ” denotes higher is better. “",
+    "line": "| EMCL-Net (Ours) | CLIP (ViT-B/32) | 46.5 | 73.5 | 83.5 | 2.0 | 42.7 | 74.0 | 98.3 | 2.0 | 22.2 | 40.6 | 49.2 | 12.0 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m19",
+  "question": "Does CLIP2TV or X-Pool report a higher text-to-video R@1 on MSR-VTT?",
+  "texts": [
+   "However, these results are not directly comparable because they use different test splits: X-Pool uses the 9k-Train split while CLIP2TV uses the 1k-A split."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "howevertheseresultsarenotdirectlycomparablebecausetheyusedifferenttestsplitsxpoolusesthe9ktrainsplitwhileclip2tvusesthe1kasplit",
+  "added_by": "wiki",
+  "id": "i360",
+  "text": "However, these results are not directly comparable because they use different test splits: X-Pool uses the 9k-Train split while CLIP2TV uses the 1k-A split.",
+  "passages": []
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "DiffusionRet: 45.8% (or 48.1% with QB-Norm)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2303.09867|45.8,48.1",
+  "added_by": "wiki",
+  "id": "i361",
+  "text": "DiffusionRet: 45.8% (or 48.1% with QB-Norm)",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSRVTT dataset. “ \\uparrow ” denotes that higher is better. “ \\downarrow ” denotes that lower is",
+    "line": "| DiffusionRet (Ours) | 45.8 | 75.6 | 86.3 | 207.7 | 2.0 | 6.5 | 46.7 | 74.7 | 82.7 | 204.1 | 2.0 | 14.3 |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "Table 3: Ablation study on the MSRVTT dataset. “KL” denotes Kullback-Leibler divergence. “Gen” denotes generation. “Dis” denotes discrimination. “✘” denotes tha",
+    "line": "| DiffusionRet (Ours) | 30 | 60.66 | 3253 | 48.9 | 148.11 | 3747 | 38.1 | 274.49 | 4297 | 33.1 |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSRVTT dataset. “ \\uparrow ” denotes that higher is better. “ \\downarrow ” denotes that lower is",
+    "line": "| + QB-Norm [7] | 48.1 | 75.6 | 85.7 | 209.4 | 2.0 | 6.8 | 48.9 | 75.5 | 83.3 | 207.7 | 2.0 | 14.1 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m25",
+  "question": "How does DiffusionRet use a diffusion model for retrieval?",
+  "texts": [
+   "The optimal number of diffusion steps found was 50, which is lower than the standard value used in image generation tasks."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "theoptimalnumberofdiffusionstepsfoundwas50whichislowerthanthestandardvalueusedinimagegenerationtasks",
+  "added_by": "wiki",
+  "id": "i362",
+  "text": "The optimal number of diffusion steps found was 50, which is lower than the standard value used in image generation tasks.",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "The number of steps. In Tab. 3e, we explore the influence of the number of diffusion steps. Results demonstrate that the number of steps of 50 achieves optimal performance in the retrieval task, outperforming the standard value of 1000 of the image generation task [29, 19]. We consider that this is due to the simpler probability distribution in retrieval compared to the pixel distribution in natural images. Therefore, compared with the image generation task, the cross-modal retrieval task only needs fewer diffusion steps."
+   }
+  ]
+ },
+ {
+  "question_id": "m25",
+  "question": "How does DiffusionRet use a diffusion model for retrieval?",
+  "texts": [
+   "The architecture includes a Query-Candidate Attention Denoising Network that projects text and video representations into queries, keys, and values, adding the distribution $x_k$ to the attention weight, while a denoising decoder (MLP) predicts the final clean distribution $\\textrm{\\texthat{x}_0}$."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thearchitectureincludesaquerycandidateattentiondenoisingnetworkthatprojectstextandvideorepresentationsintoquerieskeysandvaluesaddingthedistributionxktotheattent",
+  "added_by": "wiki",
+  "id": "i363",
+  "text": "The architecture includes a Query-Candidate Attention Denoising Network that projects text and video representations into queries, keys, and values, adding the distribution $x_k$ to the attention weight, while a denoising decoder (MLP) predicts the final clean distribution $\\textrm{\\texthat{x}_0}$.",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "Figure 3: The model architecture of the denoising network. We first leverage the text-frame attention encoder to extract the joint encoding of text and video. Then, we feed a distribution x_{k} of length N , as well as noise level k , and the text and video representations into the query-candidate attention network. In each sampling step, the denoising network predicts the final clean distribution \\hat{x}_{0} ."
+   }
+  ]
+ },
+ {
+  "question_id": "m28",
+  "question": "What is the main idea of Expectation-Maximization Contrastive Learning?",
+  "texts": [
+   "It decomposes features into linear combinations of a compact set of bases, reducing the rank of the latent space and eliminating non-optimal semantically redundant dimensions."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "itdecomposesfeaturesintolinearcombinationsofacompactsetofbasesreducingtherankofthelatentspaceandeliminatingnonoptimalsemanticallyredundantdimensions",
+  "added_by": "wiki",
+  "id": "i364",
+  "text": "It decomposes features into linear combinations of a compact set of bases, reducing the rank of the latent space and eliminating non-optimal semantically redundant dimensions.",
+  "passages": [
+   {
+    "paper": "2211.11427",
+    "caption": "",
+    "line": "Most video-and-language representation learning approaches employ contrastive learning, e.g., CLIP [53], to project the video and text features into a common latent space according to the semantic similarities of text-video pairs. However, such learned shared latent spaces are not often optimal, and the modality gap between visual and textual representation can not be fully eliminated. In this paper, we propose Expectation-Maximization Contrastive Learning (EMCL) to learn compact video-and-language representations. Specifically, we use the Expectation-Maximization algorithm to find a compact set of bases for the latent space, where the features could be concisely represented as the linear co"
+   },
+   {
+    "paper": "2211.11427",
+    "caption": "",
+    "line": "To efficiently bridge the modality gap and group visual and textual representation according to semantics, we propose to learn a low-rank and compact latent feature space. For this purpose, we propose a novel method named Expectation-Maximization Contrastive Learning (EMCL), which uses the same parametric model to abstract and reconstruct both textual and visual representations. In detail, we find a set of reconstruction bases for subspace representation by estimating the parameters in Expectation-Maximization (EM) algorithm [16]. In the learned subspace, both video and text features are represented with the distributions over the same sets of hidden variables, which can preserve strong sema"
+   }
+  ]
+ },
+ {
+  "question_id": "m10",
+  "question": "What does DiffusionRet build on?",
+  "texts": [
+   "The architecture includes a Text-Frame Attention Encoder that extracts joint encoding using CLIP ViT-B/32 for text and ViT for frames."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thearchitectureincludesatextframeattentionencoderthatextractsjointencodingusingclipvitb32fortextandvitforframes",
+  "added_by": "wiki",
+  "id": "i365",
+  "text": "The architecture includes a Text-Frame Attention Encoder that extracts joint encoding using CLIP ViT-B/32 for text and ViT for frames.",
+  "passages": []
+ },
+ {
+  "question_id": "m10",
+  "question": "What does DiffusionRet build on?",
+  "texts": [
+   "The method optimizes the generator with a generation loss (Kullback-Leibler divergence) and the feature extractor with a contrastive loss."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "themethodoptimizesthegeneratorwithagenerationlosskullbackleiblerdivergenceandthefeatureextractorwithacontrastiveloss",
+  "added_by": "wiki",
+  "id": "i366",
+  "text": "The method optimizes the generator with a generation loss (Kullback-Leibler divergence) and the feature extractor with a contrastive loss.",
+  "passages": []
+ },
+ {
+  "question_id": "m16",
+  "question": "Which method reports the best text-to-video R@1 on ActivityNet?",
+  "texts": [
+   "Unified Coarse-to-Fine Alignment (UCoFiA): 45.7%"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2309.10091|45.7",
+  "added_by": "wiki",
+  "id": "i367",
+  "text": "Unified Coarse-to-Fine Alignment (UCoFiA): 45.7%",
+  "passages": [
+   {
+    "paper": "2309.10091",
+    "caption": "",
+    "line": "| UCoFiA | 49.4 | 72.1 | 12.9 | 45.7 | 76.0 | 6.6 | 46.5 | 74.8 | 13.4 | 47.4 | 77.6 | 9.6 | 61.1 | 90.5 | 3.4 |"
+   },
+   {
+    "paper": "2309.10091",
+    "caption": "Table 8: Comparison to the state-of-the-art video-text retrieval methods on MSR-VTT. The top section shows the results of non-CLIP methods and the middle sectio",
+    "line": "| UCoFiA(ours) | 45.7 | 76.6 | 86.6 | 2.0 | 6.4 | 46.3 | 76.5 | 86.3 | 2.0 | 6.7 |"
+   },
+   {
+    "paper": "2309.10091",
+    "caption": "",
+    "line": "We validate the effectiveness of our UCoFiA model on diverse video-text retrieval benchmarks. Specifically, UCoFiA achieve a text-to-video retrieval R@1 of 49.4\\% on MSR-VTT [59] and 45.7\\% on ActivityNet, thus, outperforming the current state-of-the-art CLIP-based methods by 2.4\\% and 1.4\\% , respectively."
+   }
+  ]
+ },
+ {
+  "question_id": "m28",
+  "question": "What is the main idea of Expectation-Maximization Contrastive Learning?",
+  "texts": [
+   "The method operates in three main parts: Maximum Probability Projection to find bases for optimal subspaces using an EM framework, Feature Reconstruction to strip redundancy from features by reconstructing them linearly using estimated bases and hidden variables, and Contrastive Learning to bridge the modality gap between video and text using the compact, low-rank reconstructed features."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "themethodoperatesinthreemainpartsmaximumprobabilityprojectiontofindbasesforoptimalsubspacesusinganemframeworkfeaturereconstructiontostripredundancyfromfeaturesb",
+  "added_by": "wiki",
+  "id": "i368",
+  "text": "The method operates in three main parts: Maximum Probability Projection to find bases for optimal subspaces using an EM framework, Feature Reconstruction to strip redundancy from features by reconstructing them linearly using estimated bases and hidden variables, and Contrastive Learning to bridge the modality gap between video and text using the compact, low-rank reconstructed features.",
+  "passages": [
+   {
+    "paper": "2211.11427",
+    "caption": "",
+    "line": "To efficiently bridge the modality gap and group visual and textual representation according to semantics, we propose to learn a low-rank and compact latent feature space. For this purpose, we propose a novel method named Expectation-Maximization Contrastive Learning (EMCL), which uses the same parametric model to abstract and reconstruct both textual and visual representations. In detail, we find a set of reconstruction bases for subspace representation by estimating the parameters in Expectation-Maximization (EM) algorithm [16]. In the learned subspace, both video and text features are represented with the distributions over the same sets of hidden variables, which can preserve strong sema"
+   }
+  ]
+ },
+ {
+  "question_id": "m25",
+  "question": "How does DiffusionRet use a diffusion model for retrieval?",
+  "texts": [
+   "A cosine schedule for $\\beta$ was adopted with a scale of 1.0."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "acosinescheduleforbetawasadopted|1.0",
+  "added_by": "wiki",
+  "id": "i369",
+  "text": "A cosine schedule for $\\beta$ was adopted with a scale of 1.0.",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "Scale of \\beta . The scale of \\beta indicates the signal-to-noise ratio of the diffusion process [12]. We evaluate the scale range [0.1,2.0] as shown in Tab. 3f. We find that the model achieves the best performance at the scaling of 1.0, so we set the scale of \\beta to 1.0 in practice, which is the same as the default setting in the image generation task [19]."
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "| FROZEN [4] ICCV21 | 31.0 | 59.5 | 70.5 | 161.0 | 3.0 | - | - | - | - | - | - | - |"
+   }
+  ]
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "Note: When comparing results from different test splits or settings, they are not directly comparable."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "notewhencomparingresultsfromdifferenttestsplitsorsettingstheyarenotdirectlycomparable",
+  "added_by": "wiki",
+  "id": "i370",
+  "text": "Note: When comparing results from different test splits or settings, they are not directly comparable.",
+  "passages": []
+ },
+ {
+  "question_id": "m19",
+  "question": "Does CLIP2TV or X-Pool report a higher text-to-video R@1 on MSR-VTT?",
+  "texts": [
+   "X-Pool reports a higher text-to-video R@1 on MSR-VTT (46.9%) compared to CLIP2TV (52.9%)."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2203.15086|46.9,52.9",
+  "added_by": "wiki",
+  "id": "i371",
+  "text": "X-Pool reports a higher text-to-video R@1 on MSR-VTT (46.9%) compared to CLIP2TV (52.9%).",
+  "passages": [
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "Table 1: t2v results on the MSR-VTT-9K dataset.",
+    "line": "| X-Pool (ours) | 43.9 | 72.5 | 82.3 | 2.0 | 14.6 |"
+   },
+   {
+    "paper": "2111.05610",
+    "caption": "",
+    "line": "| CLIP2TV | 52.9 | 78.5 | 86.5 | 1.0 | 12.8 | 54.1 | 77.4 | 85.7 | 1.0 | 9.0 |"
+   },
+   {
+    "paper": "2111.05610",
+    "caption": "Table 2: results on MSR-VTT full split.",
+    "line": "| ✓ | ✓ | | ✓ | ✓ | 52.9 | 78.5 | 86.5 | 1.0 | 12.8 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "HCMI"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2204.03382|",
+  "added_by": "wiki",
+  "id": "i372",
+  "text": "HCMI",
+  "passages": [
+   {
+    "paper": "2204.03382",
+    "caption": "",
+    "line": "Cross-Modal Interaction (HCMI), to explore multi-level cross-modal relationships"
+   },
+   {
+    "paper": "2204.03382",
+    "caption": "",
+    "line": "among video-sentence, clip-phrase, and frame-word for text-video retrieval. Considering intrinsic semantic frame relations, HCMI performs self-attention to explore"
+   },
+   {
+    "paper": "2204.03382",
+    "caption": "",
+    "line": "and video-level representations. In this way, HCMI constructs multi-level video"
+   }
+  ]
+ },
+ {
+  "question_id": "m07",
+  "question": "Which papers compare against TACo?",
+  "texts": [
+   "The provided wiki pages do not contain information about comparisons against TACo."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "theprovidedwikipagesdonotcontaininformationaboutcomparisonsagainsttaco",
+  "added_by": "wiki",
+  "id": "i373",
+  "text": "The provided wiki pages do not contain information about comparisons against TACo.",
+  "passages": []
+ },
+ {
+  "question_id": "m07",
+  "question": "Which papers compare against TACo?",
+  "texts": [
+   "The baselines mentioned in the text include Max-Margin (MM), Optimal Transport (OT), Triplet, Distance-Weighted (DW), Hard Negative (HN), S2VT, FSE, CLIP4Clip, CAMoE, DSL, and CLIP2TV"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thebaselinesmentionedinthetextincludemaxmarginmmoptimaltransportottripletdistanceweighteddwhardnegativehns2vtfseclip4clipcamoedslandclip2tv",
+  "added_by": "wiki",
+  "id": "i374",
+  "text": "The baselines mentioned in the text include Max-Margin (MM), Optimal Transport (OT), Triplet, Distance-Weighted (DW), Hard Negative (HN), S2VT, FSE, CLIP4Clip, CAMoE, DSL, and CLIP2TV",
+  "passages": []
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "CAMoE+DSL"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2109.04290|",
+  "added_by": "wiki",
+  "id": "i375",
+  "text": "CAMoE+DSL",
+  "passages": [
+   {
+    "paper": "2109.04290",
+    "caption": "Table 1: Experimental results of comparison with previous excellent methods on MSR-VTT dataset.",
+    "line": "| | CAMoE+DSL(ours) | 47.3 | 74.2 | 84.5 | 2.0 | 11.9 | 49.1 | 74.3 | 84.3 | 2.0 | 9.9 |"
+   },
+   {
+    "paper": "2109.04290",
+    "caption": "Table 2: Experimental results of comparison with previous excellent methods on MSVD dataset. All metrics are measured for Text-to-Video Retrieval.",
+    "line": "| CAMoE+DSL | 49.8 | 79.2 | 87.0 | 9.4 |"
+   },
+   {
+    "paper": "2109.04290",
+    "caption": "Table 3: Experimental results of comparison with previous excellent methods on LSMDC dataset. All metrics are measured for Text-to-Video Retrieval.",
+    "line": "| CAMoE+DSL | 25.9 | 46.1 | 53.7 | 54.4 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "DiffusionRet"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2303.09867|",
+  "added_by": "wiki",
+  "id": "i376",
+  "text": "DiffusionRet",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "| DiffusionRet (Ours) | 49.0 | 75.2 | 82.7 | 206.9 | 2.0 | 12.1 | 47.7 | 73.8 | 84.5 | 206.0 | 2.0 | 8.8 |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSRVTT dataset. “ \\uparrow ” denotes that higher is better. “ \\downarrow ” denotes that lower is",
+    "line": "| DiffusionRet (Ours) | 24.4 | 43.1 | 54.3 | 121.8 | 8.0 | 40.7 | 46.6 | 75.9 | 84.1 | 206.6 | 2.0 | 15.7 |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSRVTT dataset. “ \\uparrow ” denotes that higher is better. “ \\downarrow ” denotes that lower is",
+    "line": "| DiffusionRet (Ours) | 45.8 | 75.6 | 86.3 | 207.7 | 2.0 | 6.5 | 46.7 | 74.7 | 82.7 | 204.1 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m13",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP4Clip on DiDeMo?",
+  "texts": [
+   "43.8% in W3"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "438inw3|43.8",
+  "added_by": "wiki",
+  "id": "i377",
+  "text": "43.8% in W3",
+  "passages": []
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "For instance, CenterCLIP uses the 'val1 split' while some other papers might use different splits or concatenation strategies for captions."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "forinstancecenterclipusestheval1splitwhilesomeotherpapersmightusedifferentsplitsorconcatenationstrategiesforcaptions",
+  "added_by": "wiki",
+  "id": "i378",
+  "text": "For instance, CenterCLIP uses the 'val1 split' while some other papers might use different splits or concatenation strategies for captions.",
+  "passages": []
+ },
+ {
+  "question_id": "m19",
+  "question": "Does CLIP2TV or X-Pool report a higher text-to-video R@1 on MSR-VTT?",
+  "texts": [
+   "If comparing on the same MSR-VTT 1k-A split, CLIP2TV achieves 54.1% R@1 for video-to-text and 52.9% for text-to-video, whereas X-Pool achieves 46.9% R@1 for text-to-video on the 9k-Train split."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "ifcomparingonthesamemsrvtt1kasplitclip2t|46.9,52.9,54.1",
+  "added_by": "wiki",
+  "id": "i379",
+  "text": "If comparing on the same MSR-VTT 1k-A split, CLIP2TV achieves 54.1% R@1 for video-to-text and 52.9% for text-to-video, whereas X-Pool achieves 46.9% R@1 for text-to-video on the 9k-Train split.",
+  "passages": [
+   {
+    "paper": "2111.05610",
+    "caption": "",
+    "line": "| CLIP2TV | 52.9 | 78.5 | 86.5 | 1.0 | 12.8 | 54.1 | 77.4 | 85.7 | 1.0 | 9.0 |"
+   },
+   {
+    "paper": "2111.05610",
+    "caption": "Table 2: results on MSR-VTT full split.",
+    "line": "| ✓ | ✓ | | ✓ | ✓ | 52.9 | 78.5 | 86.5 | 1.0 | 12.8 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "EMCL-Net: 41.2%"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2211.11427|41.2",
+  "added_by": "wiki",
+  "id": "i380",
+  "text": "EMCL-Net: 41.2%",
+  "passages": [
+   {
+    "paper": "2211.11427",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSR-VTT [70], ActivityNet [27] and LSMDC [55] datasets. “ \\uparrow ” denotes higher is better. “",
+    "line": "| EMCL-Net (Ours) | CLIP (ViT-B/32) | 46.8 | 73.1 | 83.1 | 2.0 | 41.2 | 72.7 | 98.1 | 2.0 | 23.9 | 42.4 | 50.9 | 10.0 |"
+   },
+   {
+    "paper": "2211.11427",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSR-VTT [70], ActivityNet [27] and LSMDC [55] datasets. “ \\uparrow ” denotes higher is better. “",
+    "line": "| EMCL-Net (Ours)†† | CLIP (ViT-B/32) | 51.6 | 78.1 | 85.3 | 1.0 | 50.6 | 78.7 | 98.1 | 1.0 | 25.9 | 46.4 | 53.7 | 8.0 |"
+   },
+   {
+    "paper": "2211.11427",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSR-VTT [70], ActivityNet [27] and LSMDC [55] datasets. “ \\uparrow ” denotes higher is better. “",
+    "line": "| EMCL-Net (Ours) | CLIP (ViT-B/32) | 46.5 | 73.5 | 83.5 | 2.0 | 42.7 | 74.0 | 98.3 | 2.0 | 22.2 | 40.6 | 49.2 | 12.0 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "Table 3. Results on MSR-VTT. MeM. is the average GPU memory cost when training on 2 and 8 Tesla V100 GPUs for ViT-B/32 and ViT-B/16, respectively. Speed is the ",
+    "line": "| CenterCLIP (k-medoids++, B_{6}-6,49 ) | 16.4 | 23.9 | 21.9 | 41.1 | 50.7 | 10.0 | 55.6 | 21.1 | 41.2 | 50.2 | 10.0 | 48.7 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "Table 5. Comparison with strong token selection baselines.",
+    "line": "| 14.95 | V \\rightarrow T | 21.1 | 41.2 | 50.2 | 10.0 | 48.7 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m16",
+  "question": "Which method reports the best text-to-video R@1 on ActivityNet?",
+  "texts": [
+   "CAMoE: 51.0%"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2109.04290|51.0",
+  "added_by": "wiki",
+  "id": "i381",
+  "text": "CAMoE: 51.0%",
+  "passages": [
+   {
+    "paper": "2109.04290",
+    "caption": "Table 1: Experimental results of comparison with previous excellent methods on MSR-VTT dataset.",
+    "line": "| CAMoE(ours) | 44.6 | 72.6 | 81.8 | 2.0 | 13.3 | 45.1 | 72.4 | 83.1 | 2.0 | 10.0 |"
+   },
+   {
+    "paper": "2109.04290",
+    "caption": "Table 1: Experimental results of comparison with previous excellent methods on MSR-VTT dataset.",
+    "line": "| | CAMoE+DSL(ours) | 47.3 | 74.2 | 84.5 | 2.0 | 11.9 | 49.1 | 74.3 | 84.3 | 2.0 | 9.9 |"
+   },
+   {
+    "paper": "2109.04290",
+    "caption": "Table 2: Experimental results of comparison with previous excellent methods on MSVD dataset. All metrics are measured for Text-to-Video Retrieval.",
+    "line": "| CAMoE | 46.9 | 76.1 | 85.5 | 9.8 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "VindLU (base model): The table in W14 shows a value of 4.0 for the base model, which is lower than CenterCLIP's ~43-44%. However, the scaled version (VindLU-L) achieves 82.0%."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2212.05051|4.0,44,82.0",
+  "added_by": "wiki",
+  "id": "i382",
+  "text": "VindLU (base model): The table in W14 shows a value of 4.0 for the base model, which is lower than CenterCLIP's ~43-44%. However, the scaled version (VindLU-L) achieves 82.0%.",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "Table 3: We investigate the effectiveness of a scaled learning rate rule [22] using averaged downstream accuracy on MSR-VTT, DiDeMo, and ActivityNet-Captions. T",
+    "line": "| \\rowfont CLIP-Hhiker [3] | 400M | 1 | 768^{*} | 47.7 | 74.1 | 82.9 | 68.6 | - | - | - | - | 44.0 | 74.9 | 86.1 | 68.3 | - |"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "Table 5: Comparison with state-of-the-art text-to-video retrieval methods on the temporally-heavy SSv2-Label [31] and SSv2-Template datasets [31]. #PT denotes t",
+    "line": "| \\rowfont FrozenBiLM [80] | 400M | 43.2 | 47.0 | - | 82.0 |"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "Table 3: We investigate the effectiveness of a scaled learning rate rule [22] using averaged downstream accuracy on MSR-VTT, DiDeMo, and ActivityNet-Captions. T",
+    "line": "| VindLU | 5M | 4 | 15 | 43.8 | 70.3 | 79.5 | 64.5 | 54.6 | 81.3 | 89.0 | 75.0 | 51.1 | 79.2 | 88.4 | 72.9 | 70.8 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "Table 2. Results on ActivityNet. MeM. is the average GPU memory cost when training on 8 and 32 Tesla V100 GPUs. Baseline with ViT-B/16 OOM on 32 Tesla V100 GPUs",
+    "line": "| CenterCLIP (k-medoids++, B_{6}-3,49 ) | 14.2 | 22.9 | 44.0 | 70.7 | 81.4 | 2 | 15.7 | 42.9 | 71.4 | 81.7 | 2 | 11.1 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "Table 2. Results on ActivityNet. MeM. is the average GPU memory cost when training on 8 and 32 Tesla V100 GPUs. Baseline with ViT-B/16 OOM on 32 Tesla V100 GPUs",
+    "line": "| CenterCLIP (k-medoids++, B_{6}-4,160 ) | 17.6 | 86.5 | 48.4 | 73.8 | 82.0 | 2 | 13.8 | 47.7 | 75.0 | 83.3 | 2 | 10.2 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m13",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP4Clip on DiDeMo?",
+  "texts": [
+   "CAMoE+DSL: Reports 47.3% R@1, while CLIP4Clip is reported at 43.8% in the same table."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2109.04290|43.8,47.3",
+  "added_by": "wiki",
+  "id": "i383",
+  "text": "CAMoE+DSL: Reports 47.3% R@1, while CLIP4Clip is reported at 43.8% in the same table.",
+  "passages": [
+   {
+    "paper": "2109.04290",
+    "caption": "Table 1: Experimental results of comparison with previous excellent methods on MSR-VTT dataset.",
+    "line": "| | CAMoE+DSL(ours) | 47.3 | 74.2 | 84.5 | 2.0 | 11.9 | 49.1 | 74.3 | 84.3 | 2.0 | 9.9 |"
+   },
+   {
+    "paper": "2109.04290",
+    "caption": "Table 1: Experimental results of comparison with previous excellent methods on MSR-VTT dataset.",
+    "line": "| CLIP4Clip(Luo et al. 2021) | 44.5 | 71.4 | 81.6 | 2.0 | 15.3 | 42.7 | 70.9 | 80.6 | 2.0 | - |"
+   },
+   {
+    "paper": "2109.04290",
+    "caption": "Table 2: Experimental results of comparison with previous excellent methods on MSVD dataset. All metrics are measured for Text-to-Video Retrieval.",
+    "line": "| CLIP4Clip | 46.2 | 76.1 | 84.6 | 10.0 |"
+   },
+   {
+    "paper": "2104.08860",
+    "caption": "Table 8: Test 2D and 3D patch linear on (Ours)-meanP.",
+    "line": "| TT-CE+d | D | | 21.1 | 47.3 | 61.1 | 6.3 | - |"
+   }
+  ]
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "VindLU-L (scaled)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2212.05051|",
+  "added_by": "wiki",
+  "id": "i384",
+  "text": "VindLU-L (scaled)",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "Table 3: We investigate the effectiveness of a scaled learning rate rule [22] using averaged downstream accuracy on MSR-VTT, DiDeMo, and ActivityNet-Captions. T",
+    "line": "| VindLU-L | 25M | 4 | 178 | 48.8 | 72.4 | 82.2 | 67.8 | 59.8 | 86.6 | 91.5 | 79.3 | 55.9 | 82.3 | 90.9 | 76.4 | 74.5 |"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Table 4: Comparison to the state-of-the-art text-to-video retrieval methods on MSRVTT, DiDeMo and AcitivityNet-Captions. Pretraining time is measured in V100 GPU days, where * means our estimated time based on FLOPs, pretraining data, and the number of epochs for the methods that do not report their pretraining time. VindLU uses ViT-B/16 while VindLU-L uses ViT-L/16 as video encoders. For fair comparisons, we de-emphasize the CLIP-based methods since they use a lot more pretraining data than all the other approaches. Our results indicate that VindLU achieves competitive or even better than state-of-the-art results on all three datasets while also being simple and efficient."
+   }
+  ]
+ },
+ {
+  "question_id": "m13",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP4Clip on DiDeMo?",
+  "texts": [
+   "HCMI: Reports 52.1% R@1 on DiDemo (DiDeMo), exceeding CLIP4Clip's ~42-43% baseline found in W1 and W9."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2204.03382|43,52.1",
+  "added_by": "wiki",
+  "id": "i385",
+  "text": "HCMI: Reports 52.1% R@1 on DiDemo (DiDeMo), exceeding CLIP4Clip's ~42-43% baseline found in W1 and W9.",
+  "passages": [
+   {
+    "paper": "2204.03382",
+    "caption": "",
+    "line": "3. HCMI obtains new state-of-the-art Rank@1 retrieval results of 55.0%, 58.2%, 29.7%, 52.1%,"
+   },
+   {
+    "paper": "2204.03382",
+    "caption": "",
+    "line": "Table 1: The ablation study results on MSR-VTT. ’Base’ indicates the baseline CLIP4Clip model."
+   },
+   {
+    "paper": "2204.03382",
+    "caption": "",
+    "line": "’Base’ indicates the baseline CLIP4Clip model with a temporal transformer and ViT-B/16. ’GDP’ is"
+   }
+  ]
+ },
+ {
+  "question_id": "m07",
+  "question": "Which papers compare against TACo?",
+  "texts": [
+   "TACo is not listed in any of the provided pages."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "tacoisnotlistedinanyoftheprovidedpages",
+  "added_by": "wiki",
+  "id": "i386",
+  "text": "TACo is not listed in any of the provided pages.",
+  "passages": []
+ },
+ {
+  "question_id": "m13",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP4Clip on DiDeMo?",
+  "texts": [
+   "If the higher baseline of 46.9% from W12 is used, DiffusionRet (46.7%) would not qualify, but X-CLIP, CAMoE+DSL, and HCMI likely still do."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "ifthehigherbaselineof469fromw12|46.7,46.9",
+  "added_by": "wiki",
+  "id": "i387",
+  "text": "If the higher baseline of 46.9% from W12 is used, DiffusionRet (46.7%) would not qualify, but X-CLIP, CAMoE+DSL, and HCMI likely still do.",
+  "passages": [
+   {
+    "paper": "2104.08860",
+    "caption": "Table 2: Results of text-to-video retrieval on MSVD dataset. In the column ‘TrainD’, M, H, and W denote training on MSVD, HowTo100M Miech et al. (2019), and WIT",
+    "line": "| (Ours)-tightTransf | W+L | ✓ | 18.9 | 37.8 | 46.7 | 13.0 | 61.6 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m13",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP4Clip on DiDeMo?",
+  "texts": [
+   "46.9% in W12 under specific joint training conditions)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "469inw12underspecificjointtrainingcondit|46.9",
+  "added_by": "wiki",
+  "id": "i388",
+  "text": "46.9% in W12 under specific joint training conditions)",
+  "passages": []
+ },
+ {
+  "question_id": "m16",
+  "question": "Which method reports the best text-to-video R@1 on ActivityNet?",
+  "texts": [
+   "DiffusionRet: 45.8% (or 48.1% with QB-Norm)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2303.09867|45.8,48.1",
+  "added_by": "wiki",
+  "id": "i389",
+  "text": "DiffusionRet: 45.8% (or 48.1% with QB-Norm)",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSRVTT dataset. “ \\uparrow ” denotes that higher is better. “ \\downarrow ” denotes that lower is",
+    "line": "| DiffusionRet (Ours) | 45.8 | 75.6 | 86.3 | 207.7 | 2.0 | 6.5 | 46.7 | 74.7 | 82.7 | 204.1 | 2.0 | 14.3 |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "Table 3: Ablation study on the MSRVTT dataset. “KL” denotes Kullback-Leibler divergence. “Gen” denotes generation. “Dis” denotes discrimination. “✘” denotes tha",
+    "line": "| DiffusionRet (Ours) | 30 | 60.66 | 3253 | 48.9 | 148.11 | 3747 | 38.1 | 274.49 | 4297 | 33.1 |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSRVTT dataset. “ \\uparrow ” denotes that higher is better. “ \\downarrow ” denotes that lower is",
+    "line": "| + QB-Norm [7] | 48.1 | 75.6 | 85.7 | 209.4 | 2.0 | 6.8 | 48.9 | 75.5 | 83.3 | 207.7 | 2.0 | 14.1 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m10",
+  "question": "What does DiffusionRet build on?",
+  "texts": [
+   "It utilizes a diffusion-based model to gradually generate this joint distribution from noise."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "itutilizesadiffusionbasedmodeltograduallygeneratethisjointdistributionfromnoise",
+  "added_by": "wiki",
+  "id": "i390",
+  "text": "It utilizes a diffusion-based model to gradually generate this joint distribution from noise.",
+  "passages": []
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "CenterCLIP's best reported Text-to-Video R@1 on ActivityNet is approximately 43.9% (using k-medoids++, B₆-4,49)."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "centerclipsbestreportedtexttovideor1onac|43.9",
+  "added_by": "wiki",
+  "id": "i391",
+  "text": "CenterCLIP's best reported Text-to-Video R@1 on ActivityNet is approximately 43.9% (using k-medoids++, B₆-4,49).",
+  "passages": [
+   {
+    "paper": "2205.00823",
+    "caption": "Table 1. Results on MSVD. MeM. is the average GPU memory cost when training on 2 and 8 Tesla V100 GPUs for ViT-B/32 and ViT-B/16, respectively. Speed is the inf",
+    "line": "| CenterCLIP (k-medoids++, B_{6}-{15},49 ) | 16.8 | 71.3 | 43.9 | 75.3 | 85.2 | 2.0 | 7.0 | 44.2 | 75.0 | 86.1 | 2.0 | 6.8 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "Table 1. Results on MSVD. MeM. is the average GPU memory cost when training on 2 and 8 Tesla V100 GPUs for ViT-B/32 and ViT-B/16, respectively. Speed is the inf",
+    "line": "| CenterCLIP (spectral, B_{6}-{15},49 ) | 16.8 | 174 | 43.9 | 74.6 | 85.8 | 2.0 | 6.7 | 44.5 | 75.7 | 86.2 | 2.0 | 6.5 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m25",
+  "question": "How does DiffusionRet use a diffusion model for retrieval?",
+  "texts": [
+   "DiffusionRet reformulates text-video retrieval as a generative task by modeling the correlation between text queries and video candidates as their joint probability distribution $p(\\textit{candidates},\\textit{query})$ rather than using conditional probability."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "diffusionretreformulatestextvideoretrievalasagenerativetaskbymodelingthecorrelationbetweentextqueriesandvideocandidatesastheirjointprobabilitydistributionptexti",
+  "added_by": "wiki",
+  "id": "i392",
+  "text": "DiffusionRet reformulates text-video retrieval as a generative task by modeling the correlation between text queries and video candidates as their joint probability distribution $p(\\textit{candidates},\\textit{query})$ rather than using conditional probability.",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "Existing text-video retrieval solutions are, in essence, discriminant models focused on maximizing the conditional likelihood, i.e., p(\\textit{candidates}|\\textit{query}) . While straightforward, this de facto paradigm overlooks the underlying data distribution p(\\textit{query}) , which makes it challenging to identify out-of-distribution data. To address this limitation, we creatively tackle this task from a generative viewpoint and model the correlation between the text and the video as their joint probability p(\\textit{candidates},\\textit{query}) . This is accomplished through a diffusion-based text-video retrieval framework (DiffusionRet), which models the retrieval task as a process of "
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "However, from a probabilistic perspective, discriminant models only learn the conditional probability distribution, i.e., p(\\textit{candidates}|\\textit{query}) . This leads to a limitation of discriminant models that they fail to model the underlying data distribution [6, 51], and their latent space contains fewer intrinsic data characteristics p(\\textit{query}) , making it difficult to achieve good generalization on unseen data [51]. In contrast to discriminant models, generative models capture the joint probability distribution of the query and candidates, i.e., p(\\textit{candidates},\\textit{query}) , which allows them to project data into the correct latent space based on the semantic inf"
+   }
+  ]
+ },
+ {
+  "question_id": "m10",
+  "question": "What does DiffusionRet build on?",
+  "texts": [
+   "The inference cost was evaluated on a single RTX3090 GPU with candidate gallery sizes of 1,000, 3,000, and 5,000."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "theinferencecostwasevaluatedonasinglertx3090gpuwithcandidategallerysizesof10003000and5000",
+  "added_by": "wiki",
+  "id": "i393",
+  "text": "The inference cost was evaluated on a single RTX3090 GPU with candidate gallery sizes of 1,000, 3,000, and 5,000.",
+  "passages": []
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "VindLU (scaled model, VindLU-L): 82.0% (using 32 frames) or 4.0% (using 4 frames). Note that the scaled version significantly outperforms CenterCLIP."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2212.05051|4.0,82.0",
+  "added_by": "wiki",
+  "id": "i394",
+  "text": "VindLU (scaled model, VindLU-L): 82.0% (using 32 frames) or 4.0% (using 4 frames). Note that the scaled version significantly outperforms CenterCLIP.",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "Table 3: We investigate the effectiveness of a scaled learning rate rule [22] using averaged downstream accuracy on MSR-VTT, DiDeMo, and ActivityNet-Captions. T",
+    "line": "| \\rowfont CLIP-Hhiker [3] | 400M | 1 | 768^{*} | 47.7 | 74.1 | 82.9 | 68.6 | - | - | - | - | 44.0 | 74.9 | 86.1 | 68.3 | - |"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "Table 5: Comparison with state-of-the-art text-to-video retrieval methods on the temporally-heavy SSv2-Label [31] and SSv2-Template datasets [31]. #PT denotes t",
+    "line": "| \\rowfont FrozenBiLM [80] | 400M | 43.2 | 47.0 | - | 82.0 |"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "Table 3: We investigate the effectiveness of a scaled learning rate rule [22] using averaged downstream accuracy on MSR-VTT, DiDeMo, and ActivityNet-Captions. T",
+    "line": "| VindLU | 5M | 4 | 15 | 43.8 | 70.3 | 79.5 | 64.5 | 54.6 | 81.3 | 89.0 | 75.0 | 51.1 | 79.2 | 88.4 | 72.9 | 70.8 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "Table 2. Results on ActivityNet. MeM. is the average GPU memory cost when training on 8 and 32 Tesla V100 GPUs. Baseline with ViT-B/16 OOM on 32 Tesla V100 GPUs",
+    "line": "| CenterCLIP (k-medoids++, B_{6}-3,49 ) | 14.2 | 22.9 | 44.0 | 70.7 | 81.4 | 2 | 15.7 | 42.9 | 71.4 | 81.7 | 2 | 11.1 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "Table 2. Results on ActivityNet. MeM. is the average GPU memory cost when training on 8 and 32 Tesla V100 GPUs. Baseline with ViT-B/16 OOM on 32 Tesla V100 GPUs",
+    "line": "| CenterCLIP (k-medoids++, B_{6}-4,160 ) | 17.6 | 86.5 | 48.4 | 73.8 | 82.0 | 2 | 13.8 | 47.7 | 75.0 | 83.3 | 2 | 10.2 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m25",
+  "question": "How does DiffusionRet use a diffusion model for retrieval?",
+  "texts": [
+   "It uses DDIM sampling strategy by default to speed up the process."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "itusesddimsamplingstrategybydefaulttospeeduptheprocess",
+  "added_by": "wiki",
+  "id": "i395",
+  "text": "It uses DDIM sampling strategy by default to speed up the process.",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "Sampling strategy. Denoising diffusion probabilistic models [29] (DDPM) learn the underlying data distribution by a Markov chain as shown in Eq. 7. To accelerate the sampling process of diffusion models, denoising diffusion implicit models [66] (DDIM) formulate a Markov chain that reverses a non-Markovian perturbation process. As shown in Tab. 3b, we find that the two sampling strategies have similar performance. To speed up the sampling process, we use DDIM by default in practice."
+   }
+  ]
+ },
+ {
+  "question_id": "m10",
+  "question": "What does DiffusionRet build on?",
+  "texts": [
+   "A Query-Candidate Attention Denoising Network captures correspondence between the query and candidates."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "aquerycandidateattentiondenoisingnetworkcapturescorrespondencebetweenthequeryandcandidates",
+  "added_by": "wiki",
+  "id": "i396",
+  "text": "A Query-Candidate Attention Denoising Network captures correspondence between the query and candidates.",
+  "passages": []
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "X-CLIP"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2207.07285|",
+  "added_by": "wiki",
+  "id": "i397",
+  "text": "X-CLIP",
+  "passages": [
+   {
+    "paper": "2207.07285",
+    "caption": "Table 1. Retrieval performance comparison to SOTAs on the MSR-VTT dataset.",
+    "line": "| X-CLIP (ViT-B/32) | 46.1 | 73.0 | 83.1 | 2.0 | 13.2 | 46.8 | 73.3 | 84.0 | 2.0 | 9.1 |"
+   },
+   {
+    "paper": "2207.07285",
+    "caption": "Table 1. Retrieval performance comparison to SOTAs on the MSR-VTT dataset.",
+    "line": "| X-CLIP (ViT-B/16) | 49.3 | 75.8 | 84.8 | 2.0 | 12.2 | 48.9 | 76.8 | 84.5 | 2.0 | 8.1 |"
+   },
+   {
+    "paper": "2207.07285",
+    "caption": "Table 2. Retrieval performance comparison on MSVD.",
+    "line": "| X-CLIP (ViT-B/32) | 47.1 | 77.8 | 9.5 | 60.9 | 87.8 | 4.7 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "",
+    "line": "| CLIP zero-shot | - | - | 37.0 | 64.1 | 73.8 | 3 | - | 59.9 | 85.2 | 90.7 | 1 | - |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "",
+    "line": "| CLIP4clip (meanP) (Luo et al., 2021) | 20.8 | 24.4 | 46.2 | 76.1 | 84.6 | 2 | 10.0 | 56.6 | 79.7 | 84.3 | 1 | 7.6 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m16",
+  "question": "Which method reports the best text-to-video R@1 on ActivityNet?",
+  "texts": [
+   "The method that reports the best Text-to-Video R@1 on ActivityNet is HCMI (Hierarchical Cross-Modal Interaction) with an R@1 of 57.3%."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "themethodthat|57.3",
+  "added_by": "wiki",
+  "id": "i398",
+  "text": "The method that reports the best Text-to-Video R@1 on ActivityNet is HCMI (Hierarchical Cross-Modal Interaction) with an R@1 of 57.3%.",
+  "passages": []
+ },
+ {
+  "question_id": "m10",
+  "question": "What does DiffusionRet build on?",
+  "texts": [
+   "Training is divided into two stages: first training the feature extractor from a discrimination perspective, then optimizing the generator from a generation perspective."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "trainingisdividedintotwostagesfirsttrainingthefeatureextractorfromadiscriminationperspectivethenoptimizingthegeneratorfromagenerationperspective",
+  "added_by": "wiki",
+  "id": "i399",
+  "text": "Training is divided into two stages: first training the feature extractor from a discrimination perspective, then optimizing the generator from a generation perspective.",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "Table 2: Text-to-video retrieval performance on other datasets. “ \\uparrow ” denotes that higher is better. “ \\downarrow ” denotes that lower is better. Video-t",
+    "line": "| Training strategy | R@1 \\uparrow | R@5 \\uparrow | R@10 \\uparrow | MnR \\downarrow |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "Implementation Details. Following previous works [54, 53, 31, 32], we utilize the CLIP (ViT-B/32) [60] as the pre-trained model. The dimension of the feature is 512. The temporal transformer [68, 44] is composed of 4-layer blocks, each including 8 heads and 512 hidden channels. The temporal position embedding and parameters are initialized from the text encoder of the CLIP. We use the Adam optimizer [34] and set the batch size to 128. The initial learning rate is 1e-7 for the text encoder and video encoder and 1e-3 for other modules. We set the temperature \\hat{\\tau} to 0.01 and {\\tau}^{{}^{\\prime}} to 1. For short video datasets, i.e., MSRVTT, LSMDC, and MSVD, the word length is 32 and the "
+   }
+  ]
+ },
+ {
+  "question_id": "m25",
+  "question": "How does DiffusionRet use a diffusion model for retrieval?",
+  "texts": [
+   "The method optimizes the generator with a generation loss (Kullback-Leibler divergence) and the feature extractor with a contrastive loss."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "themethodoptimizesthegeneratorwithagenerationlosskullbackleiblerdivergenceandthefeatureextractorwithacontrastiveloss",
+  "added_by": "wiki",
+  "id": "i400",
+  "text": "The method optimizes the generator with a generation loss (Kullback-Leibler divergence) and the feature extractor with a contrastive loss.",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "To this end, we propose a novel diffusion-based text-video retrieval framework, called DiffusionRet, which addresses the limitations of current discriminative solutions from a generative perspective. As shown in Fig. 1, we model the retrieval task as a process of gradually generating joint distribution from noise. Given a query and a gallery of candidates, we adopt the diffusion model to generate the joint probability distribution p(\\textit{candidates},\\textit{query}) . To improve the performance of the generative model, we optimize the proposed method from both generation and discrimination perspectives. During training, the generator is optimized by common generation loss, i.e., Kullback-L"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "Existing text-video retrieval solutions are, in essence, discriminant models focused on maximizing the conditional likelihood, i.e., p(\\textit{candidates}|\\textit{query}) . While straightforward, this de facto paradigm overlooks the underlying data distribution p(\\textit{query}) , which makes it challenging to identify out-of-distribution data. To address this limitation, we creatively tackle this task from a generative viewpoint and model the correlation between the text and the video as their joint probability p(\\textit{candidates},\\textit{query}) . This is accomplished through a diffusion-based text-video retrieval framework (DiffusionRet), which models the retrieval task as a process of "
+   }
+  ]
+ },
+ {
+  "question_id": "m13",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP4Clip on DiDeMo?",
+  "texts": [
+   "CLIP4Clip's reported R@1 on DiDeMo varies across papers (e.g., 42.5% in W1"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "clip4clipsreportedr1ondidemovariesacross|42.5",
+  "added_by": "wiki",
+  "id": "i401",
+  "text": "CLIP4Clip's reported R@1 on DiDeMo varies across papers (e.g., 42.5% in W1",
+  "passages": [
+   {
+    "paper": "2104.08860",
+    "caption": "",
+    "line": "| (Ours)-seqLSTM | W+M | ✓ | 42.5 | 70.8 | 80.7 | 2 | 16.7 |"
+   },
+   {
+    "paper": "2104.08860",
+    "caption": "Table 8: Test 2D and 3D patch linear on (Ours)-meanP.",
+    "line": "| (Ours)-meanP | W+A | ✓ | 42.5 | 74.1 | 85.8 | 2.0 | 6.6 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "MDMMT: The provided text for MDMMT in W6 does not explicitly list ActivityNet R@1 results, only MSR-VTT and LSMDC metrics."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2103.10699|",
+  "added_by": "wiki",
+  "id": "i402",
+  "text": "MDMMT: The provided text for MDMMT in W6 does not explicitly list ActivityNet R@1 results, only MSR-VTT and LSMDC metrics.",
+  "passages": [
+   {
+    "paper": "2103.10699",
+    "caption": "",
+    "line": "The results for MSRVTT are presented in Tab. 8. As we can see our solution MDMMT(MALVYMTS) L9H8 CLIP+irCSN152+audio significantly outperforms all previous solutions on all splits: full, 1k-A and 1k-B. Our solution is better than the previous SotA (on R@5) on 8.7%, 10.5% and 14.4% on full, 1k-A and 1k-B correspondingly. It is also worth to mention that our MDMMT (using only the motion, the RGB and the audio modalities) outperforms the original MMT (the motion, the RGB and the audio and 4 other modalities) by 8.7%, 10.5% and 14.4 (R@5) on full, 1k-A and 1k-B correspondingly."
+   },
+   {
+    "paper": "2103.10699",
+    "caption": "",
+    "line": "# MDMMT: Multidomain Multimodal Transformer for Video Retrieval"
+   },
+   {
+    "paper": "2103.10699",
+    "caption": "",
+    "line": "To train our best networks (MMT(MALVYMTS) L9H8 CLIP+audio, MDMMT(MALVYMTS) L9H8 irCSN152+audio and MMT(MALVYMTS) L9H8 CLIP+irCSN152+audio) we use 50 epochs and define a single epoch as 150K examples per GPU (in total 1.2M examples per epoch on 8 GPUs). We use Adam optimizer without weight decay, the initial value for a learning rate is 5e-5, after each epoch we multiply the learning rate by 0.95. Batch size of 32 examples per GPU is used. We do not exchange embeddings between GPUs. We use bi-directional max-margin ranking loss with margin 0.05. In Bert and the video transformer encoder we use dropout 0.2 in attention and in FFN block. We use 8 Nvidia V100 32GB GPUs. The training time is abou"
+   }
+  ]
+ },
+ {
+  "question_id": "m16",
+  "question": "Which method reports the best text-to-video R@1 on ActivityNet?",
+  "texts": [
+   "VindLU (with 25M pretrain data): 82%"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2212.05051|82",
+  "added_by": "wiki",
+  "id": "i403",
+  "text": "VindLU (with 25M pretrain data): 82%",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "Table 3: We investigate the effectiveness of a scaled learning rate rule [22] using averaged downstream accuracy on MSR-VTT, DiDeMo, and ActivityNet-Captions. T",
+    "line": "| VindLU | 5M | 4 | 15 | 43.8 | 70.3 | 79.5 | 64.5 | 54.6 | 81.3 | 89.0 | 75.0 | 51.1 | 79.2 | 88.4 | 72.9 | 70.8 |"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "Table 3: We investigate the effectiveness of a scaled learning rate rule [22] using averaged downstream accuracy on MSR-VTT, DiDeMo, and ActivityNet-Captions. T",
+    "line": "| VindLU-L | 25M | 4 | 178 | 48.8 | 72.4 | 82.2 | 67.8 | 59.8 | 86.6 | 91.5 | 79.3 | 55.9 | 82.3 | 90.9 | 76.4 | 74.5 |"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "Table 4: Comparison to the state-of-the-art text-to-video retrieval methods on MSRVTT, DiDeMo and AcitivityNet-Captions. Pretraining time is measured in V100 GP",
+    "line": "| VindLU | 5M | 51.2 | 78.8 | 82.2 | 98.9 | 82.7 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m19",
+  "question": "Does CLIP2TV or X-Pool report a higher text-to-video R@1 on MSR-VTT?",
+  "texts": [
+   "Note that results from different test splits or settings are not directly comparable."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "notethatresultsfromdifferenttestsplitsorsettingsarenotdirectlycomparable",
+  "added_by": "wiki",
+  "id": "i404",
+  "text": "Note that results from different test splits or settings are not directly comparable.",
+  "passages": []
+ },
+ {
+  "question_id": "m16",
+  "question": "Which method reports the best text-to-video R@1 on ActivityNet?",
+  "texts": [
+   "Tencent Text-Video Retrieval: 57.3%"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "tencenttextvideoretrieval|57.3",
+  "added_by": "wiki",
+  "id": "i405",
+  "text": "Tencent Text-Video Retrieval: 57.3%",
+  "passages": []
+ },
+ {
+  "question_id": "m16",
+  "question": "Which method reports the best text-to-video R@1 on ActivityNet?",
+  "texts": [
+   "CenterCLIP: 43.9%"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2205.00823|43.9",
+  "added_by": "wiki",
+  "id": "i406",
+  "text": "CenterCLIP: 43.9%",
+  "passages": [
+   {
+    "paper": "2205.00823",
+    "caption": "Table 1. Results on MSVD. MeM. is the average GPU memory cost when training on 2 and 8 Tesla V100 GPUs for ViT-B/32 and ViT-B/16, respectively. Speed is the inf",
+    "line": "| CenterCLIP (k-medoids++, B_{6}-{15},49 ) | 16.8 | 71.3 | 43.9 | 75.3 | 85.2 | 2.0 | 7.0 | 44.2 | 75.0 | 86.1 | 2.0 | 6.8 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "Table 1. Results on MSVD. MeM. is the average GPU memory cost when training on 2 and 8 Tesla V100 GPUs for ViT-B/32 and ViT-B/16, respectively. Speed is the inf",
+    "line": "| CenterCLIP (spectral, B_{6}-{15},49 ) | 16.8 | 174 | 43.9 | 74.6 | 85.8 | 2.0 | 6.7 | 44.5 | 75.7 | 86.2 | 2.0 | 6.5 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "Table 4. Results on LSMDC. MeM. is the average GPU memory cost when training on 2 and 8 Tesla V100 GPUs for ViT-B/32 and ViT-B/16, respectively. Speed is the in",
+    "line": "| CenterCLIP ( B_{6}-{15},49 ) | | T \\rightarrow V | 43.9 | 75.3 | 85.2 | 2.0 | 7.0 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "CAMoE+DSL: 49.1% (or 51.0% in another setting)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2109.04290|49.1,51.0",
+  "added_by": "wiki",
+  "id": "i407",
+  "text": "CAMoE+DSL: 49.1% (or 51.0% in another setting)",
+  "passages": [
+   {
+    "paper": "2109.04290",
+    "caption": "Table 1: Experimental results of comparison with previous excellent methods on MSR-VTT dataset.",
+    "line": "| | CAMoE+DSL(ours) | 47.3 | 74.2 | 84.5 | 2.0 | 11.9 | 49.1 | 74.3 | 84.3 | 2.0 | 9.9 |"
+   },
+   {
+    "paper": "2109.04290",
+    "caption": "Table 7: Separate test for each Expert.",
+    "line": "| Fusion | 44.6 | 45.1 | 47.3(+2.7) | 49.1(+4.0) |"
+   },
+   {
+    "paper": "2109.04290",
+    "caption": "Table 8: The experiments on MSR-VTT full, DiDeMo, and Activitynet.",
+    "line": "| Activitynet | 51.0 | 77.7 | 49.9 | 77.4 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "",
+    "line": "| baseline (CLIP4clip (meanP), ViT-B/32) | 20.8 | 24.4 | 45.9 | 74.9 | 84.7 | 2 | 10.4 | 51.0 | 76.3 | 82.2 | 1 | 9.1 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "Table 3. Results on MSR-VTT. MeM. is the average GPU memory cost when training on 2 and 8 Tesla V100 GPUs for ViT-B/32 and ViT-B/16, respectively. Speed is the ",
+    "line": "| CLIP4clip (seqTransf) | - | - | 22.6 | 41.0 | 49.1 | 11.0 | 61.0 | 20.8 | 39.0 | 48.6 | 12.0 | 54.2 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m22",
+  "question": "Which methods report a higher text-to-video R@1 than CenterCLIP on ActivityNet?",
+  "texts": [
+   "X-CLIP: 57.7%"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2207.07285|57.7",
+  "added_by": "wiki",
+  "id": "i408",
+  "text": "X-CLIP: 57.7%",
+  "passages": [
+   {
+    "paper": "2207.07285",
+    "caption": "Table 1. Retrieval performance comparison to SOTAs on the MSR-VTT dataset.",
+    "line": "| X-CLIP (ViT-B/32) | 46.1 | 73.0 | 83.1 | 2.0 | 13.2 | 46.8 | 73.3 | 84.0 | 2.0 | 9.1 |"
+   },
+   {
+    "paper": "2207.07285",
+    "caption": "Table 1. Retrieval performance comparison to SOTAs on the MSR-VTT dataset.",
+    "line": "| X-CLIP (ViT-B/16) | 49.3 | 75.8 | 84.8 | 2.0 | 12.2 | 48.9 | 76.8 | 84.5 | 2.0 | 8.1 |"
+   },
+   {
+    "paper": "2207.07285",
+    "caption": "Table 2. Retrieval performance comparison on MSVD.",
+    "line": "| X-CLIP (ViT-B/32) | 47.1 | 77.8 | 9.5 | 60.9 | 87.8 | 4.7 |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "",
+    "line": "| CLIP zero-shot | - | - | 37.0 | 64.1 | 73.8 | 3 | - | 59.9 | 85.2 | 90.7 | 1 | - |"
+   },
+   {
+    "paper": "2205.00823",
+    "caption": "",
+    "line": "| CLIP4clip (meanP) (Luo et al., 2021) | 20.8 | 24.4 | 46.2 | 76.1 | 84.6 | 2 | 10.0 | 56.6 | 79.7 | 84.3 | 1 | 7.6 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m13",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP4Clip on DiDeMo?",
+  "texts": [
+   "The methods listed above exceed the standard baselines (~42-43%) found in W1 and W3."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "themethodslistedaboveexceedthestandardba|43",
+  "added_by": "wiki",
+  "id": "i409",
+  "text": "The methods listed above exceed the standard baselines (~42-43%) found in W1 and W3.",
+  "passages": []
+ },
+ {
+  "question_id": "m07",
+  "question": "Which papers compare against TACo?",
+  "texts": [
+   "The datasets mentioned are Rudder, MSR-VTT, MSVC/MSVD, LSMDC, ActivityNet, DiDeMo, Charades-STA, and synthetic datasets"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thedatasetsmentionedareruddermsrvttmsvcmsvdlsmdcactivitynetdidemocharadesstaandsyntheticdatasets",
+  "added_by": "wiki",
+  "id": "i410",
+  "text": "The datasets mentioned are Rudder, MSR-VTT, MSVC/MSVD, LSMDC, ActivityNet, DiDeMo, Charades-STA, and synthetic datasets",
+  "passages": []
+ },
+ {
+  "question_id": "m16",
+  "question": "Which method reports the best text-to-video R@1 on ActivityNet?",
+  "texts": [
+   "Note that the VindLU result of 82% appears in a table row labeled"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "notethatthevindluresultof82appearsinatab|82",
+  "added_by": "wiki",
+  "id": "i411",
+  "text": "Note that the VindLU result of 82% appears in a table row labeled",
+  "passages": []
+ },
+ {
+  "question_id": "m25",
+  "question": "How does DiffusionRet use a diffusion model for retrieval?",
+  "texts": [
+   "It utilizes a diffusion-based model to gradually generate this joint distribution from Gaussian noise $\\textrm{N}(0,\\textrm{I})$."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "itutilizesadiffusionbasedmodeltograduallygeneratethisjointdistributionfromgaussiannoisetextrmn0textrmi",
+  "added_by": "wiki",
+  "id": "i412",
+  "text": "It utilizes a diffusion-based model to gradually generate this joint distribution from Gaussian noise $\\textrm{N}(0,\\textrm{I})$.",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "However, from a probabilistic perspective, discriminant models only learn the conditional probability distribution, i.e., p(\\textit{candidates}|\\textit{query}) . This leads to a limitation of discriminant models that they fail to model the underlying data distribution [6, 51], and their latent space contains fewer intrinsic data characteristics p(\\textit{query}) , making it difficult to achieve good generalization on unseen data [51]. In contrast to discriminant models, generative models capture the joint probability distribution of the query and candidates, i.e., p(\\textit{candidates},\\textit{query}) , which allows them to project data into the correct latent space based on the semantic inf"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "To this end, we propose a novel diffusion-based text-video retrieval framework, called DiffusionRet, which addresses the limitations of current discriminative solutions from a generative perspective. As shown in Fig. 1, we model the retrieval task as a process of gradually generating joint distribution from noise. Given a query and a gallery of candidates, we adopt the diffusion model to generate the joint probability distribution p(\\textit{candidates},\\textit{query}) . To improve the performance of the generative model, we optimize the proposed method from both generation and discrimination perspectives. During training, the generator is optimized by common generation loss, i.e., Kullback-L"
+   }
+  ]
+ },
+ {
+  "question_id": "m16",
+  "question": "Which method reports the best text-to-video R@1 on ActivityNet?",
+  "texts": [
+   "Disentangled Representation Learning: 46.2%"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2203.07111|46.2",
+  "added_by": "wiki",
+  "id": "i413",
+  "text": "Disentangled Representation Learning: 46.2%",
+  "passages": [
+   {
+    "paper": "2203.07111",
+    "caption": "Table 5: Retrieval results on the validation set of MSVD [43], VATEX [42], LSMDC [39], ActivityNet [10] and DiDeMo [1].",
+    "line": "| Ours {}_{{+ViT-B/16}} | 46.2 | 77.3 | 88.2 | 2.0 | 45.7 | 76.5 | 87.8 | 2.0 |"
+   },
+   {
+    "paper": "2203.07111",
+    "caption": "",
+    "line": "# Disentangled Representation Learning for Text-Video Retrieval"
+   },
+   {
+    "paper": "2203.07111",
+    "caption": "",
+    "line": "Figure 3: Overview of the proposed disentangled representation learning design for Text-Video Retrieval. The pipeline of our method consists of two components: the Weighted Token-wise Interaction (WTI) block that exhaustively matching all sequential representation for the sentence and video; the Channel DeCorrelation Regularization (CDCR) minimizes the redundancy for the sequential representation."
+   }
+  ]
+ },
+ {
+  "question_id": "m25",
+  "question": "How does DiffusionRet use a diffusion model for retrieval?",
+  "texts": [
+   "The training strategy is hybrid, optimizing from both generation and discrimination perspectives."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thetrainingstrategyishybridoptimizingfrombothgenerationanddiscriminationperspectives",
+  "added_by": "wiki",
+  "id": "i414",
+  "text": "The training strategy is hybrid, optimizing from both generation and discrimination perspectives.",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "(d) Effect of the training strategy."
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "Generative models have focused on generative tasks, e.g., image generation [29, 66], natural language generation [3, 50], and audio generation [59]. Some other works have attempted to adapt the generative models for discriminant tasks, e.g., image segmentation [1], visual grounding [16], and detection [12]. However, these precursor methods require additional discriminative training. To train on limited data, we optimize the proposed generation model from both generation and discrimination perspectives. Although such a hybrid training method can improve model performance with limited data, we believe that pure generative training is a more promising solution when the data is sufficient. We su"
    }
   ]
  }

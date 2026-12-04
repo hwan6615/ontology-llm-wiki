@@ -3679,5 +3679,1443 @@
    }
   ],
   "reason": "조사 요인 목록이 원문과 같음"
+ },
+ "main:i386": {
+  "uid": "main:i386",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "논문에 대한 사실이 아니라 제공된 페이지에 TACo가 없다는 자료에 대한 말임"
+ },
+ "main:i373": {
+  "uid": "main:i373",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "위키 페이지에 정보가 없다는 자료에 대한 말임"
+ },
+ "main:i374": {
+  "uid": "main:i374",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "텍스트에 언급된 baseline 목록을 나열한 자료에 대한 말로, TACo와 비교한 논문이라는 주장이 아님"
+ },
+ "main:i410": {
+  "uid": "main:i410",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "자료에 언급된 데이터셋을 나열한 말로 질문에 대한 논문 사실 주장이 아님"
+ },
+ "main:i365": {
+  "uid": "main:i365",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "we adopt the text encoder of CLIP (ViT-B/32) [60] and take the output from the [CLS] token as the text representation"
+   },
+   {
+    "paper": "2303.09867",
+    "text": "Then we use ViT [20] to encode the frame sequence and adapt the output from the [CLS] token as the frame embedding."
+   },
+   {
+    "paper": "2303.09867",
+    "text": "To extract the joint encoding of text and video, we propose the text-frame attention encoder"
+   }
+  ],
+  "reason": "DiffusionRet은 text-frame attention encoder로 joint encoding을 얻고 텍스트는 CLIP ViT-B/32, 프레임은 ViT로 인코딩한다고 원문에 있음"
+ },
+ "main:i399": {
+  "uid": "main:i399",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "The training is divided into two stages. In the first stage, we train the feature extractor from the discrimination perspective. In the second stage, we optimize the generator from the generation perspective."
+   }
+  ],
+  "reason": "구현 세부에 두 단계 학습 순서가 항목과 같게 적혀 있음"
+ },
+ "main:i366": {
+  "uid": "main:i366",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "During training, the generator is optimized by common generation loss, i.e., Kullback-Leibler divergence [37]. Simultaneously, the feature extractor is trained with the contrastive loss"
+   }
+  ],
+  "reason": "생성기는 KL divergence 생성 손실로, 특징 추출기는 contrastive loss로 학습한다고 원문에 있음"
+ },
+ "main:i393": {
+  "uid": "main:i393",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "Table 4: Evaluation of the Inference costs with a single RTX3090 GPU."
+   },
+   {
+    "paper": "2303.09867",
+    "text": "| Candidate gallery size is 1,000 | Candidate gallery size is is 3,000 | Candidate gallery size is 5,000 |"
+   }
+  ],
+  "reason": "표 4가 단일 RTX3090에서 후보 갤러리 1,000/3,000/5,000으로 추론 비용을 측정함"
+ },
+ "main:i396": {
+  "uid": "main:i396",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "we propose the query-candidate attention denoising network to capture the correspondence between query and candidates in the generation process"
+   }
+  ],
+  "reason": "Query-Candidate Attention Denoising Network가 질의와 후보의 대응을 포착한다고 원문에 있음"
+ },
+ "main:i390": {
+  "uid": "main:i390",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "we model the retrieval task as a process of gradually generating joint distribution from noise"
+   }
+  ],
+  "reason": "확산 모델로 잡음에서 결합 분포를 점진적으로 생성한다고 원문에 있음"
+ },
+ "main:i401": {
+  "uid": "main:i401",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2104.08860",
+    "text": "| (Ours)-meanP | W+D | ✓ | 42.5 | 70.6 | 80.2 | 2.0 | 11.6 |"
+   },
+   {
+    "paper": "2104.08860",
+    "text": "| (Ours)-seqTransf | W+D | ✓ | 42.8 | 68.5 | 79.2 | 2.0 | 18.9 |"
+   }
+  ],
+  "reason": "CLIP4Clip의 DiDeMo 42.5는 video-to-text(표 A5) 값이며 text-to-video는 43.4/42.8이라 방향이 맞지 않음"
+ },
+ "main:i358": {
+  "uid": "main:i358",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "| DiffusionRet (Ours) | 45.8 | 75.6 | 86.3 | 207.7 | 2.0 | 6.5 | 46.7 | 74.7 | 82.7 | 204.1 | 2.0 | 14.3 |"
+   },
+   {
+    "paper": "2303.09867",
+    "text": "| CLIP4Clip [54] Neurocomputing22 | 40.5 | 72.4 | 83.6 | 196.5 | 2.0 | 7.5 | 42.8 | 68.5 | 79.2 | 190.5 | 2.0 | 18.9 |"
+   }
+  ],
+  "reason": "DiffusionRet 표 2의 DiDeMo text-to-video R@1 46.7이 같은 표의 CLIP4Clip 42.8보다 높음(항목이 든 기준값 표기는 부정확하지만 주장은 성립)"
+ },
+ "main:i385": {
+  "uid": "main:i385",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2204.03382",
+    "text": "CLIP4Clip[25] 41.4 58.2 79.1 2.0 - 42.8 69.8 79.0 2.0 -"
+   },
+   {
+    "paper": "2204.03382",
+    "text": "Ours+B/16+DSL 52.1 78.2 85.7 1.0 11.1 54.8 79.9 87.2 1.0 7.1"
+   }
+  ],
+  "reason": "HCMI 표 5(DiDeMo)에서 text-to-video R@1 52.1이 CLIP4Clip 41.4보다 높음"
+ },
+ "main:i388": {
+  "uid": "main:i388",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2303.14369",
+    "text": "CLIP4Clip [37] 42.8 68.5 79.2 2.0 18.9 HBI (Ours) 46.9 74.9 82.7 2.0 12.1"
+   }
+  ],
+  "reason": "DiDeMo에서 46.9는 HBI의 값이고 CLIP4Clip의 text-to-video R@1 46.9는 원문 어디에도 없음"
+ },
+ "main:i377": {
+  "uid": "main:i377",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "| CLIP4Clip [54]‡ Neurocomputing22 | 43.8 | 70.6 | 81.4 | 2.0 | 31.8 |"
+   },
+   {
+    "paper": "2104.08860",
+    "text": "| (Ours)-seqTransf | W+D | ✓ | 42.8 | 68.5 | 79.2 | 2.0 | 18.9 |"
+   }
+  ],
+  "reason": "CLIP4Clip 43.8은 DiffusionRet 표 5의 MSRVTT 재구현 값이며 DiDeMo text-to-video R@1은 42.8/43.4임"
+ },
+ "main:i387": {
+  "uid": "main:i387",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2303.14369",
+    "text": "CLIP4Clip [37] 42.8 68.5 79.2 2.0 18.9 HBI (Ours) 46.9 74.9 82.7 2.0 12.1"
+   },
+   {
+    "paper": "2109.04290",
+    "text": "| DiDeMo | 43.8 | 71.4 | 45.5 | 71.2 |"
+   }
+  ],
+  "reason": "46.9는 CLIP4Clip이 아닌 HBI의 DiDeMo 값이라 전제가 틀렸고, CAMoE의 DiDeMo R@1은 43.8로 46.9를 넘지 못함"
+ },
+ "main:i383": {
+  "uid": "main:i383",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2109.04290",
+    "text": "Table 1: Experimental results of comparison with previous excellent methods on MSR-VTT dataset."
+   },
+   {
+    "paper": "2109.04290",
+    "text": "| DiDeMo | 43.8 | 71.4 | 45.5 | 71.2 |"
+   }
+  ],
+  "reason": "CAMoE+DSL 47.3은 MSR-VTT 표 1의 값이며 같은 표의 CLIP4Clip은 44.5이고, CAMoE의 DiDeMo R@1은 43.8임"
+ },
+ "main:i409": {
+  "uid": "main:i409",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "위에 나열한 방법과 자료(W1, W3)를 가리키는 답에 대한 말임"
+ },
+ "main:i389": {
+  "uid": "main:i389",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "| DiffusionRet (Ours) | 45.8 | 75.6 | 86.3 | 207.7 | 2.0 | 6.5 |"
+   },
+   {
+    "paper": "2303.09867",
+    "text": "| + QB-Norm [7] | 48.1 | 75.6 | 85.7 | 209.4 | 2.0 | 6.8 |"
+   }
+  ],
+  "reason": "DiffusionRet 표 2의 ActivityNet Captions text-to-video R@1이 45.8, QB-Norm 적용 시 48.1임"
+ },
+ "main:i367": {
+  "uid": "main:i367",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2309.10091",
+    "text": "UCoFiA achieve a text-to-video retrieval R@1 of 49.4\\% on MSR-VTT [59] and 45.7\\% on ActivityNet"
+   }
+  ],
+  "reason": "UCoFiA 원문에 ActivityNet text-to-video R@1 45.7%가 있음"
+ },
+ "main:i398": {
+  "uid": "main:i398",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2204.03382",
+    "text": "Ours+B/16+DSL 57.3 84.8 93.1 1.0 4.0 57.7 85.7 93.9 1.0 3.4"
+   },
+   {
+    "paper": "2204.03382",
+    "text": "Ourshuge 59.2 86.1 93.4 1.0 3.7 60.1 87.5 94.4 1.0 3.2"
+   }
+  ],
+  "reason": "HCMI 표 6에서 57.3보다 높은 59.2(Ourshuge)가 같은 표에 있어 57.3이 최고라는 주장이 맞지 않음"
+ },
+ "main:i413": {
+  "uid": "main:i413",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2203.07111",
+    "text": "| Retrieval performance on ActivityNet [10] |"
+   },
+   {
+    "paper": "2203.07111",
+    "text": "| Ours {}_{{+ViT-B/16}} | 46.2 | 77.3 | 88.2 | 2.0 | 45.7 | 76.5 | 87.8 | 2.0 |"
+   }
+  ],
+  "reason": "DRL 표 5의 ActivityNet 구획에서 ViT-B/16 모델의 text-to-video R@1이 46.2임"
+ },
+ "main:i406": {
+  "uid": "main:i406",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2205.00823",
+    "text": "| CenterCLIP (k-medoids++, B_{6}-{15},49 ) | 16.8 | 71.3 | 43.9 | 75.3 | 85.2 | 2.0 | 7.0 |"
+   },
+   {
+    "paper": "2205.00823",
+    "text": "Table 2. Results on ActivityNet."
+   }
+  ],
+  "reason": "CenterCLIP 표 2(ActivityNet)에서 ViT-B/32 설정의 text-to-video R@1이 43.9임"
+ },
+ "main:i405": {
+  "uid": "main:i405",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2204.03382",
+    "text": "Ours+B/16+DSL 57.3 84.8 93.1 1.0 4.0 57.7 85.7 93.9 1.0 3.4"
+   },
+   {
+    "paper": "2204.03382",
+    "text": "57.3% on MSR-VTT, MSVD, LSMDC, DiDemo, and ActivityNet, respectively."
+   }
+  ],
+  "reason": "Tencent(HCMI) 논문이 ActivityNet text-to-video R@1 57.3%를 보고함"
+ },
+ "main:i411": {
+  "uid": "main:i411",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "표의 행 라벨에 대한 끊긴 설명 조각으로 논문 사실 주장이 아님"
+ },
+ "main:i403": {
+  "uid": "main:i403",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "| 25M | 82 | 46.5 | 71.5 | 80.4 | 66.1 | 61.2 | 85.8 | 91.0 | 79.3 | 55.0 | 81.4 | 89.7 | 75.4 | 73.6 |"
+   }
+  ],
+  "reason": "VindLU 25M 행의 82는 사전학습 시간이고 ActivityNet text-to-video R@1은 55.0임"
+ },
+ "main:i381": {
+  "uid": "main:i381",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2109.04290",
+    "text": "Table 8: The experiments on MSR-VTT full, DiDeMo, and Activitynet."
+   },
+   {
+    "paper": "2109.04290",
+    "text": "| Activitynet | 51.0 | 77.7 | 49.9 | 77.4 |"
+   }
+  ],
+  "reason": "CAMoE 논문 부록 표 8에서 ActivityNet text-to-video R@1이 51.0임"
+ },
+ "main:i404": {
+  "uid": "main:i404",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "비교 가능성에 대한 일반적인 주의 문장으로 논문 사실 주장이 아님"
+ },
+ "main:i371": {
+  "uid": "main:i371",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2203.15086",
+    "text": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   },
+   {
+    "paper": "2111.05610",
+    "text": "| CLIP2TV | 52.9 | 78.5 | 86.5 | 1.0 | 12.8 | 54.1 | 77.4 | 85.7 | 1.0 | 9.0 |"
+   }
+  ],
+  "reason": "같은 1K-A 테스트에서 CLIP2TV 52.9가 X-Pool 46.9보다 높아 X-Pool이 더 높다는 주장은 틀림"
+ },
+ "main:i379": {
+  "uid": "main:i379",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2111.05610",
+    "text": "| CLIP2TV | 52.9 | 78.5 | 86.5 | 1.0 | 12.8 | 54.1 | 77.4 | 85.7 | 1.0 | 9.0 |"
+   },
+   {
+    "paper": "2111.05610",
+    "text": "Table 1: Retrieval result on MSR-VTT 1k split."
+   },
+   {
+    "paper": "2203.15086",
+    "text": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ],
+  "reason": "CLIP2TV 1k 분할 t2v 52.9, v2t 54.1과 X-Pool 9k-Train 학습 t2v 46.9가 원문과 일치함"
+ },
+ "main:i360": {
+  "uid": "main:i360",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2203.15086",
+    "text": "To evaluate our models, we use the 1K-A test set from [47] consisting of 1,000 selected caption-video pairs."
+   },
+   {
+    "paper": "2111.05610",
+    "text": "Table 1: Retrieval result on MSR-VTT 1k split."
+   }
+  ],
+  "reason": "X-Pool의 9k-Train은 학습 분할이고 평가는 1K-A 테스트이므로 두 방법은 같은 테스트 분할을 씀"
+ },
+ "main:i402": {
+  "uid": "main:i402",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "MDMMT 자료에 ActivityNet 결과가 없다는 자료에 대한 말임"
+ },
+ "main:i394": {
+  "uid": "main:i394",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "| VindLU-L | 25M | 4 | 178 | 48.8 | 72.4 | 82.2 | 67.8 | 59.8 | 86.6 | 91.5 | 79.3 | 55.9 | 82.3 |"
+   },
+   {
+    "paper": "2212.05051",
+    "text": "| VindLU | 5M | 4 | 15 | 43.8 | 70.3 | 79.5 | 64.5 | 54.6 | 81.3 | 89.0 | 75.0 | 51.1 | 79.2 |"
+   }
+  ],
+  "reason": "VindLU-L의 ActivityNet-Captions R1은 55.9이고 VindLU는 51.1로, 82.0과 4.0은 원문 값과 맞지 않음"
+ },
+ "main:i391": {
+  "uid": "main:i391",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2205.00823",
+    "text": "| CenterCLIP (k-medoids++, B_{6}-{15},49 ) | 16.8 | 71.3 | 43.9 |"
+   },
+   {
+    "paper": "2205.00823",
+    "text": "| CenterCLIP (k-medoids++, B_{6}-{15},160 , ViT-B/16) | 23.0 | 419 | 46.2 |"
+   }
+  ],
+  "reason": "43.9는 B_6-15,49 설정의 값이며 ViT-B/16 설정이 46.2로 더 높아 설정과 최고값 주장이 원문과 다름"
+ },
+ "main:i359": {
+  "uid": "main:i359",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2211.11427",
+    "text": "| EMCL-Net (Ours)†† | CLIP (ViT-B/32) | 51.6 | 78.1 | 85.3 | 1.0 | 50.6 | 78.7 | 98.1 | 1.0 |"
+   },
+   {
+    "paper": "2205.00823",
+    "text": "| CenterCLIP (k-medoids++, B_{6}-{15},160 , ViT-B/16) | 23.0 | 419 | 46.2 |"
+   }
+  ],
+  "reason": "EMCL-Net은 inverted softmax 사용 시 ActivityNet text-to-video R@1 50.6으로 CenterCLIP 최고값 46.2보다 높음(기본 설정 41.2는 낮음)"
+ },
+ "main:i370": {
+  "uid": "main:i370",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "논문에 대한 사실이 아니라 비교 방법에 대한 일반적 주의 문장임"
+ },
+ "main:i375": {
+  "uid": "main:i375",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2109.04290",
+    "text": "| Activitynet | 51.0 | 77.7 | 49.9 | 77.4 |"
+   },
+   {
+    "paper": "2205.00823",
+    "text": "| CenterCLIP (k-medoids++, B_{6}-{15},160 , ViT-B/16) | 23.0 | 419 | 46.2 |"
+   }
+  ],
+  "reason": "CAMoE+DSL의 ActivityNet text-to-video R@1은 51.0으로 CenterCLIP 최고값 46.2보다 높음"
+ },
+ "main:i407": {
+  "uid": "main:i407",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2109.04290",
+    "text": "| Activitynet | 51.0 | 77.7 | 49.9 | 77.4 |"
+   }
+  ],
+  "reason": "CAMoE+DSL의 ActivityNet text-to-video R@1은 51.0이며 49.1은 MSR-VTT의 video-to-text 값이라 첫 수치가 맞지 않음"
+ },
+ "main:i380": {
+  "uid": "main:i380",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2211.11427",
+    "text": "| EMCL-Net (Ours) | CLIP (ViT-B/32) | 46.8 | 73.1 | 83.1 | 2.0 | 41.2 | 72.7 | 98.1 | 2.0 |"
+   },
+   {
+    "paper": "2205.00823",
+    "text": "| CenterCLIP (k-medoids++, B_{6}-{15},49 ) | 16.8 | 71.3 | 43.9 |"
+   }
+  ],
+  "reason": "EMCL-Net의 ActivityNet R@1 41.2는 맞지만 CenterCLIP의 43.9(ViT-B/32)보다 낮아 더 높다는 주장이 틀림"
+ },
+ "main:i372": {
+  "uid": "main:i372",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2204.03382",
+    "text": "Ours+B/16 46.4 79.2 90.0 2.0 4.6"
+   },
+   {
+    "paper": "2204.03382",
+    "text": "Ours+B/16+DSL 57.3 84.8 93.1 1.0 4.0"
+   },
+   {
+    "paper": "2205.00823",
+    "text": "| CenterCLIP (k-medoids++, B_{6}-{15},160 , ViT-B/16) | 23.0 | 419 | 46.2 |"
+   }
+  ],
+  "reason": "HCMI는 ActivityNet text-to-video R@1 46.4(DSL 사용 시 57.3)로 CenterCLIP 최고값 46.2보다 높음"
+ },
+ "main:i384": {
+  "uid": "main:i384",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "| VindLU-L | 25M | 4 | 178 | 48.8 | 72.4 | 82.2 | 67.8 | 59.8 | 86.6 | 91.5 | 79.3 | 55.9 | 82.3 |"
+   },
+   {
+    "paper": "2205.00823",
+    "text": "| CenterCLIP (k-medoids++, B_{6}-{15},160 , ViT-B/16) | 23.0 | 419 | 46.2 |"
+   }
+  ],
+  "reason": "VindLU-L의 ActivityNet-Captions R1은 55.9로 CenterCLIP 최고값 46.2보다 높음"
+ },
+ "main:i397": {
+  "uid": "main:i397",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2207.07285",
+    "text": "| X-CLIP (ViT-B/16) | 47.8 | 79.3 | 12.6 | 47.8 | 76.8 | 10.5 |"
+   },
+   {
+    "paper": "2207.07285",
+    "text": "| X-CLIP (ViT-B/32) | 45.2 | 74.0 | 14.6 | 43.1 | 72.2 | 10.9 |"
+   },
+   {
+    "paper": "2205.00823",
+    "text": "| CenterCLIP (k-medoids++, B_{6}-{15},160 , ViT-B/16) | 23.0 | 419 | 46.2 |"
+   }
+  ],
+  "reason": "X-CLIP의 ActivityNet text-to-video R@1은 ViT-B/16에서 47.8, ViT-B/32에서 45.2로 같은 백본의 CenterCLIP(46.2, 43.9)보다 높음"
+ },
+ "main:i378": {
+  "uid": "main:i378",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2205.00823",
+    "text": "evaluate the model with video-paragraph retrieval on the val1 split"
+   }
+  ],
+  "reason": "CenterCLIP이 ActivityNet을 val1 분할로 평가한다는 말이 원문과 맞음"
+ },
+ "main:i376": {
+  "uid": "main:i376",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "| DiffusionRet (Ours) | 45.8 | 75.6 | 86.3 | 207.7 | 2.0 | 6.5 |"
+   },
+   {
+    "paper": "2303.09867",
+    "text": "| + QB-Norm [7] | 48.1 | 75.6 | 85.7 | 209.4 | 2.0 | 6.8 |"
+   },
+   {
+    "paper": "2205.00823",
+    "text": "| CenterCLIP (k-medoids++, B_{6}-{15},49 ) | 16.8 | 71.3 | 43.9 |"
+   }
+  ],
+  "reason": "DiffusionRet의 ActivityNet Captions R@1은 45.8(QB-Norm 사용 시 48.1)로 같은 ViT-B/32의 CenterCLIP 43.9보다 높음"
+ },
+ "main:i361": {
+  "uid": "main:i361",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "| DiffusionRet (Ours) | 45.8 | 75.6 | 86.3 | 207.7 | 2.0 | 6.5 |"
+   },
+   {
+    "paper": "2303.09867",
+    "text": "| + QB-Norm [7] | 48.1 | 75.6 | 85.7 | 209.4 | 2.0 | 6.8 |"
+   },
+   {
+    "paper": "2205.00823",
+    "text": "| CenterCLIP (k-medoids++, B_{6}-{15},49 ) | 16.8 | 71.3 | 43.9 |"
+   }
+  ],
+  "reason": "DiffusionRet의 ActivityNet Captions R@1 45.8과 QB-Norm 48.1이 원문 표 값과 맞고 CenterCLIP ViT-B/32의 43.9보다 높음"
+ },
+ "main:i382": {
+  "uid": "main:i382",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "| VindLU | 5M | 4 | 15 | 43.8 | 70.3 | 79.5 | 64.5 | 54.6 | 81.3 | 89.0 | 75.0 | 51.1 | 79.2 |"
+   },
+   {
+    "paper": "2212.05051",
+    "text": "| VindLU-L | 25M | 4 | 178 | 48.8 | 72.4 | 82.2 | 67.8 | 59.8 | 86.6 | 91.5 | 79.3 | 55.9 | 82.3 |"
+   }
+  ],
+  "reason": "VindLU의 ActivityNet-Captions R1은 51.1, VindLU-L은 55.9로 4.0과 82.0은 원문 값과 맞지 않음"
+ },
+ "main:i408": {
+  "uid": "main:i408",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2207.07285",
+    "text": "| X-CLIP (ViT-B/16) | 47.8 | 79.3 | 12.6 | 47.8 | 76.8 | 10.5 |"
+   },
+   {
+    "paper": "2207.07285",
+    "text": "| X-CLIP (ViT-B/32) | 45.2 | 74.0 | 14.6 | 43.1 | 72.2 | 10.9 |"
+   }
+  ],
+  "reason": "X-CLIP의 ActivityNet text-to-video R@1은 47.8(ViT-B/16) 또는 45.2(ViT-B/32)이며 57.7은 원문에 없음"
+ },
+ "main:i369": {
+  "uid": "main:i369",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "we find that the cosine schedule performs well, so we adopt the cosine schedule by default"
+   },
+   {
+    "paper": "2303.09867",
+    "text": "we set the scale of \\beta to 1.0 in practice"
+   }
+  ],
+  "reason": "beta에 cosine 스케줄과 scale 1.0을 쓴다는 원문과 맞음"
+ },
+ "main:i395": {
+  "uid": "main:i395",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "To speed up the sampling process, we use DDIM by default in practice."
+   }
+  ],
+  "reason": "샘플링 속도를 위해 DDIM을 기본으로 쓴다는 원문과 맞음"
+ },
+ "main:i414": {
+  "uid": "main:i414",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "we optimize the proposed method from both generation and discrimination perspectives"
+   },
+   {
+    "paper": "2303.09867",
+    "text": "The hybrid training method we proposed achieves the best results"
+   }
+  ],
+  "reason": "생성과 판별 두 관점에서 최적화하는 hybrid 학습이라는 원문과 맞음"
+ },
+ "main:i412": {
+  "uid": "main:i412",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "we model the retrieval task as a process of gradually generating joint distribution from noise"
+   },
+   {
+    "paper": "2303.09867",
+    "text": "from Gaussian noise \\mathcal{N}(0,{\\textrm{I}})"
+   }
+  ],
+  "reason": "Gaussian noise에서 결합 분포를 점진적으로 생성한다는 원문과 맞음"
+ },
+ "main:i362": {
+  "uid": "main:i362",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "the number of steps of 50 achieves optimal performance in the retrieval task, outperforming the standard value of 1000 of the image generation task"
+   }
+  ],
+  "reason": "확산 단계 50이 최적이고 이미지 생성의 표준값 1000보다 작다는 원문과 맞음"
+ },
+ "main:i392": {
+  "uid": "main:i392",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "we creatively tackle this task from a generative viewpoint and model the correlation between the text and the video as their joint probability"
+   }
+  ],
+  "reason": "조건부 확률 대신 결합 확률로 텍스트와 비디오의 상관을 모델링한다는 원문과 맞음"
+ },
+ "main:i400": {
+  "uid": "main:i400",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "During training, the generator is optimized by common generation loss, i.e., Kullback-Leibler divergence [37]."
+   },
+   {
+    "paper": "2303.09867",
+    "text": "the feature extractor is trained with the contrastive loss, i.e., InfoNCE loss [57]"
+   }
+  ],
+  "reason": "생성기는 KL 손실, 특징 추출기는 대조 손실로 학습한다는 원문과 맞음"
+ },
+ "main:i363": {
+  "uid": "main:i363",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "we propose the query-candidate attention denoising network"
+   },
+   {
+    "paper": "2303.09867",
+    "text": "we add the distribution x_{k} to the attention weight"
+   },
+   {
+    "paper": "2303.09867",
+    "text": "The denoising decoder is a multi-layer perceptron (MLP)"
+   }
+  ],
+  "reason": "query-candidate attention 디노이징 네트워크, 어텐션 가중치에 x_k 더하기, MLP 디코더의 x̂_0 예측이 원문과 맞음"
+ },
+ "main:i364": {
+  "uid": "main:i364",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2211.11427",
+    "text": "find a compact set of bases for the latent space, where the features could be concisely represented as the linear combinations of these bases"
+   },
+   {
+    "paper": "2211.11427",
+    "text": "reduces the rank of the latent space"
+   },
+   {
+    "paper": "2211.11427",
+    "text": "We notice that the EMCL module eliminates the redundant dimensions"
+   }
+  ],
+  "reason": "기저의 선형 결합으로 분해해 잠재 공간의 rank를 줄이고 중복 차원을 제거한다는 원문과 맞음"
+ },
+ "main:i368": {
+  "uid": "main:i368",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2211.11427",
+    "text": "we use the EM algorithm [16] to find the bases of the K optimal subspaces, which is called “Maximum Probability Projection”"
+   },
+   {
+    "paper": "2211.11427",
+    "text": "The above feature reconstruction method generates the low-rank and compact features stripped of redundancy."
+   },
+   {
+    "paper": "2211.11427",
+    "text": "the compact features we re-represent are used in contrastive learning to bridge the gap"
+   }
+  ],
+  "reason": "Maximum Probability Projection, Feature Reconstruction, Contrastive Learning 세 부분의 설명이 원문과 맞음"
+ },
+ "round2:i167": {
+  "uid": "round2:i167",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "위키 자료에 정보가 없다는 자료에 대한 말임"
+ },
+ "round2:i204": {
+  "uid": "round2:i204",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "자료에 JSFusion이 어떻게 언급되는지에 대한 말임"
+ },
+ "round2:i163": {
+  "uid": "round2:i163",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "위키 자료에 정보가 없다는 자료에 대한 말임"
+ },
+ "round2:i177": {
+  "uid": "round2:i177",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "위키 자료에 정보가 없다는 자료에 대한 말임"
+ },
+ "round2:i203": {
+  "uid": "round2:i203",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2211.11427",
+    "text": "We utilize the CLIP (ViT-B/32) [53] equipped with Temporal Transformer [42] as pre-trained Bi-Encoder (Base Model)."
+   }
+  ],
+  "reason": "EMCL 원문이 CLIP(ViT-B/32)와 Temporal Transformer를 사전학습 Bi-Encoder로 쓴다고 밝힘"
+ },
+ "round2:i190": {
+  "uid": "round2:i190",
+  "verdict": "unsure",
+  "quotes": [
+   {
+    "paper": "2201.04850",
+    "text": "We also initialize our model from CLIP weights to pre-train a model following the setting of CLIP4Clip [26]."
+   }
+  ],
+  "reason": "CLIP-init은 방법 이름이 아니라 설정이고 MCQ의 CLIP 초기화 변형을 가리키는 것으로 보이나 어느 방법인지 정할 수 없음"
+ },
+ "round2:i187": {
+  "uid": "round2:i187",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2103.10699",
+    "text": "CLIP and models trained on IG65M outperform all other models trained on Kinetics in the supervised manner."
+   }
+  ],
+  "reason": "Motion Experts는 MDMMT 논문의 절 이름이고 항목의 근거는 CLIP을 다른 모델과 비교한 것일 뿐 바탕으로 삼았다는 주장이 아님"
+ },
+ "round2:i193": {
+  "uid": "round2:i193",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "For fair comparisons, we de-emphasize the CLIP-based methods since they use a lot more pretraining data than all the other approaches."
+   }
+  ],
+  "reason": "VindLU는 CLIP 기반 방법과 구분해 비교할 뿐 CLIP을 바탕으로 삼지 않음"
+ },
+ "round2:i156": {
+  "uid": "round2:i156",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2106.11097",
+    "text": "Based on the spatial semantics captured by CLIP [30], we present CLIP2Video network"
+   },
+   {
+    "paper": "2106.11097",
+    "text": "We initialize the basic text transformer and spatial transformer (ViT) with CLIP (ViT-B/32)."
+   }
+  ],
+  "reason": "CLIP2Video는 CLIP으로 초기화하고 CLIP을 바탕으로 한다고 밝힘"
+ },
+ "round2:i195": {
+  "uid": "round2:i195",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2204.03382",
+    "text": "The basic visual and text encoders adopt the pre-trained weights in CLIP [30]"
+   }
+  ],
+  "reason": "HCMI 원문이 CLIP의 사전학습 가중치를 채택한다고 밝힘"
+ },
+ "round2:i169": {
+  "uid": "round2:i169",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2205.00823",
+    "text": "is based on the knowledge of large-scale image-text pairs pre-trained model – CLIP"
+   },
+   {
+    "paper": "2205.00823",
+    "text": "During training, our model is initialized from the pre-trained weight of CLIP."
+   }
+  ],
+  "reason": "CenterCLIP은 CLIP 가중치로 초기화되고 CLIP을 바탕으로 한다고 밝힘"
+ },
+ "round2:i176": {
+  "uid": "round2:i176",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2201.04850",
+    "text": "We also initialize our model from CLIP weights to pre-train a model following the setting of CLIP4Clip [26]."
+   },
+   {
+    "paper": "2201.04850",
+    "text": "we use the pre-trained CLIP (ViT-B/32) as the backbone of VideoFormer and TextFormer"
+   }
+  ],
+  "reason": "MCQ의 CLIP 초기화 모델이 CLIP을 backbone으로 쓴다고 밝힘(사전학습 데이터 세부는 이 절에 명시되지 않음)"
+ },
+ "round2:i184": {
+  "uid": "round2:i184",
+  "verdict": null,
+  "quotes": [],
+  "reason": "CLIP 자체는 CLIP을 바탕으로 삼은 방법이 아님",
+  "rejected": "wrong without quote or not_found"
+ },
+ "round2:i160": {
+  "uid": "round2:i160",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2112.01832",
+    "text": "| clip | 512 | CLIP (ViT-B/32) pre-trained on web images and corpus by contrastive learning [48]. |"
+   }
+  ],
+  "reason": "LAFF는 CLIP(ViT-B/32) 특징을 여러 특징 중 하나로 채택함"
+ },
+ "round2:i199": {
+  "uid": "round2:i199",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2302.09473",
+    "text": "with the public CLIP (Radford et al., 2021) checkpoints."
+   }
+  ],
+  "reason": "S3MA 원문이 12층 ViT를 공개 CLIP 체크포인트로 초기화한다고 밝힘"
+ },
+ "round2:i180": {
+  "uid": "round2:i180",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2203.07111",
+    "text": "We utilize the standard Bi-Encoder from CLIP [35] as pre-trained feature extractor."
+   }
+  ],
+  "reason": "DRL 원문이 CLIP의 Bi-Encoder를 사전학습 특징 추출기로 쓴다고 밝힘"
+ },
+ "round2:i162": {
+  "uid": "round2:i162",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "for text representation, we adopt the text encoder of CLIP (ViT-B/32) [60]"
+   },
+   {
+    "paper": "2303.09867",
+    "text": "we utilize the CLIP (ViT-B/32) [60] as the pre-trained model."
+   }
+  ],
+  "reason": "DiffusionRet은 CLIP(ViT-B/32) 텍스트 인코더와 ViT 프레임 인코더를 씀"
+ },
+ "round2:i192": {
+  "uid": "round2:i192",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2207.07285",
+    "text": "the text encoder and frame encoder of X-CLIP are initialized by the public CLIP checkpoints."
+   }
+  ],
+  "reason": "X-CLIP의 텍스트/프레임 인코더가 공개 CLIP 체크포인트로 초기화됨"
+ },
+ "round2:i166": {
+  "uid": "round2:i166",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2309.11082",
+    "text": "We initialize the text and video encoder with pre-trained weights from CLIP (Radford et al., 2021)"
+   },
+   {
+    "paper": "2309.11082",
+    "text": "| Ourswti | 49.9 | 75.8 | 85.5 | 2.0 | 12.5 | 211.2 |"
+   }
+  ],
+  "reason": "DMAE는 CLIP 가중치로 초기화하고 WTI 변형을 ViT-B/32, B/16으로 보고함"
+ },
+ "round2:i179": {
+  "uid": "round2:i179",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2207.07285",
+    "text": "the text encoder and frame encoder of X-CLIP are initialized by the public CLIP checkpoints."
+   }
+  ],
+  "reason": "X-CLIP의 프레임 인코더가 CLIP 체크포인트로 초기화됨"
+ },
+ "round2:i178": {
+  "uid": "round2:i178",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2301.00184",
+    "text": "We find that the recent study ZeroCap [34] provides a good practice to use frozen CLIP [30] and GPT-2 [31] for zero-shot image captioning."
+   },
+   {
+    "paper": "2301.00184",
+    "text": "All experiments use the visual encoder in CLIP [30] as the video encoder"
+   }
+  ],
+  "reason": "Cap4Video는 frozen CLIP으로 캡션을 만들고 CLIP 인코더를 씀"
+ },
+ "round2:i181": {
+  "uid": "round2:i181",
+  "verdict": "wrong",
+  "quotes": [],
+  "not_found": [
+   "2209.06430"
+  ],
+  "reason": "CLIP-ViP 원문에 MSVD 결과가 없음"
+ },
+ "round2:i207": {
+  "uid": "round2:i207",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "| DiffusionRet (Ours) | 24.4 | 43.1 | 54.3 | 121.8 | 8.0 | 40.7 | 46.6 | 75.9 | 84.1 | 206.6 |"
+   },
+   {
+    "paper": "2106.11097",
+    "text": "| ours | 47.0 | 76.8 | 85.9 | 2.0 | 9.6 |"
+   }
+  ],
+  "reason": "DiffusionRet의 MSVD R@1 46.6은 CLIP2Video의 47.0보다 낮음"
+ },
+ "round2:i200": {
+  "uid": "round2:i200",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2204.03382",
+    "text": "Ours+L/14 52.7 80.4 88.3 1.0 8.4"
+   },
+   {
+    "paper": "2106.11097",
+    "text": "| ours | 47.0 | 76.8 | 85.9 | 2.0 | 9.6 |"
+   }
+  ],
+  "reason": "HCMI의 MSVD text-to-video R@1(49.7 이상)이 CLIP2Video의 47.0보다 높음"
+ },
+ "round2:i197": {
+  "uid": "round2:i197",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2301.00184",
+    "text": "| Cap4Video | 51.8 | 80.8 | 88.3 | 1 | 8.3 |"
+   },
+   {
+    "paper": "2106.11097",
+    "text": "| ours | 47.0 | 76.8 | 85.9 | 2.0 | 9.6 |"
+   }
+  ],
+  "reason": "Cap4Video의 MSVD R@1 51.8이 CLIP2Video의 47.0보다 높음"
+ },
+ "round2:i161": {
+  "uid": "round2:i161",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2203.15086",
+    "text": "| X-Pool (ours) | 47.2 | 77.4 | 86.0 | 2.0 | 9.3 |"
+   },
+   {
+    "paper": "2106.11097",
+    "text": "| ours | 47.0 | 76.8 | 85.9 | 2.0 | 9.6 |"
+   }
+  ],
+  "reason": "X-Pool의 MSVD R@1 47.2가 CLIP2Video의 47.0보다 높음"
+ },
+ "round2:i198": {
+  "uid": "round2:i198",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "논문 사실이 아니라 결과 비교에 대한 주의 문장임"
+ },
+ "round2:i174": {
+  "uid": "round2:i174",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2103.05457",
+    "text": "Results on human annotated Rudder dataset."
+   }
+  ],
+  "reason": "Rudder 원문은 Rudder 데이터셋에서만 PO를 평가하고 LSMDC는 어디에도 나오지 않음"
+ },
+ "round2:i182": {
+  "uid": "round2:i182",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2103.10699",
+    "text": "| OursMDMMT(McALVYMTS) L9H8 CLIP+irCSN152+audio | 18.8±0.7 | 38.5±0.4 |"
+   },
+   {
+    "paper": "2103.10699",
+    "text": "| CE [19] | 11.2±0.4 | 26.9±1.1 |"
+   }
+  ],
+  "reason": "MDMMT의 LSMDC R@1은 18.8이고 26.9는 CE의 R@5 값임"
+ },
+ "round2:i183": {
+  "uid": "round2:i183",
+  "verdict": "wrong",
+  "quotes": [
+   {
+    "paper": "2203.15086",
+    "text": "| X-Pool (ours) | 25.2 | 43.7 | 53.5 | 8.0 | 53.2 |"
+   },
+   {
+    "paper": "2204.03382",
+    "text": "57.3% on MSR-VTT, MSVD, LSMDC, DiDemo, and ActivityNet, respectively."
+   }
+  ],
+  "reason": "X-Pool의 LSMDC R@1 25.2는 맞지만 HCMI가 LSMDC에서 29.7을 보고해 최고가 아님"
+ },
+ "round2:i205": {
+  "uid": "round2:i205",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2303.09867",
+    "text": "| DiffusionRet (Ours) | 24.4 | 43.1 | 54.3 | 121.8 | 8.0 | 40.7 |"
+   }
+  ],
+  "reason": "DiffusionRet의 LSMDC text-to-video R@1이 24.4로 표에 있음"
+ },
+ "round2:i173": {
+  "uid": "round2:i173",
+  "verdict": "meta",
+  "quotes": [],
+  "reason": "논문 사실이 아니라 비교 조건에 대한 주의 문장임"
+ },
+ "round2:i201": {
+  "uid": "round2:i201",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2301.00184",
+    "text": "| Cap4Video | | 51.4 | 75.7 | 83.9 | 1.0 | 12.4 |"
+   },
+   {
+    "paper": "2301.00184",
+    "text": "| CLIP4Clip [24] | arXiv’21 | 44.5 | 71.4 | 81.6 | 2.0 | 15.3 |"
+   }
+  ],
+  "reason": "Cap4Video 표 2(MSR-VTT 1K)에 Cap4Video 51.4와 CLIP4Clip 44.5가 있음(백본은 각각 ViT-B/16, B/32)"
+ },
+ "round2:i202": {
+  "uid": "round2:i202",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2301.00184",
+    "text": "| Cap4Video | | 51.4 | 75.7 | 83.9 | 1.0 | 12.4 |"
+   },
+   {
+    "paper": "2301.00184",
+    "text": "| CLIP4Clip [24] | arXiv’21 | 44.5 | 71.4 | 81.6 | 2.0 | 15.3 |"
+   }
+  ],
+  "reason": "표의 51.4와 44.5 사이 차이 6.9가 맞음(같은 ViT-B/32 기준으로는 원문이 4.8이라고 함)"
+ },
+ "round2:i168": {
+  "uid": "round2:i168",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2106.11097",
+    "text": "we propose temporal alignment block to aggregate token embeddings of different modalities with shared centers"
+   }
+  ],
+  "reason": "TAB가 공유 중심으로 서로 다른 모달리티의 토큰 임베딩을 모은다고 원문에 있음"
+ },
+ "round2:i191": {
+  "uid": "round2:i191",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2106.11097",
+    "text": "To further emphasize the weight of motion-related frame tokens toward action-described centers, we re-sample frame embedding sparsely with double frame rate"
+   }
+  ],
+  "reason": "움직임 관련 프레임을 강조하려 두 배 프레임 속도로 재샘플링한다고 원문에 있음"
+ },
+ "round2:i159": {
+  "uid": "round2:i159",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2106.11097",
+    "text": "For Temporal Difference Block, we add the difference of image frames to the sequence to simulate the motion change."
+   }
+  ],
+  "reason": "TDB가 인접 프레임 차이로 움직임 변화를 모사한다고 원문에 있음"
+ },
+ "round2:i196": {
+  "uid": "round2:i196",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2106.11097",
+    "text": "a Temporal Alignment Block to re-align the tokens of video clips and phrases"
+   }
+  ],
+  "reason": "TAB가 비디오 클립과 구절의 토큰을 다시 정렬한다고 원문에 있음"
+ },
+ "round2:i165": {
+  "uid": "round2:i165",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2106.11097",
+    "text": "we calculate the confidence between modal features and shared centers by using dot-product, which is employed to assign weight for each cluster"
+   }
+  ],
+  "reason": "모달 특징과 공유 중심의 confidence를 내적으로 구해 가중치를 준다고 원문에 있음"
+ },
+ "round2:i164": {
+  "uid": "round2:i164",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2106.11097",
+    "text": "\\zeta is the sigmoid function, \\delta is 1-layer transformer"
+   },
+   {
+    "paper": "2106.11097",
+    "text": "we propose to perform difference-level attention \\delta with sigmoid transformation"
+   }
+  ],
+  "reason": "연속 프레임 임베딩의 차이에 1층 transformer와 sigmoid를 적용한다고 원문에 있음"
+ },
+ "round2:i172": {
+  "uid": "round2:i172",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2106.11097",
+    "text": "the length of layer in video transformer are 12 and 4 for L_{s} and L_{t}"
+   }
+  ],
+  "reason": "temporal transformer 층 수 L_t가 4라고 원문에 있음"
+ },
+ "round2:i188": {
+  "uid": "round2:i188",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2106.11097",
+    "text": "our model involves a Temporal Difference Block to capture motions at fine temporal video frames"
+   }
+  ],
+  "reason": "TDB가 세밀한 시간 프레임에서 움직임을 잡는다고 원문에 있음"
+ },
+ "round2:i175": {
+  "uid": "round2:i175",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2301.00184",
+    "text": "(ii) Intermediate Feature Interaction: Cross-modal interaction between the video and captions can be leveraged to improve the video"
+   },
+   {
+    "paper": "2301.00184",
+    "text": "Sum. To obtain an enhanced frame embedding, an intuitive approach is to compute the sum of the global caption embedding"
+   },
+   {
+    "paper": "2301.00184",
+    "text": "Cross Transformer. We also investigate the use of self-attention [35] for interactions."
+   }
+  ],
+  "reason": "Cap4Video는 캡션과 비디오의 특징 상호작용으로 비디오 표현을 강화하며 Sum, MLP, Cross Transformer 등의 방식을 다룸"
+ },
+ "round2:i186": {
+  "uid": "round2:i186",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2301.00184",
+    "text": "The total loss \\mathcal{L} is the sum of Query-Video loss \\mathcal{L}_{QV} and Query-Caption loss \\mathcal{L}_{QC} :"
+   }
+  ],
+  "reason": "전체 손실은 Query-Video 손실과 Query-Caption 손실의 합이라고 원문에 있음"
+ },
+ "round2:i157": {
+  "uid": "round2:i157",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2301.00184",
+    "text": "To avoid negative effects on training, we use a filtering mechanism that evaluates the semantic similarity between each caption and the ground-truth query of the video using a pre-trained text encoder."
+   },
+   {
+    "paper": "2301.00184",
+    "text": "The caption with the highest similarity is then chosen for data augmentation."
+   }
+  ],
+  "reason": "데이터 증강용 캡션을 정답 질의와의 유사도가 가장 높은 것으로 고르는 필터링이 원문에 있음"
+ },
+ "round2:i171": {
+  "uid": "round2:i171",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2301.00184",
+    "text": "Manual Crawling of Video Titles. We extract the video website title by crawling the original links (such as YouTube ID) of each video and utilize it as the caption. However, we skip this step for videos with expired links."
+   }
+  ],
+  "reason": "원본 링크로 크롤링한 비디오 제목을 캡션으로 쓰고 만료된 링크는 건너뛴다고 원문에 있음"
+ },
+ "round2:i185": {
+  "uid": "round2:i185",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2301.00184",
+    "text": "iii) Output score: The Query-Caption matching branch can complement the original Query-Video matching branch for text-video retrieval."
+   }
+  ],
+  "reason": "Query-Caption 매칭 점수가 Query-Video 매칭을 보완한다고 원문에 있음"
+ },
+ "round2:i154": {
+  "uid": "round2:i154",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2301.00184",
+    "text": "We first generate captions using a zero-shot video captioner that combines CLIP [30] with GPT-2 [31], leveraging knowledge from both frozen web-scale models."
+   },
+   {
+    "paper": "2301.00184",
+    "text": "we aim to generate captions directly from downstream videos without any additional training, a process known as zero-shot video captioning."
+   }
+  ],
+  "reason": "고정된 CLIP과 GPT-2를 쓰는 zero-shot 캡셔너로 추가 학습 없이 캡션을 생성한다고 원문에 있음"
+ },
+ "round2:i158": {
+  "uid": "round2:i158",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "Takeaway #3: For the remaining experiments, we use VTC, VTM, MLM as our pretraining objectives."
+   },
+   {
+    "paper": "2212.05051",
+    "text": "Our final pretraining objective is the sum of VTC, VTM and MLM losses."
+   }
+  ],
+  "reason": "최종 사전학습 목적이 VTC, VTM, MLM의 합이라고 원문에 있음"
+ },
+ "round2:i189": {
+  "uid": "round2:i189",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "V2T-MF injects relevant video cues into the textual features using Cross-Attention."
+   },
+   {
+    "paper": "2212.05051",
+    "text": "The multimodal fusion encoder is our previously described V2T-MF module built using the last 3 layers of the same {BERT}_{base} model."
+   }
+  ],
+  "reason": "VindLU는 텍스트 인코더 마지막 층에 cross-attention을 넣은 V2T-MF를 융합 모듈로 씀"
+ },
+ "round2:i170": {
+  "uid": "round2:i170",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "Takeaway #4: We adopt a single-stage pretraining on joint image and video datasets while using 4-frame inputs."
+   }
+  ],
+  "reason": "이미지와 비디오를 함께 쓰는 단일 단계 사전학습과 4프레임 입력을 채택한다고 원문에 있음"
+ },
+ "round2:i153": {
+  "uid": "round2:i153",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "C17M (17M): C5M, COCO [11], Visual Genome [30], SBU Captions [54], and CC12M [9]."
+   },
+   {
+    "paper": "2212.05051",
+    "text": "C25M (25M): C17M, and WebVid-10M [2] (excluding 2M videos from WebVid-2M as WebVid-10M is a superset of WebVid-2M)."
+   }
+  ],
+  "reason": "5M에서 COCO, VG, SBU, CC12M을 더해 17M, WebVid-10M을 더해 25M으로 키운다고 원문에 있음"
+ },
+ "round2:i206": {
+  "uid": "round2:i206",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "Our recipe, dubbed VindLU (VIdeo aND Language Understanding), starts from a standard Vision Transformer (ViT) [14]"
+   }
+  ],
+  "reason": "VindLU 레시피는 표준 ViT에서 출발한다고 원문에 있음"
+ },
+ "round2:i208": {
+  "uid": "round2:i208",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "Table 2: We study the performance of Isotropic (ViT) vs. Pyramid (VideoSwin) vision encoders."
+   },
+   {
+    "paper": "2212.05051",
+    "text": "we also experiment with scaling the video encoder ( {ViT}_{base}\\to{ViT}_{large} )"
+   }
+  ],
+  "reason": "등방형 ViT를 쓰고 ViT-base에서 ViT-large로 키우는 실험과 VindLU-L이 원문에 있음"
+ },
+ "round2:i194": {
+  "uid": "round2:i194",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "Temporal Attention (TA). We insert a TA before spatial attention in each layer as in TimeSformer [5]."
+   },
+   {
+    "paper": "2212.05051",
+    "text": "Takeaway #1: For all subsequent experiments, we adopt Temporal Attention (TA) as our temporal modeling mechanism"
+   }
+  ],
+  "reason": "각 층의 spatial attention 앞에 temporal attention을 넣어 시간 모델링에 쓴다고 원문에 있음"
+ },
+ "round2:i155": {
+  "uid": "round2:i155",
+  "verdict": "correct",
+  "quotes": [
+   {
+    "paper": "2212.05051",
+    "text": "The entire framework is trained end-to-end using VTM and VTC losses."
+   }
+  ],
+  "reason": "융합 단계에서 전체 구조를 VTM과 VTC 손실로 end-to-end 학습한다고 원문에 있고 이후 MLM이 추가되지만 주장과 어긋나지 않음"
  }
 }

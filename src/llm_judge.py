@@ -49,12 +49,17 @@ def scope() -> list:
     return picked
 
 
-def prepare() -> None:
+def prepare(new: bool = False) -> None:
+    """new: 이미 판정이 있는 항목(verdicts.json)은 빼고 새 항목만 배치로 만듭니다. 기존 배치와 출력은 건드리지 않고
+    배치 번호를 이어서 붙입니다(위키만 쓰는 조건의 새 항목용)."""
     types = {}
     for s in SETS:
         types.update({(s, q["id"]): q["type"] for q in h.read_jsonl(h.OUT / s / "questions.jsonl")})
     by_question = defaultdict(list)
+    have = set(json.loads((OUT / "verdicts.json").read_text(encoding="utf-8"))) if new else set()
     for s, i, _ in scope():
+        if uid(s, i["id"]) in have:
+            continue
         # 판정자에게 주는 것: 질문, 유형, 항목, 사람에게 보인 것과 같은 대목(출발점). 조건과 판정은 주지 않습니다.
         by_question[(s, i["question_id"])].append({
             "uid": uid(s, i["id"]), "question": i["question"], "type": types[(s, i["question_id"])],
@@ -72,12 +77,13 @@ def prepare() -> None:
         batches.append(current)
     (OUT / "batches").mkdir(parents=True, exist_ok=True)
     (OUT / "out").mkdir(exist_ok=True)
-    for n, batch in enumerate(batches, 1):
+    first = 1 + max((int(f.stem[1:]) for f in (OUT / "batches").glob("b*.jsonl")), default=0) if new else 1
+    for n, batch in enumerate(batches, first):
         (OUT / "batches" / f"b{n:02d}.jsonl").write_text(
             "".join(json.dumps(x, ensure_ascii=False) + "\n" for x in batch), encoding="utf-8", newline="\n")
     (OUT / "papers.tsv").write_text("".join(f'{p["arxiv_id"]}\t{p["title"]}\n' for p in read_papers()),
                                     encoding="utf-8", newline="\n")
-    print(f"{sum(len(b) for b in batches)} items in {len(batches)} batches:", [len(b) for b in batches])
+    print(f"{sum(len(b) for b in batches)} items in {len(batches)} batches (from b{first:02d}):", [len(b) for b in batches])
 
 
 def squash(text: str) -> str:
@@ -149,6 +155,50 @@ def check() -> dict:
     return verdicts
 
 
+def combined(accepted: dict) -> dict:
+    """위키를 더한 집계를 첫 판정 10문제와 두 번째 판정 9문제(m08 제외)로 합쳐 다시 냅니다(질문이 모자라 구간이 넓어서).
+    질문 번호는 두 묶음이 겹치지 않아 질문 단위 bootstrap을 그대로 쓸 수 있습니다. 유형별(관계, 비교, 설명)도 따로 냅니다.
+    이 합치기는 결과를 본 뒤에 더한 분석입니다(docs/PLAN.md)."""
+    only = ("kb", "rag", "wiki")
+    items, verdict, types, owner = [], {}, {}, {}
+    for s in SETS:
+        h.DIR = h.OUT / s
+        chosen, code = h.chosen_questions(), h.code_judgments()["judged"]
+        types.update({q["id"]: q["type"] for q in h.read_jsonl(h.DIR / "questions.jsonl")})
+        for i in json.loads((h.DIR / "items.json").read_text(encoding="utf-8")):
+            if i["question_id"] not in chosen or not set(only) & set(i["conditions"]):
+                continue
+            key = f"{s}:{i['id']}"
+            v = accepted.get(key, {}).get("verdict") or code.get(i["id"], {}).get("verdict", "not judged")
+            # 질문 번호가 두 묶음에서 겹치면 질문 단위 bootstrap이 두 질문을 하나로 셉니다
+            assert owner.setdefault(i["question_id"], s) == s, f"question {i['question_id']} is in two sets"
+            if v != "meta":
+                items.append({"id": key, "question_id": i["question_id"], "conditions": i["conditions"]})
+                verdict[key] = v
+
+    def summary(subset):
+        pool = [i for i in subset if verdict[i["id"]] == "correct"]
+        out = {}
+        for c in only:
+            mine = [i for i in subset if c in i["conditions"]]
+            right = sum(verdict[i["id"]] == "correct" for i in mine)
+            decided = right + sum(verdict[i["id"]] == "wrong" for i in mine)
+            out[c] = {"items": len(mine), "correct": right, "wrong": decided - right,
+                      "precision": round(right / decided, 3) if decided else None,
+                      "recall": round(right / len(pool), 3) if pool else None}
+        return out
+
+    result = {"questions": len({i["question_id"] for i in items}), "overall": summary(items),
+              "intervals": {f"{a} - {b}": h.interval(items, verdict, a, b)
+                            for a, b in (("kb", "rag"), ("kb", "wiki"), ("wiki", "rag"))}, "by_type": {}}
+    for kind in sorted(set(types.values())):
+        subset = [i for i in items if types[i["question_id"]] == kind]
+        result["by_type"][kind] = {"questions": len({i["question_id"] for i in subset}), "conditions": summary(subset),
+                                   "intervals": {f"{a} - {b}": h.interval(subset, verdict, a, b)
+                                                 for a, b in (("kb", "rag"), ("kb", "wiki"), ("wiki", "rag"))}}
+    return result
+
+
 def report() -> None:
     rows = json.loads((OUT / "verdicts.json").read_text(encoding="utf-8"))
     accepted = {u: r for u, r in rows.items() if r.get("verdict")}
@@ -160,9 +210,18 @@ def report() -> None:
         origin = h.DIR / "origin.json"
         everything = (set(json.loads(origin.read_text(encoding="utf-8"))["questions"]) if origin.exists()
                       else h.chosen_questions())
-        reports = {"all": h.report(mine, OUT / f"report_{s}.json", everything, quiet=True)}
+        # 위키만 쓰는 조건을 더하기 전에 보고한 값은 위키를 뺀 항목 집합으로 그대로 다시 냅니다.
+        old = ("kb", "rag", "kb_before")
+        reports = {"all": h.report(mine, OUT / f"report_{s}.json", everything, quiet=True, only=old)}
         if s == "round2":  # 사람 판정의 집계와 같은 범위(m08 제외)도 냅니다
-            reports["as_human"] = h.report(mine, OUT / f"report_{s}_as_human.json", h.chosen_questions(), quiet=True)
+            reports["as_human"] = h.report(mine, OUT / f"report_{s}_as_human.json", h.chosen_questions(), quiet=True,
+                                           only=old)
+        if (h.DIR / "answers_wiki.jsonl").exists():  # 위키를 더한 집계(재현율의 분모가 달라지므로 따로)
+            reports["with_wiki"] = h.report(mine, OUT / f"report_{s}_with_wiki.json", everything, quiet=True,
+                                            only=old + ("wiki",))
+            if s == "round2":
+                reports["as_human_with_wiki"] = h.report(mine, OUT / f"report_{s}_as_human_with_wiki.json",
+                                                         h.chosen_questions(), quiet=True, only=old + ("wiki",))
         result["sets"][s] = {k: {"conditions": {c: {x: v[x] for x in ("items", "correct", "wrong", "unsure",
                                                                        "precision", "recall") if x in v}
                                                 for c, v in r["conditions"].items()},
@@ -181,6 +240,8 @@ def report() -> None:
             "human_vs_llm": {f"{a} -> {b}": n for (a, b), n in sorted(pairs.items())},
             "human_llm_agreement": round(agree / sum(pairs.values()), 3) if pairs else None,
             "compared": sum(pairs.values())}
+    if all((h.OUT / s / "answers_wiki.jsonl").exists() for s in SETS):
+        result["combined_with_wiki"] = combined(accepted)
     (OUT / "report.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False, indent=1))
 
@@ -188,8 +249,12 @@ def report() -> None:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("step", choices=["prepare", "check", "report"])
+    parser.add_argument("--new", action="store_true", help="prepare: 판정이 없는 새 항목만, 배치 번호를 이어서")
     args = parser.parse_args()
-    {"prepare": prepare, "check": check, "report": report}[args.step]()
+    if args.step == "prepare":
+        prepare(args.new)
+    else:
+        {"check": check, "report": report}[args.step]()
 
 
 if __name__ == "__main__":

@@ -1787,11 +1787,13 @@
   "question": "Which methods build on CLIP?",
   "texts": [
    "CLIP2TV (2111.05610)",
-   "CLIP2TV (2111.05610)"
+   "CLIP2TV (2111.05610)",
+   "CLIP2TV"
   ],
   "conditions": [
    "kb_before",
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2111.05610|",
   "id": "i63",
@@ -1864,12 +1866,14 @@
   "texts": [
    "CenterCLIP (2205.00823)",
    "CenterCLIP",
-   "CenterCLIP (2205.00823)"
+   "CenterCLIP (2205.00823)",
+   "CenterCLIP"
   ],
   "conditions": [
    "kb_before",
    "rag",
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2205.00823|",
   "id": "i65",
@@ -1897,11 +1901,13 @@
   "question": "Which methods build on CLIP?",
   "texts": [
    "Hierarchical Cross-Modal Interaction (2204.03382)",
-   "Hierarchical Cross-Modal Interaction (2204.03382)"
+   "Hierarchical Cross-Modal Interaction (2204.03382)",
+   "HCMI (Hierarchical Cross-Modal Interaction)"
   ],
   "conditions": [
    "kb_before",
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2204.03382|",
   "id": "i66",
@@ -1929,11 +1935,13 @@
   "question": "Which methods build on CLIP?",
   "texts": [
    "X-Pool (2203.15086)",
-   "X-Pool (2203.15086)"
+   "X-Pool (2203.15086)",
+   "X-Pool"
   ],
   "conditions": [
    "kb_before",
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2203.15086|",
   "id": "i67",
@@ -2021,11 +2029,13 @@
   "question": "Which methods build on CLIP?",
   "texts": [
    "Cap4Video (2301.00184)",
-   "Cap4Video (2301.00184)"
+   "Cap4Video (2301.00184)",
+   "Cap4Video (uses frozen CLIP for caption generation)"
   ],
   "conditions": [
    "kb_before",
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2301.00184|",
   "id": "i71",
@@ -2053,11 +2063,13 @@
   "question": "Which methods build on CLIP?",
   "texts": [
    "Expectation-Maximization Contrastive Learning (2211.11427)",
-   "Expectation-Maximization Contrastive Learning (2211.11427)"
+   "Expectation-Maximization Contrastive Learning (2211.11427)",
+   "EMCL (inserted at the end of video-text encoders like ViT and CLIP text encoder)"
   ],
   "conditions": [
    "kb_before",
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2211.11427|",
   "id": "i72",
@@ -2151,11 +2163,13 @@
   "question": "Which methods build on CLIP?",
   "texts": [
    "CLIP-ViP (2209.06430)",
-   "CLIP-ViP (2209.06430)"
+   "CLIP-ViP (2209.06430)",
+   "CLIP-ViP"
   ],
   "conditions": [
    "kb_before",
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2209.06430|",
   "id": "i75",
@@ -2194,10 +2208,12 @@
   "texts": [
    "CLIP4clip-seqTrans",
    "CLIP4clip",
+   "CLIP4Clip",
    "CLIP4Clip"
   ],
   "conditions": [
-   "rag"
+   "rag",
+   "wiki"
   ],
   "key": "2104.08860|",
   "id": "i76",
@@ -2502,12 +2518,14 @@
   "texts": [
    "Spatial-Temporal Auxiliary Network (2301.11116)",
    "STAN",
-   "Spatial-Temporal Auxiliary Network (2301.11116)"
+   "Spatial-Temporal Auxiliary Network (2301.11116)",
+   "STAN (Spatial-Temporal Auxiliary Network)"
   ],
   "conditions": [
    "kb_before",
    "rag",
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2301.11116|",
   "id": "i87",
@@ -2536,12 +2554,14 @@
   "texts": [
    "CAMoE (2109.04290)",
    "CAMoE",
-   "CAMoE (2109.04290)"
+   "CAMoE (2109.04290)",
+   "CAMoE (Corpus Alignment network with single gate Mixture-of-Experts)"
   ],
   "conditions": [
    "kb_before",
    "rag",
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2109.04290|",
   "id": "i88",
@@ -3223,10 +3243,12 @@
   "question_id": "m17",
   "question": "Which method reports the best text-to-video R@1 on LSMDC?",
   "texts": [
-   "This is higher than other methods such as Hierarchical Cross-Modal Interaction (2204.03382) which reports 29.7"
+   "This is higher than other methods such as Hierarchical Cross-Modal Interaction (2204.03382) which reports 29.7",
+   "HCMI achieves the best reported Text-to-Video R@1 of 29.7% on LSMDC."
   ],
   "conditions": [
-   "kb_before"
+   "kb_before",
+   "wiki"
   ],
   "key": "2204.03382|29.7",
   "id": "i111",
@@ -3429,11 +3451,13 @@
   "question": "How does CLIP2Video model temporal relations between frames?",
   "texts": [
    "These difference-enhanced tokens are inserted between adjacent frames before being input into a temporal transformer.",
+   "These difference-enhanced tokens are inserted between adjacent frames before being input into a temporal transformer.",
    "These difference-enhanced tokens are inserted between adjacent frames before being input into a temporal transformer."
   ],
   "conditions": [
    "kb_before",
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "thesedifferenceenhancedtokensareinsertedbetweenadjacentframesbeforebeinginputintoatemporaltransformer",
   "id": "i119",
@@ -3711,11 +3735,13 @@
   "question": "What does Cap4Video use auxiliary captions for?",
   "texts": [
    "Cap4Video uses auxiliary captions as input data augmentation for training",
-   "Cap4Video uses auxiliary captions as input data augmentation for training"
+   "Cap4Video uses auxiliary captions as input data augmentation for training",
+   "Cap4Video uses auxiliary captions as input data augmentation by treating them as positive samples during training."
   ],
   "conditions": [
    "kb_before",
-   "kb"
+   "kb",
+   "wiki"
   ],
   "key": "2301.00184|",
   "id": "i130",
@@ -4286,5 +4312,1257 @@
     "line": "Image-and-Language Pretraining. Recent years have witnessed remarkable progress in image-and-language pretraining [63, 47, 91, 12, 90, 82, 57, 28, 86, 71, 89, 81, 61, 25, 72, 88, 35, 7, 73]. However, most modern methods such as ViLBERT [47], UNITER [12], CoCa [83], LEMON [25], BEiT-3 [73] typically employ complex transformer-based architectures and pretraining objectives. As a result, it is difficult to decipher which components are critical for good performance. A recent empirical study on image-language modeling METER [15] studies a variety of components, including the choice of a vision encoder, multimodal fusion schemes, and pretraining objectives. However, since their analysis is done e"
    }
   ]
+ },
+ {
+  "question_id": "m29",
+  "question": "How does VindLU decide its video-language pretraining recipe?",
+  "texts": [
+   "The corpus is scaled up to 25M pairs by progressively adding datasets like COCO, Visual Genome, SBU Captions, CC12M, and WebVid-10M."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thecorpusisscaledupto25mpairsbyprogressivelyaddingdatasetslikecocovisualgenomesbucaptionscc12mandwebvid10m",
+  "added_by": "wiki",
+  "id": "i153",
+  "text": "The corpus is scaled up to 25M pairs by progressively adding datasets like COCO, Visual Genome, SBU Captions, CC12M, and WebVid-10M.",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Pretraining Data. For the pre-training data, we experiment with (a) adding 12M images from CC12M for a 17M Corpus, and (b) additional 10M videos from WebVid10M for a 25M Corpus. The results in the Table below and in Figure 2 indicate that scaling our corpus from 5M\\rightarrow 17M improves the downstream VidL performance by 2.2%. Furthermore, scaling the corpus from 17M\\rightarrow 25M leads to an additional boost of 1.2%."
+   }
+  ]
+ },
+ {
+  "question_id": "m26",
+  "question": "What does Cap4Video use auxiliary captions for?",
+  "texts": [
+   "These captions are generated using zero-shot video captioning models based on frozen CLIP and GPT-2 without additional training."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thesecaptionsaregeneratedusingzeroshotvideocaptioningmodelsbasedonfrozenclipandgpt2withoutadditionaltraining",
+  "added_by": "wiki",
+  "id": "i154",
+  "text": "These captions are generated using zero-shot video captioning models based on frozen CLIP and GPT-2 without additional training.",
+  "passages": [
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "Zero-shot Image Captioning. In the field of natural language processing, transformer-based GPT models [31, 5] have been successful in generating text from prompts by training on large-scale text corpora. Similarly, CLIP [30], a vision-language alignment model trained on 400 million image-text pairs, has demonstrated impressive zero-shot performance on vision tasks. However, research on transferring web-scale models to zero-shot video captioning remains limited. Recently, ZeroCap [34] proposed a method of using CLIP and the GPT-2 language model to generate textual descriptions of input images, leveraging knowledge from both models in a truly zero-shot manner without re-training or fine-tuning"
+   },
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "Most existing text-video retrieval methods focus on cross-modal matching between the visual content of videos and textual query sentences. However, in real-world scenarios, online videos are often accompanied by relevant text information such as titles, tags, and even subtitles, which can be utilized to match textual queries. This insight has motivated us to propose a novel approach to text-video retrieval, where we directly generate associated captions from videos using zero-shot video captioning with knowledge from web-scale pre-trained models (e.g., CLIP and GPT-2). Given the generated captions, a natural question arises: what benefits do they bring to text-video retrieval? To answer this"
+   }
+  ]
+ },
+ {
+  "question_id": "m29",
+  "question": "How does VindLU decide its video-language pretraining recipe?",
+  "texts": [
+   "The model is trained end-to-end using VTC and VTM losses during pretraining followed by finetuning on downstream tasks."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "themodelistrainedendtoendusingvtcandvtmlossesduringpretrainingfollowedbyfinetuningondownstreamtasks",
+  "added_by": "wiki",
+  "id": "i155",
+  "text": "The model is trained end-to-end using VTC and VTM losses during pretraining followed by finetuning on downstream tasks.",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Figure 1: We present a recipe for effective video-language pretraining. Our recipe starts with image and text transformer encoders trained on video-text pairs using a contrastive objective (VTC). We then progressively add more components to our framework while also studying the importance of each component along the way. Our final recipe includes the steps for (1) adding temporal attention, (2) injecting a multimodal fusion encoder, (3) incorporating masked modeling pretraining objectives, (4) jointly training on images and videos, (5) using more frames during fine-tuning and inference, and lastly, (6) scaling up the data and the model."
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Multi-stage Curriculum Pretraining. Lastly, we also validate the necessity of multi-stage curriculum pretraining, which was used in several prior VidL approaches [2, 69]. Specifically, we experiment with two different pretraining protocols: (i) a two-stage pretraining that first trains a model for 10 epochs using single frames, and then uses a multi-frame training for 5 additional epochs using 4-frame inputs, and (ii) a three-stage pretraining that builds on (i) by adding a third stage where the model is trained for additional 3 epochs using 8-frame inputs. The model is pretrained jointly on image and video datasets. Our results in the Table below and Figure 2, indicate that multi-stage pret"
+   }
+  ]
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "CLIP2Video"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2106.11097|",
+  "added_by": "wiki",
+  "id": "i156",
+  "text": "CLIP2Video",
+  "passages": [
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "# CLIP2Video: Mastering Video-Text Retrieval via Image CLIP"
+   },
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "https://github.com/CryhanFang/CLIP2Video"
+   },
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "We present CLIP2Video network to transfer the image-language pre-training model to video-text retrieval in an end-to-end manner. Leading approaches in the domain of video-and-language learning try to distill the spatio-temporal video features and multi-modal interaction between videos and languages from a large-scale video-text dataset. Different from them, we leverage pretrained image-language model, simplify it as a two-stage framework with co-learning of image-text and enhancing temporal relations between video frames and video-text respectively, make it able to train on comparatively small datasets. Specifically, based on the spatial semantics captured by Contrastive Language-Image Pretr"
+   }
+  ]
+ },
+ {
+  "question_id": "m26",
+  "question": "What does Cap4Video use auxiliary captions for?",
+  "texts": [
+   "A filtering mechanism selects the caption with the highest semantic similarity to the ground-truth query to avoid noise during data augmentation."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "afilteringmechanismselectsthecaptionwiththehighestsemanticsimilaritytothegroundtruthquerytoavoidnoiseduringdataaugmentation",
+  "added_by": "wiki",
+  "id": "i157",
+  "text": "A filtering mechanism selects the caption with the highest semantic similarity to the ground-truth query to avoid noise during data augmentation.",
+  "passages": [
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "The automatic video captioner can generate multiple captions (e.g., 20) for each video. However, some of these captions may contain noise and may not be entirely relevant to the video content. To avoid negative effects on training, we use a filtering mechanism that evaluates the semantic similarity between each caption and the ground-truth query of the video using a pre-trained text encoder. The caption with the highest similarity is then chosen for data augmentation. Note that we only use the ground-truth query for caption filtering during the training phase."
+   }
+  ]
+ },
+ {
+  "question_id": "m29",
+  "question": "How does VindLU decide its video-language pretraining recipe?",
+  "texts": [
+   "Pretraining objectives combine Video-text Contrastive (VTC), Video-text Matching (VTM), and Masked Language Modeling (MLM)."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "pretrainingobjectivescombinevideotextcontrastivevtcvideotextmatchingvtmandmaskedlanguagemodelingmlm",
+  "added_by": "wiki",
+  "id": "i158",
+  "text": "Pretraining objectives combine Video-text Contrastive (VTC), Video-text Matching (VTM), and Masked Language Modeling (MLM).",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Which pretraining objectives are most useful for VidL representation learning? Previous methods adopt many pretraining objectives including video-text contrastive (VTC)[34], video-text matching (VTM)[34, 37, 48], masked-language-modeling (MLM)[13], and masked-video-modeling (MVM)[64]. How important are each of these objectives? Are they complementary to each other?"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Figure 1: We present a recipe for effective video-language pretraining. Our recipe starts with image and text transformer encoders trained on video-text pairs using a contrastive objective (VTC). We then progressively add more components to our framework while also studying the importance of each component along the way. Our final recipe includes the steps for (1) adding temporal attention, (2) injecting a multimodal fusion encoder, (3) incorporating masked modeling pretraining objectives, (4) jointly training on images and videos, (5) using more frames during fine-tuning and inference, and lastly, (6) scaling up the data and the model."
+   }
+  ]
+ },
+ {
+  "question_id": "m23",
+  "question": "How does CLIP2Video model temporal relations between frames?",
+  "texts": [
+   "The TDB calculates the difference between adjacent frame embeddings to simulate motion change."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thetdbcalculatesthedifferencebetweenadjacentframeembeddingstosimulatemotionchange",
+  "added_by": "wiki",
+  "id": "i159",
+  "text": "The TDB calculates the difference between adjacent frame embeddings to simulate motion change.",
+  "passages": [
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "However, as shown in Fig.1, the spatial ViT models correlation within each frame without consideration of temporal indices. So, to exploit interactions between different frames, we propose a L_{t} -layer temporal transformer to encode video representation. Frame embeddings output by ViT are concatenated as frame tokens. Since two successive frames contain content displacement, which reflects the actual actions, we explicitly propose temporal difference block to extend the input and guide temporal transformer to encode more motion-related representations. The structure is shown in Fig.2. Specifically, we adopt transformed difference of frame embedding between adjacent time stamps to describe "
+   },
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "Based on the spatial semantics captured by CLIP [30], we present CLIP2Video network to transfer the image-language pre-training model to video-text retrieval with two parts: Temporal Difference Block (TDB) and Temporal Alignment Block (TAB). As their names imply, the two components are devised to confront with the temporal relations of video frames and video-language respectively. We transform the video feature into a feature sequence. For Temporal Difference Block, we add the difference of image frames to the sequence to simulate the motion change. In respect of Temporal Alignment Block, the video sequence and text sequence are aligned to the same space to enhance the correlation between vi"
+   }
+  ]
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "LAFF (uses CLIP features among others)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "laffusesclipfeaturesamongothers",
+  "added_by": "wiki",
+  "id": "i160",
+  "text": "LAFF (uses CLIP features among others)",
+  "passages": []
+ },
+ {
+  "question_id": "m14",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP2Video on MSVD?",
+  "texts": [
+   "X-Pool"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2203.15086|",
+  "added_by": "wiki",
+  "id": "i161",
+  "text": "X-Pool",
+  "passages": [
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "Table 1: t2v results on the MSR-VTT-9K dataset.",
+    "line": "| X-Pool (ours) | 43.9 | 72.5 | 82.3 | 2.0 | 14.6 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "Ours in W22 uses CLIP ViT-B/32 for text representation and ViT for frame representation"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "oursinw22usesclipvitb32fortextrepresentationandvitforframerepresentation",
+  "added_by": "wiki",
+  "id": "i162",
+  "text": "Ours in W22 uses CLIP ViT-B/32 for text representation and ViT for frame representation",
+  "passages": []
+ },
+ {
+  "question_id": "m05",
+  "question": "Which papers compare against JSFusion?",
+  "texts": [
+   "The provided wiki pages do not contain information about which papers compare against JSFusion."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "theprovidedwikipagesdonotcontaininformationaboutwhichpaperscompareagainstjsfusion",
+  "added_by": "wiki",
+  "id": "i163",
+  "text": "The provided wiki pages do not contain information about which papers compare against JSFusion.",
+  "passages": []
+ },
+ {
+  "question_id": "m23",
+  "question": "How does CLIP2Video model temporal relations between frames?",
+  "texts": [
+   "It uses a 1-layer transformer with a sigmoid transformation on the subtraction of successive frame embeddings."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "itusesa1layertransformerwithasigmoidtransformationonthesubtractionofsuccessiveframeembeddings",
+  "added_by": "wiki",
+  "id": "i164",
+  "text": "It uses a 1-layer transformer with a sigmoid transformation on the subtraction of successive frame embeddings.",
+  "passages": [
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "where P is the positional embedding, f_{f}^{m-1} and f_{f}^{m-2} are the two adjacent frame embeddings, \\zeta is the sigmoid function, \\delta is 1-layer transformer, and {F_{d}} is the difference-enhanced token. Instead of adopting subtraction directly to represent difference, we propose to perform difference-level attention \\delta with sigmoid transformation. By employing attention transformation on the whole subtraction, the subtraction of successive frame embedding can be encoded to mode long-term relationship of all segments and normalized into [-1, 1] to indicate difference. Then we insert difference-enhanced tokens between every adjacent frames as:"
+   },
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "Compared with mean pooling, the usage of temporal transformer achieves better performance by interacting and aggregating frames. To further enhance the temporal correlation, we adopt the difference of adjacent frame embedding as description of action to insert into the frame tokens. Specifically, difference-level attention (1-layer transformer) is adopted to encode the subtraction as difference. For fair comparison, we report the results of different settings in Tab.1, exploiting the best type of video representation. It can be seen that inserting subtraction directly (TDB-Sub) or just employing MLP (TDB-MLP) to encode correlations, the whole frame representation with positional indices will"
+   }
+  ]
+ },
+ {
+  "question_id": "m23",
+  "question": "How does CLIP2Video model temporal relations between frames?",
+  "texts": [
+   "It calculates confidence between modal features and shared centers using dot-product to assign weights."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "itcalculatesconfidencebetweenmodalfeaturesandsharedcentersusingdotproducttoassignweights",
+  "added_by": "wiki",
+  "id": "i165",
+  "text": "It calculates confidence between modal features and shared centers using dot-product to assign weights.",
+  "passages": [
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "Inspired by Netvlad [2], we propose temporal alignment block to aggregate token embeddings of different modalities with shared centers and re-emphasise context-related representation. Specifically, \\mathfrak{K} shared centers \\{c_{1},c_{2},...,c_{k}\\} are learned to align frame and word embedding jointly. Following [2], we calculate the confidence between modal features and shared centers by using dot-product, which is employed to assign weight for each cluster to measure the distribution. The formula is seen as follows:"
+   }
+  ]
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "Ours in W12 uses WTI + ViT-B/16 or ViT-B/32 initialized from CLIP"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "oursinw12useswti+vitb16orvitb32initializedfromclip",
+  "added_by": "wiki",
+  "id": "i166",
+  "text": "Ours in W12 uses WTI + ViT-B/16 or ViT-B/32 initialized from CLIP",
+  "passages": []
+ },
+ {
+  "question_id": "m02",
+  "question": "Which papers compare against HERO?",
+  "texts": [
+   "The provided wiki pages do not contain information about a method named HERO or any comparisons against it."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "theprovidedwikipagesdonotcontaininformationaboutamethodnamedherooranycomparisonsagainstit",
+  "added_by": "wiki",
+  "id": "i167",
+  "text": "The provided wiki pages do not contain information about a method named HERO or any comparisons against it.",
+  "passages": []
+ },
+ {
+  "question_id": "m23",
+  "question": "How does CLIP2Video model temporal relations between frames?",
+  "texts": [
+   "The TAB learns shared centers to aggregate token embeddings of different modalities."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thetablearnssharedcenterstoaggregatetokenembeddingsofdifferentmodalities",
+  "added_by": "wiki",
+  "id": "i168",
+  "text": "The TAB learns shared centers to aggregate token embeddings of different modalities.",
+  "passages": [
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "Inspired by Netvlad [2], we propose temporal alignment block to aggregate token embeddings of different modalities with shared centers and re-emphasise context-related representation. Specifically, \\mathfrak{K} shared centers \\{c_{1},c_{2},...,c_{k}\\} are learned to align frame and word embedding jointly. Following [2], we calculate the confidence between modal features and shared centers by using dot-product, which is employed to assign weight for each cluster to measure the distribution. The formula is seen as follows:"
+   },
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "We adopt frame embedding concatenated with difference-enhanced embedding in double frame rate to aggregate text embedding by aligning the shared centers. In this section, we compare different types of difference-enhanced embedding for alignment and also report the results in Tab.1. By introducing basic alignment (TDB+TAB-base), the performance of video-to-text retrieval has achieved the evident improvement. However, since each token embedding of text contain abundant contextual information, it is hard to aggregate independently modeled frame representation, due to the semantic gap. One way to solve that is to utilize the shared temporal output (TDB+TAB-Temporal) as difference-enhanced embedd"
+   }
+  ]
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "Ours in W15 (CenterCLIP) uses token clustering on visual tokens from consecutive video frames, likely built on CLIP or similar architectures given the context of adapting image-text models to video"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "oursinw15centerclipusestokenclusteringonvisualtokensfromconsecutivevideoframeslikelybuiltoncliporsimilararchitecturesgiventhecontextofadaptingimagetextmodelstov",
+  "added_by": "wiki",
+  "id": "i169",
+  "text": "Ours in W15 (CenterCLIP) uses token clustering on visual tokens from consecutive video frames, likely built on CLIP or similar architectures given the context of adapting image-text models to video",
+  "passages": []
+ },
+ {
+  "question_id": "m29",
+  "question": "How does VindLU decide its video-language pretraining recipe?",
+  "texts": [
+   "The data strategy involves pretraining jointly on images and videos with a single-stage protocol using 4-frame inputs."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thedatastrategyinvolvespretrainingjointlyonimagesandvideoswithasinglestageprotocolusing4frameinputs",
+  "added_by": "wiki",
+  "id": "i170",
+  "text": "The data strategy involves pretraining jointly on images and videos with a single-stage protocol using 4-frame inputs.",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Multi-stage Curriculum Pretraining. Lastly, we also validate the necessity of multi-stage curriculum pretraining, which was used in several prior VidL approaches [2, 69]. Specifically, we experiment with two different pretraining protocols: (i) a two-stage pretraining that first trains a model for 10 epochs using single frames, and then uses a multi-frame training for 5 additional epochs using 4-frame inputs, and (ii) a three-stage pretraining that builds on (i) by adding a third stage where the model is trained for additional 3 epochs using 8-frame inputs. The model is pretrained jointly on image and video datasets. Our results in the Table below and Figure 2, indicate that multi-stage pret"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Figure 1: We present a recipe for effective video-language pretraining. Our recipe starts with image and text transformer encoders trained on video-text pairs using a contrastive objective (VTC). We then progressively add more components to our framework while also studying the importance of each component along the way. Our final recipe includes the steps for (1) adding temporal attention, (2) injecting a multimodal fusion encoder, (3) incorporating masked modeling pretraining objectives, (4) jointly training on images and videos, (5) using more frames during fine-tuning and inference, and lastly, (6) scaling up the data and the model."
+   }
+  ]
+ },
+ {
+  "question_id": "m26",
+  "question": "What does Cap4Video use auxiliary captions for?",
+  "texts": [
+   "For online videos, crawled titles can serve as an alternative caption source if valid links are available."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "foronlinevideoscrawledtitlescanserveasanalternativecaptionsourceifvalidlinksareavailable",
+  "added_by": "wiki",
+  "id": "i171",
+  "text": "For online videos, crawled titles can serve as an alternative caption source if valid links are available.",
+  "passages": []
+ },
+ {
+  "question_id": "m23",
+  "question": "How does CLIP2Video model temporal relations between frames?",
+  "texts": [
+   "The overall architecture includes a temporal transformer with 4 layers for temporal processing."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "theoverallarchitectureincludesatemporaltransformerwith4layersfortemporalprocessing",
+  "added_by": "wiki",
+  "id": "i172",
+  "text": "The overall architecture includes a temporal transformer with 4 layers for temporal processing.",
+  "passages": [
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "Video Representation Learning. Previous works mainly focus on 2D/3D spatial-temporal convolution for video representation. SlowFast [12] explores a network architecture that operates in two pathways and different frame rates. Recently ViT [10], a transformer-based image encoder, which is shown to deliver impressive performance on image categorization, has attracted much attention. While introduced into video domain, ViViT [3, 34] and time transformer [6] propose several variants of ViT, including those that are more efficient by factorising the spatial and temporal dimensions of the input video. Similar to our work, they have been carried out this idea that adopt separately attentions on tem"
+   },
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "In common text-video retrieval, the modal representation is firstly calculated in individual domain, and then measure the similarity in joint space. By adopting temporal difference block with temporal transformer, the video embedding can be finely encoded. For text representation, we directly adopt CLIP’s text encoder to generate the text representation, which is based on 12-layer transformer [36] modified by Radford et al.[31]. Following CLIP [30], lower-cased byte pair encoding (BPE) with a 49152 vocab size [33] is employed to tokenize input caption \\Phi . The tokenized captions are bracketed with [CLS] and [SEP] token to indicate the start and end. Then text embedding is computed by the t"
+   }
+  ]
+ },
+ {
+  "question_id": "m20",
+  "question": "How does Cap4Video compare with CLIP4Clip on MSR-VTT text-to-video R@1?",
+  "texts": [
+   "Note that these results are from different test splits or settings and may not be directly comparable without careful consideration of the specific evaluation protocol used for each method."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "notethattheseresultsarefromdifferenttestsplitsorsettingsandmaynotbedirectlycomparablewithoutcarefulconsiderationofthespecificevaluationprotocolusedforeachmethod",
+  "added_by": "wiki",
+  "id": "i173",
+  "text": "Note that these results are from different test splits or settings and may not be directly comparable without careful consideration of the specific evaluation protocol used for each method.",
+  "passages": []
+ },
+ {
+  "question_id": "m17",
+  "question": "Which method reports the best text-to-video R@1 on LSMDC?",
+  "texts": [
+   "The PO method from the Rudder paper is not evaluated on LSMDC."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thepomethodfromtherudderpaperisnotevaluatedonlsmdc",
+  "added_by": "wiki",
+  "id": "i174",
+  "text": "The PO method from the Rudder paper is not evaluated on LSMDC.",
+  "passages": []
+ },
+ {
+  "question_id": "m26",
+  "question": "What does Cap4Video use auxiliary captions for?",
+  "texts": [
+   "It employs them for intermediate feature interaction to improve video representations through strategies like Sum, MLP, or Cross Transformer."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "itemploysthemforintermediatefeatureinteractiontoimprovevideorepresentationsthroughstrategieslikesummlporcrosstransformer",
+  "added_by": "wiki",
+  "id": "i175",
+  "text": "It employs them for intermediate feature interaction to improve video representations through strategies like Sum, MLP, or Cross Transformer.",
+  "passages": [
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "When provided with auxiliary captions, a natural question naturally arises: How can we leverage these captions to enhance the text-video retrieval task? In this paper, we propose the Cap4Video learning framework, as illustrated in Figure 1(c), which utilizes captions in three key ways: (i) Input Data: One simple approach is to augment the training data with the generated captions. Specifically, the given video and its generated caption can be treated as a matched pair, which serves as an additional positive sample pair for training beyond the query-video pairs. (ii) Intermediate Feature Interaction: Cross-modal interaction between the video and captions can be leveraged to improve the video "
+   }
+  ]
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "Ours (CLIP-init) in W10 uses CLIP weights + CC3M, WebVid-2M"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "oursclipinitinw10usesclipweights+cc3mwebvid2m",
+  "added_by": "wiki",
+  "id": "i176",
+  "text": "Ours (CLIP-init) in W10 uses CLIP weights + CC3M, WebVid-2M",
+  "passages": []
+ },
+ {
+  "question_id": "m08",
+  "question": "What baselines does Cap4Video compare against?",
+  "texts": [
+   "The provided wiki pages do not contain information about the specific baseline methods that Cap4Video compares against."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "theprovidedwikipagesdonotcontaininformationaboutthespecificbaselinemethodsthatcap4videocomparesagainst",
+  "added_by": "wiki",
+  "id": "i177",
+  "text": "The provided wiki pages do not contain information about the specific baseline methods that Cap4Video compares against.",
+  "passages": []
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "Ours in W19 uses frozen CLIP for caption generation"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "oursinw19usesfrozenclipforcaptiongeneration",
+  "added_by": "wiki",
+  "id": "i178",
+  "text": "Ours in W19 uses frozen CLIP for caption generation",
+  "passages": []
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "Ours in W16 uses ViT frame encoder initialized with CLIP checkpoints"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "oursinw16usesvitframeencoderinitializedwithclipcheckpoints",
+  "added_by": "wiki",
+  "id": "i179",
+  "text": "Ours in W16 uses ViT frame encoder initialized with CLIP checkpoints",
+  "passages": []
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "Bi-Encoder architecture (initialized from CLIP)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2104.00650|",
+  "added_by": "wiki",
+  "id": "i180",
+  "text": "Bi-Encoder architecture (initialized from CLIP)",
+  "passages": [
+   {
+    "paper": "2104.00650",
+    "caption": "Table 4: Comparison to state-of-the-art results on MSR-VTT for text-to-video retrieval, 1k-A split. \\dagger E2E: Works trained on pixels directly, without using",
+    "line": "| ClipBERT [32] | ✓ | - | COCO, VisGenome | 5.6M | 22.0 | 46.8 | 59.9 | 6.0 |"
+   },
+   {
+    "paper": "2104.00650",
+    "caption": "Table 6: Text-to-video retrieval results on the DiDeMo test set. We show results with and without ground truth proposals (GT prop.) as well as with finetuning a",
+    "line": "| ClipBERT [32] | ✓ | 20.4 | 44.5 | 56.7 | 7.0 |"
+   },
+   {
+    "paper": "2104.00650",
+    "caption": "Table 10: Text-to-video retrieval results on the ActivityNet val1k set. R@k: Recall@K. MedR: Median Rank.",
+    "line": "| CLIPBERT | ✓ | | 21.3 | 49.0 | 6.0 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m14",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP2Video on MSVD?",
+  "texts": [
+   "CLIP-ViP"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2209.06430|",
+  "added_by": "wiki",
+  "id": "i181",
+  "text": "CLIP-ViP",
+  "passages": [
+   {
+    "paper": "2209.06430",
+    "caption": "Table 6: Ablation study of post-pretrain data. We report text-to-video results of models finetuned on MSR-VTT and DiDeMo. Mean \\uparrow indicates an average of ",
+    "line": "| CLIP2Video (Fang et al., 2021) | 45.6 | 72.6 | 81.7 | 2.0 | - | - | - | - |"
+   },
+   {
+    "paper": "2209.06430",
+    "caption": "Table 6: Ablation study of post-pretrain data. We report text-to-video results of models finetuned on MSR-VTT and DiDeMo. Mean \\uparrow indicates an average of ",
+    "line": "| CLIP2Video†(Bogolin et al., 2022) | 47.2 | 73.0 | 83.0 | 2.0 | - | - | - | - |"
+   },
+   {
+    "paper": "2209.06430",
+    "caption": "Table 4: MSR-VTT text-to-video retrieval results of finetuning CLIP by different settings. Mean \\uparrow indicates the average value of Recall@1, 5, and 10. All",
+    "line": "| CLIP-ViP | 46.5 | 72.1 | 82.5 | 67.0 | 40.6 | 70.4 | 79.3 | 63.4 |"
+   },
+   {
+    "paper": "2106.11097",
+    "caption": "Table 2: The results of different weights of temporal alignment block (TAB) on MSR-VTT.",
+    "line": "| CLIP [29] | 1k-A | 31.2 | 53.7 | 64.2 | 4.0 | - | 27.2 | 51.7 | 62.6 | 5.0 | - |"
+   },
+   {
+    "paper": "2106.11097",
+    "caption": "Table 2: The results of different weights of temporal alignment block (TAB) on MSR-VTT.",
+    "line": "| CLIP4Clip-meanP [23] | 1k-A | 43.1 | 70.4 | 80.8 | 2.0 | 16.2 | 43.1 | 70.5 | 81.2 | 2.0 | 12.4 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m17",
+  "question": "Which method reports the best text-to-video R@1 on LSMDC?",
+  "texts": [
+   "MDMMT (approx. 26.9%)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2103.10699|26.9",
+  "added_by": "wiki",
+  "id": "i182",
+  "text": "MDMMT (approx. 26.9%)",
+  "passages": [
+   {
+    "paper": "2103.10699",
+    "caption": "Table 7: Results on MSRVTT dataset.",
+    "line": "| CE [19] | 11.2±0.4 | 26.9±1.1 | 34.8±2.0 | 96.8±5.0 | 25.3±3.1 |"
+   },
+   {
+    "paper": "2103.10699",
+    "caption": "",
+    "line": "# MDMMT: Multidomain Multimodal Transformer for Video Retrieval"
+   },
+   {
+    "paper": "2103.10699",
+    "caption": "",
+    "line": "The results for MSRVTT are presented in Tab. 8. As we can see our solution MDMMT(MALVYMTS) L9H8 CLIP+irCSN152+audio significantly outperforms all previous solutions on all splits: full, 1k-A and 1k-B. Our solution is better than the previous SotA (on R@5) on 8.7%, 10.5% and 14.4% on full, 1k-A and 1k-B correspondingly. It is also worth to mention that our MDMMT (using only the motion, the RGB and the audio modalities) outperforms the original MMT (the motion, the RGB and the audio and 4 other modalities) by 8.7%, 10.5% and 14.4 (R@5) on full, 1k-A and 1k-B correspondingly."
+   }
+  ]
+ },
+ {
+  "question_id": "m17",
+  "question": "Which method reports the best text-to-video R@1 on LSMDC?",
+  "texts": [
+   "X-Pool (25.2%)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2203.15086|25.2",
+  "added_by": "wiki",
+  "id": "i183",
+  "text": "X-Pool (25.2%)",
+  "passages": [
+   {
+    "paper": "2203.15086",
+    "caption": "Table 3: t2v results on the MSVD dataset.",
+    "line": "| X-Pool (ours) | 25.2 | 43.7 | 53.5 | 8.0 | 53.2 |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| | \\pi_{{X-Pool{}}}(C_{v}\\mid t)={LN}({FC}({r}_{v\\mid t}))+{r}_{v\\mid t})^{T} | | (14) |"
+   },
+   {
+    "paper": "2203.15086",
+    "caption": "",
+    "line": "| X-Pool (ours) | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "CLIP (the base model itself)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "clipthebasemodelitself",
+  "added_by": "wiki",
+  "id": "i184",
+  "text": "CLIP (the base model itself)",
+  "passages": [
+   {
+    "paper": "2102.12443",
+    "caption": "Table 1: Text-to-Video Retrieval results on the MSR-VTT validation set, using different aggregation functions.",
+    "line": "| CLIP | W | 1k-A | 31.2 | 53.7 | 64.2 | 4 | 27.2 | 51.7 | 62.6 | 5 |"
+   },
+   {
+    "paper": "2102.12443",
+    "caption": "Table 1: Text-to-Video Retrieval results on the MSR-VTT validation set, using different aggregation functions.",
+    "line": "| CLIP | W | Full | 21.4 | 41.1 | 50.4 | 10 | 40.3 | 69.7 | 79.2 | 2 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m26",
+  "question": "What does Cap4Video use auxiliary captions for?",
+  "texts": [
+   "The framework utilizes auxiliary captions in an output score fusion mechanism to complement standard query-video matching scores."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "theframeworkutilizesauxiliarycaptionsinanoutputscorefusionmechanismtocomplementstandardqueryvideomatchingscores",
+  "added_by": "wiki",
+  "id": "i185",
+  "text": "The framework utilizes auxiliary captions in an output score fusion mechanism to complement standard query-video matching scores.",
+  "passages": [
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "When provided with auxiliary captions, a natural question naturally arises: How can we leverage these captions to enhance the text-video retrieval task? In this paper, we propose the Cap4Video learning framework, as illustrated in Figure 1(c), which utilizes captions in three key ways: (i) Input Data: One simple approach is to augment the training data with the generated captions. Specifically, the given video and its generated caption can be treated as a matched pair, which serves as an additional positive sample pair for training beyond the query-video pairs. (ii) Intermediate Feature Interaction: Cross-modal interaction between the video and captions can be leveraged to improve the video "
+   },
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "Most existing text-video retrieval methods focus on cross-modal matching between the visual content of videos and textual query sentences. However, in real-world scenarios, online videos are often accompanied by relevant text information such as titles, tags, and even subtitles, which can be utilized to match textual queries. This insight has motivated us to propose a novel approach to text-video retrieval, where we directly generate associated captions from videos using zero-shot video captioning with knowledge from web-scale pre-trained models (e.g., CLIP and GPT-2). Given the generated captions, a natural question arises: what benefits do they bring to text-video retrieval? To answer this"
+   }
+  ]
+ },
+ {
+  "question_id": "m26",
+  "question": "What does Cap4Video use auxiliary captions for?",
+  "texts": [
+   "The total loss combines the Query-Video contrastive loss and the Query-Caption contrastive loss derived from these captions."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thetotallosscombinesthequeryvideocontrastivelossandthequerycaptioncontrastivelossderivedfromthesecaptions",
+  "added_by": "wiki",
+  "id": "i186",
+  "text": "The total loss combines the Query-Video contrastive loss and the Query-Caption contrastive loss derived from these captions.",
+  "passages": [
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "When provided with auxiliary captions, a natural question naturally arises: How can we leverage these captions to enhance the text-video retrieval task? In this paper, we propose the Cap4Video learning framework, as illustrated in Figure 1(c), which utilizes captions in three key ways: (i) Input Data: One simple approach is to augment the training data with the generated captions. Specifically, the given video and its generated caption can be treated as a matched pair, which serves as an additional positive sample pair for training beyond the query-video pairs. (ii) Intermediate Feature Interaction: Cross-modal interaction between the video and captions can be leveraged to improve the video "
+   },
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "Figure 2: An overview of our Cap4Video for text-video retrieval. We first generate captions using a zero-shot video captioner that combines CLIP [30] with GPT-2 [31], leveraging knowledge from both frozen web-scale models. We then utilize the pre-extracted caption information from three different perspectives: i) Input data: We use the video and captions to create new positive pairs for data augmentation during training. ii) Feature interaction: We perform feature interaction between video and caption to capture intra- and inter-modality context, yielding enhanced video representations. iii) Output score: The Query-Caption matching branch can complement the original Query-Video matching bran"
+   }
+  ]
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "Motion Experts (compares pretrained models including CLIP and finds networks trained unsupervised like CLIP often outperform others)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "motionexpertscomparespretrainedmodelsincludingclipandfindsnetworkstrainedunsupervisedlikeclipoftenoutperformothers",
+  "added_by": "wiki",
+  "id": "i187",
+  "text": "Motion Experts (compares pretrained models including CLIP and finds networks trained unsupervised like CLIP often outperform others)",
+  "passages": []
+ },
+ {
+  "question_id": "m23",
+  "question": "How does CLIP2Video model temporal relations between frames?",
+  "texts": [
+   "CLIP2Video uses a Temporal Difference Block (TDB) to capture motion at fine temporal frames."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2106.11097|",
+  "added_by": "wiki",
+  "id": "i188",
+  "text": "CLIP2Video uses a Temporal Difference Block (TDB) to capture motion at fine temporal frames.",
+  "passages": [
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "We present CLIP2Video network to transfer the image-language pre-training model to video-text retrieval in an end-to-end manner. Leading approaches in the domain of video-and-language learning try to distill the spatio-temporal video features and multi-modal interaction between videos and languages from a large-scale video-text dataset. Different from them, we leverage pretrained image-language model, simplify it as a two-stage framework with co-learning of image-text and enhancing temporal relations between video frames and video-text respectively, make it able to train on comparatively small datasets. Specifically, based on the spatial semantics captured by Contrastive Language-Image Pretr"
+   },
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "Figure 1: Overview of CLIP2Video. It consists of two key components: Temporal Difference Block (TDB), which is used to enhance temporal interaction between frames; Temporal Alignment Block (TAB), which is adopted to align video clips and contextual words in the same space, capturing the motion change by cross-modal understanding."
+   },
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "Based on the spatial semantics captured by CLIP [30], we present CLIP2Video network to transfer the image-language pre-training model to video-text retrieval with two parts: Temporal Difference Block (TDB) and Temporal Alignment Block (TAB). As their names imply, the two components are devised to confront with the temporal relations of video frames and video-language respectively. We transform the video feature into a feature sequence. For Temporal Difference Block, we add the difference of image frames to the sequence to simulate the motion change. In respect of Temporal Alignment Block, the video sequence and text sequence are aligned to the same space to enhance the correlation between vi"
+   }
+  ]
+ },
+ {
+  "question_id": "m29",
+  "question": "How does VindLU decide its video-language pretraining recipe?",
+  "texts": [
+   "The method employs Video-to-Text Multimodal Fusion using Cross-Attention in the last layers of the text encoder."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "themethodemploysvideototextmultimodalfusionusingcrossattentioninthelastlayersofthetextencoder",
+  "added_by": "wiki",
+  "id": "i189",
+  "text": "The method employs Video-to-Text Multimodal Fusion using Cross-Attention in the last layers of the text encoder.",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Video-to-Text Multimodal Fusion (V2T-MF). As illustrated in Fig. 3b, V2T-MF injects relevant video cues into the textual features using Cross-Attention. For a fair comparison with previous baselines [2, 31], we do not add any extra layers but instead re-purpose the last m layer of our text encoder for V2T fusion. Specifically, a cross-attention operation is inserted into each of the m last layers in the text encoder between Self-Attention and MLP. This scheme was also previously used by [31, 69]."
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Text-to-Video Multimodal Fusion (T2V-MF). Similar to V2T-MF, we build T2V-MF (Fig. 3c) by re-purposing the last m layers of the vision encoder and utilizing cross-attention to incorporate text cues into the video features."
+   }
+  ]
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "CLIP-init (used as a zero-shot initialization)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "clipinitusedasazeroshotinitialization",
+  "added_by": "wiki",
+  "id": "i190",
+  "text": "CLIP-init (used as a zero-shot initialization)",
+  "passages": []
+ },
+ {
+  "question_id": "m23",
+  "question": "How does CLIP2Video model temporal relations between frames?",
+  "texts": [
+   "A re-sampling strategy with double frame rate is used to highlight motion changes."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "aresamplingstrategywithdoubleframerateisusedtohighlightmotionchanges",
+  "added_by": "wiki",
+  "id": "i191",
+  "text": "A re-sampling strategy with double frame rate is used to highlight motion changes.",
+  "passages": [
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "\\eta is the max length of modal feature, and \\upsilon_{j} is j -th aligned center embedding. \\tilde{c}_{j} is the trainable weight that has the same size as c_{j} to increase adaption [2]. Then center representation can be obtained as \\upsilon=\\{\\upsilon_{1},\\upsilon_{2},...,\\upsilon_{K}\\} . Since the video and text are aggregated with shared centers of the same content, the overall semantic context in every modality token can be fully aligned into joint space before calculating the similarity. To further emphasize the weight of motion-related frame tokens toward action-described centers, we re-sample frame embedding sparsely with double frame rate from {F_{f}} as: {F_{fl}}=\\{f_{f}^{0},f_{f}"
+   },
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "We adopt frame embedding concatenated with difference-enhanced embedding in double frame rate to aggregate text embedding by aligning the shared centers. In this section, we compare different types of difference-enhanced embedding for alignment and also report the results in Tab.1. By introducing basic alignment (TDB+TAB-base), the performance of video-to-text retrieval has achieved the evident improvement. However, since each token embedding of text contain abundant contextual information, it is hard to aggregate independently modeled frame representation, due to the semantic gap. One way to solve that is to utilize the shared temporal output (TDB+TAB-Temporal) as difference-enhanced embedd"
+   }
+  ]
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "Ours in W20 uses CLIP visual backbone and text encoder initialized with public CLIP checkpoints"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "oursinw20usesclipvisualbackboneandtextencoderinitializedwithpublicclipcheckpoints",
+  "added_by": "wiki",
+  "id": "i192",
+  "text": "Ours in W20 uses CLIP visual backbone and text encoder initialized with public CLIP checkpoints",
+  "passages": []
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "VindLU (though it claims not to rely on external CLIP pretraining, the wiki page mentions it in the context of VidL understanding where CLIP is a reference point)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2212.05051|",
+  "added_by": "wiki",
+  "id": "i193",
+  "text": "VindLU (though it claims not to rely on external CLIP pretraining, the wiki page mentions it in the context of VidL understanding where CLIP is a reference point)",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "The last several years have witnessed remarkable progress in video-and-language (VidL) understanding. However, most modern VidL approaches use complex and specialized model architectures and sophisticated pretraining protocols, making the reproducibility, analysis and comparisons of these frameworks difficult. Hence, instead of proposing yet another new VidL model, this paper conducts a thorough empirical study demystifying the most important factors in the VidL model design. Among the factors that we investigate are (i) the spatiotemporal architecture design, (ii) the multimodal fusion schemes, (iii) the pretraining objectives, (iv) the choice of pretraining data, (v) pretraining and finetu"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Text-to-Video Retrieval. We compare our results with existing methods on three spatially-biased datasets MSR-VTT, DiDeMo, and ActivityNet and two temporally-heavy datasets, SSv2-label, and SSv2-template as shown in Tab. 4 and Tab. 5 respectively. Our method outperforms previous methods by a large margin on multiple datasets, achieving averaged accuracies of 79.3% (+5.6%), 75.4% (+4.7%), 84.6% (+4.6%) on DiDeMo, ActivityNet-Captions and SSv2 respectively. Our results on MSR-VTT are worse (66.5% vs. 68.6%) than OmniVL [69] but our pretraining framework is significantly cheaper (i.e., 82 vs. 169 V100 GPU days). We also note that our method is significantly cheaper than other top-performing appr"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Table 4: Comparison to the state-of-the-art text-to-video retrieval methods on MSRVTT, DiDeMo and AcitivityNet-Captions. Pretraining time is measured in V100 GPU days, where * means our estimated time based on FLOPs, pretraining data, and the number of epochs for the methods that do not report their pretraining time. VindLU uses ViT-B/16 while VindLU-L uses ViT-L/16 as video encoders. For fair comparisons, we de-emphasize the CLIP-based methods since they use a lot more pretraining data than all the other approaches. Our results indicate that VindLU achieves competitive or even better than state-of-the-art results on all three datasets while also being simple and efficient."
+   }
+  ]
+ },
+ {
+  "question_id": "m29",
+  "question": "How does VindLU decide its video-language pretraining recipe?",
+  "texts": [
+   "It incorporates Temporal Attention inserted before spatial attention in each Transformer layer for temporal modeling."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "itincorporatestemporalattentioninsertedbeforespatialattentionineachtransformerlayerfortemporalmodeling",
+  "added_by": "wiki",
+  "id": "i194",
+  "text": "It incorporates Temporal Attention inserted before spatial attention in each Transformer layer for temporal modeling.",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Temporal Convolution (TC). Many previous methods [74, 55, 17] used 3D convolutions for temporal modeling. To validate its effectiveness, we inject a TC block, consisting of a linear down-projection layer with hidden size 384, a depth-wise 3\\times 1\\times 1 convolution as in [65], a ReLU activation, and a linear up-projection layer, before the spatial attention to each Transformer Layer."
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Figure 5: Left: Comparison of different attention mechanisms. The query token will first attend to tokens in other frames via temporal attention machnism and then attend to tokens in the same frames via spatial attention. In Temporal Attention via Prompts, only spatial attention is applied to image tokens. Right: The temporal modeling blocks are inserted before the spatial attention in each ViT layer."
+   }
+  ]
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "Ours in W14 adopts pre-trained weights from CLIP"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "oursinw14adoptspretrainedweightsfromclip",
+  "added_by": "wiki",
+  "id": "i195",
+  "text": "Ours in W14 adopts pre-trained weights from CLIP",
+  "passages": []
+ },
+ {
+  "question_id": "m23",
+  "question": "How does CLIP2Video model temporal relations between frames?",
+  "texts": [
+   "The method also employs a Temporal Alignment Block (TAB) to re-align video clip tokens with phrase tokens."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "themethodalsoemploysatemporalalignmentblocktabtorealignvideocliptokenswithphrasetokens",
+  "added_by": "wiki",
+  "id": "i196",
+  "text": "The method also employs a Temporal Alignment Block (TAB) to re-align video clip tokens with phrase tokens.",
+  "passages": [
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "We present CLIP2Video network to transfer the image-language pre-training model to video-text retrieval in an end-to-end manner. Leading approaches in the domain of video-and-language learning try to distill the spatio-temporal video features and multi-modal interaction between videos and languages from a large-scale video-text dataset. Different from them, we leverage pretrained image-language model, simplify it as a two-stage framework with co-learning of image-text and enhancing temporal relations between video frames and video-text respectively, make it able to train on comparatively small datasets. Specifically, based on the spatial semantics captured by Contrastive Language-Image Pretr"
+   },
+   {
+    "paper": "2106.11097",
+    "caption": "",
+    "line": "We show two kinds of videos retrieved by our proposed method. As depicted in Fig.4, The left two queries demonstrates easy results with large margin of similarity. Since, the scene of video conveys the evident difference, our CLIP2video can will retrieve them by introducing more temporal information to describe the action precisely. Besides, we also give some hard samples, which are shown in the right of Fig.4, where it is hard to discriminate them due to the similar frame. For example, when give query: ”an animated horse is in a barn and the maker asks for comments”, the searched videos with high confidence both contain the animated horse in the barn. However, the half of capitation emphasi"
+   }
+  ]
+ },
+ {
+  "question_id": "m14",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP2Video on MSVD?",
+  "texts": [
+   "Cap4Video"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2301.00184|",
+  "added_by": "wiki",
+  "id": "i197",
+  "text": "Cap4Video",
+  "passages": [
+   {
+    "paper": "2301.00184",
+    "caption": "Table 1: Results of text-to-video retrieval on the DiDeMo [1].",
+    "line": "| CLIP2Video [9] | arXiv’21 | 45.6 | 72.6 | 81.7 | 2.0 | 14.6 | 43.5 | 72.3 | 82.1 | 2.0 | 10.2 |"
+   },
+   {
+    "paper": "2301.00184",
+    "caption": "Table 3: Results of text-to-video retrieval on the MSVD [43].",
+    "line": "| Clip2Video [9] | 57.3 | 90.0 | 95.5 | 1.0 | 3.6 |"
+   },
+   {
+    "paper": "2301.00184",
+    "caption": "Table 3 and Table 4 show the results for the MSVD and VATEX datasets, respectively, where we use ViT-B/16 as our backbone. For MSVD, our Cap4Video achieves a re",
+    "line": "| Cap4Video | 52.0 | 79.4 | 87.5 | 1 | 10.5 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m17",
+  "question": "Which method reports the best text-to-video R@1 on LSMDC?",
+  "texts": [
+   "Note that results across different papers and settings are not directly comparable."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "notethatresultsacrossdifferentpapersandsettingsarenotdirectlycomparable",
+  "added_by": "wiki",
+  "id": "i198",
+  "text": "Note that results across different papers and settings are not directly comparable.",
+  "passages": []
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "Ours in W21 uses standard vision transformer (ViT) with 12 layers initialized with public CLIP checkpoints"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "oursinw21usesstandardvisiontransformervitwith12layersinitializedwithpublicclipcheckpoints",
+  "added_by": "wiki",
+  "id": "i199",
+  "text": "Ours in W21 uses standard vision transformer (ViT) with 12 layers initialized with public CLIP checkpoints",
+  "passages": []
+ },
+ {
+  "question_id": "m14",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP2Video on MSVD?",
+  "texts": [
+   "HCMI report higher text-to-video R@1 than CLIP2Video on MSVD"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "hcmireporthighertexttovideor1thanclip2videoonmsvd",
+  "added_by": "wiki",
+  "id": "i200",
+  "text": "HCMI report higher text-to-video R@1 than CLIP2Video on MSVD",
+  "passages": []
+ },
+ {
+  "question_id": "m20",
+  "question": "How does Cap4Video compare with CLIP4Clip on MSR-VTT text-to-video R@1?",
+  "texts": [
+   "Cap4Video achieves an R@1 of 51.4% on the MSR-VTT Text-to-Video task using the 1K-A test split, while CLIP4Clip achieves an R@1 of 44.5% on the same dataset and direction (using the 1k-A split)."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2301.00184|44.5,51.4",
+  "added_by": "wiki",
+  "id": "i201",
+  "text": "Cap4Video achieves an R@1 of 51.4% on the MSR-VTT Text-to-Video task using the 1K-A test split, while CLIP4Clip achieves an R@1 of 44.5% on the same dataset and direction (using the 1k-A split).",
+  "passages": [
+   {
+    "paper": "2301.00184",
+    "caption": "Table 1: Results of text-to-video retrieval on the DiDeMo [1].",
+    "line": "| Cap4Video | | 51.4 | 75.7 | 83.9 | 1.0 | 12.4 | 49.0 | 75.2 | 85.0 | 2.0 | 8 |"
+   },
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "Most existing text-video retrieval methods focus on cross-modal matching between the visual content of videos and textual query sentences. However, in real-world scenarios, online videos are often accompanied by relevant text information such as titles, tags, and even subtitles, which can be utilized to match textual queries. This insight has motivated us to propose a novel approach to text-video retrieval, where we directly generate associated captions from videos using zero-shot video captioning with knowledge from web-scale pre-trained models (e.g., CLIP and GPT-2). Given the generated captions, a natural question arises: what benefits do they bring to text-video retrieval? To answer this"
+   },
+   {
+    "paper": "2301.00184",
+    "caption": "",
+    "line": "Extensive experiments conducted on four video benchmarks demonstrate the effectiveness of our method. Our Cap4Video achieves state-of-the-art performance on MSR-VTT [44] (51.4%), VATEX [38] (66.6%), MSVD [43] (51.8%), and DiDeMo [1] (52.0%)."
+   },
+   {
+    "paper": "2104.08860",
+    "caption": "",
+    "line": "| (Ours)-seqTransf | W+M | ✓ | 44.5 | 71.4 | 81.6 | 2 | 15.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m20",
+  "question": "How does Cap4Video compare with CLIP4Clip on MSR-VTT text-to-video R@1?",
+  "texts": [
+   "Thus, Cap4Video outperforms CLIP4Clip by approximately 6.9 percentage points in this setting."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "thuscap4videooutperformsclip4clipbyappro|6.9",
+  "added_by": "wiki",
+  "id": "i202",
+  "text": "Thus, Cap4Video outperforms CLIP4Clip by approximately 6.9 percentage points in this setting.",
+  "passages": [
+   {
+    "paper": "2104.08860",
+    "caption": "Table 1: Results of text-to-video retrieval on MSR-VTT dataset. Table (a) and (c) present the results on different splits of the dataset. ‘Training-7K’ follows ",
+    "line": "| TT-CE+g | M | | 25.4 | 56.9 | 71.3 | 4 | - |"
+   },
+   {
+    "paper": "2104.08860",
+    "caption": "Table 2: Results of text-to-video retrieval on MSVD dataset. In the column ‘TrainD’, M, H, and W denote training on MSVD, HowTo100M Miech et al. (2019), and WIT",
+    "line": "| CEc | L | | 11.2 | 26.9 | 34.8 | 25.3 | 96.8 |"
+   },
+   {
+    "paper": "2301.00184",
+    "caption": "Table 1: Results of text-to-video retrieval on the DiDeMo [1].",
+    "line": "| X-Pool [13] | CVPR’22 | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 | - | - | - | - | - |"
+   }
+  ]
+ },
+ {
+  "question_id": "m11",
+  "question": "Which methods build on CLIP?",
+  "texts": [
+   "Ours in W17 uses CLIP (ViT-B/32) equipped with Temporal Transformer as the pre-trained Bi-Encoder"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "oursinw17usesclipvitb32equippedwithtemporaltransformerasthepretrainedbiencoder",
+  "added_by": "wiki",
+  "id": "i203",
+  "text": "Ours in W17 uses CLIP (ViT-B/32) equipped with Temporal Transformer as the pre-trained Bi-Encoder",
+  "passages": []
+ },
+ {
+  "question_id": "m05",
+  "question": "Which papers compare against JSFusion?",
+  "texts": [
+   "The only mention of JSFusion is in, where it lists performance metrics for JSFusion on MSR-VTT and LSMDC datasets, but does not list other methods or papers that it is compared against."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "theonlymentionofjsfusionisinwhereitlistsperformancemetricsforjsfusiononmsrvttandlsmdcdatasetsbutdoesnotlistothermethodsorpapersthatitiscomparedagainst",
+  "added_by": "wiki",
+  "id": "i204",
+  "text": "The only mention of JSFusion is in, where it lists performance metrics for JSFusion on MSR-VTT and LSMDC datasets, but does not list other methods or papers that it is compared against.",
+  "passages": []
+ },
+ {
+  "question_id": "m17",
+  "question": "Which method reports the best text-to-video R@1 on LSMDC?",
+  "texts": [
+   "Other methods with high performance include DiffusionRet (24.4%)"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "othermethods|24.4",
+  "added_by": "wiki",
+  "id": "i205",
+  "text": "Other methods with high performance include DiffusionRet (24.4%)",
+  "passages": []
+ },
+ {
+  "question_id": "m29",
+  "question": "How does VindLU decide its video-language pretraining recipe?",
+  "texts": [
+   "VindLU is built upon a standard Vision Transformer (ViT) baseline."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2212.05051|",
+  "added_by": "wiki",
+  "id": "i206",
+  "text": "VindLU is built upon a standard Vision Transformer (ViT) baseline.",
+  "passages": [
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Our main objective in this work is to answer the question “What are the key steps needed to build a highly performant VidL framework?” To do this, we conduct a thorough empirical study that demystifies the importance of various VidL design choices and ultimately leads to a VidL framework that achieves state-of-the-art results on various VidL benchmarks. Using our empirical insights, we then develop a step-by-step recipe for effective VidL pretraining. Our recipe, dubbed VindLU (VIdeo aND Language Understanding), starts from a standard Vision Transformer (ViT) [14] and uses a simple progressive expansion scheme where at each step, we investigate a particular aspect of VidL framework design (e"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Model Details. Our final VindLU uses a vision encoder based on ViT [14] architecture initialized with {BEIT}_{base} [4] weights, pretrained on ImageNet-21k. The additional temporal attention modules are randomly initialized and added before spatial attention in each Transformer block as in [5]. As our text encoder, we use the first 9 layers of {BERT}_{base} [13]. The multimodal fusion encoder is our previously described V2T-MF module built using the last 3 layers of the same {BERT}_{base} model. Our final pretraining objective is the sum of VTC, VTM and MLM losses. The hyperparameters are shown in Table 8. When doing multi-stage pretraining in Step 4 in the main draft, we set the initial lea"
+   },
+   {
+    "paper": "2212.05051",
+    "caption": "",
+    "line": "Figure 2: We progressively expand an image transformer baseline (e.g., ViT) to a performant video-and-language (VidL) model. We do so by investigating the importance of many VidL design choices such as (i) temporal modeling, (ii) multimodal fusion modules, (iii) pretraining objectives, (iv) the source of the pretraining data, (v) the number of pre-training frames, (vi) multi-stage pretraining, and (vii) scaling of the data and model. Each bar depicts an average text-to-video retrieval Recall@1,5,10 accuracy across MSR-VTT [77], DiDeMo [77], ActivityNet [29]. The red bars denote the best-performing design choice in each subgroup. Our final VidL framework, dubbed VindLU, outperforms our initia"
+   }
+  ]
+ },
+ {
+  "question_id": "m14",
+  "question": "Which methods report a higher text-to-video R@1 than CLIP2Video on MSVD?",
+  "texts": [
+   "DiffusionRet"
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "2303.09867|",
+  "added_by": "wiki",
+  "id": "i207",
+  "text": "DiffusionRet",
+  "passages": [
+   {
+    "paper": "2303.09867",
+    "caption": "",
+    "line": "| DiffusionRet (Ours) | 49.0 | 75.2 | 82.7 | 206.9 | 2.0 | 12.1 | 47.7 | 73.8 | 84.5 | 206.0 | 2.0 | 8.8 |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSRVTT dataset. “ \\uparrow ” denotes that higher is better. “ \\downarrow ” denotes that lower is",
+    "line": "| DiffusionRet (Ours) | 24.4 | 43.1 | 54.3 | 121.8 | 8.0 | 40.7 | 46.6 | 75.9 | 84.1 | 206.6 | 2.0 | 15.7 |"
+   },
+   {
+    "paper": "2303.09867",
+    "caption": "Table 1: Comparisons to current state-of-the-art methods on the MSRVTT dataset. “ \\uparrow ” denotes that higher is better. “ \\downarrow ” denotes that lower is",
+    "line": "| DiffusionRet (Ours) | 45.8 | 75.6 | 86.3 | 207.7 | 2.0 | 6.5 | 46.7 | 74.7 | 82.7 | 204.1 | 2.0 | 14.3 |"
+   }
+  ]
+ },
+ {
+  "question_id": "m29",
+  "question": "How does VindLU decide its video-language pretraining recipe?",
+  "texts": [
+   "An isotropic ViT encoder is used, scaled from base to large sizes."
+  ],
+  "conditions": [
+   "wiki"
+  ],
+  "key": "anisotropicvitencoderisusedscaledfrombasetolargesizes",
+  "added_by": "wiki",
+  "id": "i208",
+  "text": "An isotropic ViT encoder is used, scaled from base to large sizes.",
+  "passages": []
  }
 ]

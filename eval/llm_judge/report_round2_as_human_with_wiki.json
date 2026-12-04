@@ -1,0 +1,281 @@
+{
+ "chosen_questions": [
+  "m02",
+  "m05",
+  "m11",
+  "m14",
+  "m17",
+  "m20",
+  "m23",
+  "m26",
+  "m29"
+ ],
+ "judged": 169,
+ "items": 170,
+ "code_judged": 15,
+ "code_check": {
+  "sampled": 9,
+  "human_judged": 9,
+  "agree": 9,
+  "disagree": []
+ },
+ "meta_excluded": 10,
+ "conditions": {
+  "kb": {
+   "items": 65,
+   "correct": 64,
+   "wrong": 1,
+   "precision": 0.985,
+   "recall": 0.464,
+   "questions_without_items": 1,
+   "meta_excluded": 4,
+   "answer_seconds": 136.3,
+   "failed_answers": 0
+  },
+  "rag": {
+   "items": 55,
+   "correct": 44,
+   "wrong": 11,
+   "precision": 0.8,
+   "recall": 0.319,
+   "questions_without_items": 0,
+   "meta_excluded": 0,
+   "answer_seconds": 102.6,
+   "failed_answers": 0
+  },
+  "kb_before": {
+   "items": 70,
+   "correct": 67,
+   "wrong": 2,
+   "unsure": 1,
+   "precision": 0.971,
+   "recall": 0.486,
+   "questions_without_items": 1,
+   "meta_excluded": 3,
+   "answer_seconds": 138.9,
+   "failed_answers": 0
+  },
+  "wiki": {
+   "items": 63,
+   "correct": 54,
+   "unsure": 2,
+   "wrong": 6,
+   "not judged": 1,
+   "precision": 0.9,
+   "recall": 0.391,
+   "questions_without_items": 2,
+   "meta_excluded": 5,
+   "answer_seconds": 411.8,
+   "failed_answers": 0
+  }
+ },
+ "by_type": {
+  "comparison": {
+   "kb": {
+    "items": 9,
+    "correct": 8,
+    "wrong": 1,
+    "precision": 0.889,
+    "recall": 0.308,
+    "questions_without_items": 1
+   },
+   "rag": {
+    "items": 9,
+    "correct": 6,
+    "wrong": 3,
+    "precision": 0.667,
+    "recall": 0.231,
+    "questions_without_items": 0
+   },
+   "kb_before": {
+    "items": 16,
+    "correct": 13,
+    "wrong": 2,
+    "unsure": 1,
+    "precision": 0.867,
+    "recall": 0.5,
+    "questions_without_items": 1
+   },
+   "wiki": {
+    "items": 12,
+    "unsure": 1,
+    "correct": 7,
+    "wrong": 4,
+    "precision": 0.636,
+    "recall": 0.269,
+    "questions_without_items": 0
+   }
+  },
+  "explanation": {
+   "kb": {
+    "items": 17,
+    "correct": 17,
+    "precision": 1.0,
+    "recall": 0.304,
+    "questions_without_items": 0
+   },
+   "rag": {
+    "items": 17,
+    "correct": 17,
+    "precision": 1.0,
+    "recall": 0.304,
+    "questions_without_items": 0
+   },
+   "kb_before": {
+    "items": 17,
+    "correct": 17,
+    "precision": 1.0,
+    "recall": 0.304,
+    "questions_without_items": 0
+   },
+   "wiki": {
+    "items": 24,
+    "correct": 24,
+    "precision": 1.0,
+    "recall": 0.429,
+    "questions_without_items": 0
+   }
+  },
+  "relation": {
+   "kb": {
+    "items": 39,
+    "correct": 39,
+    "precision": 1.0,
+    "recall": 0.696,
+    "questions_without_items": 0
+   },
+   "rag": {
+    "items": 29,
+    "correct": 21,
+    "wrong": 8,
+    "precision": 0.724,
+    "recall": 0.375,
+    "questions_without_items": 0
+   },
+   "kb_before": {
+    "items": 37,
+    "correct": 37,
+    "precision": 1.0,
+    "recall": 0.661,
+    "questions_without_items": 0
+   },
+   "wiki": {
+    "items": 27,
+    "correct": 23,
+    "not judged": 1,
+    "wrong": 2,
+    "unsure": 1,
+    "precision": 0.92,
+    "recall": 0.411,
+    "questions_without_items": 2
+   }
+  }
+ },
+ "questions": {
+  "m02": {
+   "items": 11,
+   "judged": 11,
+   "judge_seconds": 0
+  },
+  "m05": {
+   "items": 17,
+   "judged": 17,
+   "judge_seconds": 0
+  },
+  "m11": {
+   "items": 43,
+   "judged": 42,
+   "judge_seconds": 0
+  },
+  "m14": {
+   "items": 22,
+   "judged": 22,
+   "judge_seconds": 0
+  },
+  "m17": {
+   "items": 13,
+   "judged": 13,
+   "judge_seconds": 0
+  },
+  "m20": {
+   "items": 8,
+   "judged": 8,
+   "judge_seconds": 0
+  },
+  "m23": {
+   "items": 19,
+   "judged": 19,
+   "judge_seconds": 0
+  },
+  "m26": {
+   "items": 15,
+   "judged": 15,
+   "judge_seconds": 0
+  },
+  "m29": {
+   "items": 22,
+   "judged": 22,
+   "judge_seconds": 0
+  }
+ },
+ "intervals": {
+  "kb - rag": {
+   "precision": {
+    "difference": 0.185,
+    "low": 0.061,
+    "high": 0.29,
+    "rounds": 10000
+   },
+   "recall": {
+    "difference": 0.145,
+    "low": -0.026,
+    "high": 0.264,
+    "rounds": 10000
+   }
+  },
+  "kb - kb_before": {
+   "precision": {
+    "difference": 0.014,
+    "low": 0.0,
+    "high": 0.059,
+    "rounds": 10000
+   },
+   "recall": {
+    "difference": -0.022,
+    "low": -0.11,
+    "high": 0.029,
+    "rounds": 10000
+   }
+  },
+  "kb - wiki": {
+   "precision": {
+    "difference": 0.085,
+    "low": 0.006,
+    "high": 0.205,
+    "rounds": 10000
+   },
+   "recall": {
+    "difference": 0.072,
+    "low": -0.128,
+    "high": 0.373,
+    "rounds": 10000
+   }
+  },
+  "wiki - rag": {
+   "precision": {
+    "difference": 0.1,
+    "low": -0.059,
+    "high": 0.218,
+    "rounds": 10000
+   },
+   "recall": {
+    "difference": 0.072,
+    "low": -0.209,
+    "high": 0.246,
+    "rounds": 10000
+   }
+  }
+ },
+ "judge_seconds_total": 0,
+ "judge_seconds_per_item": 0.0
+}
