@@ -252,6 +252,30 @@
   "problem": "no metric or dataset"
  },
  {
+  "paper": "2205.00823",
+  "where": "Table 3",
+  "dataset": "MSR-VTT",
+  "split": "training-7K",
+  "direction": "Text \\rightarrow Video",
+  "setting": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+  "R@1": "43.7",
+  "R@5": "71.3",
+  "R@10": "80.8",
+  "problem": "values are in Table 5, not in the claimed Table 3, and its dataset name is unclear"
+ },
+ {
+  "paper": "2205.00823",
+  "where": "Table 3",
+  "dataset": "MSR-VTT",
+  "split": "training-7K",
+  "direction": "Text \\rightarrow Video",
+  "setting": "CenterCLIP (spectral, B_{6}-3,49 )",
+  "R@1": "43.7",
+  "R@5": "71.3",
+  "R@10": "80.2",
+  "problem": "values are in Table 5, not in the claimed Table 3, and its dataset name is unclear"
+ },
+ {
   "paper": "2205.01917",
   "where": "Table 2",
   "dataset": "ImageNet",

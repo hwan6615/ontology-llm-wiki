@@ -12674,6 +12674,292 @@
    "table": "Table 4"
   },
   {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "MSVD",
+   "dataset_key": "msvd",
+   "split": "",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+   "direction": "text-to-video",
+   "R@1": "47.6",
+   "R@5": "77.5",
+   "R@10": "86",
+   "table": "Table 1"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "MSVD",
+   "dataset_key": "msvd",
+   "split": "",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+   "direction": "text-to-video",
+   "R@1": "47.3",
+   "R@5": "76.8",
+   "R@10": "85.6",
+   "table": "Table 1"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "MSVD",
+   "dataset_key": "msvd",
+   "split": "",
+   "setting": "CenterCLIP (spectral, B_{6}-4,49 )",
+   "direction": "text-to-video",
+   "R@1": "47.4",
+   "R@5": "76.5",
+   "R@10": "85.2",
+   "table": "Table 1"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "MSVD",
+   "dataset_key": "msvd",
+   "split": "",
+   "setting": "CenterCLIP (spectral, B_{6}-3,49 )",
+   "direction": "text-to-video",
+   "R@1": "47.3",
+   "R@5": "76.9",
+   "R@10": "86",
+   "table": "Table 1"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "ActivityNet",
+   "dataset_key": "activitynet",
+   "split": "",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-{15},49 )",
+   "direction": "text-to-video",
+   "R@1": "43.9",
+   "R@5": "75.3",
+   "R@10": "85.2",
+   "table": "Table 2"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "ActivityNet",
+   "dataset_key": "activitynet",
+   "split": "",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-{12},49 )",
+   "direction": "text-to-video",
+   "R@1": "43.5",
+   "R@5": "75",
+   "R@10": "85.9",
+   "table": "Table 2"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "ActivityNet",
+   "dataset_key": "activitynet",
+   "split": "",
+   "setting": "CenterCLIP (spectral, B_{6}-{20},49 )",
+   "direction": "text-to-video",
+   "R@1": "43.5",
+   "R@5": "75.1",
+   "R@10": "85.4",
+   "table": "Table 2"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "ActivityNet",
+   "dataset_key": "activitynet",
+   "split": "",
+   "setting": "CenterCLIP (spectral, B_{6}-{15},49 )",
+   "direction": "text-to-video",
+   "R@1": "43.9",
+   "R@5": "74.6",
+   "R@10": "85.8",
+   "table": "Table 2"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "ActivityNet",
+   "dataset_key": "activitynet",
+   "split": "",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-{15},160 , ViT-B/16)",
+   "direction": "text-to-video",
+   "R@1": "46.2",
+   "R@5": "77",
+   "R@10": "87.6",
+   "table": "Table 2"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "MSR-VTT",
+   "dataset_key": "msrvtt",
+   "split": "training-7K",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+   "direction": "text-to-video",
+   "R@1": "43.5",
+   "R@5": "68.5",
+   "R@10": "79.7",
+   "table": "Table 3"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "MSR-VTT",
+   "dataset_key": "msrvtt",
+   "split": "training-7K",
+   "setting": "CenterCLIP (spectral, B_{6}-4,49 )",
+   "direction": "text-to-video",
+   "R@1": "43.4",
+   "R@5": "70.5",
+   "R@10": "79.8",
+   "table": "Table 3"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "MSR-VTT",
+   "dataset_key": "msrvtt",
+   "split": "training-7K",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+   "direction": "text-to-video",
+   "R@1": "47.5",
+   "R@5": "74.4",
+   "R@10": "82.5",
+   "table": "Table 3"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "MSR-VTT",
+   "dataset_key": "msrvtt",
+   "split": "training-9K",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+   "direction": "text-to-video",
+   "R@1": "43.6",
+   "R@5": "71.4",
+   "R@10": "81.2",
+   "table": "Table 3"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "MSR-VTT",
+   "dataset_key": "msrvtt",
+   "split": "training-9K",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+   "direction": "text-to-video",
+   "R@1": "44",
+   "R@5": "70.7",
+   "R@10": "81.4",
+   "table": "Table 3"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "MSR-VTT",
+   "dataset_key": "msrvtt",
+   "split": "training-9K",
+   "setting": "CenterCLIP (spectral, B_{6}-4,49 )",
+   "direction": "text-to-video",
+   "R@1": "43.6",
+   "R@5": "71.7",
+   "R@10": "80.6",
+   "table": "Table 3"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "MSR-VTT",
+   "dataset_key": "msrvtt",
+   "split": "training-9K",
+   "setting": "CenterCLIP (spectral, B_{6}-3,49 )",
+   "direction": "text-to-video",
+   "R@1": "44.2",
+   "R@5": "71.6",
+   "R@10": "82.1",
+   "table": "Table 3"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "MSR-VTT",
+   "dataset_key": "msrvtt",
+   "split": "training-9K",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+   "direction": "text-to-video",
+   "R@1": "48.4",
+   "R@5": "73.8",
+   "R@10": "82",
+   "table": "Table 3"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "LSMDC",
+   "dataset_key": "lsmdc",
+   "split": "",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-6,49 )",
+   "direction": "text-to-video",
+   "R@1": "21.9",
+   "R@5": "41.1",
+   "R@10": "50.7",
+   "table": "Table 4"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "LSMDC",
+   "dataset_key": "lsmdc",
+   "split": "",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+   "direction": "text-to-video",
+   "R@1": "21.7",
+   "R@5": "39.8",
+   "R@10": "49.8",
+   "table": "Table 4"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "LSMDC",
+   "dataset_key": "lsmdc",
+   "split": "",
+   "setting": "CenterCLIP (spectral, B_{6}-6,49 )",
+   "direction": "text-to-video",
+   "R@1": "21.6",
+   "R@5": "40.9",
+   "R@10": "49.3",
+   "table": "Table 4"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "LSMDC",
+   "dataset_key": "lsmdc",
+   "split": "",
+   "setting": "CenterCLIP (spectral, B_{6}-4,49 )",
+   "direction": "text-to-video",
+   "R@1": "21.4",
+   "R@5": "39.7",
+   "R@10": "49.4",
+   "table": "Table 4"
+  },
+  {
+   "method": "paper:2205.00823",
+   "paper": "2205.00823",
+   "dataset": "LSMDC",
+   "dataset_key": "lsmdc",
+   "split": "",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+   "direction": "text-to-video",
+   "R@1": "24.2",
+   "R@5": "46.2",
+   "R@10": "55.9",
+   "table": "Table 4"
+  },
+  {
    "method": "paper:2205.01917",
    "paper": "2205.01917",
    "dataset": "Flickr30K",
@@ -14676,25 +14962,58 @@
   "tgif": [
    "TGIF"
   ],
+  "msrvttdidemo": [
+   "MSRVTT->DiDeMo"
+  ],
+  "youcook2": [
+   "YouCook2"
+  ],
+  "mvtest1k": [
+   "MV-test1k"
+  ],
   "lsmdc": [
    "LSMDC",
    "LSMDC Retrieval"
   ],
-  "vatex": [
-   "VATEX",
-   "VaTeX"
+  "queryd": [
+   "QuerYD"
+  ],
+  "rudder": [
+   "Rudder"
+  ],
+  "ssv2label": [
+   "SSv2-Label"
+  ],
+  "howto100m": [
+   "HowTo100M"
+  ],
+  "msrvttactivitynetcaptions": [
+   "MSRVTT->ActivityNet Captions"
+  ],
+  "activitynet": [
+   "ActivityNet",
+   "ActivityNet(180s)",
+   "ActivityNet Captions",
+   "ActivityNet-Captions",
+   "ActivityNet Captions Retrieval"
   ],
   "mscoco": [
    "MSCOCO",
    "MS-COCO",
    "MSCOCO (5K)"
   ],
-  "activitynet": [
-   "ActivityNet",
-   "ActivityNet(180s)",
-   "ActivityNet-Captions",
-   "ActivityNet Captions",
-   "ActivityNet Captions Retrieval"
+  "didemo": [
+   "DIDEMO",
+   "DiDemo",
+   "DiDeMo",
+   "DiDeMo(28s)",
+   "DiDeMo Retrieval"
+  ],
+  "ssv2template": [
+   "SSv2-Template"
+  ],
+  "msrvttlsmdc": [
+   "MSRVTT->LSMDC"
   ],
   "msrvtt": [
    "MSRVTT",
@@ -14702,60 +15021,27 @@
    "MSR-VTT-1kA",
    "MSR-VTT-1k-A",
    "MSR-VTT Retrieval",
-   "MSR-VTT full split",
-   "MSR-VTT 1k-A split"
+   "MSR-VTT 1k-A split",
+   "MSR-VTT full split"
   ],
-  "msrvttactivitynetcaptions": [
-   "MSRVTT->ActivityNet Captions"
-  ],
-  "ssv2label": [
-   "SSv2-Label"
-  ],
-  "mvtest3k": [
-   "MV-test3k"
-  ],
-  "youcook2": [
-   "YouCook2"
+  "audiocaps": [
+   "AudioCaps"
   ],
   "msvd": [
    "MSVD",
    "MSVD(10s)"
-  ],
-  "rudder": [
-   "Rudder"
-  ],
-  "howto100m": [
-   "HowTo100M"
-  ],
-  "mvtest1k": [
-   "MV-test1k"
-  ],
-  "queryd": [
-   "QuerYD"
-  ],
-  "msrvttlsmdc": [
-   "MSRVTT->LSMDC"
-  ],
-  "msrvttdidemo": [
-   "MSRVTT->DiDeMo"
-  ],
-  "didemo": [
-   "DiDemo",
-   "DiDeMo",
-   "DIDEMO",
-   "DiDeMo(28s)",
-   "DiDeMo Retrieval"
-  ],
-  "ssv2template": [
-   "SSv2-Template"
   ],
   "flickr30k": [
    "Flickr30K",
    "Flickr30k",
    "Flickr30K (1K)"
   ],
-  "audiocaps": [
-   "AudioCaps"
+  "mvtest3k": [
+   "MV-test3k"
+  ],
+  "vatex": [
+   "VaTeX",
+   "VATEX"
   ]
  }
 }

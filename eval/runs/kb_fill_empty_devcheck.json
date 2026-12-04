@@ -1,0 +1,262 @@
+{
+ "2102.12443": {
+  "seconds": 36,
+  "old_rows": 8,
+  "new_rows": 8,
+  "passed": 8,
+  "blanked": [],
+  "overlap_with_old": 8,
+  "raw": [
+   {
+    "where": "Table 2",
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "text-to-video",
+    "setting": "",
+    "R@1": 31.2,
+    "R@5": 53.7,
+    "R@10": 64.2
+   },
+   {
+    "where": "Table 2",
+    "dataset": "MSR-VTT",
+    "split": "Full",
+    "direction": "text-to-video",
+    "setting": "",
+    "R@1": 21.4,
+    "R@5": 41.1,
+    "R@10": 50.4
+   },
+   {
+    "where": "Table 2",
+    "dataset": "MSR-VTT",
+    "split": "1k-A",
+    "direction": "video-to-text",
+    "setting": "",
+    "R@1": 27.2,
+    "R@5": 51.7,
+    "R@10": 62.6
+   },
+   {
+    "where": "Table 2",
+    "dataset": "MSR-VTT",
+    "split": "Full",
+    "direction": "video-to-text",
+    "setting": "",
+    "R@1": 40.3,
+    "R@5": 69.7,
+    "R@10": 79.2
+   },
+   {
+    "where": "Table 3",
+    "dataset": "MSVD",
+    "split": "",
+    "direction": "text-to-video",
+    "setting": "",
+    "R@1": 37,
+    "R@5": 64.1,
+    "R@10": 73.8
+   },
+   {
+    "where": "Table 3",
+    "dataset": "MSVD",
+    "split": "",
+    "direction": "video-to-text",
+    "setting": "",
+    "R@1": 59.9,
+    "R@5": 85.2,
+    "R@10": 90.7
+   },
+   {
+    "where": "Table 4",
+    "dataset": "LSMDC",
+    "split": "",
+    "direction": "text-to-video",
+    "setting": "",
+    "R@1": 11.3,
+    "R@5": 22.7,
+    "R@10": 29.2
+   },
+   {
+    "where": "Table 4",
+    "dataset": "LSMDC",
+    "split": "",
+    "direction": "video-to-text",
+    "setting": "",
+    "R@1": 6.8,
+    "R@5": 16.4,
+    "R@10": 22.1
+   }
+  ]
+ },
+ "2203.07086": {
+  "seconds": 51,
+  "old_rows": 7,
+  "new_rows": 7,
+  "passed": 7,
+  "blanked": [],
+  "overlap_with_old": 7,
+  "raw": [
+   {
+    "where": "Table 11",
+    "dataset": "MSR-VTT-1k-A",
+    "split": "full(7k)",
+    "direction": "text-to-video",
+    "setting": "MDMMT-2 full (Ours)",
+    "R@1": 46.5,
+    "R@5": 74.3,
+    "R@10": 83.3
+   },
+   {
+    "where": "Table 11",
+    "dataset": "MSR-VTT-1k-A",
+    "split": "1k-A(9k)",
+    "direction": "text-to-video",
+    "setting": "MDMMT-2 1k-A (Ours)",
+    "R@1": 48.5,
+    "R@5": 75.4,
+    "R@10": 83.9
+   },
+   {
+    "where": "Table 12",
+    "dataset": "MSR-VTT",
+    "split": "full clean",
+    "direction": "text-to-video",
+    "setting": "MDMMT-2 (Ours)",
+    "R@1": 33.3,
+    "R@5": 59.8,
+    "R@10": 70.2
+   },
+   {
+    "where": "Table 13",
+    "dataset": "LSMDC",
+    "split": "",
+    "direction": "text-to-video",
+    "setting": "MDMMT-2 (Ours)",
+    "R@1": 26.9,
+    "R@5": 46.7,
+    "R@10": 55.9
+   },
+   {
+    "where": "Table 14",
+    "dataset": "MSVD",
+    "split": "",
+    "direction": "text-to-video",
+    "setting": "MDMMT-2 (Ours)",
+    "R@1": 56.8,
+    "R@5": 83.1,
+    "R@10": 89.2
+   },
+   {
+    "where": "Table 15",
+    "dataset": "YouCook2",
+    "split": "",
+    "direction": "text-to-video",
+    "setting": "MDMMT-2 (Ours)",
+    "R@1": 32.0,
+    "R@5": 64.0,
+    "R@10": 74.8
+   },
+   {
+    "where": "Table 16",
+    "dataset": "TGIF",
+    "split": "",
+    "direction": "text-to-video",
+    "setting": "MDMMT-2 (Ours)",
+    "R@1": 25.5,
+    "R@5": 46.1,
+    "R@10": 55.7
+   }
+  ]
+ },
+ "2212.00986": {
+  "seconds": 51,
+  "old_rows": 8,
+  "new_rows": 8,
+  "passed": 8,
+  "blanked": [],
+  "overlap_with_old": 1,
+  "raw": [
+   {
+    "where": "Table 1",
+    "dataset": "MSR-VTT",
+    "split": "9K training, 1k testing",
+    "direction": "text-to-video",
+    "setting": "4 frames",
+    "R@1": 38.9,
+    "R@5": 63.1,
+    "R@10": 73.9
+   },
+   {
+    "where": "Table 2",
+    "dataset": "ActivityNet (180s)",
+    "split": "",
+    "direction": "text-to-video",
+    "setting": "4 frames",
+    "R@1": 30.6,
+    "R@5": 60.5,
+    "R@10": 74.7
+   },
+   {
+    "where": "Table 2",
+    "dataset": "DiDeMo (28s)",
+    "split": "",
+    "direction": "text-to-video",
+    "setting": "4 frames",
+    "R@1": 36.7,
+    "R@5": 64.5,
+    "R@10": 75.3
+   },
+   {
+    "where": "Table 2",
+    "dataset": "MSVD (10s)",
+    "split": "",
+    "direction": "text-to-video",
+    "setting": "4 frames",
+    "R@1": 36.9,
+    "R@5": 65.1,
+    "R@10": 75.7
+   },
+   {
+    "where": "Table 2",
+    "dataset": "ActivityNet (180s)",
+    "split": "",
+    "direction": "text-to-video",
+    "setting": "8 frames",
+    "R@1": 34.4,
+    "R@5": 64.8,
+    "R@10": 78.3
+   },
+   {
+    "where": "Table 2",
+    "dataset": "DiDeMo (28s)",
+    "split": "",
+    "direction": "text-to-video",
+    "setting": "8 frames",
+    "R@1": 38.1,
+    "R@5": 65.7,
+    "R@10": 76.8
+   },
+   {
+    "where": "Table 2",
+    "dataset": "MSVD (10s)",
+    "split": "",
+    "direction": "text-to-video",
+    "setting": "8 frames",
+    "R@1": 39.3,
+    "R@5": 67.5,
+    "R@10": 79.4
+   },
+   {
+    "where": "Table 3",
+    "dataset": "Flickr30k",
+    "split": "29k training, 1k validation, 1k testing",
+    "direction": "text-to-image",
+    "setting": "",
+    "R@1": 79.3,
+    "R@5": 94.7,
+    "R@10": 97.2
+   }
+  ]
+ }
+}

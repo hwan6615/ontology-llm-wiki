@@ -266,7 +266,248 @@
     "evidence": "During training, our model is initialized from the pre-trained weight of CLIP."
    }
   ],
-  "results": []
+  "results": [
+   {
+    "where": "Table 1",
+    "dataset": "MSVD",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+    "R@1": "47.6",
+    "R@5": "77.5",
+    "R@10": "86"
+   },
+   {
+    "where": "Table 1",
+    "dataset": "MSVD",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+    "R@1": "47.3",
+    "R@5": "76.8",
+    "R@10": "85.6"
+   },
+   {
+    "where": "Table 1",
+    "dataset": "MSVD",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (spectral, B_{6}-4,49 )",
+    "R@1": "47.4",
+    "R@5": "76.5",
+    "R@10": "85.2"
+   },
+   {
+    "where": "Table 1",
+    "dataset": "MSVD",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (spectral, B_{6}-3,49 )",
+    "R@1": "47.3",
+    "R@5": "76.9",
+    "R@10": "86"
+   },
+   {
+    "where": "Table 2",
+    "dataset": "ActivityNet",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-{15},49 )",
+    "R@1": "43.9",
+    "R@5": "75.3",
+    "R@10": "85.2"
+   },
+   {
+    "where": "Table 2",
+    "dataset": "ActivityNet",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-{12},49 )",
+    "R@1": "43.5",
+    "R@5": "75",
+    "R@10": "85.9"
+   },
+   {
+    "where": "Table 2",
+    "dataset": "ActivityNet",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (spectral, B_{6}-{20},49 )",
+    "R@1": "43.5",
+    "R@5": "75.1",
+    "R@10": "85.4"
+   },
+   {
+    "where": "Table 2",
+    "dataset": "ActivityNet",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (spectral, B_{6}-{15},49 )",
+    "R@1": "43.9",
+    "R@5": "74.6",
+    "R@10": "85.8"
+   },
+   {
+    "where": "Table 2",
+    "dataset": "ActivityNet",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-{15},160 , ViT-B/16)",
+    "R@1": "46.2",
+    "R@5": "77",
+    "R@10": "87.6"
+   },
+   {
+    "where": "Table 3",
+    "dataset": "MSR-VTT",
+    "split": "training-7K",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+    "R@1": "43.7",
+    "R@5": "71.3",
+    "R@10": "80.8"
+   },
+   {
+    "where": "Table 3",
+    "dataset": "MSR-VTT",
+    "split": "training-7K",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+    "R@1": "43.5",
+    "R@5": "68.5",
+    "R@10": "79.7"
+   },
+   {
+    "where": "Table 3",
+    "dataset": "MSR-VTT",
+    "split": "training-7K",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (spectral, B_{6}-4,49 )",
+    "R@1": "43.4",
+    "R@5": "70.5",
+    "R@10": "79.8"
+   },
+   {
+    "where": "Table 3",
+    "dataset": "MSR-VTT",
+    "split": "training-7K",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (spectral, B_{6}-3,49 )",
+    "R@1": "43.7",
+    "R@5": "71.3",
+    "R@10": "80.2"
+   },
+   {
+    "where": "Table 3",
+    "dataset": "MSR-VTT",
+    "split": "training-7K",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+    "R@1": "47.5",
+    "R@5": "74.4",
+    "R@10": "82.5"
+   },
+   {
+    "where": "Table 3",
+    "dataset": "MSR-VTT",
+    "split": "training-9K",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+    "R@1": "43.6",
+    "R@5": "71.4",
+    "R@10": "81.2"
+   },
+   {
+    "where": "Table 3",
+    "dataset": "MSR-VTT",
+    "split": "training-9K",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+    "R@1": "44",
+    "R@5": "70.7",
+    "R@10": "81.4"
+   },
+   {
+    "where": "Table 3",
+    "dataset": "MSR-VTT",
+    "split": "training-9K",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (spectral, B_{6}-4,49 )",
+    "R@1": "43.6",
+    "R@5": "71.7",
+    "R@10": "80.6"
+   },
+   {
+    "where": "Table 3",
+    "dataset": "MSR-VTT",
+    "split": "training-9K",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (spectral, B_{6}-3,49 )",
+    "R@1": "44.2",
+    "R@5": "71.6",
+    "R@10": "82.1"
+   },
+   {
+    "where": "Table 3",
+    "dataset": "MSR-VTT",
+    "split": "training-9K",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+    "R@1": "48.4",
+    "R@5": "73.8",
+    "R@10": "82"
+   },
+   {
+    "where": "Table 4",
+    "dataset": "LSMDC",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-6,49 )",
+    "R@1": "21.9",
+    "R@5": "41.1",
+    "R@10": "50.7"
+   },
+   {
+    "where": "Table 4",
+    "dataset": "LSMDC",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+    "R@1": "21.7",
+    "R@5": "39.8",
+    "R@10": "49.8"
+   },
+   {
+    "where": "Table 4",
+    "dataset": "LSMDC",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (spectral, B_{6}-6,49 )",
+    "R@1": "21.6",
+    "R@5": "40.9",
+    "R@10": "49.3"
+   },
+   {
+    "where": "Table 4",
+    "dataset": "LSMDC",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (spectral, B_{6}-4,49 )",
+    "R@1": "21.4",
+    "R@5": "39.7",
+    "R@10": "49.4"
+   },
+   {
+    "where": "Table 4",
+    "dataset": "LSMDC",
+    "split": "",
+    "direction": "Text \\rightarrow Video",
+    "setting": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+    "R@1": "24.2",
+    "R@5": "46.2",
+    "R@10": "55.9"
+   }
+  ]
  },
  "raw": {
   "proposed_method": {
@@ -456,5 +697,247 @@
  "blanked": [],
  "bib_entries": 13,
  "retries": 0,
- "output_tokens": 1297
+ "output_tokens": 1297,
+ "raw_empty_reread": [
+  {
+   "where": "Table 1",
+   "dataset": "MSVD",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+   "R@1": 47.6,
+   "R@5": 77.5,
+   "R@10": 86.0
+  },
+  {
+   "where": "Table 1",
+   "dataset": "MSVD",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+   "R@1": 47.3,
+   "R@5": 76.8,
+   "R@10": 85.6
+  },
+  {
+   "where": "Table 1",
+   "dataset": "MSVD",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (spectral, B_{6}-4,49 )",
+   "R@1": 47.4,
+   "R@5": 76.5,
+   "R@10": 85.2
+  },
+  {
+   "where": "Table 1",
+   "dataset": "MSVD",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (spectral, B_{6}-3,49 )",
+   "R@1": 47.3,
+   "R@5": 76.9,
+   "R@10": 86.0
+  },
+  {
+   "where": "Table 2",
+   "dataset": "ActivityNet",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-{15},49 )",
+   "R@1": 43.9,
+   "R@5": 75.3,
+   "R@10": 85.2
+  },
+  {
+   "where": "Table 2",
+   "dataset": "ActivityNet",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-{12},49 )",
+   "R@1": 43.5,
+   "R@5": 75.0,
+   "R@10": 85.9
+  },
+  {
+   "where": "Table 2",
+   "dataset": "ActivityNet",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (spectral, B_{6}-{20},49 )",
+   "R@1": 43.5,
+   "R@5": 75.1,
+   "R@10": 85.4
+  },
+  {
+   "where": "Table 2",
+   "dataset": "ActivityNet",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (spectral, B_{6}-{15},49 )",
+   "R@1": 43.9,
+   "R@5": 74.6,
+   "R@10": 85.8
+  },
+  {
+   "where": "Table 2",
+   "dataset": "ActivityNet",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-{15},160 , ViT-B/16)",
+   "R@1": 46.2,
+   "R@5": 77.0,
+   "R@10": 87.6
+  },
+  {
+   "where": "Table 3",
+   "dataset": "MSR-VTT",
+   "split": "training-7K",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+   "R@1": 43.7,
+   "R@5": 71.3,
+   "R@10": 80.8
+  },
+  {
+   "where": "Table 3",
+   "dataset": "MSR-VTT",
+   "split": "training-7K",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+   "R@1": 43.5,
+   "R@5": 68.5,
+   "R@10": 79.7
+  },
+  {
+   "where": "Table 3",
+   "dataset": "MSR-VTT",
+   "split": "training-7K",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (spectral, B_{6}-4,49 )",
+   "R@1": 43.4,
+   "R@5": 70.5,
+   "R@10": 79.8
+  },
+  {
+   "where": "Table 3",
+   "dataset": "MSR-VTT",
+   "split": "training-7K",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (spectral, B_{6}-3,49 )",
+   "R@1": 43.7,
+   "R@5": 71.3,
+   "R@10": 80.2
+  },
+  {
+   "where": "Table 3",
+   "dataset": "MSR-VTT",
+   "split": "training-7K",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+   "R@1": 47.5,
+   "R@5": 74.4,
+   "R@10": 82.5
+  },
+  {
+   "where": "Table 3",
+   "dataset": "MSR-VTT",
+   "split": "training-9K",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+   "R@1": 43.6,
+   "R@5": 71.4,
+   "R@10": 81.2
+  },
+  {
+   "where": "Table 3",
+   "dataset": "MSR-VTT",
+   "split": "training-9K",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-3,49 )",
+   "R@1": 44.0,
+   "R@5": 70.7,
+   "R@10": 81.4
+  },
+  {
+   "where": "Table 3",
+   "dataset": "MSR-VTT",
+   "split": "training-9K",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (spectral, B_{6}-4,49 )",
+   "R@1": 43.6,
+   "R@5": 71.7,
+   "R@10": 80.6
+  },
+  {
+   "where": "Table 3",
+   "dataset": "MSR-VTT",
+   "split": "training-9K",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (spectral, B_{6}-3,49 )",
+   "R@1": 44.2,
+   "R@5": 71.6,
+   "R@10": 82.1
+  },
+  {
+   "where": "Table 3",
+   "dataset": "MSR-VTT",
+   "split": "training-9K",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+   "R@1": 48.4,
+   "R@5": 73.8,
+   "R@10": 82.0
+  },
+  {
+   "where": "Table 4",
+   "dataset": "LSMDC",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-6,49 )",
+   "R@1": 21.9,
+   "R@5": 41.1,
+   "R@10": 50.7
+  },
+  {
+   "where": "Table 4",
+   "dataset": "LSMDC",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,49 )",
+   "R@1": 21.7,
+   "R@5": 39.8,
+   "R@10": 49.8
+  },
+  {
+   "where": "Table 4",
+   "dataset": "LSMDC",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (spectral, B_{6}-6,49 )",
+   "R@1": 21.6,
+   "R@5": 40.9,
+   "R@10": 49.3
+  },
+  {
+   "where": "Table 4",
+   "dataset": "LSMDC",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (spectral, B_{6}-4,49 )",
+   "R@1": 21.4,
+   "R@5": 39.7,
+   "R@10": 49.4
+  },
+  {
+   "where": "Table 4",
+   "dataset": "LSMDC",
+   "split": "",
+   "direction": "Text \\rightarrow Video",
+   "setting": "CenterCLIP (k-medoids++, B_{6}-4,160 )",
+   "R@1": 24.2,
+   "R@5": 46.2,
+   "R@10": 55.9
+  }
+ ]
 }

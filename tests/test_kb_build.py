@@ -108,6 +108,59 @@ class MovedTableTest(unittest.TestCase):
         self.assertEqual(kb_build.caption_dataset("not a caption"), "")
 
 
+class FillEmptyTest(unittest.TestCase):
+    """결과가 빈 논문만 다시 뽑아 채우는지(모델은 가짜로 바꿉니다)."""
+
+    def setUp(self):
+        import json
+        import tempfile
+        self.json = json
+        self.tmp = Path(tempfile.mkdtemp())
+        (self.tmp / "extracted").mkdir()
+        (self.tmp / "parsed").mkdir()
+        self.saved = (kb_build.KB, kb_build.PARSED, kb_build.reread_empty)
+        kb_build.KB, kb_build.PARSED = self.tmp, self.tmp / "parsed"
+        self.calls = []
+
+        def fake(source):
+            self.calls.append(source)
+            return [{"where": "Table 1", "dataset": "MSR-VTT", "split": "", "direction": "text-to-video",
+                     "setting": "", "R@1": 44.5, "R@5": 71.4, "R@10": 99.9}]
+        kb_build.reread_empty = fake
+
+    def tearDown(self):
+        kb_build.KB, kb_build.PARSED, kb_build.reread_empty = self.saved
+
+    def paper(self, arxiv, results, text):
+        (self.tmp / "parsed" / f"{arxiv}.md").write_text(text, encoding="utf-8")
+        (self.tmp / "extracted" / f"{arxiv}.json").write_text(
+            self.json.dumps({"data": {"results": results}, "blanked": []}), encoding="utf-8")
+        return {"arxiv_id": arxiv}
+
+    def test_has_recall_tables(self):
+        self.assertTrue(kb_build.has_recall_tables("| Method | R@1 | R@5 |\n| A | 1 | 2 |"))
+        self.assertFalse(kb_build.has_recall_tables("no table here, only R1 and R5 words"))
+
+    def test_only_empty_papers_with_a_recall_table_are_filled(self):
+        table = "| Method | R@1 | R@5 | R@10 |\n| Ours | 44.5 | 71.4 | 81.6 |\n"
+        row = {"where": "Table 1", "dataset": "d", "split": "", "direction": "x", "setting": "", "R@1": "1",
+               "R@5": "2", "R@10": "3"}
+        papers = [self.paper("1111.11111", [], table),                 # 비었고 표가 있음: 채움
+                  self.paper("2222.22222", [row], table),              # 이미 결과가 있음: 그대로
+                  self.paper("3333.33333", [], "no recall columns")]   # 비었지만 표가 없음: 그대로
+        before = (self.tmp / "extracted" / "2222.22222.json").read_text(encoding="utf-8")
+        self.assertEqual(kb_build.fill_empty(papers), [("1111.11111", 1)])
+        self.assertEqual(len(self.calls), 1)
+        self.assertEqual((self.tmp / "extracted" / "2222.22222.json").read_text(encoding="utf-8"), before)
+        filled = self.json.loads((self.tmp / "extracted" / "1111.11111.json").read_text(encoding="utf-8"))
+        self.assertEqual([r["R@1"] for r in filled["data"]["results"]], ["44.5"])
+        self.assertEqual(filled["data"]["results"][0]["R@10"], "")      # 원문에 없는 99.9는 비워짐
+        self.assertIn("99.9", filled["blanked"])
+        self.assertEqual(filled["raw_empty_reread"][0]["R@1"], 44.5)    # 모델 원본은 그대로 남김
+        self.assertEqual(self.json.loads((self.tmp / "extracted" / "3333.33333.json").read_text(encoding="utf-8"))
+                         ["data"]["results"], [])
+
+
 class ComparisonFilterTest(unittest.TestCase):
     def edge(self, name, to, table, cites=(), paper="1111.11111"):
         return {"from": f"paper:{paper}", "relation": "compared_with", "to": to, "name_in_paper": name,

@@ -54,6 +54,31 @@ TASK = """Give:
 If the paper does not state something, leave the list or field empty. Never guess."""
 
 
+def has_recall_tables(source: str) -> bool:
+    """원문에 R@1 열이 있는 표(또는 줄)가 있는지. 결과가 비었을 때 다시 뽑을 만한 논문인지 가립니다."""
+    return any("R@1" in line for line in source.splitlines())
+
+
+def reread_empty(source: str) -> list:
+    """모델이 결과를 하나도 뽑지 않았는데 원문에 R@1 표가 있을 때, 결과만 한 번 더 뽑게 합니다(모델 원본 그대로)."""
+    feedback = (f"# Task\n\n{TASK}\n\n# Check result\nYour previous answer had no results, but this paper has result "
+                "tables with R@1, R@5 and R@10 columns. Give all five items again. For item 5, list the proposed "
+                "method's own rows in the main comparison tables; do not leave it empty.")
+    again = llm.chat(SYSTEM, f"# Paper\n\n{source}\n\n{feedback}", schema=SCHEMA, num_predict=NUM_PREDICT)
+    return json.loads(again["text"])["results"]
+
+
+def blank_unfound(results: list, source: str) -> list:
+    """원문에 없는 수치를 비우고, 비운 값 목록을 돌려줍니다."""
+    numbers = {r[m] for r in results for m in METRICS if r[m]}
+    bad = set(lint.not_in_source(numbers, source))
+    for r in results:
+        for m in METRICS:
+            if r[m] in bad:
+                r[m] = ""
+    return sorted(bad)
+
+
 def to_text(results: list) -> None:
     """31.2 -> '31.2', 37.0 -> '37', null -> ''"""
     for r in results:
@@ -82,6 +107,14 @@ def extract(paper: dict) -> dict:
                        "evidence sentences short, and never repeat an item.")
     raw = json.loads(result["text"])
     data = json.loads(result["text"])
+    # 결과가 비었는데 원문에 R@1 표가 있으면 한 번 더 뽑습니다(CenterCLIP은 표 14개가 있는데 결과 0행이었음).
+    raw_empty = None
+    if not data["results"] and has_recall_tables(source):
+        try:
+            raw_empty = reread_empty(source)
+            data["results"] = json.loads(json.dumps(raw_empty))
+        except (RuntimeError, ValueError):
+            pass  # 실패하면 빈 결과를 둡니다
     to_text(data["results"])
     # 표 오독 점검에 걸린 행이 있으면, 무엇이 문제인지 알려 주고 결과만 한 번 더 뽑게 합니다.
     rows = line_numbers(source)
@@ -102,19 +135,37 @@ def extract(paper: dict) -> dict:
             data["results"] = merge_reread(data["results"], json.loads(json.dumps(reread)), rows)
         except (RuntimeError, ValueError):
             pass  # 다시 뽑기가 실패하면 처음 결과를 두고, build에서 점검에 걸린 행은 제외됩니다
-    numbers = {r[m] for r in data["results"] for m in METRICS if r[m]}
-    bad = set(lint.not_in_source(numbers, source))
-    for r in data["results"]:
-        for m in METRICS:
-            if r[m] in bad:
-                r[m] = ""
+    bad = blank_unfound(data["results"], source)
     bib = names.bibliography(html_of(paper))
     for section in ("builds_on", "compared_with"):
         for r in data[section]:
             r.update(names.link(r["name"], source, bib))
-    return {"data": data, "raw": raw, "raw_reread": reread, "flagged_first": len(flagged),
-            "blanked": sorted(bad), "bib_entries": len(bib), "retries": retries,
+    return {"data": data, "raw": raw, "raw_reread": reread, "raw_empty_reread": raw_empty,
+            "flagged_first": len(flagged), "blanked": bad, "bib_entries": len(bib), "retries": retries,
             "output_tokens": result["output_tokens"]}
+
+
+def fill_empty(papers: list) -> list:
+    """저장된 추출 중 결과가 빈 논문만 결과를 다시 뽑아 그 논문의 결과 칸만 채웁니다(다른 칸과 다른 논문은 그대로).
+    돌려주는 것은 채운 논문의 (id, 행 수)입니다."""
+    done = []
+    for paper in papers:
+        path = KB / "extracted" / f'{paper["arxiv_id"]}.json'
+        if not path.exists():
+            continue
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        source = (PARSED / f'{paper["arxiv_id"]}.md').read_text(encoding="utf-8")
+        if saved["data"]["results"] or not has_recall_tables(source):
+            continue
+        raw = reread_empty(source)
+        results = json.loads(json.dumps(raw))
+        to_text(results)
+        saved["data"]["results"] = results
+        saved["raw_empty_reread"] = raw
+        saved["blanked"] = sorted(set(saved.get("blanked", [])) | set(blank_unfound(results, source)))
+        save(path, json.dumps(saved, ensure_ascii=False, indent=1))
+        done.append((paper["arxiv_id"], len(results)))
+    return done
 
 
 def merge_reread(first: list, reread: list, rows: list) -> list:
@@ -535,10 +586,14 @@ def main() -> None:
     parser.add_argument("--papers", choices=["dev", "all"], default="all")
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--build-only", action="store_true", help="모델 없이 저장된 추출 결과로 그래프만 다시 만듦")
+    parser.add_argument("--fill-empty", action="store_true",
+                        help="저장된 추출 중 결과가 빈 논문만 결과를 다시 뽑아 채우고(다른 논문은 그대로) 그래프를 다시 만듦")
     args = parser.parse_args()
     papers = [p for p in read_papers() if args.papers == "all" or p["split"] == "dev"]
     (KB / "extracted").mkdir(parents=True, exist_ok=True)
-    if not args.build_only:
+    if args.fill_empty:
+        print("filled:", fill_empty(papers))
+    elif not args.build_only:
         RUNS.mkdir(parents=True, exist_ok=True)
         log = RUNS / f"kb_build_{args.papers}.jsonl"
         with log.open("a" if args.resume else "w", encoding="utf-8", newline="\n") as f:
