@@ -215,7 +215,7 @@ src/parse_papers.py가 raw/parsed/에 만드는 텍스트를 세 조건이 함�
 ## 평가
 
 ### 정답
-- 출처: [pwc-archive/evaluation-tables](https://huggingface.co/pwc-archive/evaluation-tables) (cc-by-sa-4.0), 커밋 7dd607a42427a2c27fcedc689a7415df58788c50
+- 출처: [pwc-archive/evaluation-tables](https://huggingface.co/datasets/pwc-archive/evaluation-tables) (cc-by-sa-4.0), 커밋 7dd607a42427a2c27fcedc689a7415df58788c50
 - 질문과 정답은 src/build_questions.py가 만듭니다(eval/questions.jsonl). LLM이 정답을 만들거나 고치지 않습니다.
 - 대상 데이터셋: MSR-VTT 1k-A, MSVD, DiDeMo, LSMDC, ActivityNet
 - 질문은 모델 이름 대신 논문 제목으로 대상을 가리킵니다. PWC의 모델 이름이 원문 표기와 다른 경우가 있기 때문입니다.

@@ -16,3 +16,6 @@ CLAUDE.md
 # 로컬 도구
 .obsidian/
 .DS_Store
+
+# 화면 사용 기록 (로컬에서만)
+eval/runs/kb_ui.jsonl
