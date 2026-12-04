@@ -1,0 +1,33 @@
+{"uid": "main:i8", "verdict": "correct", "quotes": [{"paper": "2112.12777", "text": "| TT-CE+[27] | 29.6_{± 0.3} | 61.6_{± 0.5} | 74.2_{± 0.3} | 3.0_{± 0.0} |"}], "reason": "QB-Norm 논문 결과 표에 인용과 함께 TT-CE+(TeachText) 행이 있음"}
+{"uid": "main:i6", "verdict": "meta", "quotes": [], "reason": "발췌문에 TeachText 언급이 없다는, 자료에 대한 말임"}
+{"uid": "main:i2", "verdict": "correct", "quotes": [{"paper": "2206.12845", "text": "| TeachText-CE, 2021 [48] |"}], "reason": "RoME 논문의 비교 표에 TeachText-CE 행이 인용과 함께 있음"}
+{"uid": "main:i4", "verdict": "meta", "quotes": [], "reason": "발췌문에 TeachText 언급이 없다는, 자료에 대한 말임"}
+{"uid": "main:i5", "verdict": "meta", "quotes": [], "reason": "발췌문에 TeachText 언급이 없다는, 자료에 대한 말임"}
+{"uid": "main:i3", "verdict": "meta", "quotes": [], "reason": "발췌문에서 직접 비교가 보이지 않는다는, 자료에 대한 말임"}
+{"uid": "main:i1", "verdict": "correct", "quotes": [{"paper": "2303.09867", "text": "| TT-CE [17] ICCV21 | 29.6 | 61.6 | 74.2 | 165.4 | 3.0 | - |"}], "reason": "DiffusionRet 표 1에 TT-CE 행이 인용과 함께 있음"}
+{"uid": "main:i9", "verdict": "correct", "quotes": [{"paper": "2303.14369", "text": "TT-CE [13] 21.6 48.6 62.9 6.0"}], "reason": "HBI 논문의 DiDeMo 결과 표에 TT-CE 행이 인용과 함께 있음"}
+{"uid": "main:i7", "verdict": "correct", "quotes": [{"paper": "2203.15086", "text": "| TeachText-CE+ [11] | 29.6 | 61.6 | 74.2 | 3.0 | - |"}], "reason": "X-Pool 결과 표에 TeachText-CE+ 행이 인용과 함께 있음"}
+{"uid": "main:i16", "verdict": "correct", "quotes": [{"paper": "2212.00986", "text": "| HERO [30] | | HowTo100M | 120M | 32 | 16.8 | 43.4 | 53.7 | - |"}], "reason": "논문 결과 표에 HERO 행이 인용과 함께 있음"}
+{"uid": "main:i14", "verdict": "correct", "quotes": [{"paper": "2201.04850", "text": "| HERO [23] | 2021 | SlowFast | TV and HowTo100M | 120M | 16.8 | 43.4 | 57.7 | - |"}], "reason": "MCQ 논문 표 1에 HERO 행이 인용과 함께 있음"}
+{"uid": "main:i19", "verdict": "correct", "quotes": [{"paper": "2104.00650", "text": "| HERO [34] | \\checkmark | ImageNet, Kinetics | HowTo100M | 136M | 16.8 | 43.4 | 57.7 | - |"}], "reason": "Frozen in Time 표 4에 HERO 행이 인용과 함께 있음"}
+{"uid": "main:i17", "verdict": "correct", "quotes": [{"paper": "2203.07111", "text": "| HERO [23] | 16.8 | 43.4 | 57.7 | - | - | - | - | - |"}], "reason": "DRL 논문 MSR-VTT 결과 표에 HERO 행이 인용과 함께 있음"}
+{"uid": "main:i18", "verdict": "correct", "quotes": [{"paper": "2204.07441", "text": "| HERO [27] | > 100M | 16.8 | 43.4 | 57.7 | - |"}], "reason": "COTS 논문 결과 표에 HERO 행이 인용과 함께 있음"}
+{"uid": "main:i23", "verdict": "correct", "quotes": [{"paper": "2111.05610", "text": "| CLIP2Video | 45.6 | 72.6 | 81.7 | 2.0 | 14.6 | 43.5 | 72.3 | 82.1 | 2.0 | 10.2 |"}], "reason": "CLIP2TV 결과 표에 CLIP2Video 행이 있음"}
+{"uid": "main:i21", "verdict": "correct", "quotes": [{"paper": "2112.01832", "text": "| CLIP2Video [17] | n.a | n.a | n.a | | 44.5 | 71.3 | 80.6 |"}], "reason": "LAFF 표 7에 CLIP2Video 행이 인용과 함께 있음"}
+{"uid": "main:i24", "verdict": "correct", "quotes": [{"paper": "2301.11116", "text": "| CLIP2Video* [12] | 47.2 | 73.0 | 83.0 | - |"}], "reason": "STAN 논문 표 1에 CLIP2Video 행이 인용과 함께 있음"}
+{"uid": "main:i22", "verdict": "correct", "quotes": [{"paper": "2203.07086", "text": "| CLIP2Video [13] | 45.6 | 72.6 | 81.7 | 14.6 | 2.0 |"}], "reason": "MDMMT-2 표 11에 CLIP2Video 행이 인용과 함께 있음"}
+{"uid": "main:i25", "verdict": "correct", "quotes": [{"paper": "2309.17093", "text": "| CLIP2Video [18] | 45.6 | 72.6 | 81.7 | 2.0 | 14.6 |"}], "reason": "PAU 표 1에 CLIP2Video 행이 인용과 함께 있음"}
+{"uid": "main:i30", "verdict": "correct", "quotes": [{"paper": "2302.09473", "text": "X-Pool CVPR’22 46.9 72.8 82.2 2.0 14.3"}], "reason": "S3MA 결과 표에 X-Pool 행이 있음"}
+{"uid": "main:i34", "verdict": "correct", "quotes": [{"paper": "2303.09867", "text": "| X-Pool [28] CVPR22 | 46.9 | 72.8 | 82.2 | 201.9 | 2.0 | 14.3 |"}], "reason": "DiffusionRet 표 1에 X-Pool 행이 인용과 함께 있음"}
+{"uid": "main:i40", "verdict": "correct", "quotes": [{"paper": "2309.10091", "text": "| X-Pool [21] | 46.9 | 72.8 | 14.3 |"}], "reason": "UCoFiA 표 1에 X-Pool 행이 인용과 함께 있음"}
+{"uid": "main:i38", "verdict": "correct", "quotes": [{"paper": "2303.14369", "text": "| X-Pool [20] | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"}], "reason": "HBI 결과 표에 X-Pool 행이 인용과 함께 있음"}
+{"uid": "main:i33", "verdict": "wrong", "quotes": [{"paper": "2203.15086", "text": "our model outperforms the hitherto state-of-the-art methods CLIP4Clip-meanP and CLIP4Clip-seqTransf"}], "reason": "X-Pool이 CLIP4Clip 변형들과 비교한 것으로 방향이 반대임"}
+{"uid": "main:i32", "verdict": "wrong", "quotes": [{"paper": "2203.15086", "text": "We compare the t2v retrieval performance of our X-Pool model to the baseline of mean-pooling"}], "reason": "mean-pooling 베이스라인은 X-Pool 논문이 비교 대상으로 둔 것이며 X-Pool과 비교한 논문이 아님"}
+{"uid": "main:i27", "verdict": "wrong", "quotes": [{"paper": "2203.15086", "text": "outperforms all other works that use text-agnostic pooling [5, 36, 29]"}], "reason": "text-agnostic pooling 방법들은 X-Pool 논문이 비교한 대상으로 방향이 반대임"}
+{"uid": "main:i37", "verdict": "meta", "quotes": [], "reason": "논문에 대한 사실이 아닌 문장 조각임"}
+{"uid": "main:i29", "verdict": "meta", "quotes": [], "reason": "답의 인용 형식에 대한 말로 문장 조각임"}
+{"uid": "main:i35", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| X-Pool [13] | CVPR’22 | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"}], "reason": "Cap4Video 결과 표에 X-Pool 행이 인용과 함께 있음"}
+{"uid": "main:i31", "verdict": "meta", "quotes": [], "reason": "발췌문이 제공하는 정보에 대한 말임"}
+{"uid": "main:i36", "verdict": "meta", "quotes": [], "reason": "제공된 자료로 어떻게 식별하는지에 대한 말임"}
+{"uid": "main:i28", "verdict": "correct", "quotes": [{"paper": "2309.17093", "text": "| XPool [26] | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"}], "reason": "PAU 표 1에 XPool 행이 인용과 함께 있음"}
+{"uid": "main:i39", "verdict": "wrong", "quotes": [{"paper": "2203.15086", "text": "including those using video experts in multiple video modalities [13, 32, 1]"}], "reason": "video expert 방법들은 X-Pool 논문이 비교한 대상으로 방향이 반대임"}

@@ -50,6 +50,16 @@ class TableReaderTest(unittest.TestCase):
         self.assertEqual(pick(rows, "LAFF", "MV-test3k"), [(28.0, 53.8, 64.9)])  # n.a 행은 MV-test3k 없음
         self.assertEqual(pick(rows, "LAFF", "VATEX"), [(57.7, 91.3, 95.9), (58.3, 91.7, 96.3)])
 
+    def test_ieee_uppercase_table_caption(self):
+        # IEEE 형식(RoME)은 'TABLE II:'로 쓰는데, 예전에는 번호를 못 읽어 표 7개가 모두 번호 없음이었습니다
+        source = ("TABLE II: We Compare Our Approach with SOTA Methods on MSR-VTT.\n\n"
+                  "| Method | R@1 | R@5 | R@10 |\n| CE, 2019 [8] | 18.2 | 46.0 | 60.7 |\n\n"
+                  "Table 3: Another table.\n\n| Method | R@1 | R@5 | R@10 |\n| X | 1.0 | 2.0 | 3.0 |")
+        found = tables.tables(source)
+        self.assertEqual([t["number"] for t in found], ["II", "3"])
+        self.assertTrue(found[0]["caption"].startswith("Table II:"))
+        self.assertEqual(found[0]["rows"][1][0], "CE, 2019 [8]")
+
 
 if __name__ == "__main__":
     unittest.main()

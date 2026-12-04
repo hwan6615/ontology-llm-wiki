@@ -42,6 +42,9 @@ def label_of(cell: str) -> str:
 def tables(source: str) -> list:
     """[{'number': '4', 'caption': ..., 'rows': [[셀]]}]"""
     found = []
+    # IEEE 형식은 표 제목을 'TABLE II:'처럼 대문자로 씁니다(RoME). 제목 붙이기(rag.attach_captions)는
+    # 'Table'만 받으므로 여기서만 바꿔 넘깁니다. 조건 1의 원문 조각은 측정이 끝나 그대로 둡니다.
+    source = re.sub(r"^TABLE(?=\s*[\dIVX]+\b)", "Table", source, flags=re.M)
     for kind, content in attach_captions(blocks(source)):
         if kind != "table":
             continue

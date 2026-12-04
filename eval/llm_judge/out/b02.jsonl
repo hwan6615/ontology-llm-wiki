@@ -1,0 +1,39 @@
+{"uid": "main:i41", "verdict": "correct", "quotes": [{"paper": "2102.12443", "text": "| JSFusion [19] | M | 1k-A | 10.2 | 31.2 | 43.2 | 13 |"}], "reason": "CLIP 기반 프레임워크 논문 표 1에 JSFusion 행이 인용과 함께 있음"}
+{"uid": "main:i50", "verdict": "correct", "quotes": [{"paper": "2103.10699", "text": "| JSFusion [40] | 10.2 | 31.2 | 43.2 | — | 13 |"}], "reason": "MDMMT 논문 결과 표에 JSFusion 행이 있음"}
+{"uid": "main:i51", "verdict": "correct", "quotes": [{"paper": "2104.00650", "text": "| JSFusion [75] | \\checkmark | - | - | - | 10.2 | 31.2 | 43.2 | 13.0 |"}], "reason": "Frozen in Time 표 4에 JSFusion 행이 있음"}
+{"uid": "main:i45", "verdict": "correct", "quotes": [{"paper": "2203.07086", "text": "| JSFusion [49] | 10.2 | 31.2 | 43.2 | — | 13.0 |"}], "reason": "MDMMT-2 표 11에 JSFusion 행이 있음"}
+{"uid": "main:i42", "verdict": "correct", "quotes": [{"paper": "2106.11097", "text": "| JSFusion [40] | 1k-A | 10.2 | 31.2 | 43.2 | 13.0 |"}], "reason": "CLIP2Video 결과 표에 JSFusion 행이 있음"}
+{"uid": "main:i47", "verdict": "correct", "quotes": [{"paper": "2207.07285", "text": "| JSFusion (Yu et al., 2018) | 9.1 | 21.2 | - | 12.3 | 28.6 | - |"}], "reason": "X-CLIP 표 3(LSMDC)에 JSFusion 행이 있음"}
+{"uid": "main:i44", "verdict": "correct", "quotes": [{"paper": "2211.11427", "text": "| JSFusion [75] | - | 10.2 | 31.2 | 43.2 | 13.0 |"}], "reason": "EMCL 표 1에 JSFusion 행이 있음"}
+{"uid": "main:i49", "verdict": "correct", "quotes": [{"paper": "2204.07441", "text": "| JSFusion [51] | - | 10.2 | 31.2 | 43.2 | 13.0 |"}], "reason": "COTS 결과 표에 JSFusion 행이 있음"}
+{"uid": "main:i48", "verdict": "correct", "quotes": [{"paper": "2203.15086", "text": "| JSFusion [47] | 12.3 | 28.6 | 38.9 | 20.0 | - |"}], "reason": "X-Pool 표 4(LSMDC)에 JSFusion 행이 있음"}
+{"uid": "main:i63", "verdict": "correct", "quotes": [{"paper": "2203.07086", "text": "| MDMMT [11] | 38.9 | 69.0 | 79.7 | 16.5 | 2.0 |"}], "reason": "MDMMT-2 표 11에 MDMMT 행이 있음"}
+{"uid": "main:i59", "verdict": "correct", "quotes": [{"paper": "2109.04290", "text": "| MDMMT(Dzabraev et al. 2021) | 38.9 | 69.0 | 79.9 | 2.0 | 16.5 |"}], "reason": "CAMoE 표 1에 MDMMT 행이 있음"}
+{"uid": "main:i64", "verdict": "correct", "quotes": [{"paper": "2106.11097", "text": "| MDMMT [11] | 1k-A | 38.9 | 69.0 | 79.7 | 2.0 | 16.5 |"}], "reason": "CLIP2Video 결과 표에 MDMMT 행이 있음"}
+{"uid": "main:i68", "verdict": "correct", "quotes": [{"paper": "2203.15086", "text": "| MDMMT [12] | 38.9 | 69.0 | 79.7 | 2.0 | 16.5 |"}], "reason": "X-Pool 결과 표에 MDMMT 행이 있음"}
+{"uid": "main:i67", "verdict": "correct", "quotes": [{"paper": "2111.05610", "text": "| MDMMT [4] | 38.9 | 69.0 | 79.7 | 2.0 | 16.5 |"}], "reason": "CLIP2TV 결과 표에 MDMMT 행이 있음"}
+{"uid": "main:i55", "verdict": "correct", "quotes": [{"paper": "2207.07285", "text": "| MDMMT (Dzabraev et al., 2021) | 38.9 | 69.0 | 79.7 | 2.0 | 16.5 |"}], "reason": "X-CLIP 표 1에 MDMMT 행이 있음"}
+{"uid": "main:i76", "verdict": "correct", "quotes": [{"paper": "2203.07086", "text": "| TACo [47] | 24.8 | 52.1 | 64.0 | — | 5.0 |"}], "reason": "MDMMT-2 표 12에 TACo 행이 있음"}
+{"uid": "main:i74", "verdict": "correct", "quotes": [{"paper": "2212.00986", "text": "| TACo [57] | V,T,C | 120M | 48 | 25.8 | 56.3 | 93.8 |"}], "reason": "Masked Contrastive Pre-Training 표 1에 TACo 행이 있음"}
+{"uid": "main:i75", "verdict": "wrong", "quotes": [], "not_found": ["2301.00184"], "reason": "Cap4Video 원문 어디에도 TACo 행이나 언급이 없음"}
+{"uid": "main:i70", "verdict": "correct", "quotes": [{"paper": "2206.12845", "text": "| TACo, 2021 [20] | S3D (HowTo100M) | 128 | 16.6 | 40.3 | 53.1 | 9 |"}], "reason": "RoME 표 I에 TACo 행이 있음"}
+{"uid": "main:i71", "verdict": "meta", "quotes": [], "reason": "논문에 대한 사실이 아니라 근거 위치에 대한 답의 설명임"}
+{"uid": "main:i72", "verdict": "correct", "quotes": [{"paper": "2111.05610", "text": "| TACo [17] | 26.7 | 54.5 | 68.2 | 4.0 |"}], "reason": "CLIP2TV 결과 표에 TACo 행이 있음"}
+{"uid": "main:i73", "verdict": "correct", "quotes": [{"paper": "2204.07441", "text": "| TACo∗ [49] | > 100M | 24.8 | 52.1 | 64.5 | 5.0 |"}], "reason": "COTS 결과 표에 TACo 행이 있음"}
+{"uid": "main:i69", "verdict": "correct", "quotes": [{"paper": "2201.04850", "text": "| TACo [50] | 2021 | I3D, S3D | HowTo100M | 120M | 28.4 | 57.8 | 71.2 | 4.0 |"}], "reason": "Bridging Video-text Retrieval with MCQ 표 1에 TACo 행이 있음"}
+{"uid": "main:i88", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| T2VLAD [39] | CVPR’21 | 29.5 | 59.0 | 70.1 | 4.0 |"}], "reason": "Cap4Video 표 2에 T2VLAD 행이 인용과 함께 있음"}
+{"uid": "main:i107", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| TS2-Net [22] | ECCV’22 | 47.0 | 74.5 | 83.8 | 2.0 | 13.0 |"}], "reason": "Cap4Video 표 2에 TS2-Net 행이 있음"}
+{"uid": "main:i93", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CLIP2TV [11] | arXiv’21 | 48.3 | 74.6 | 82.8 | 2.0 | 14.9 |"}], "reason": "Cap4Video 표 2에 CLIP2TV 행이 있음"}
+{"uid": "main:i103", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CLIP2Video [9] | arXiv’21 | 45.6 | 72.6 | 81.7 | 2.0 | 14.6 |"}], "reason": "Cap4Video 표 2에 CLIP2Video 행이 있음"}
+{"uid": "main:i87", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CLIP4Clip [24] | arXiv’21 | 44.5 | 71.4 | 81.6 | 2.0 | 15.3 |"}], "reason": "Cap4Video 표 2에 CLIP4Clip 행이 있음"}
+{"uid": "main:i102", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CenterCLIP [48] | SIGIR’22 | 44.2 | 71.6 | 82.1 | 2.0 | 15.1 |"}], "reason": "Cap4Video 표 2에 CenterCLIP 행이 있음"}
+{"uid": "main:i79", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| X-Pool [13] | CVPR’22 | 46.9 | 72.8 | 82.2 | 2.0 | 14.3 |"}], "reason": "Cap4Video 표 2에 X-Pool 행이 있음"}
+{"uid": "main:i81", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CE [21] | 19.8 | 49.0 | 63.8 | 6.0 | - |"}], "reason": "Cap4Video 표 3에 CE 행이 있음"}
+{"uid": "main:i95", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| HunYuan [28] | 45.0 | 75.6 | 83.4 | 2.0 | 12.0 |"}], "reason": "Cap4Video 표 1(DiDeMo)에 HunYuan 행이 있음"}
+{"uid": "main:i99", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| ClipBERT [19] | CVPR’20 | 22.0 | 46.8 | 59.9 | 6.0 |"}], "reason": "Cap4Video 표 2에 ClipBERT 행이 있음"}
+{"uid": "main:i113", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| TMVM [20] | NeurIPS’22 | 36.2 | 64.2 | 75.7 | 3.0 |"}], "reason": "Cap4Video 표 2에 TMVM 행이 있음"}
+{"uid": "main:i104", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| HGR [6] | 35.1 | 73.5 | 83.5 | 2.0 | - |"}], "reason": "Cap4Video 표 4(VATEX)에 HGR 행이 있음"}
+{"uid": "main:i110", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CLIP [30] | 37.0 | 64.1 | 73.8 | 3.0 | - |"}, {"paper": "2301.00184", "text": "| CLIP [30] | 39.7 | 72.3 | 82.2 | 2.0 | 12.8 |"}], "reason": "Cap4Video 표 3과 표 4에 CLIP 행이 인용과 함께 있음"}
+{"uid": "main:i100", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| SUPPORT [29] | 28.4 | 60.0 | 72.9 | 4.0 | - |"}], "reason": "Cap4Video 표 3에 SUPPORT 행이 있음"}
+{"uid": "main:i86", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CAMoE [7] | arXiv’21 | 44.6 | 72.6 | 81.8 | 2.0 | 13.3 |"}], "reason": "Cap4Video 표 2에 CAMoE 행이 있음"}
+{"uid": "main:i84", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| MMT [10] | ECCV’20 | 26.6 | 57.1 | 69.6 | 4.0 |"}], "reason": "Cap4Video 표 2에 MMT 행이 있음"}

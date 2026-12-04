@@ -586,10 +586,11 @@ def interval(items: list, verdict: dict, a: str, b: str, rounds: int = 10000) ->
     return out
 
 
-def report() -> None:
-    chosen = chosen_questions()
+def report(done: dict = None, target=None, chosen: set = None, quiet: bool = False) -> dict:
+    """조건별 집계. done을 주면 사람의 판정 대신 그 판정({item: {'verdict'}})을 씁니다(LLM 판정, src/llm_judge.py)."""
+    chosen = chosen or chosen_questions()
     items = [i for i in json.loads((DIR / "items.json").read_text(encoding="utf-8")) if i["question_id"] in chosen]
-    done = judgments()
+    done = judgments() if done is None else done
     answers = [a for a in read_jsonl(DIR / "answers.jsonl") if a["id"] in chosen]
     types = {q["id"]: q["type"] for q in read_jsonl(DIR / "questions.jsonl")}
     code = code_judgments()
@@ -641,8 +642,10 @@ def report() -> None:
     all_seconds = [s for v in seconds.values() for s in v]
     result["judge_seconds_total"] = round(sum(all_seconds), 1)
     result["judge_seconds_per_item"] = round(sum(all_seconds) / len(all_seconds), 1) if all_seconds else None
-    (DIR / "report.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps(result, ensure_ascii=False, indent=1))
+    (target or DIR / "report.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
+    if not quiet:
+        print(json.dumps(result, ensure_ascii=False, indent=1))
+    return result
 
 
 def main() -> None:

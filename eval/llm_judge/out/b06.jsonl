@@ -1,0 +1,37 @@
+{"uid": "round2:i40", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CAMoE [7] | arXiv’21 | 44.6 | 72.6 | 81.8 |"}], "reason": "Cap4Video 표 1에 CAMoE 행이 인용과 함께 있음"}
+{"uid": "round2:i52", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| DRL [36] | arXiv’22 | 47.4 | 74.6 | 83.8 |"}], "reason": "Cap4Video 표 1에 DRL(Disentangled Representation Learning) 행이 인용과 함께 있음"}
+{"uid": "round2:i57", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| TMVM [20] | NeurIPS’22 | 36.2 | 64.2 | 75.7 |"}], "reason": "Cap4Video 표 1에 TMVM 행이 인용과 함께 있음"}
+{"uid": "round2:i49", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| BridgeFormer [12] | CVPR’22 | 37.6 | 64.8 | 75.1 |"}], "reason": "Cap4Video 표 1에 MCQ 논문의 방법인 BridgeFormer 행이 인용과 함께 있음"}
+{"uid": "round2:i39", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CLIP [30] | 37.0 | 64.1 | 73.8 | 3.0 | - |"}, {"paper": "2301.00184", "text": "| CLIP [30] | 39.7 | 72.3 | 82.2 | 2.0 | 12.8 |"}], "reason": "Cap4Video의 VATEX, MSVD 표에 CLIP 행이 인용과 함께 있음"}
+{"uid": "round2:i54", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| ClipBERT [19] | CVPR’20 | 22.0 | 46.8 | 59.9 |"}], "reason": "Cap4Video 표 1에 ClipBERT 행이 인용과 함께 있음"}
+{"uid": "round2:i42", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CE [21] | 19.8 | 49.0 | 63.8 | 6.0 | - |"}], "reason": "Cap4Video 결과 표에 CE 행이 인용과 함께 있음"}
+{"uid": "round2:i60", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "| Zero-shot Video Captioning | 44.2 | 70.7 | 81.5 |"}], "reason": "표 5의 캡션 출처 ablation 행으로 Cap4Video 자신의 변형임"}
+{"uid": "round2:i26", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "In our paper, we use the original CLIP and GPT-2 without any fine-tuning to perform zero-shot video captioning on any video."}], "reason": "원래 CLIP 캡셔너는 Cap4Video 자신이 쓰는 설정으로 외부 방법이 아님"}
+{"uid": "round2:i28", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| HunYuan [28] | 45.0 | 75.6 | 83.4 | 2.0 | 12.0 |"}], "reason": "Cap4Video 결과 표에 HunYuan 행이 인용과 함께 있음"}
+{"uid": "round2:i33", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "1) Ensemble Baseline: we ensemble the zero-shot CLIP score and the finetuned video branch score."}, {"paper": "2301.00184", "text": "the ensemble score of “Video+Zero-Shot CLIP” is lower than our Cap4Video (42.9% vs 43.8%)"}], "reason": "부록 B.2에서 비디오 점수와 zero-shot CLIP 점수의 앙상블을 베이스라인으로 두고 Cap4Video와 비교함"}
+{"uid": "round2:i35", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "2) Cap4Video using synthetic captions generated and filtered using the finetuned CLIP model."}], "reason": "finetuned CLIP 캡셔너는 Cap4Video 자신의 변형 설정임"}
+{"uid": "round2:i47", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "| Co-attention Transformer | 45.3 | 71.2 | 80.9 |"}], "reason": "표 5의 특징 상호작용 ablation 행으로 Cap4Video 자신의 변형임"}
+{"uid": "round2:i30", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "We provide two examples of videos retrieved by our Cap4Video method and a model without auxiliary captions."}], "reason": "캡션을 쓰지 않은 모델은 시각화용 자기 변형이며 외부 베이스라인이 아님"}
+{"uid": "round2:i50", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CLIP2TV [11] | arXiv’21 | 48.3 | 74.6 | 82.8 |"}], "reason": "Cap4Video 표 1에 CLIP2TV 행이 인용과 함께 있음"}
+{"uid": "round2:i36", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| TS2-Net [22] | ECCV’22 | 47.0 | 74.5 | 83.8 |"}], "reason": "Cap4Video 표 1에 TS2-Net 행이 인용과 함께 있음"}
+{"uid": "round2:i43", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CLIP2Video [9] | arXiv’21 | 45.6 | 72.6 | 81.7 |"}], "reason": "Cap4Video 표 1에 CLIP2Video 행이 인용과 함께 있음"}
+{"uid": "round2:i46", "verdict": "wrong", "quotes": [], "not_found": ["2301.00184"], "reason": "Cap4Video 원문에 SSB라는 방법이 없음"}
+{"uid": "round2:i56", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| Frozen [2] | ICCV’21 | 32.5 | 61.5 | 71.2 |"}], "reason": "Cap4Video 표 1에 Frozen 행이 인용과 함께 있음"}
+{"uid": "round2:i51", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| QB-Norm [4] | CVPR’22 | 47.2 | 73.0 | 83.0 |"}], "reason": "Cap4Video 표 1에 QB-Norm 행이 인용과 함께 있음"}
+{"uid": "round2:i31", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| SUPPORT [29] | 28.4 | 60.0 | 72.9 | 4.0 | - |"}], "reason": "Cap4Video 결과 표에 SUPPORT 행이 인용과 함께 있음"}
+{"uid": "round2:i44", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "| Concat-MLP | 37.5 | 66.1 | 78.4 |"}], "reason": "표 5의 특징 상호작용 ablation 행으로 Cap4Video 자신의 변형임"}
+{"uid": "round2:i41", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| MMT [10] | ECCV’20 | 26.6 | 57.1 | 69.6 |"}], "reason": "Cap4Video 표 1에 MMT 행이 인용과 함께 있음"}
+{"uid": "round2:i59", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "| Top-3 | 43.3 | 71.7 | 81.6 |"}], "reason": "표 5의 캡션 개수 ablation 행으로 Cap4Video 자신의 변형임"}
+{"uid": "round2:i34", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CLIP4Clip [24] | arXiv’21 | 44.5 | 71.4 | 81.6 |"}], "reason": "Cap4Video 표 1에 CLIP4Clip 행이 인용과 함께 있음"}
+{"uid": "round2:i32", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "| Video Title from Source URL | 43.8 | 71.1 | 80.9 |"}], "reason": "표 5의 캡션 출처 ablation 행으로 Cap4Video 자신의 변형임"}
+{"uid": "round2:i38", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "| Top-1 | 44.2 | 70.7 | 81.5 |"}], "reason": "표 5의 캡션 개수 ablation 행으로 Cap4Video 자신의 변형임"}
+{"uid": "round2:i61", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| HGR [6] | 35.1 | 73.5 | 83.5 | 2.0 | - |"}], "reason": "Cap4Video MSVD 표에 HGR 행이 인용과 함께 있음"}
+{"uid": "round2:i58", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| T2VLAD [39] | CVPR’21 | 29.5 | 59.0 | 70.1 |"}], "reason": "Cap4Video 표 1에 T2VLAD 행이 인용과 함께 있음"}
+{"uid": "round2:i62", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "| Sum | 43.8 | 71.5 | 80.3 |"}], "reason": "표 5의 특징 상호작용 ablation 행으로 Cap4Video 자신의 변형임"}
+{"uid": "round2:i27", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| X-Pool [13] | CVPR’22 | 46.9 | 72.8 | 82.2 |"}], "reason": "Cap4Video 표 1에 X-Pool 행이 인용과 함께 있음"}
+{"uid": "round2:i55", "verdict": "correct", "quotes": [{"paper": "2301.00184", "text": "| CenterCLIP [48] | SIGIR’22 | 44.2 | 71.6 | 82.1 |"}], "reason": "Cap4Video 표 1에 CenterCLIP 행이 인용과 함께 있음"}
+{"uid": "round2:i29", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "| Top-5 | 43.4 | 70.6 | 80.4 |"}], "reason": "표 5의 캡션 개수 ablation 행으로 Cap4Video 자신의 변형임"}
+{"uid": "round2:i37", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "| Cross Transformer | 44.6 | 71.6 | 80.3 |"}], "reason": "표 5의 특징 상호작용 ablation 행으로 Cap4Video 자신의 변형임"}
+{"uid": "round2:i53", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "2) Cap4Video using synthetic captions generated and filtered using the finetuned CLIP model."}], "reason": "finetuned CLIP 캡션을 쓴 Cap4Video는 자기 자신의 변형임"}
+{"uid": "round2:i48", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "| Video Only | 44.2 | 70.7 | 81.5 |"}], "reason": "표 5의 ablation 행으로 Cap4Video 자신의 변형임"}
+{"uid": "round2:i45", "verdict": "wrong", "quotes": [{"paper": "2301.00184", "text": "| Baseline | 42.8 | 70.4 | 79.0 |"}], "reason": "표 5의 Baseline은 캡션을 쓰지 않는 자기 ablation 기준 모델로 외부 방법이 아님"}
