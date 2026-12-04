@@ -64,7 +64,7 @@
 <text x="698" y="263" font-size="10.5" fill="#202124" font-weight="normal" text-anchor="start" font-family="Consolas,'D2Coding','Courier New',monospace" xml:space="preserve">?m kb:comparedWith ?hero .</text>
 <text x="698" y="279" font-size="10.5" fill="#202124" font-weight="normal" text-anchor="start" font-family="Consolas,'D2Coding','Courier New',monospace" xml:space="preserve">?hero rdfs:label "HERO" .</text>
 <text x="694" y="316" font-size="12" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">실제 답 (줄여서)</text>
-<rect x="690" y="324" width="280" height="148" rx="6" fill="#f1f3f4" stroke="#f1f3f4" stroke-width="0"/>
+<rect x="690" y="324" width="280" height="160" rx="6" fill="#f1f3f4" stroke="#f1f3f4" stroke-width="0"/>
 <text x="698" y="342.0" font-size="10" fill="#202124" font-weight="normal" text-anchor="start" font-family="Consolas,'D2Coding','Courier New',monospace" xml:space="preserve">S3MA (2302.09473) [1],</text>
 <text x="698" y="355.6" font-size="10" fill="#202124" font-weight="normal" text-anchor="start" font-family="Consolas,'D2Coding','Courier New',monospace" xml:space="preserve">Masked Contrastive Pre-Training</text>
 <text x="698" y="369.2" font-size="10" fill="#202124" font-weight="normal" text-anchor="start" font-family="Consolas,'D2Coding','Courier New',monospace" xml:space="preserve">  (2212.00986) [2],</text>
@@ -76,10 +76,10 @@
 <text x="698" y="450.8" font-size="10" fill="#202124" font-weight="normal" text-anchor="start" font-family="Consolas,'D2Coding','Courier New',monospace" xml:space="preserve">[6] ... compared with HERO:</text>
 <text x="698" y="464.4" font-size="10" fill="#202124" font-weight="normal" text-anchor="start" font-family="Consolas,'D2Coding','Courier New',monospace" xml:space="preserve">    2104.08860 Table 1</text>
 <text x="698" y="478.0" font-size="10" fill="#202124" font-weight="normal" text-anchor="start" font-family="Consolas,'D2Coding','Courier New',monospace" xml:space="preserve">    (written as HEROk)</text>
-<text x="694" y="498" font-size="12" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">관찰</text>
-<text x="694" y="518" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">논문 8편이 한 번씩 나오고, 항목마다 논문 id와</text>
-<text x="694" y="536" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">표 번호가 붙습니다. HEROk처럼 다르게 적힌</text>
-<text x="694" y="554" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">이름도 같은 방법으로 묶였습니다.</text>
-<text x="694" y="584" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">이 질문 하나로 정확도를 말할 수는 없고,</text>
-<text x="694" y="602" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">전체 결과는 README의 결과 절에 있습니다.</text>
+<text x="694" y="510" font-size="12" fill="#202124" font-weight="bold" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">관찰</text>
+<text x="694" y="530" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">논문 8편이 한 번씩 나오고, 항목마다 논문 id와</text>
+<text x="694" y="548" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">표 번호가 붙습니다. HEROk처럼 다르게 적힌</text>
+<text x="694" y="566" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">이름도 같은 방법으로 묶였습니다.</text>
+<text x="694" y="594" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">이 질문 하나로 정확도를 말할 수는 없고,</text>
+<text x="694" y="612" font-size="12" fill="#5f6368" font-weight="normal" text-anchor="start" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR','Noto Sans KR',sans-serif" xml:space="preserve">전체 결과는 README의 결과 절에 있습니다.</text>
 </svg>
