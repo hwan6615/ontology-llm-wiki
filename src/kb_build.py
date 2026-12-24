@@ -5,6 +5,7 @@
 
 논문마다 모델을 한 번 부릅니다. 위키 페이지는 이미 만든 wiki/text_all/을 씁니다.
 결과: kb/extracted/<arxiv>.json (모델 원본 포함), kb/kb.json, kb/graph.ttl
+원문과 대조해 정한 결과 수정은 kb/corrections.json에 있고, 만들 때 마지막에 적용합니다.
 """
 import argparse
 import json
@@ -398,10 +399,14 @@ def build(papers: list) -> None:
           f"{sum(not any(x is row for x in results) for row, _ in relabeled)} dropped as duplicates")
 
     results += from_table_reader(loaded, rejected, methods, results, raw_keys)
+    path = KB / "corrections.json"
+    if path.exists():
+        results = apply_corrections(results, json.loads(path.read_text(encoding="utf-8")),
+                                    lambda a: line_numbers((PARSED / f"{a}.md").read_text(encoding="utf-8")))
     kb = {"papers": {a: {"title": by_id[a]["title"], "method": f"paper:{a}"} for a in loaded},
           "methods": methods, "edges": edges, "results": results,
-          "datasets": {k: sorted({r["dataset"] for r in results if r["dataset_key"] == k}, key=len)
-                       for k in {r["dataset_key"] for r in results}}}
+          "datasets": {k: sorted({r["dataset"] for r in results if r["dataset_key"] == k}, key=lambda d: (len(d), d))
+                       for k in sorted({r["dataset_key"] for r in results})}}  # 다시 만들어도 파일이 같게 정렬
     save(KB / "kb.json", json.dumps(kb, ensure_ascii=False, indent=1))
     save(KB / "rejected_results.json", json.dumps(rejected, ensure_ascii=False, indent=1))
     save(KB / "dropped_edges.json", json.dumps(dropped_edges, ensure_ascii=False, indent=1))
@@ -410,6 +415,46 @@ def build(papers: list) -> None:
     reasons = {p: sum(r["problem"] == p for r in rejected) for p in dict.fromkeys(r["problem"] for r in rejected)}
     print(f'kb: papers {len(loaded)}, methods {len(methods)}, edges {len(edges)}, '
           f'results {len(results)} of {extracted} extracted, rejected {reasons}')
+
+
+def apply_corrections(results: list, corrections: dict, source_rows) -> list:
+    """원문과 대조해 정한 수정(kb/corrections.json)을 결과에 적용한 새 목록. 다시 추출하거나 다시 만들어도 수정이 남게 합니다.
+
+    fix: match와 맞는 행의 칸을 set으로 바꿈(None이면 지움), drop: 제외, add: 더함. match는 정확히 한 행이어야 하고,
+    고치거나 더한 수치는 원문의 한 줄에 연달아 있어야 합니다. 아니면 멈춥니다(추출이 바뀌어 수정이 낡은 경우).
+    source_rows(arxiv): 그 논문의 line_numbers."""
+    results = [dict(r) for r in results]
+    known = {r["dataset_key"] for r in results}
+
+    def one(match):
+        found = [r for r in results if all(r.get(k) == v for k, v in match.items())]
+        if len(found) != 1:
+            raise ValueError(f"correction matches {len(found)} results: {match}")
+        return found[0]
+
+    def finish(r):
+        r["dataset_key"] = canonical_dataset(dataset_key(r["dataset"]), known)
+        problem = row_problem([float(r[m]) if m in r else None for m in METRICS], source_rows(r["paper"]))
+        if problem:
+            raise ValueError(f"correction not in the paper ({problem}): {r}")
+
+    # 고친 행이 다른 수정의 match와 겹치지 않게, 행을 모두 찾은 뒤에 바꿉니다.
+    fixes = [(one(c["match"]), c["set"]) for c in corrections.get("fix", [])]
+    drops = [one(c["match"]) for c in corrections.get("drop", [])]
+    if len({id(r) for r in [*(r for r, _ in fixes), *drops]}) != len(fixes) + len(drops):
+        raise ValueError("two corrections match the same result")
+    for r, new in fixes:
+        r.update(new)
+        for k in [k for k, v in r.items() if v is None]:
+            del r[k]
+        finish(r)
+    results = [r for r in results if not any(r is d for d in drops)]
+    for new in corrections.get("add", []):
+        r = {"method": f'paper:{new["paper"]}', "paper": new["paper"], "dataset": new["dataset"], "dataset_key": "", **new}
+        finish(r)
+        results.append(r)
+    print(f"corrections: fixed {len(fixes)}, dropped {len(drops)}, added {len(corrections.get('add', []))}")
+    return results
 
 
 GENERIC_ROWS = {"baseline", "randombaseline", "random", "ours"}

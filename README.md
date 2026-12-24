@@ -215,7 +215,7 @@ python src/errors.py
 
 ## 구조
 - src/ : 파이프라인 코드. 검색 시스템은 kb_build.py, kb_ask.py, names.py, tables.py, kb_ui.py, kb_graph.py, 위키만 쓰는 조건은 wiki_ask.py, 판정은 human_eval.py(사람)와 llm_judge.py(LLM)와 paper_level.py(논문 단위 재현율), 세 조건 비교는 rag.py, wiki.py, onto.py, measure.py
-- kb/ : 지식 베이스(kb.json, graph.ttl), 모델의 추출 결과, 점검에 걸려 제외한 결과와 관계
+- kb/ : 지식 베이스(kb.json, graph.ttl), 모델의 추출 결과, 점검에 걸려 제외한 결과와 관계, 원문과 대조한 수정(corrections.json)
 - wiki/ : 모델이 만든 위키 페이지
 - eval/ : 논문 목록, 질문과 정답, 사람 판정 질문과 판정 결과(human/), 측정 산출물 보관(archive/)
 - schema/ : 수작업 T-box와 SHACL shapes(참고안)

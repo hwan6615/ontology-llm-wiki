@@ -181,5 +181,33 @@ class ComparisonFilterTest(unittest.TestCase):
         self.assertEqual(sorted(d["name_in_paper"] for d in dropped), ["Baseline", "DP", "MLP", "MyNet (ViT-B/16)"])
 
 
+class CorrectionTest(unittest.TestCase):
+    ROWS = [[43.6, 74.9, 84.9], [12.2, 25.9, 32.2]]
+
+    def row(self, r1="12.2", **kw):
+        return {"method": "paper:1", "paper": "1", "dataset": "MSVD", "dataset_key": "msvd", "split": "", "setting": "",
+                "direction": "text-to-video", "R@1": r1, "R@5": "25.9", "R@10": "32.2", "table": "Table 2", **kw}
+
+    def apply(self, results, **c):
+        return kb_build.apply_corrections(results, c, lambda a: self.ROWS)
+
+    def test_fix_drop_and_add(self):
+        new = {k: v for k, v in self.row("43.6").items() if k not in ("method", "dataset_key")}
+        out = self.apply([self.row(), self.row("9.9")],
+                         fix=[{"match": {"R@1": "12.2"}, "set": {"dataset": "LSMDC", "R@10": None}}],
+                         drop=[{"match": {"R@1": "9.9"}}], add=[{**new, "R@5": "74.9", "R@10": "84.9"}])
+        self.assertEqual([(r["dataset_key"], r["R@1"], r.get("R@10")) for r in out],
+                         [("lsmdc", "12.2", None), ("msvd", "43.6", "84.9")])
+
+    def test_stale_or_ambiguous_match_stops(self):
+        for results in ([self.row("1")], [self.row(), self.row()]):
+            with self.assertRaises(ValueError):
+                self.apply(results, drop=[{"match": {"R@1": "12.2"}}])
+
+    def test_value_not_in_the_paper_stops(self):
+        with self.assertRaises(ValueError):
+            self.apply([self.row()], fix=[{"match": {"R@1": "12.2"}, "set": {"R@1": "43.6"}}])
+
+
 if __name__ == "__main__":
     unittest.main()
