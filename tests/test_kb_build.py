@@ -225,6 +225,36 @@ class EdgeCorrections(unittest.TestCase):
             with self.assertRaises(ValueError):
                 kb_build.correct_edges(self.EDGES, [c], self.METHODS)
 
+    def fix(self, *corrections, edges=None, source="| Y [3] | 1.0 |\nTable 4: Results. We use Y [3] here."):
+        methods = {k: {**m, "aliases": []} for k, m in self.METHODS.items()}
+        edges = edges or [{**self.EDGES[0], "paper": "2", "relation": "compared_with", "warning": "no citation"}]
+        return kb_build.correct_edges(edges, list(corrections), methods, lambda arxiv: source), methods
+
+    def test_drop_and_add_with_a_new_method(self):
+        add = {"paper": "2", "relation": "compared_with", "to": "ref:y", "name_in_paper": "Y", "evidence": "Table 4"}
+        out, methods = self.fix({"match": {"to": "ref:x"}, "drop": True},
+                                {"add": add, "method": {"label": "Y", "reference": "Why Y"}})
+        self.assertEqual(out, [{"from": "paper:2", "cites": [], **add}])
+        self.assertEqual((methods["ref:y"]["label"], methods["ref:y"]["reference"]), ("Y", "Why Y"))
+
+    def test_merged_edge_loses_the_warning_and_keeps_the_name(self):
+        out, methods = self.fix({"match": {"to": "ref:x"}, "set": {"to": "paper:1"}, "alias": "X long"})
+        self.assertNotIn("warning", out[0])
+        self.assertEqual(methods["paper:1"]["aliases"], ["X long"])
+
+    def test_added_evidence_must_be_in_the_paper(self):
+        add = {"paper": "2", "relation": "builds_on", "to": "paper:1", "name_in_paper": "Y"}
+        self.assertEqual(len(self.fix({"add": {**add, "evidence": 'sentence: "We use Y [3] here."'}})[0]), 2)
+        for e in ('sentence: "We use Z here."', "Table 9"):
+            with self.assertRaises(ValueError):
+                self.fix({"add": {**add, "evidence": e}})
+
+    def test_adding_an_existing_edge_or_method_stops(self):
+        add = {"paper": "2", "relation": "compared_with", "to": "ref:x", "name_in_paper": "Y", "evidence": "Table 4"}
+        for c in ({"add": add}, {"add": {**add, "to": "paper:1"}, "method": {"label": "Y"}}):
+            with self.assertRaises(ValueError):
+                self.fix(c)
+
 
 if __name__ == "__main__":
     unittest.main()

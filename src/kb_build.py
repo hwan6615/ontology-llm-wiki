@@ -335,7 +335,8 @@ def build(papers: list) -> None:
     edges, dropped_edges = filter_comparisons(edges, methods)
     path = KB / "corrections.json"
     corrections = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
-    edges = correct_edges(edges, corrections.get("edges", []), methods)
+    edges = correct_edges(edges, corrections.get("edges", []), methods,
+                          lambda a: (PARSED / f"{a}.md").read_text(encoding="utf-8"))
     used = {e["to"] for e in edges}
     methods = {k: m for k, m in methods.items() if m["paper"] or k in used}  # 제외한 행만 가리키던 대상은 지웁니다
     results, rejected = [], []
@@ -419,17 +420,57 @@ def build(papers: list) -> None:
           f'results {len(results)} of {extracted} extracted, rejected {reasons}')
 
 
-def correct_edges(edges: list, corrections: list, methods: dict) -> list:
-    """원문과 대조해 정한 관계 수정(kb/corrections.json의 edges)을 적용한 새 목록. match는 정확히 한 관계여야 하고,
-    새 대상은 코퍼스 논문의 방법이어야 합니다. 아니면 멈춥니다. 아무 관계도 가리키지 않게 된 대상은 build가 지웁니다."""
+def correct_edges(edges: list, corrections: list, methods: dict, source_of=None) -> list:
+    """원문과 대조해 정한 관계 수정(kb/corrections.json의 edges)을 적용한 새 목록. 셋 중 하나입니다.
+
+    match + set: 관계 하나를 고침, match + drop: 관계 하나를 제외, add: 관계를 더함. match는 정확히 한 관계여야 합니다.
+    대상은 methods에 있어야 하고, 처음 나오는 문헌이면 "method"에 {label, reference}를 적어 methods에 더합니다.
+    "alias"를 적으면 대상이 그 이름으로도 찾아집니다. 바꾸거나 더한 근거의 문장과 이름은 원문(source_of(arxiv))에 있어야 합니다.
+    아니면 멈춥니다. 아무 관계도 가리키지 않게 된 대상은 build가 지웁니다."""
     edges = [dict(e) for e in edges]
+
+    def known(c, mid):
+        if "method" in c:
+            if mid in methods:
+                raise ValueError(f"correction defines an existing method: {mid}")
+            methods[mid] = {"id": mid, "label": c["method"]["label"], "aliases": [c["method"]["label"]], "paper": None,
+                            "reference": c["method"].get("reference")}
+        if mid not in methods:
+            raise ValueError(f"correction points to an unknown method: {mid}")
+        if c.get("alias") and names.key(c["alias"]) not in {names.key(a) for a in methods[mid]["aliases"]}:
+            methods[mid]["aliases"].append(c["alias"])
+
+    def in_paper(e):
+        if source_of is None:
+            return
+        source = names.key(source_of(e["paper"]))
+        quote = re.fullmatch(r'sentence: "(.+)"', e["evidence"])
+        for part in ([quote.group(1)] if quote else [e["name_in_paper"], e["evidence"]]):
+            if names.key(part) not in source:
+                raise ValueError(f"correction not in the paper: {part}")
+
     for c in corrections:
+        if "add" in c:
+            e = {"from": f'paper:{c["add"]["paper"]}', "cites": [], **c["add"]}
+            known(c, e["to"])
+            if any((x["from"], x["relation"], x["to"]) == (e["from"], e["relation"], e["to"]) for x in edges):
+                raise ValueError(f"correction adds an existing edge: {e}")
+            in_paper(e)
+            edges.append(e)
+            continue
         found = [e for e in edges if all(e.get(k) == v for k, v in c["match"].items())]
         if len(found) != 1:
             raise ValueError(f'correction matches {len(found)} edges: {c["match"]}')
-        if "to" in c["set"] and not methods.get(c["set"]["to"], {}).get("paper"):
-            raise ValueError(f'correction points to an unknown paper: {c["set"]}')
+        if c.get("drop"):
+            edges = [e for e in edges if e is not found[0]]
+            continue
         found[0].update(c["set"])
+        if "to" in c["set"]:
+            known(c, c["set"]["to"])
+            if not c["set"]["to"].startswith("name:"):
+                found[0].pop("warning", None)  # 문헌에 이었으므로 '인용 없음' 경고는 맞지 않습니다
+        if "evidence" in c["set"]:
+            in_paper(found[0])
     return edges
 
 
