@@ -333,6 +333,9 @@ def build(papers: list) -> None:
                                    else mention.get("where", "")),
                       "cites": mention.get("cites", [])})
     edges, dropped_edges = filter_comparisons(edges, methods)
+    path = KB / "corrections.json"
+    corrections = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    edges = correct_edges(edges, corrections.get("edges", []), methods)
     used = {e["to"] for e in edges}
     methods = {k: m for k, m in methods.items() if m["paper"] or k in used}  # 제외한 행만 가리키던 대상은 지웁니다
     results, rejected = [], []
@@ -399,9 +402,8 @@ def build(papers: list) -> None:
           f"{sum(not any(x is row for x in results) for row, _ in relabeled)} dropped as duplicates")
 
     results += from_table_reader(loaded, rejected, methods, results, raw_keys)
-    path = KB / "corrections.json"
-    if path.exists():
-        results = apply_corrections(results, json.loads(path.read_text(encoding="utf-8")),
+    if corrections:
+        results = apply_corrections(results, corrections,
                                     lambda a: line_numbers((PARSED / f"{a}.md").read_text(encoding="utf-8")))
     kb = {"papers": {a: {"title": by_id[a]["title"], "method": f"paper:{a}"} for a in loaded},
           "methods": methods, "edges": edges, "results": results,
@@ -415,6 +417,20 @@ def build(papers: list) -> None:
     reasons = {p: sum(r["problem"] == p for r in rejected) for p in dict.fromkeys(r["problem"] for r in rejected)}
     print(f'kb: papers {len(loaded)}, methods {len(methods)}, edges {len(edges)}, '
           f'results {len(results)} of {extracted} extracted, rejected {reasons}')
+
+
+def correct_edges(edges: list, corrections: list, methods: dict) -> list:
+    """원문과 대조해 정한 관계 수정(kb/corrections.json의 edges)을 적용한 새 목록. match는 정확히 한 관계여야 하고,
+    새 대상은 코퍼스 논문의 방법이어야 합니다. 아니면 멈춥니다. 아무 관계도 가리키지 않게 된 대상은 build가 지웁니다."""
+    edges = [dict(e) for e in edges]
+    for c in corrections:
+        found = [e for e in edges if all(e.get(k) == v for k, v in c["match"].items())]
+        if len(found) != 1:
+            raise ValueError(f'correction matches {len(found)} edges: {c["match"]}')
+        if "to" in c["set"] and not methods.get(c["set"]["to"], {}).get("paper"):
+            raise ValueError(f'correction points to an unknown paper: {c["set"]}')
+        found[0].update(c["set"])
+    return edges
 
 
 def apply_corrections(results: list, corrections: dict, source_rows) -> list:

@@ -209,5 +209,22 @@ class CorrectionTest(unittest.TestCase):
             self.apply([self.row()], fix=[{"match": {"R@1": "12.2"}, "set": {"R@1": "43.6"}}])
 
 
+class EdgeCorrections(unittest.TestCase):
+    """원문과 대조한 관계 수정(kb/corrections.json의 edges)."""
+    METHODS = {"paper:1": {"paper": "1"}, "ref:x": {"paper": None}}
+    EDGES = [{"from": "paper:2", "to": "ref:x", "name_in_paper": "X", "evidence": "Table 4"}]
+
+    def test_points_the_edge_to_the_paper(self):
+        out = kb_build.correct_edges(self.EDGES, [{"match": {"to": "ref:x"}, "set": {"to": "paper:1", "evidence": "Table 5"}}],
+                                     self.METHODS)
+        self.assertEqual((out[0]["to"], out[0]["evidence"]), ("paper:1", "Table 5"))
+        self.assertEqual(self.EDGES[0]["to"], "ref:x")
+
+    def test_stale_match_or_unknown_target_stops(self):
+        for c in ({"match": {"to": "ref:gone"}, "set": {"to": "paper:1"}}, {"match": {"to": "ref:x"}, "set": {"to": "paper:9"}}):
+            with self.assertRaises(ValueError):
+                kb_build.correct_edges(self.EDGES, [c], self.METHODS)
+
+
 if __name__ == "__main__":
     unittest.main()
